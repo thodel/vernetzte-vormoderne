@@ -47,7 +47,7 @@ def load():
             cantons = sorted({canton_of.get(p) for ps in c["D"].values() for p in ps} - {None})
             persons.append(person("ssrq", cid, c["l"], forms=c.get("v") or [], note=c.get("d") or None,
                                   years=_years(c["D"], year_of), ids=_ids(c.get("a") or []), docs=docs,
-                                  places=cantons, url=f"{SITE}r/eintrag.html?id={cid}",
+                                  places=cantons, url=f"{SITE}r/eintrag.html#{cid}",
                                   extra={"volumes": sorted(c["D"])}))
     for f in sorted((raw / "r" / "data").glob("places-*.json")):
         for cid, c in json.loads(f.read_text()).items():
@@ -56,5 +56,5 @@ def load():
                                 lat=k[2] if k else None, lon=k[3] if k else None,
                                 coord_grade=k[6] if k else None, ids=_ids(c.get("a") or []),
                                 docs=sum(len(v) for v in c["D"].values()), years=_years(c["D"], year_of),
-                                url=f"{SITE}r/eintrag.html?id={cid}"))
+                                url=f"{SITE}r/eintrag.html#{cid}"))
     return persons, places
