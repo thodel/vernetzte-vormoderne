@@ -1,6 +1,6 @@
 // Vernetzte Vormoderne — shared helpers, search, person page, map. No build step.
-const SRC = { ssrq: "SSRQ", kf: "Königsfelden", sg: "SG Missiven", thun: "Thun Missiven", bullinger: "Bullinger" };
-const ORDER = ["ssrq", "kf", "sg", "thun", "bullinger"];
+const SRC = { ssrq: "SSRQ", kf: "Königsfelden", sg: "SG Missiven", thun: "Thun Missiven", bullinger: "Bullinger", turm: "Berner Turmbücher" };
+const ORDER = ["ssrq", "kf", "sg", "thun", "bullinger", "turm"];
 const ID_URL = {
   hls: (v) => `https://hls-dhs-dss.ch/de/articles/${v}/`,
   gnd: (v) => `https://d-nb.info/gnd/${v}`,

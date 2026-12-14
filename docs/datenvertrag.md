@@ -37,5 +37,6 @@ Ein Ort hat dieselben Felder ausser den personenbezogenen, dazu `lat`, `lon`, `k
 | SG Missiven | Commit | `person.xml` | `place.xml` | SSRQ, histhub (über Metagrid) |
 | Thun Missiven | Commit | automatisch erzeugtes Register | ja, automatisch | nur «sicher» als Id; Rest `cands` |
 | Bullinger | Commit | `persons.xml` | `localities.xml` | GND, HLS, Bullinger `P…`; Briefe (CMIF) über die GND |
+| Berner Turmbücher | Commit | `register/personen_register.json` (automatisch, nur `match_forms`; Personen nur mit Vornamenformen fehlen) | nein | keine; nur Kanten |
 
 Die Rohdaten (`data/raw/`) sind nicht im Repo; `make fetch` lädt sie am gepinnten Stand.

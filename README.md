@@ -21,6 +21,9 @@ Plan, Entscheide und offene Fragen: [PLAN.md](PLAN.md). Weitere Dokumentation:
   ([thun-missiven-data](https://dhbern.github.io/thun-missiven-data/)).
 - **Bullinger Digital:** Briefwechsel Heinrich Bullingers 1523–1575
   ([bullinger-korpus-tei](https://github.com/bullinger-digital/bullinger-korpus-tei)).
+- **Berner Turmbücher:** Personen aus den Einträgen mit Ground Truth oder einer Lesung von Claude Fable
+  (StABE B IX 422–509), automatisch erzeugt und ungeprüft
+  ([turmbuecher-data](https://dhbern.github.io/turmbuecher-data/#/register/personen)).
 - **Konkordanzen:**
   - [Metagrid](https://metagrid.ch) (SAGW);
   - der Bestandsgraph des Agentic Historian (QLever, mit Human-Lineage-Schicht).

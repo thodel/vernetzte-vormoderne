@@ -1,10 +1,10 @@
 {
- "records": 65094,
- "joint": 64611,
+ "records": 77617,
+ "joint": 77134,
  "joint_several_sources": 372,
  "edges": {
-  "möglich": 3895,
-  "wahrscheinlich": 237
+  "möglich": 5334,
+  "wahrscheinlich": 320
  },
  "steps": {
   "sicher": 384,
@@ -12,7 +12,7 @@
   "sicher (Konkordanz)": 99,
   "kandidat möglich": 170,
   "kandidat wahrscheinlich": 43,
-  "möglich": 3903,
-  "wahrscheinlich": 210
+  "möglich": 5361,
+  "wahrscheinlich": 293
  }
 }

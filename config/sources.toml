@@ -48,6 +48,15 @@ site = "https://www.bullinger-digital.ch/"
 license = "offen (PLAN.md, Frage 3)"
 files = ["data/index/persons.xml", "data/index/localities.xml", "data/cmif/bullinger-korpus-cmif.xml"]
 
+[turm]
+title = "Berner Turmbücher (StABE B IX 422–509), Personen aus Ground Truth und Lesungen von Claude Fable"
+short = "Turmbücher"
+repo = "DHBern/turmbuecher-data"
+commit = "888fe69abd191cdb9fcff27cd58e67809cdb0640"
+site = "https://dhbern.github.io/turmbuecher-data/"
+license = "Register automatisch erzeugt (qwen3.8, gpt-oss-120b), ungeprüft; Bilder gemeinfrei (StABE)"
+files = ["register/personen_register.json"]
+
 [qlever]
 title = "Bestandsgraph (Agentic Historian): Dodis, Königsfelden, SSRQ, Musiklexikon, Human Lineage"
 endpoint = "https://tei.dh.unibe.ch/sparql/"
