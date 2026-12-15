@@ -5,7 +5,7 @@
 title = "Sammlung Schweizerischer Rechtsquellen (Druckbände, neu gelesen)"
 short = "SSRQ"
 repo = "thodel/ssrq_print_pages"
-commit = "a12d82ca863be19a62f3c25f4d5e6082e5f09efb"
+commit = "6ba76a604cb5aa3b12e159a7404241d140be731b"
 site = "https://thodel.github.io/ssrq_print_pages/"
 license = "Register und Verknüpfungen: siehe ssrq_print; Editionstexte SSRQ CC BY-NC-SA 4.0"
 # Personen und Orte des Superregisters, Orte mit Koordinaten, Stücke mit Jahr
