@@ -1,0 +1,92 @@
+{
+ "erzeugt": "2026-12-17",
+ "editionen": {
+  "ssrq": "5f424ae1aeec03420559cf11306ad128e6323c4d",
+  "qw": "f79af0cec1b186f52c8f88d6069487e531aaaab6",
+  "ea": "1ab100d2d252d23867ed586f7d56ba1a9dd6f021",
+  "qsg": "bf1b94bf1993403249e5825d6db7244f4a7093e5"
+ },
+ "auswertungen": {
+  "ea_intern": {
+   "datei": "ea_print/out/verweise/intern.jsonl",
+   "sha256": "6ea12ec7aecea823"
+  },
+  "ssrq_ea": {
+   "datei": "ea_print/out/verweise/ssrq.jsonl",
+   "sha256": "0578a66fbd98da5b"
+  },
+  "ea_gleich": {
+   "datei": "ea_print/config/gleicher_text.tsv",
+   "sha256": "26c78cfa2c7ea75a"
+  },
+  "eperiodica_artikel": {
+   "datei": "ea_print/out/verweise/eperiodica_artikel.jsonl",
+   "sha256": "07375612441b03c5"
+  },
+  "eperiodica": {
+   "datei": "ea_print/out/verweise/eperiodica.jsonl",
+   "sha256": "f5401e0df64654ef"
+  },
+  "eperiodica_apparat": {
+   "datei": "ea_print/out/verweise/eperiodica_apparat.jsonl",
+   "sha256": "1c4cfc556dce2c6c"
+  }
+ },
+ "verworfen": {
+  "doppelt": 6195,
+  "SSRQ → EA: aus der Auswertung von ea_print übernommen": 830,
+  "e-periodica → EA: ohne Band": 514,
+  "EA intern: ohne Ziel": 226,
+  "auf den eigenen Band": 191,
+  "auf sich selbst": 168,
+  "Link auf einen Katalog oder eine Gesamtausgabe": 116,
+  "SSRQ → EA: ohne Band oder Stück": 76,
+  "ssrq: Link des Projekts ohne Ziel": 17,
+  "ssrq → qw: Ziel nicht gefunden": 7,
+  "ssrq → ssrq: Ziel nicht gefunden": 1
+ },
+ "verweise": 94528,
+ "nach_paar": {
+  "ea → ea": 31572,
+  "ea → qw": 2,
+  "ea → ssrq": 14,
+  "ea → werk": 284,
+  "ea → zeitschrift": 494,
+  "qsg → ea": 801,
+  "qsg → qsg": 1388,
+  "qsg → werk": 2763,
+  "qsg → zeitschrift": 1684,
+  "qw → ea": 372,
+  "qw → qsg": 534,
+  "qw → qw": 8330,
+  "qw → ssrq": 30,
+  "qw → werk": 8672,
+  "qw → zeitschrift": 2978,
+  "ssrq → ea": 5678,
+  "ssrq → qsg": 88,
+  "ssrq → qw": 437,
+  "ssrq → ssrq": 10160,
+  "ssrq → werk": 6022,
+  "ssrq → zeitschrift": 1487,
+  "zeitschrift → ea": 10738
+ },
+ "nach_stufe": {
+  "stueck": 61617,
+  "stelle": 24200,
+  "seite": 7283,
+  "band": 1428
+ },
+ "nach_art": {
+  "verweis": 48597,
+  "druck": 8495,
+  "regest": 5740,
+  "literatur": 108,
+  "abschied": 10585,
+  "artikel": 20987,
+  "gleicher Text": 16
+ },
+ "nach_herkunft": {
+  "projekt": 59877,
+  "muster": 34651
+ }
+}

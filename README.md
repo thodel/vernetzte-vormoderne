@@ -7,7 +7,7 @@ Chroniken der Schweiz, etwa 1200–1800. Dazu kommen eine gemeinsame Karte und K
 Gegenstück zu [vernetzte-schweiz](https://github.com/thodel/vernetzte-schweiz) für die Vormoderne.
 
 Plan, Entscheide und offene Fragen: [PLAN.md](PLAN.md). Weitere Dokumentation:
-[Datenvertrag](docs/datenvertrag.md), [Verknüpfung](docs/verknuepfung.md), [Biografien](docs/biografien.md).
+[Datenvertrag](docs/datenvertrag.md), [Verknüpfung](docs/verknuepfung.md), [Biografien](docs/biografien.md), [Verweisnetz](docs/verweisnetz.md).
 
 ## Quellen
 
@@ -34,6 +34,9 @@ Plan, Entscheide und offene Fragen: [PLAN.md](PLAN.md). Weitere Dokumentation:
 
 Jede Quelle ist in [config/sources.toml](config/sources.toml) an einen Commit bzw. eine Version gebunden.
 
+Für das [Verweisnetz](docs/verweisnetz.md) kommen die Textseiten von SSRQ, QW, EA und QSG dazu, gebunden in
+[config/verweise.toml](config/verweise.toml).
+
 ## Grundsatz
 
 Zusammengeführt wird nur, was **sicher** dieselbe Person ist:
@@ -56,6 +59,7 @@ make qlever     # owl:sameAs und Verwandtschaft aus dem Bestandsgraphen -> links
 make link       # gemeinsamer Index -> links/{persons,places}.jsonl, links/*_edges.csv
 make bio        # Steckbriefe; mit Modell (tei): Kurzbiografien -> links/bios.jsonl
 make site       # Daten der Seite -> site/data/
+make verweise   # Verweisnetz SSRQ, QW, EA, QSG und weitere -> links/verweise/, site/data/verweise/
 make serve      # http://localhost:8000
 make test
 ```

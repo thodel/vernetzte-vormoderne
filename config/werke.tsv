@@ -1,0 +1,53 @@
+key	siglum	art	titel	url	eperiodica	muster
+gfr	Gfr.	zeitschrift	Der Geschichtsfreund. Mitteilungen des Historischen Vereins der fünf Orte	https://www.e-periodica.ch/digbib/volumes?UID=gfr-001	gfr-001	Geschichts[fſ]reund|G[fſ]r?d?\.?(?= ?\d)|Gesch'freund
+arg	Argovia	zeitschrift	Argovia. Jahresschrift der Historischen Gesellschaft des Kantons Aargau	https://www.e-periodica.ch/journals/arg-001	arg-001	Argovia|Arg\.(?= ?\d)
+anz	Anz. Schweiz. Gesch.	zeitschrift	Anzeiger für schweizerische Geschichte		szg-004	Anz(?:eiger|\.)(?: ?(?:f(?:ür|\.)|z\.)? ?[Ss]chweiz\w*\.? ?(?:Gesch\w*\.?|G\.))?(?=,? ?(?:N\. ?F|NF|18\d\d|19\d\d|[IVX]+\b|\d))
+jsg	Jahrb. Schweiz. Gesch.	zeitschrift	Jahrbuch für schweizerische Geschichte		szg-002	Jahrb(?:uch|\.)(?: ?(?:f(?:ür|\.)|z\.))? ?[Ss]chweiz\w*\.? ?Gesch\w*\.?
+asg	Arch. Schweiz. Gesch.	zeitschrift	Archiv für schweizerische Geschichte		szg-001	Arch(?:iv|\.)(?: ?(?:f(?:ür|\.)|z\.))? ?[Ss]chw(?:eiz\w*)?\.? ?Gesch\w*\.?
+frb	FRB	edition	Fontes rerum Bernensium. Berns Geschichtsquellen	https://www.digibern.ch/katalog/fontes-rerum-bernensium		Fontes(?! rer(?:um)?\.? Austr)(?: rer(?:um)?\.? Bern(?:\.|ens(?:ium|\.|es)?))?(?=,? ?(?:Bd\.? ?)?[IVX\d])|FRB\b
+ubzh	UB Zürich	edition	Urkundenbuch der Stadt und Landschaft Zürich			Urk\. Zürich|UB ?(?:der Stadt (?:u\.|und) Landschaft )?(?:Zürich|ZH)\b|UBZ(?:H|ürich)?\b(?!G)|Z(?:ürcher|ürch\.|ch\.) ?(?:Urkundenbuch|UB|Urk(?:b|undenb)?\.)|UZ(?= [IVX]+)
+ubsg	UB St. Gallen	edition	Urkundenbuch der Abtei Sanct Gallen (Wartmann u. a.)			UB ?S[Gt]\.?(?: ?Gallen)?(?! ?süd)\b|Wartmann,?(?: (?:Urkundenb\w*|Urk\w*|UB)\.?[^;.]{0,25}?)?(?= ?(?:Bd\. ?)?[IVX]+\b)|St\. ?Gall\w* Urk(?:undenbuch|\.-?B\w*\.?)
+csg	Chart. Sangall.	edition	Chartularium Sangallense			Chart(?:\.|ularium) Sangall\w*\.?|CSG\b|CS(?= [IVX]+,? ?(?:Nr|\d))
+ubso	UB Solothurn	edition	Solothurner Urkundenbuch			S(?:o|olothurner) ?(?:UB|Urkundenbuch)|UB ?Solothurn
+ubbs	UB Basel	edition	Urkundenbuch der Stadt Basel			UB ?Basel|B(?:asler|asl\.) ?(?:UB|Urkundenbuch)|Urkundenbuch der Stadt Basel
+ublbl	UB Basel-Landschaft	edition	Urkundenbuch der Landschaft Basel (Boos)			Boos,?(?: Urk\w*\.?[^;.]{0,20}?)?(?= ?(?:Bd\. ?)?(?:[IVX]+|\d)\b)
+tub	Thurg. UB	edition	Thurgauisches Urkundenbuch			TUB\b|Thurg\w*\.? ?(?:Urkundenbuch|UB)
+bub	Bündner UB	edition	Bündner Urkundenbuch			BUB\b|Bündner(?:isches)? Urkundenbuch
+mohr	Mohr, CD	edition	Th. von Mohr, Codex diplomaticus (Graubünden)			(?:Mohr,? ?)?C(?:od(?:ex|\.)|\.)? ?[Dd](?:ipl(?:om\w*|\.)|\.) ?(?:Raet\w*\.?)?(?= ?[IV]+\b)
+ubzg	UB Zug	edition	Urkundenbuch von Stadt und Amt Zug			UBZG\b|UB ?Zug\b
+ubberom	UB Beromünster	edition	Urkundenbuch des Stiftes Beromünster			Urk\. ?Berom\w*\.?|UB ?Beromünster|Urkundenbuch ?(?:von |des Sti[fſ]tes )?Bero-?[Mm]ünster
+ubaub	App. UB	edition	Appenzeller Urkundenbuch			AUB\b|Appenz\w*\.? ?(?:Urkundenbuch|UB)\b
+wirt	Wirt. UB	edition	Wirtembergisches Urkundenbuch			W[iü]rt(?:emb\w*)?\.? ?(?:Urk(?:undenbuch|\.)|UB)
+trouillat	Trouillat	edition	J. Trouillat, Monuments de l'histoire de l'ancien évêché de Bâle			Trouillat
+gremaud	Gremaud	edition	J. Gremaud, Documents relatifs à l'histoire du Vallais			Gremaud
+herrgott	Herrgott	edition	M. Herrgott, Genealogia diplomatica augustae gentis Habsburgicae			Herrgott(?:,? ?\(?(?:Gen\w*\.?(?: ?[Dd]ipl\w*\.?)?(?: Habsb\w*\.?)?|Cod\w*\.?))?(?=,? ?[IV\d])
+neugart	Neugart	edition	T. Neugart, Codex diplomaticus Alemanniae			Neugart(?:,? ?(?:Cod\w*\.? ?[Dd]ipl\w*\.?|Episc\w*\.? Const\w*\.?)(?: Alem\w*\.?)?)?
+thommen	Thommen	edition	R. Thommen, Urkunden zur Schweizer Geschichte aus österreichischen Archiven			Thommen(?:, ?(?:Urk\w*\.?|Briefe)[^;]{0,60}?)?(?=,? ?(?:Bd\. ?)?(?:[IV]+|\d|Nr))
+rsq	RSQ	edition	C. Wirz, Regesten zur Schweizergeschichte aus den päpstlichen Archiven 1447–1513			RSQ\b|Wirz,? ?Reg\w*\.?
+regimp	Reg. Imp.	regesten	J. F. Böhmer u. a., Regesta Imperii	https://www.regesta-imperii.de/		Reg(?:\.|esta) ?[Ii]mp\w*\.?(?:, (?:Ludwig der Ba[iy]er|Ludw\w*\.?|Karl IV\.?))?|B(?:öhmer|ÖHMER),? ?Reg\w*\.?
+rec	REC	regesten	Regesta episcoporum Constantiensium			REC\b|Reg\w*\.? ?[Ee]p(?:isc)?\w*\.? ?Const\w*\.?|Ladewig
+reghabsb	Reg. Habsb.	regesten	Regesta Habsburgica			Reg\w*\.? ?Habsb\w*\.?|Steinacker(?=,? ?(?:Nr|\d))
+lichn	Lichnowsky	regesten	E. M. Lichnowsky, Geschichte des Hauses Habsburg (mit Regesten von E. Birk)			Lichnowsky
+hidber	Hidber	regesten	B. Hidber, Schweizerisches Urkundenregister			Hid(?:b)?er(?=,? ?(?:[IVN]|\d|Urk|Schweiz))
+regeins	Reg. Einsiedeln	regesten	G. Morel, Die Regesten der Benediktiner-Abtei Einsiedeln			Reg\w*\.? ?Eins\w*\.?|Einsiedler Regesten
+regkap	Reg. Kappel	regesten	Regesten des Klosters Kappel			Reg\w*\.? ?Kappel
+wegelin	Wegelin	regesten	K. Wegelin, Die Regesten der Benediktiner-Abtei Pfävers und der Landschaft Sargans			Wegelin(?:,? ?Reg\w*\.?)?(?=,? ?(?:Nr|\d))|Reg\w*\.? ?Pf[äa][fv]ers
+koppurk	Kopp, Urk.	edition	J. E. Kopp, Urkunden zur Geschichte der eidgenössischen Bünde			K(?:opp|OPP),? ?(?:Urk\w*\.?)
+koppgesch	Kopp, Gesch.	literatur	J. E. Kopp, Geschichte der eidgenössischen Bünde			K(?:opp|OPP),? ?(?:Gesch(?:ichte|\.)|Eidg\. ?Bünde|(?=[IVX]+[ ,]*\d))
+tschudi	Tschudi	chronik	Aegidius Tschudi, Chronicon Helveticum			T(?:schudi|SCHUDI)s?,? ?(?:Chron\w*\.?(?: Helv\w*\.?)?(?=,? ?(?:Bd|[IVX\d]))|(?=[IVX]+\b,? ?\d))
+justinger	Justinger	chronik	Conrad Justinger, Berner Chronik			J(?:ustinger|USTINGER)(?=,? ?(?:ed\. ?Studer,? ?)?(?:S\.|\d|Nr))
+anshelm	Anshelm	chronik	Valerius Anshelm, Berner Chronik			A(?:nshelm|NSHELM),? ?(?:Bd\. ?|Chron\w*\.? ?)?(?=[IVX\d])
+baschron	Basler Chroniken	chronik	Basler Chroniken			Bas(?:ler|\.) ?Chron(?:iken|\.)(?=,? ?(?:Bd\. ?)?[IVX\d])
+strickler	Strickler	edition	J. Strickler, Actensammlung zur Schweizerischen Reformationsgeschichte			Strickler,? ?(?:A(?:c|k)t\w*\.?[^;]{0,50}?)?(?=,? ?(?:[IV]+|Nr|\d))
+egli	Egli, Actens.	edition	E. Egli, Actensammlung zur Geschichte der Zürcher Reformation			Egli,? ?A(?:c|k)t\w*\.?
+stecktob	Steck/Tobler	edition	R. Steck, G. Tobler, Aktensammlung zur Geschichte der Berner Reformation			S(?:teck|TECK) ?(?:und|u\.|[–/-]) ?T(?:obler|OBLER)(?:,? ?Akt\w*\.?(?: ?z\w*\.? Ge[^;\d]{0,40}?)?(?=,? ?(?:S\.|Nr|\d)))?
+blumer	Blumer, Urk.	edition	J. J. Blumer, Urkundensammlung zur Geschichte des Kantons Glarus			Blumer,? ?(?:Urk\w*\.?(?: ?-?[Ss]amml\w*\.?)?(?: Glarus)?|(?=I+ ?,? ?Nr))
+segesser	Segesser	literatur	A. Ph. Segesser, Rechtsgeschichte der Stadt und Republik Luzern			Segesser,? ?(?:(?:Rechtsg\w*\.?|RG)(?: von Luzern)?|(?=[IV]+[ ,]*\d))
+oechsli	Oechsli, Anfänge	literatur	W. Oechsli, Die Anfänge der Schweizerischen Eidgenossenschaft			O(?:ech[sſ]li|ECHSLI)(?:,? ?Anf\w*\.?)?(?=,? ?(?:S\.|Reg|Nr|\d|\*))|Oe\.(?= ?\d)
+oberbad	Oberbad. GB	literatur	J. Kindler von Knobloch, Oberbadisches Geschlechterbuch			Oberbad\w*\.? ?G(?:eschl\w*)?\.? ?-?B\w*\.?
+genhdb	Gen. Hdb.	literatur	Genealogisches Handbuch zur Schweizer Geschichte			Gen(?:eal\w*)?\.? ?(?:Hdb|H(?:and)?b(?:uch)?)\.?(?: z\w*\.? ?Schweiz\w*\.? ?G\w*\.?)?
+hbls	HBLS	lexikon	Historisch-Biographisches Lexikon der Schweiz			HBLS\b|HBLex\.?|Hist\.-? ?[Bb]iogr\w*\.? ?Lex\w*\.?
+idiot	Idiotikon	lexikon	Schweizerisches Idiotikon	https://www.idiotikon.ch/		[Ii]diot(?:ikon|\.)(?=,? ?(?:Bd\. ?)?[IVX\d])|Id\.(?= ?[IVX]+\b)
+mgh	MGH	edition	Monumenta Germaniae Historica	https://www.dmgh.de/		M\.? ?G\.? ?(?:H\.?)?,? ?(?:SS\.?|Const\w*\.?|D[DKOH]\w*\.?|Epp\.?|Necrol\w*\.?|Script\w*\.?|LL\.?)
+zgor	ZGO	zeitschrift	Zeitschrift für die Geschichte des Oberrheins			ZGOR?h?\b|Z(?:eit)?s(?:chr(?:ift|\.)?|\.)? ?f(?:ür|\.)? ?(?:die )?Gesch\w*\.? ?d(?:es|\.) ?Oberrh\w*\.?
+sowobl	Solothurner Wochenbl.	zeitschrift	Solothurnisches Wochenblatt			SWB\b|Sol(?:oth\w*)?\.? ?Wochenbl\w*\.?

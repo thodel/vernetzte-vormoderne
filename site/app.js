@@ -153,7 +153,7 @@ async function mapPage() {
 
 document.addEventListener("DOMContentLoaded", () => {
   const page = document.body.dataset.page;
-  ({ start: startPage, person: personPage, map: mapPage })[page]?.().catch((e) => {
+  ({ start: startPage, person: personPage, map: mapPage, refs: () => refsPage() })[page]?.().catch((e) => {
     document.querySelector("main").insertAdjacentHTML("beforeend", `<p class="note">Fehler: ${esc(e.message)}</p>`);
   });
   if (document.body.dataset.page === "person") window.addEventListener("hashchange", personPage);

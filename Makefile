@@ -1,6 +1,6 @@
 PY ?= .venv/bin/python
 
-.PHONY: venv fetch norm metagrid qlever link bio site serve test all
+.PHONY: venv fetch norm metagrid qlever link bio site verweise serve test all
 venv:
 	python3 -m venv .venv && .venv/bin/pip install -q -r requirements.txt
 fetch:
@@ -17,6 +17,9 @@ bio:
 	$(PY) -m vv.bio
 site:
 	$(PY) -m vv.site
+verweise:
+	$(PY) -m vv.refs.collect
+	$(PY) -m vv.refs.site
 serve:
 	$(PY) -m http.server 8000 --directory site
 test:

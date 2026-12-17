@@ -171,3 +171,5 @@ th, td { text-align: left; padding: 7px 8px; border-bottom: 1px solid var(--bord
 .foot p { margin: 0 0 6px; max-width: 60em; }
 
 @media (max-width: 600px) { body { font-size: 16px; } #map { height: 70vh; } .brand { font-size: 1.6rem; } }
+
+@media (max-width: 420px) { .band a { font-size: .95rem; padding: 9px 10px; } }

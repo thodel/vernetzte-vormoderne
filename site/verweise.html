@@ -1,0 +1,53 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="verweise.css"><title>Verweise · Vernetzte Vormoderne</title></head>
+<body data-page="refs"><header class="top">
+  <div class="wrap row">
+    <a class="brand" href="index.html">Vernetzte <span class="accent">Vormoderne</span></a>
+    <span class="tagline">Personen und Orte der Schweiz, etwa 1200–1800</span>
+    <span class="badge-alpha">Demonstrator</span>
+  </div>
+  <div class="band"><nav class="wrap">
+    <a href="index.html">Personen</a>
+    <a href="karte.html">Karte</a>
+    <a href="verweise.html" aria-current="page">Verweise</a>
+    <a href="https://github.com/thodel/vernetzte-vormoderne">Daten und Code</a>
+  </nav></div>
+</header>
+<main class="wrap">
+<p class="kicker">Verweisnetz</p><h1>Wer verweist worauf?</h1>
+<p class="lead">Die Bearbeiter der grossen Quellenwerke zitieren einander, und die Forschung zitiert sie. Diese Seite zeigt die ausdrücklichen Verweise zwischen Rechtsquellen, Quellenwerk, Eidgenössischen Abschieden und Quellen zur Schweizer Geschichte, dazu jene auf weitere Werke und aus Zeitschriften.</p>
+
+<form id="filter" class="vfilter" aria-label="Filter">
+  <fieldset><legend>Zeit (Jahr des Stücks)</legend><label>von <input type="number" name="ab" min="800" max="1900" step="10" placeholder="800"></label> <label>bis <input type="number" name="bis" min="800" max="1900" step="10" placeholder="1900"></label></fieldset>
+  <fieldset><legend>Verweist (von)</legend><span id="f-von"></span></fieldset>
+  <fieldset><legend>Wird zitiert (nach)</legend><span id="f-nach"></span></fieldset>
+  <fieldset><legend>Art</legend><select name="art" aria-label="Art des Verweises">
+    <option value="">alle Zitate</option><option value="verweis">Verweis (vgl., siehe, Anmerkung)</option><option value="druck,regest,gleicher Text">dasselbe Stück anderswo (Druck, Regest)</option>
+    <option value="druck">nur Druck</option><option value="regest">nur Regest</option><option value="literatur">Literaturangabe</option><option value="artikel,abschied">nur EA: Sachartikel ↔ Abschied</option><option value="*">alle Zitate und EA: Sachartikel ↔ Abschied</option></select></fieldset>
+  <fieldset><legend>Ziel genau auf</legend><select name="stufe" aria-label="Genauigkeit">
+    <option value="">alle</option><option value="stueck">das Stück</option><option value="seite">die Seite</option><option value="band">nur den Band</option><option value="stelle">Stelle in weiterem Werk</option></select></fieldset>
+  <fieldset><legend>Erkannt durch</legend><select name="herkunft" aria-label="Herkunft">
+    <option value="">alle</option><option value="projekt">Projekt der Edition</option><option value="muster">Muster (hier gelesen)</option></select></fieldset>
+  <fieldset><legend>Band oder Werk</legend><input type="text" name="band" list="baende" placeholder="z. B. EA 3/2" autocomplete="off" aria-label="Band oder Werk"><datalist id="baende"></datalist></fieldset>
+  <fieldset class="opt"><legend>Umfang</legend><label><input type="checkbox" name="innen"> auch innerhalb desselben Bandes</label> <label><input type="checkbox" name="reihe" checked> auch innerhalb derselben Sammlung</label></fieldset>
+  <button type="reset">Filter zurücksetzen</button>
+</form>
+<p id="summe" class="sans" aria-live="polite"></p>
+
+
+<section><h2>Netz</h2>
+<p class="small">Jeder Punkt ist ein Band oder ein Werk, seine Grösse die Zahl der Verweise von ihm und auf ihn. Linien tragen die Farbe der Sammlung, die verweist. Ein Klick auf Punkt oder Linie zeigt die einzelnen Verweise.</p>
+<div id="legende" class="legend"></div>
+<div class="netzrahmen"><svg id="netz" viewBox="0 0 1080 680" role="img" aria-label="Netz der Verweise zwischen den Bänden; dieselben Zahlen stehen in den Tabellen darunter"></svg><div id="tip" class="tip" hidden></div></div>
+<p id="netzhinweis" class="small"></p></section>
+
+<section id="liste" hidden><h2 id="listentitel"></h2><div id="listenkopf"></div><div class="rollen"><table><thead><tr><th>Von</th><th>Zitat</th><th>Nach</th><th>Art</th></tr></thead><tbody id="zeilen"></tbody></table></div><p><button type="button" id="mehr" hidden>Weitere zeigen</button></p></section>
+
+<section><h2>Zwischen den Sammlungen</h2><p class="small">Zeile verweist auf Spalte.</p><div class="rollen"><table id="matrix"></table></div></section>
+<section><h2>Stärkste Verbindungen</h2><div class="rollen"><table id="paare"><thead><tr><th>Von</th><th>Nach</th><th class="zahl">Verweise</th></tr></thead><tbody></tbody></table></div></section>
+
+<section class="erkl"><h2>Was gezählt ist</h2>
+<p>Ein Verweis ist ein Zitat im Text der Bearbeiter: Anmerkung, Überlieferung, Bemerkung. Dieselbe Stelle, vom selben Stück mehrfach zitiert, zählt einmal. Die Links der Projekte sind übernommen; was diese noch nicht verlinkt hatten, ist hier mit Mustern gelesen und gegen Nummern und Seiten der zitierten Bände geprüft. Alles ist maschinell erstellt und nicht redigiert.</p>
+<p>Nicht erfasst sind Siglen, die <a href="https://github.com/thodel/vernetzte-vormoderne/blob/main/config/werke.tsv">config/werke.tsv</a> nicht kennt, Rückbezüge wie «ebenda» oder «a. a. O.» und die Online-Edition der Rechtsquellen als verweisende Seite. Die Verbindungen zwischen Abschied und Sachartikel innerhalb der EA sind ein Aufbaumerkmal der Edition, kein Zitat; sie sind über den Filter «Art» zuschaltbar. Aufsätze auf e-periodica sind nur als Titel, Link und Zitatform aufgenommen. Implizite Beziehungen (gleiche Personen, gleicher Text, ähnlicher Inhalt) sind geplant: <a href="https://github.com/thodel/vernetzte-vormoderne/blob/main/docs/verweisnetz.md">Konzept</a>.</p></section>
+</main><footer class="foot"><div class="wrap"><p>Code MIT · Verweise CC0 · Stücktitel und Bände unter den Rechten der Editionen (siehe deren Seiten).</p></div></footer>
+<script src="app.js"></script><script src="verweise.js"></script></body></html>

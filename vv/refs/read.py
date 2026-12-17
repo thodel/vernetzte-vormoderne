@@ -1,0 +1,254 @@
+"""Citations in the text of a piece, by pattern, for what the projects have not linked themselves.
+
+  qw(), qsg(), ssrq()   the sister editions: volume, page, number
+  own()                 «vgl. Nr. 24 A. 3» in QW and QSG: a piece of the same volume
+  works()               further editions, chronicles, journals (config/werke.tsv), with the place cited
+
+Each yields Cite(start, end, edition, volume candidates, pages, numbers, key, place). Whether the place exists is
+decided in collect."""
+
+# ruff: noqa: E501  (a pattern is easier to read in one piece)
+from __future__ import annotations
+
+import csv
+import re
+from collections.abc import Iterator
+from functools import cache
+from typing import NamedTuple
+
+from ..common import ROOT
+from .pieces import ROMAN
+
+
+class Cite(NamedTuple):
+    start: int
+    end: int
+    ed: str
+    vols: tuple[str, ...] = ()
+    page: int | None = None
+    nrs: tuple[str, ...] = ()
+    key: str = ""
+    place: str = ""
+
+
+# what a reference is for: the nearest word before it, within the same paragraph
+ROLE = re.compile(
+    r"(?P<druck>\b(?:Teil)?[Dd]r(?:uck|\.)(?:e|es)?\b|[Gg]edruckt|[Aa]bgedruckt|Abdruck|\bEdit(?:ion|iert|é)|\bEd\.|Imprimé|Édition)|"
+    r"(?P<regest>\b(?:Teil)?[Rr]egest(?:en)?\b|\bReg\.(?= ?:)|\bRégeste)|(?P<literatur>\bLit(?:eratur|\.)|Littérature)|"
+    r"(?P<verweis>\b[Vv](?:gl|ergl|ergleiche|gI)\b|\b[Ss]iehe\b|\bs\. |\bS\. (?=oben|auch|Nr|a\.)|[Vv]oir|\bcf\.|Bemerkung|Anmerkung|Kopf|¶\S*(?:Orig|Kopie|Abschr|Archiv)|"
+    r"\b(?:Or|Kop|Abschr|Orig|Original|Abschrift|Kopie)\b)"
+)
+NR = r"(?:N(?:r[ns]?|um|o|\b)?[.°]{0,2}|n[.°o]{1,2}) ?"
+
+
+def role(text: str, at: int) -> str:
+    cut = max(text.rfind("¶", 0, at), at - 600, 0)
+    last = "verweis"
+    for m in ROLE.finditer(text, cut, at):
+        last = m.lastgroup
+    return last
+
+
+# ---------------------------------------------------------------- Quellenwerk
+QW = re.compile(
+    r"(?<![\w/])(?:QW|Quellenwerk(?: zur Entstehung der Schweiz\w*\.? Eidgenossenschaft)?)[ ,:]{1,2}(?:Abt\. ?|Bd\. ?)?"
+    r"(?P<abt>III|II|I|[123])(?:[ ,/]{1,3}|, ?(?:Bd|Teil)\. ?)(?:Bd\. ?|Urk\. ?)?(?P<bd>III|II|I|IV|[1-4])(?:[ ,]{0,2}/ ?(?P<teil>[12]))?(?![\d.]\d)"
+)
+PAGE_NR = re.compile(
+    rf"[ ,;(]{{0,3}}(?:(?:S\. ?|p\. ?)?(?P<p>\d{{1,4}}+)(?: ?[–-] ?\d{{1,4}})?(?: ?ff?\b\.?)?(?: (?:Z\. ?)?\d{{1,2}}\b(?! ?[–-]))?)?"
+    rf"[ ,;(]{{0,3}}(?:{NR}(?P<n>\d{{1,4}}+(?: ?[a-d]\b)?))?"
+)
+MORE = re.compile(r"(?:,| und| u\.) ?(?:Nr\. ?)?(\d{1,4})(?![\d.]|\w)(?! ?[A-Z]?ff)")
+
+
+def _place(text: str, at: int, bare: str) -> tuple[int | None, tuple[str, ...], int]:
+    """Page and numbers after a siglum. `bare`: what a number without a word means (page or nr)."""
+    m = PAGE_NR.match(text, at)
+    page, nr = m["p"], m["n"]
+    if page and not nr and bare == "nr" and not re.search(r"[Sp]\. ?$", text[m.start() : m.start("p")]):
+        page, nr = None, page
+    if not page and not nr:
+        return None, (), at
+    end, nrs = m.end(), []
+    if nr:
+        nrs = [nr.replace(" ", "")]
+        while x := MORE.match(text, end):
+            nrs.append(x[1])
+            end = x.end()
+        s = re.match(r"[ ,]{0,2}S\. ?(\d{1,4})", text[end : end + 12])
+        if s and not page:
+            page, end = s[1], end + s.end()
+    return int(page) if page else None, tuple(nrs), end
+
+
+def qw(text: str) -> Iterator[Cite]:
+    for m in QW.finditer(text):
+        a, b = (ROMAN.get(m[g], None) or int(m[g]) for g in ("abt", "bd"))
+        abt = "I" * a
+        if a == 1 and b == 3:
+            vols = {"1": ("QW_I_3a",), "2": ("QW_I_3b",)}.get(m["teil"] or "", ("QW_I_3a", "QW_I_3b"))
+        else:
+            vols = (f"QW_{abt}_{b}",)
+        page, nrs, end = _place(text, m.end(), "page")
+        yield Cite(m.start(), end, "qw", vols, page, nrs)
+
+
+# ---------------------------------------------------------------- Quellen zur Schweizer Geschichte
+QSG = re.compile(
+    r"(?:\bQSG|(?:Q|\bq)uellen (?:z\.|zur) ?Schwei[zt]\w*\.? ?Gesch(?:ichte|\.)?),? ?(?!N\. ?F|NF|Neue)(?:Bd\. ?)?(?P<bd>X{0,2}(?:IX|IV|V?I{0,3})(?![A-Za-z])|\d{1,2}(?!\d))"
+    r"(?:[,/ ]{1,2}(?P<teil>[12I]{1,2})(?=[ ,] ?\d))?(?:[12₁₂¹²](?= ?\d))?(?: ?\(\d{4}\))?"
+)
+HU = re.compile(
+    r"\b(?:Habsb(?:urg\w*|\.)? ?Urb(?:ar\w*|\.)?|HU\b)(?: ?\(?ed\. Maag\)?)?[ ,:]{0,2}(?:\(?Quellen z\. Schweiz\. Gesch\. XIV\)? ?)?"
+    r"(?:Bd\. ?)?(?P<bd>II|I|1|2)(?![A-Za-z\d])[/ ,]{0,2}(?P<teil>[12₁₂](?=[ ,]))?"
+)
+QSG_VOL = {n: (f"QSG_AF_{n:02d}",) for n in range(1, 26) if n != 15} | {15: ("QSG_AF_15_1",)}
+
+
+def qsg(text: str) -> Iterator[Cite]:
+    for m in QSG.finditer(text):
+        if not m["bd"]:
+            continue
+        n = int(m["bd"]) if m["bd"].isdigit() else _roman(m["bd"])
+        if not n or n > 25 or (n == 15 and (m["teil"] or "1") in ("2", "II")):
+            continue
+        page, nrs, end = _place(text, m.end(), "page")
+        yield Cite(m.start(), end, "qsg", QSG_VOL[n], page, nrs)
+    for m in HU.finditer(text):
+        two = m["bd"] in ("II", "2")
+        if two and (m["teil"] or "1") in ("2", "₂"):
+            continue  # vol. 15/2 is not on the site
+        page, _, end = _place(text, m.end(), "page")
+        if page:
+            yield Cite(m.start(), end, "qsg", ("QSG_AF_15_1" if two else "QSG_AF_14",), page)
+
+
+def _roman(s: str) -> int:
+    v = {"I": 1, "V": 5, "X": 10}
+    return sum(-v[c] if i + 1 < len(s) and v[s[i + 1]] > v[c] else v[c] for i, c in enumerate(s))
+
+
+# ---------------------------------------------------------------- Rechtsquellen
+SIGLA = {  # «RQ <Ort> <Bd>»: volumes of the series, after ssrq_print/config/ref_sigla.tsv
+    "bern i/ii": "BE_I_1_und_2",
+    "bern i": "BE_I_1_und_2",
+    "bern ii": "BE_I_1_und_2",
+    "bern iii": "BE_I_3",
+    "bern iv": "BE_I_4.1|BE_I_4.2",
+    "bern v": "BE_I_5",
+    "bern vi": "BE_I_6.1|BE_I_6.2",
+    "bern vii": "BE_I_7.1|BE_I_7.2",
+    "bern viii": "BE_I_8.1|BE_I_8.2",
+    "bern ix": "BE_I_9.1|BE_I_9.2",
+    "bern x": "BE_I_10",
+    "bern xi": "BE_I_11",
+    "bern xii": "BE_I_12",
+    "solothurn i": "SO_I_1",
+    "solothurn ii": "SO_I_2",
+    "fä i": "AG_II_8",
+    "fa i": "AG_II_8",
+    "fä ii": "AG_II_9",
+    "zug i": "ZG_1.1",
+    "zg i": "ZG_1.1",
+    "obersimmental": "BE_II_1.1",
+    "niedersimmental": "BE_II_1.2",
+    "frutigen": "BE_II_2",
+    "saanen": "BE_II_3",
+    "konolfingen": "BE_II_4",
+    "laupen": "BE_II_5",
+    "interlaken": "BE_II_6",
+    "oberhasli": "BE_II_7",
+    "emmental": "BE_II_8",
+    "burgdorf": "BE_II_9",
+    "oberaargau": "BE_II_10",
+    "thun": "BE_II_11",
+    "genf i": "GE_1",
+    "genf ii": "GE_2",
+    "genf iii": "GE_3",
+    "genf iv": "GE_4",
+}
+SSRQ = re.compile(
+    r"\bSSRQ,? (?P<lab>(?:AG|AR/AI|BE|FR|GE|GL|GR ?[AB]?|LU|NE|SG|SH|SO|TG|VD ?[A-D]?|VS|ZG|ZH(?: [AN]F)?)[ ,]{1,2}(?:[IV]+(?:[/ ,]{1,2}\d+(?:[./]\d+)*)?|\d+(?:[./]\d+)?))(?![\d])"
+)
+RQ = re.compile(
+    r"\bRQ\.? (?:Bern Stadt (?=[IVX]))?(?P<ort>[A-ZÄÖÜ][a-zäöüA-Z]+(?: Stadt)?)(?:-Unterseen)?(?: (?P<bd>I/II|[IVX]+)(?:/(?P<teil>\d))?(?![A-Za-z]))?"
+)
+
+
+def ssrq(text: str, by_label: dict[str, str]) -> Iterator[Cite]:
+    """by_label: the normalised label («lu ii/2.1») -> volume id."""
+    for m in SSRQ.finditer(text):
+        vol = by_label.get(label_key(m["lab"]))
+        page, nrs, end = _place(text, m.end(), "page")
+        if vol:
+            yield Cite(m.start(), end, "ssrq", (vol,), page, nrs)
+    for m in RQ.finditer(text):
+        name = m["ort"].replace(" Stadt", "").lower()
+        if "Bern Stadt" in m[0]:
+            name = "bern"
+        vol = SIGLA.get(f"{name} {(m['bd'] or '').lower()}".strip())
+        if not vol:
+            continue
+        vols = vol.split("|")
+        if m["teil"] and len(vols) == 2 and m["teil"] in "12":
+            vols = [vols[int(m["teil"]) - 1]]
+        page, nrs, end = _place(text, m.end(), "page")
+        yield Cite(m.start(), end, "ssrq", tuple(vols), page, nrs)
+
+
+def label_key(s: str) -> str:
+    s = re.sub(r"[ ,]+", " ", s.lower()).replace("ssrq ", "").strip()
+    return re.sub(r"(?<=[iv]) (?=\d)", "/", s)
+
+
+# ---------------------------------------------------------------- the same volume
+OWN = re.compile(
+    r"(?P<w>\b(?:[Vv]gl|[Vv]ergl|[Ss])\.|\b[Ss]iehe|\b[Oo]ben|\b[Uu]nten|\b[Nn]ach|\bzu|\bin|\bvon|\((?=N))(?P<a>(?: (?:auch|oben|unten|noch|dazu|die|Urk\.|Urkunde))*) ?"
+    r"(?:(?:QW )?Bd\. ?(?P<bd>I{1,3}|[123])(?:/(?P<t>[12]))?, ?)?Nrn?\. ?(?P<n>\d{1,4}(?: ?[a-c]\b)?)"
+)
+
+
+def own(text: str, vol: str) -> Iterator[Cite]:
+    for m in OWN.finditer(text):
+        strong = m["w"].lower().rstrip(".") in ("vgl", "vergl", "s", "siehe", "oben", "unten")
+        if not strong:
+            continue
+        target = vol
+        if m["bd"]:
+            b = ROMAN.get(m["bd"]) or int(m["bd"])
+            if not vol.startswith("QW_I_"):
+                continue
+            target = {1: "QW_I_1", 2: "QW_I_2", 3: "QW_I_3a"}[b]
+        nrs, end = [m["n"].replace(" ", "")], m.end()
+        while x := MORE.match(text, end):
+            nrs.append(x[1])
+            end = x.end()
+        yield Cite(m.start(), end, target.split("_")[0].lower(), (target,), None, tuple(nrs))
+
+
+# ---------------------------------------------------------------- further works
+PLACE = re.compile(
+    r"[ ,:(]{0,3}(?:(?:NF|N\. ?F\.|Bd\. ?|Band |Jahrg\. ?|Jg\. ?|T\. ?|vol\. ?)? ?(?:[IVX]+[₁₂₃¹²³\d]?(?![A-Za-z])|\d+)[a-c]?[ ,./)(]{0,3}|(?:S\. ?|p\. ?|Nrn?\.? ?|N[o°]?\.? ?|n[.°]+ ?|Reg\. ?|Anm\. ?|A\. ?|Abt\. ?|Teil )\d+[a-z]?\b(?: ?[–-] ?\d+)?[ ,)]{0,2}|ff?\.[ ,]?)+"
+)
+
+
+@cache
+def _works() -> tuple[list[dict], re.Pattern]:
+    rows = list(csv.DictReader((ROOT / "config" / "werke.tsv").open(), delimiter="\t"))
+    return rows, re.compile("|".join(rf"(?P<k_{r['key']}>(?<![\wäöüß.])(?:{r['muster']}))" for r in rows))
+
+
+def work_list() -> list[dict]:
+    return _works()[0]
+
+
+def works(text: str) -> Iterator[Cite]:
+    for m in _works()[1].finditer(text):
+        p = PLACE.match(text, m.end())
+        place = p[0].strip(" ,;(:") if p else ""
+        if place.count(")") > place.count("("):  # «(Herrgott III, 748), 1393 (…»: the bracket closes the reference
+            place = place[: place.index(")")] if "(" not in place else place.rstrip(")")
+        place = place.rstrip(". ,;")
+        if re.search(r"\d|^[IVX]+$", place):  # a name without a place is a mention, not a reference
+            end = m.end() + p[0].find(place) + len(place)
+            yield Cite(m.start(), end, "werk", key=m.lastgroup[2:], place=place)

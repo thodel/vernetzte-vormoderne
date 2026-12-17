@@ -1,0 +1,41 @@
+/* Verweisnetz. Die vier Farben der Editionen sind auf Farbfehlsichtigkeit geprüft (kleinster Abstand ΔE 8.8);
+   weitere Werke und Zeitschriften sind grau und an der Form erkennbar. */
+:root { --v-ssrq: #d21938; --v-ea: #2f6ea5; --v-qsg: #c98a00; --v-qw: #0f9a78; --v-zeitschrift: #6b6b6b; --v-werk: #6b6b6b; }
+.vfilter { display: flex; flex-wrap: wrap; gap: 10px 22px; align-items: flex-end; background: var(--panel); border: 1px solid var(--border);
+  border-top: 4px solid var(--cat-ann-dk); padding: 14px 16px; font-family: var(--font-nav); font-size: .95rem; }
+.vfilter fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
+.vfilter legend { padding: 0 0 3px; font-weight: 600; font-size: .85rem; color: var(--muted); }
+.vfilter label { display: inline-flex; align-items: center; gap: 5px; margin-right: 10px; }
+.vfilter input, .vfilter select, button { font: inherit; }
+.vfilter input[type=number] { width: 5.2em; } .vfilter input[type=text] { width: 12em; }
+.vfilter input[type=number], .vfilter input[type=text], .vfilter select, #listenkopf input { padding: 5px 7px; border: 1px solid var(--border); background: #fff; color: var(--ink); max-width: 100%; }
+.vfilter input[type=checkbox] { width: 16px; height: 16px; accent-color: var(--cat-ann-dk); margin: 0; }
+button { padding: 6px 12px; border: 1px solid var(--border); background: #fff; color: var(--ink); cursor: pointer; font-family: var(--font-nav); }
+button:hover { border-color: var(--ink); }
+main section { margin-top: 34px; }
+#summe { font-size: 1.15rem; margin: 14px 0 0; }
+#summe b { font-variant-numeric: tabular-nums; }
+.netzrahmen { position: relative; background: var(--panel); border: 1px solid var(--border); overflow-x: auto; }
+#netz { display: block; width: 100%; min-width: 760px; height: auto; }
+#netz .linie { fill: none; stroke-linecap: round; cursor: pointer; }
+#netz .linie:hover, #netz .linie.an { stroke-opacity: .95 !important; }
+#netz .punkt { stroke: #fff; stroke-width: 1.5; cursor: pointer; }
+#netz .punkt.leer { fill-opacity: .18; }
+#netz .punkt:hover, #netz .punkt.an { stroke: #000; stroke-width: 2; }
+#netz .fern { opacity: .12; }
+#netz text { font: 600 11.5px var(--font-nav); fill: var(--ink); paint-order: stroke; stroke: #fff; stroke-width: 3px; pointer-events: none; }
+#netz text.gruppe { font: 600 19px var(--font-head); fill: var(--heading); }
+.tip { position: absolute; z-index: 3; max-width: 290px; background: #fff; border: 1px solid var(--ink); padding: 7px 10px; font: .88rem/1.4 var(--font-nav); pointer-events: none; }
+.tip b { font-size: 1.05rem; }
+.legend .form { display: inline-block; width: 12px; height: 12px; margin-right: 5px; vertical-align: -1px; }
+.rollen { overflow-x: auto; }
+th.zahl, td.zahl { text-align: right; font-variant-numeric: tabular-nums; }
+#matrix td { text-align: right; font-variant-numeric: tabular-nums; min-width: 86px; }
+#matrix thead th { text-align: right; } #matrix th:first-child { text-align: left; }
+#matrix button, #paare button, .link { border: 0; background: none; padding: 0; color: var(--link); text-decoration: underline; font: inherit; text-align: inherit; }
+#matrix button:hover, #paare button:hover, .link:hover { color: var(--accent-dk); }
+#zeilen td { max-width: 330px; } #zeilen .small { display: block; }
+#zeilen td:nth-child(2) { font-family: var(--font-serif); }
+#listenkopf { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; margin: 0 0 10px; font-family: var(--font-nav); }
+.erkl p { max-width: 46em; }
+@media (max-width: 600px) { #zeilen td { max-width: none; min-width: 130px; } .vfilter { gap: 10px 14px; } }

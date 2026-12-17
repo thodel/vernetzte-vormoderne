@@ -1,0 +1,110 @@
+# Verweisnetz
+
+Die Bearbeiter der Quellenwerke zitieren einander («Druck: QW I/2, Nr. 39», «EA III 2, S. 247 a»), und die Forschung zitiert
+sie. Das Verweisnetz macht daraus Verbindungen zwischen Stücken. Ausdrückliche Verweise sind gebaut (Teil 1). Implizite
+Beziehungen sind geplant (Teil 2) und werden von den ausdrücklichen getrennt geführt.
+
+## 1. Ausdrückliche Verweise (gebaut)
+
+### Knoten
+
+| Ebene | Beispiel | Bemerkung |
+|---|---|---|
+| Sammlung | `ssrq`, `qw`, `ea`, `qsg`, `zeitschrift`, `werk` | die vier Editionen und was darüber hinausgeht |
+| Band oder Werk | `QW_I_2`, `gfr`, `ubzh` | weitere Werke: `config/werke.tsv` |
+| Stück | `QW_I_2/39`, `szg-002/<pid>` | Stück einer Edition oder Aufsatz auf e-periodica |
+
+### Kanten (`links/verweise/von_<sammlung>.csv`)
+
+- `von`, `nach`: Stück; wo das Ziel nicht genauer zu bestimmen ist, der Band.
+- `stufe`: wie genau das Ziel bekannt ist. `stueck`; `seite` (auf der Seite stehen mehrere Stücke); `band`;
+  `stelle` (Stelle in einem Werk, das nicht stückweise online ist).
+- `art`: `druck` und `regest` (dasselbe Stück anderswo), `gleicher Text`, `literatur`, `verweis` (alles Übrige);
+  `artikel` und `abschied` verbinden innerhalb der EA den Sachartikel mit seinem Abschied.
+- `herkunft`: `projekt` (Link oder Auswertung des Projekts) oder `muster` (hier aus dem Text gelesen).
+- `zitat`: das Zitat, wie es dasteht. `seite`, `anker`, `von_anker`: für den Link.
+
+Dazu `stuecke.csv` (Nummer, Titel, Jahr, Seite der verbundenen Stücke), `baende.csv` und `stand.json` (gelesener Stand,
+Zählungen, Verworfenes mit Grund).
+
+### Ablauf (`make verweise`)
+
+1. `vv/refs/pieces.py` liest Bände und Stücke aus den Checkouts der vier Projektseiten. Die Commits sind in
+   `config/verweise.toml` gebunden; ein anderer Stand bricht ab.
+2. `vv/refs/text.py` und `vv/refs/read.py` lesen jede Stückseite: zuerst die Links des Projekts, dann Zitate mit Mustern.
+   Wo das Projekt schon verlinkt hat, gilt sein Link.
+3. `vv/refs/collect.py` sucht das Ziel. Nennt ein Zitat Nummer und Seite, müssen beide zusammenpassen (± 1 Seite);
+   widersprechen sie sich, gilt nur die Seite. Was es auf den Seiten nicht gibt, wird keine Kante.
+4. Dazu kommen Auswertungen von `ea_print`: Sachartikel und Abschied, SSRQ → EA, gleicher Text, e-periodica ↔ EA.
+5. `vv/refs/site.py` schreibt die Daten der Seite `verweise.html`.
+
+### Stand 17.12.2026
+
+94 528 Verweise; davon sind 31 572 die EA-internen Verbindungen von Sachartikel und
+Abschied, die auf der Seite erst der Filter «Art» zuschaltet. Ohne sie und ohne Verweise innerhalb desselben Bandes zeigt die
+Seite 45 447.
+
+| von \ nach | SSRQ | EA | QW | QSG | Zeitschriften | weitere Werke |
+|---|---:|---:|---:|---:|---:|---:|
+| SSRQ | 10 160 | 5 678 | 437 | 88 | 1 487 | 6 022 |
+| EA | 14 | 31 572 | 2 | – | 494 | 284 |
+| QW | 30 | 372 | 8 330 | 534 | 2 978 | 8 672 |
+| QSG | – | 801 | – | 1 388 | 1 684 | 2 763 |
+| Zeitschriften | – | 10 738 | – | – | – | – |
+
+Geprüft:
+- Alle 27 721 Stücke und alle Bände haben eine Seite; in einer Stichprobe von 6 000 Verweisen fehlte kein Anker.
+- Vergleich der Jahre bei «Regest» und «Druck», wo beide Stücke datiert sind: QW → EA 88 % und 98 % gleich (± 1 Jahr),
+  SSRQ → QW 78 % und 46 %. Die Abweichungen sind zum Teil echt (Sammelstücke wie das Habsburger Urbar, spätere
+  Erneuerungen), zum Teil Lesefehler in Jahreszahlen der EA.
+- Eine von Hand ausgezählte Genauigkeit der mit Mustern gelesenen Verweise gibt es noch nicht; gesichtet sind Stichproben.
+
+Dabei gefunden, in `ea_print` zu prüfen: vermutlich verlesene Jahre (3 als 5) im Band EA 1 (2. Aufl.): Nr. 50 (1351 statt 1331),
+Anhang 122 (1522), 124 und 125 (1525, statt 132x), 148–150 und 154–158 (135x statt 133x).
+
+### Die Seite
+
+Filter: Zeit (in Jahrzehnten), Sammlung von und nach, Art, Genauigkeit, Herkunft, Band oder Werk, mit oder ohne Verweise
+innerhalb desselben Bandes bzw. derselben Sammlung. Alle wirken auf Netz, Tabellen und Liste zugleich. Ein Klick auf Band
+oder Linie öffnet die einzelnen Verweise, «alle Verweise dieses Stücks» zeigt beide Richtungen. Die Einstellungen
+stehen in der Adresse, eine Ansicht lässt sich also verlinken (`verweise.html?paar=ZG_1.1>QW_I_2`).
+
+### Grenzen
+
+- «ebenda», «a. a. O.» und Siglen ausserhalb von `config/werke.tsv` werden nicht gelesen.
+- Die Online-Edition der SSRQ ist nur Ziel, nicht Ausgangspunkt: Ihre Texte werden auf der Seite nachgeladen.
+- Von e-periodica sind nur Zitate der EA ausgewertet. Aus den Aufsätzen (urheberrechtlich geschützt) werden
+  nur Titel, Link und die kurze Zitatform übernommen.
+- Das Solothurner Wochenblatt, das Idiotikon und andere Werke werden als Ganzes geführt, nicht stückweise.
+
+### Nächste Ausbaustufen über die vier Editionen hinaus
+
+1. **e-periodica → SSRQ, QW, QSG**: dieselbe Ernte wie für die EA, mit den Mustern aus `read.py`.
+2. **Fontes rerum Bernensium**: 973 Zitate warten; stückweise verlinkbar, sobald die Seite online ist.
+3. **Geschichtsfreund, Argovia, Jahrbuch**: Band und Seite auf den Aufsatz bei e-periodica auflösen.
+4. **Urkundenbücher mit eigener Online-Ausgabe** (Zürich, St. Gallen): Nummer auf die Adresse abbilden.
+5. **Königsfelden, Missiven, Bullinger**: deren Anmerkungen als Ausgangspunkt, sie sind hier schon Quelle der Personen.
+6. **Online-Edition der SSRQ** als Ausgangspunkt, aus den TEI-Daten.
+
+## 2. Implizite Beziehungen (Plan)
+
+Implizit heisst: Zwei Stücke gehören zusammen, ohne dass eines das andere nennt. Solche Kanten kommen in eigene Dateien
+(`links/beziehungen/*.csv`) mit `stufe` (`sicher`, `wahrscheinlich`, `moeglich`), `grund` und `wert`. Auf der Seite sind
+sie standardmässig ausgeblendet und gestrichelt gezeichnet. Nie wird aus einer impliziten Kante ein ausdrücklicher Verweis.
+
+| | Beziehung | Verfahren | Voraussetzung | Risiko |
+|---|---|---|---|---|
+| A | **dasselbe Dokument, zweimal ediert** | über gemeinsame Verweise (beide nennen «UB Zürich IX, Nr. 3321» als Druck), dann gleiches Datum und gleiche Parteien | Teil 1 | gering |
+| B | **gleiche Person, gleicher Ort** | gemeinsamer Index dieses Repos: Stücke mit denselben Personen; nur Zusammenführungen der Stufe «sicher»; seltene Namen zählen mehr, häufige (Zürich, der König) kaum | Belegstellen von QW und EA im Index | mittel |
+| C | **dasselbe Ereignis** | gleicher Ort und Tag oder gleiche Tagsatzung ± 3 Tage | Tagesdaten der vier Editionen, Kalenderstil | mittel |
+| D | **übernommener Text** | gleiche Wortfolgen nach Angleichung der Schreibung, danach Ausrichtung der Kandidaten | Volltexte, einige Stunden Rechenzeit | gering bei langen Stellen; Formeln müssen ausgeschlossen werden |
+| E | **ähnlicher Inhalt** | nächste Nachbarn der Einbettungen über alle vier Editionen, nur gegenseitige | ein gemeinsames Modell für alle; Rechenzeit auf GPUStack nach den Projekten mit Vorrang | hoch, nur Vorschlag |
+
+Reihenfolge: A (nur vorhandene Daten, höchster Ertrag), dann C und B, dann D, zuletzt E.
+
+Prüfung, bevor etwas auf die Seite kommt:
+- Die ausdrücklichen Verweise der Arten `druck`, `regest` und `gleicher Text` dienen als Testmenge: Wie viele findet das
+  Verfahren wieder, ohne sie zu kennen?
+- Je Verfahren und Stufe 100 zufällige Paare von Hand beurteilen. `sicher` verlangt mindestens 95 % richtige,
+  `wahrscheinlich` 80 %; was darunter liegt, bleibt `moeglich` oder entfällt.
+- Je Stück höchstens zehn Kanten pro Verfahren, sonst verdecken häufige Orte und Formeln das Netz.
