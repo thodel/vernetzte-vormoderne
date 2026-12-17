@@ -31,7 +31,10 @@ DROP_CLASS = {
     "archsel",
     "fn",
 }
-DROP_H2 = re.compile(r"^(Im Register|Verwandte|Kette|Zitiert|Auch gedruckt|In Zeitschriften|Quelle|Aktenstück)")
+DROP_H2 = re.compile(
+    r"^(Im Register|Auf dieses Stück|Möglicher Verweis|Verwandte|Kette|Zitiert|"
+    r"Auch gedruckt|In Zeitschriften|Quelle|Aktenstück)"
+)
 BLOCK = {"p", "div", "li", "section", "h1", "h2", "h3", "h4", "dd", "dt", "ul", "dl", "tr", "table"}
 BREAK = re.compile(r"(?<=[a-zäöüß])[-‐¬]\s*\n\s*(?=[a-zäöüß])")
 PB = re.compile(r"S\.\s*(\d+)(?:\s*[–-]\s*(\d+))?")

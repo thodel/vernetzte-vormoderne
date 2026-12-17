@@ -40,20 +40,20 @@ Zählungen, Verworfenes mit Grund).
 
 ### Stand 17.12.2026
 
-94 528 Verweise; davon sind 31 572 die EA-internen Verbindungen von Sachartikel und
+94 822 Verweise; davon sind 31 572 die EA-internen Verbindungen von Sachartikel und
 Abschied, die auf der Seite erst der Filter «Art» zuschaltet. Ohne sie und ohne Verweise innerhalb desselben Bandes zeigt die
-Seite 45 447.
+Seite 45 741.
 
 | von \ nach | SSRQ | EA | QW | QSG | Zeitschriften | weitere Werke |
 |---|---:|---:|---:|---:|---:|---:|
-| SSRQ | 10 160 | 5 678 | 437 | 88 | 1 487 | 6 022 |
+| SSRQ | 10 160 | 5 972 | 437 | 88 | 1 487 | 6 022 |
 | EA | 14 | 31 572 | 2 | – | 494 | 284 |
 | QW | 30 | 372 | 8 330 | 534 | 2 978 | 8 672 |
 | QSG | – | 801 | – | 1 388 | 1 684 | 2 763 |
 | Zeitschriften | – | 10 738 | – | – | – | – |
 
 Geprüft:
-- Alle 27 721 Stücke und alle Bände haben eine Seite; in einer Stichprobe von 6 000 Verweisen fehlte kein Anker.
+- Alle 27 723 Stücke und alle Bände haben eine Seite; in einer Stichprobe von 6 000 Verweisen fehlte kein Anker.
 - Vergleich der Jahre bei «Regest» und «Druck», wo beide Stücke datiert sind: QW → EA 88 % und 98 % gleich (± 1 Jahr),
   SSRQ → QW 78 % und 46 %. Die Abweichungen sind zum Teil echt (Sammelstücke wie das Habsburger Urbar, spätere
   Erneuerungen), zum Teil Lesefehler in Jahreszahlen der EA.

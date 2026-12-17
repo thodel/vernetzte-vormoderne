@@ -56,7 +56,7 @@ Eingebaut: Berner Turmbücher; am 17.12.2026 die **QSG, Alte Folge** (7 021 Pers
 mit der QSG wurden durchgelesen; vier beruhten auf falschen HLS-Nummern der anderen Quellen und sind in
 `config/id_sperren.tsv` gesperrt. Von den Kanten wurde nur eine Stichprobe gelesen.
 
-**M5 — Verweisnetz.** ✔ ausdrückliche Verweise, 17.12.2026: 94 528 zwischen SSRQ, QW, EA, QSG, weiteren Werken und
+**M5 — Verweisnetz.** ✔ ausdrückliche Verweise, 17.12.2026: 94 822 zwischen SSRQ, QW, EA, QSG, weiteren Werken und
 Zeitschriften, mit Filtern auf `verweise.html`. Offen: implizite Beziehungen, von Hand ausgezählte Genauigkeit der
 Muster, weitere Ausgangspunkte. Konzept: [docs/verweisnetz.md](docs/verweisnetz.md).
 

@@ -19,7 +19,7 @@ site = "https://thodel.github.io/qw_print_pages/"
 kurz = "EA"
 titel = "Amtliche Sammlung der älteren Eidgenössischen Abschiede"
 repo = "thodel/ea_print_pages"
-commit = "1ab100d2d252d23867ed586f7d56ba1a9dd6f021"
+commit = "629d9870153d77db6dac767b9651e9cdb5f3c592"
 site = "https://thodel.github.io/ea_print_pages/"
 
 [editionen.qsg]
@@ -31,14 +31,14 @@ site = "https://thodel.github.io/qsg_print_pages/"
 
 # Verweise, die ein Projekt selbst ausgewertet und noch nicht (ganz) auf seiner Seite hat. Pfade unter ~/Repos bzw. absolut;
 # sha256 (16 Zeichen) bindet den Stand: eine andere Datei bricht `make verweise` ab. VV_AUSWERTUNGEN nennt einen anderen Ordner.
-# Am 17.12.2026 gelesen: ssrq.jsonl aus dem Zweig feat/rueckverweise und eperiodica*.jsonl aus dem Zweig eperiodica von ea_print;
-# beide sind noch nicht nach ~/Repos/ea_print/out übernommen.
+# Am 17.12.2026 gelesen: ssrq.jsonl aus ea_print main (b8be318) und eperiodica*.jsonl aus dem Zweig eperiodica von ea_print;
+# beides ist noch nicht nach ~/Repos/ea_print/out übernommen.
 [auswertungen.ea_intern]
 sha256 = "6ea12ec7aecea823"
 pfad = "ea_print/out/verweise/intern.jsonl"
 was = "EA: Sachartikel -> Abschied und Abschied -> Sachartikel"
 [auswertungen.ssrq_ea]
-sha256 = "0578a66fbd98da5b"
+sha256 = "ba59411e001bf3c4"
 pfad = "ea_print/out/verweise/ssrq.jsonl"
 was = "SSRQ-Druckbände -> EA"
 [auswertungen.ea_gleich]
