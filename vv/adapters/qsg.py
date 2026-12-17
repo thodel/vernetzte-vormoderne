@@ -14,7 +14,9 @@ from __future__ import annotations
 import json
 import re
 
-from ..common import RAW, norm_id, person, place
+from ..common import RAW, document, norm_id, person, place
+from ..gittree import files, one
+from ..texts import by_class, cut, guess_lang, html_text, iso_date, main_of
 
 SITE = "https://thodel.github.io/qsg_print_pages/"
 #: Stapfer's correspondence 1789–1842 and the French relations with the Helvetic Republic 1798–1803
@@ -77,3 +79,50 @@ def load():
                                 coord_grade=link["conf"] if at[0] is not None else None,
                                 kind={"convent": "Kloster"}.get(link.get("kind")), **common))
     return persons, places
+
+
+QSG_KIND = {"Prozessakte": "Akte", "Aufzeichnung": "Akte", "Traktat": "Darstellung"}
+
+
+#: letters to and from Bullinger, and the files of the Swabian War: many are summed up in German, with quotations
+SUMMED_UP = {"QSG_AF_20", "QSG_AF_23", "QSG_AF_24", "QSG_AF_25"}
+NEW_GERMAN = re.compile(r"\b(?:dass|nicht|über|sei|seien|hat|habe|wird|werde|seine[nrms]?|sich|noch|auch|auf|für"
+                        r"|ih[mnr]|ist|war|einen?|eine[rms]|diese[rnms]?|dankt|sendet|schreibt|zu|durch|und|von|aus)\b")
+OLD_GERMAN = re.compile(r"\b(?:dz|nit|nitt|uff|uf|usz?|sy|syn|sin|sine[nrms]?|ouch|hand|ir|zů|zuo|vnd|unnd|üch|minen?"
+                        r"|üwere?[nrms]?|wyter|wir|ich|uns)\b")
+
+
+def _text_kind(volume: str, text: str) -> str | None:
+    """A letter that opens in the editor's German, or whose quotations leave a good part over, is a report."""
+    if not text:
+        return None
+    if volume in SUMMED_UP:
+        rest = re.sub(r"[„“«][^“”»„«]{3,}[“”»]", " ", text)  # what is left is the editor's, if anything is quoted
+        for part in (rest, text):
+            words = part.split()[:25]
+            first = " ".join(words)
+            new = len(NEW_GERMAN.findall(first))
+            if new >= max(2, 0.12 * len(words)) and not OLD_GERMAN.search(first):
+                return "referat"
+    return "wortlaut"
+
+
+def documents():
+    """The pieces of the printed volumes; the same volumes are left out as in the register (SKIP)."""
+    page = one("qsg", "s/stuecke.html").decode()
+    vols = list(json.loads(re.search(r"VOLS\s*=\s*(\{.*?\})\s*[;<]", page, re.S).group(1)))
+    rows = {}
+    for v, key, no, date, year, at, title, regest, kind in json.loads(one("qsg", "s/stuecke.json")):
+        if vols[v] not in SKIP:
+            rows[f"v/{vols[v]}/d/{key}.html"] = (vols[v], key, no, date, year, at, title, regest, kind)
+    for path, data in files("qsg", "v/*/d/*.html"):
+        if path not in rows:
+            continue
+        vol, key, no, date, year, at, title, regest, kind = rows[path]
+        text = " ".join(html_text(x) for x in by_class(main_of(data), "TEXT"))
+        # a mere date line below a printed summary is no text
+        text_kind = _text_kind(vol, "" if regest and len(text.split()) < 8 else text)
+        yield document("qsg", f"{vol}-{key}", title, date=iso_date(date, year or None), date_text=date,
+                       year=year or None, place=at.strip(" ().,"), regest=cut(regest), lang=guess_lang(text),
+                       kind=QSG_KIND.get(kind, kind), url=SITE + path, extra={"volume": vol, "no": no},
+                       text_kind=text_kind or ("nur regest" if regest else None)), text

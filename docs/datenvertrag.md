@@ -28,6 +28,53 @@ Ein Ort hat dieselben Felder ausser den personenbezogenen, dazu `lat`, `lon`, `k
 - Wikidata `Q…`;
 - SSRQ `per`/`loc` mit sechs Ziffern.
 
+## Dokument
+
+`data/norm/<quelle>/documents.jsonl`, eine Zeile pro Dokument (`make docs`). Die Liste beschreibt die Dokumente, sie
+enthält keine Texte. Der Quellentext für den Vergleich liegt in `data/raw/texts/<quelle>.jsonl` (`id`, `text`) und
+kommt nicht ins Repo.
+
+| Feld | Inhalt |
+|---|---|
+| `id`, `source`, `local_id` | wie bei den Personen, z. B. `ea:EA_1-0093`, `qw:QW_I_1-655` |
+| `title` | Titel der Quelle; bei Briefen «Absender an Empfänger» |
+| `date` | volles Datum `JJJJ-MM-TT`, bei Zeiträumen und Doppeldaten (4./14. XI.) der erste Tag; nur wo die Quelle Tag und Monat nennt. Kalender wie in der Quelle, nichts umgerechnet |
+| `date_text` | die Datumsangabe im Wortlaut |
+| `year`, `year_to` | erstes Jahr; letztes Jahr, wo die Quelle einen Zeitraum ausweist |
+| `place` | Ausstellungs- oder Tagungsort, soweit ihn die Quelle nennt. SSRQ und Turmbücher: leer |
+| `regest` | Anfang des Regests, höchstens 300 Zeichen |
+| `lang` | `de`, `la`, `fr`, `it` … Angabe der Quelle, sonst nach den häufigen kleinen Wörtern des Texts bestimmt. Leer, wenn unklar oder ohne Text |
+| `kind` | Urkunde, Rechtsquelle, Abschied, Herrschaftsartikel, Beilage, Brief, Akte, Verhör, Urteil, Urfehde, Urbar, Rechnung, Chronik, Darstellung, Andere |
+| `text_kind` | `wortlaut`, `referat` (Zusammenfassung, oft mit Zitaten), `nur regest`; leer, wenn die Quelle keinen Text hat |
+| `words` | Zahl der Wörter des Quellentexts |
+| `machine` | Felder, die ein Modell geschrieben oder gelesen hat und die niemand geprüft hat |
+| `url` | Seite des Dokuments im Quellprojekt |
+| `extra` | Band, Nummer u. Ä. |
+
+**Was als Text gilt:** nur der Quellentext, ohne Apparat, Anmerkungen, Überlieferung, Zeilenzahlen und
+Rückvermerke. Im Quellenwerk stehen die Worte der Bearbeiter kursiv; sie zählen zum Regest, nicht zum Text.
+
+| Quelle | Dokumente | mit Text | nicht aufgenommen |
+|---|---|---|---|
+| SSRQ, Druckbände und digitale Edition | 49 460 | 39 412 | Einleitungen und Literaturlisten der digitalen Bände |
+| EA | 12 840 | 11 890 | |
+| Bullinger | 12 330 | 11 677 | reine Verweise und Hinweise des Korpus |
+| Turmbücher | 8 689 | 8 689 | Register, Titelseiten und leere Einträge |
+| QSG, Alte Folge | 5 424 | 4 725 | Bd. 11, 12 und 19 (nach 1798), Bd. 15/2 (geschützt) |
+| Quellenwerk | 5 060 | 4 862 | Einleitungen, Übersetzungen, Verzeichnisse |
+| St. Galler Missiven | 4 089 | 4 049 | |
+| Thuner Missiven | 2 549 | 2 545 | |
+| Königsfelden | 1 557 | 1 527 | |
+
+**Grenzen:**
+- Die Druckbände unterscheiden nicht zwischen Urkunde und Satzung. Stücke der SSRQ heissen deshalb alle «Rechtsquelle».
+- **QSG Bd. 20 und 23–25:** Dort stehen Briefe teils im Wortlaut, teils als deutsche Zusammenfassung. `text_kind` ist
+  nach den ersten Wörtern bestimmt und in rund einem von sechs Fällen falsch.
+- **Thun und Turmbücher:** Datum und Jahr sind maschinell gelesen. Einzelne sind offensichtlich falsch (Thun 1239
+  statt 1439).
+- **Bullinger Digital:** Text und Regesten werden ausgewertet, aber nicht weitergegeben. Die Liste nennt nur
+  Korrespondenten, Datum, Ort und Link.
+
 ## Quellen
 
 | Quelle | Stand | Personen | Orte | Ids aus der Quelle |
@@ -38,6 +85,10 @@ Ein Ort hat dieselben Felder ausser den personenbezogenen, dazu `lat`, `lon`, `k
 | Thun Missiven | Commit | automatisch erzeugtes Register | ja, automatisch | nur «sicher» als Id; Rest `cands` |
 | Bullinger | Commit | `persons.xml` | `localities.xml` | GND, HLS, Bullinger `P…`; Briefe (CMIF) über die GND |
 | Berner Turmbücher | Commit | `register/personen_register.json` (automatisch, nur `match_forms`; Personen nur mit Vornamenformen fehlen) | nein | keine; nur Kanten |
+| EA, Quellenwerk | Commit | vorerst nur Dokumente | – | – |
 | QSG, Alte Folge | Commit | `g/register.json` der Seite (ohne Verweise, Familien, Bd. 11, 12, 19) | ja, Koordinaten der verknüpften Orte | automatisch verknüpft: nur «sicher» als Id (HLS, GND, Wikidata, `per…` über Königsfelden); Rest `cands` |
 
 Die Rohdaten (`data/raw/`) sind nicht im Repo; `make fetch` lädt sie am gepinnten Stand.
+Für die Dokumente liest `make docs` die Seiten und TEI-Dateien direkt aus Git (`vv/gittree.py`). Die Tabellen
+`[<quelle>.documents]` in `config/sources.toml` nennen die Pfade. Wer die Repos der Quellen schon geklont hat, spart
+mit `VV_MIRRORS=<Ordner>` das Herunterladen.

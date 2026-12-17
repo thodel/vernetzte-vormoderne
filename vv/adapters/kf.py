@@ -11,7 +11,8 @@ from collections import defaultdict
 
 from lxml import etree
 
-from ..common import RAW, norm_id, person, place
+from ..common import RAW, document, norm_id, person, place
+from ..texts import cut, guess_lang, lang, tei_text, xml
 
 NS = {"t": "http://www.tei-c.org/ns/1.0", "xml": "http://www.w3.org/XML/1998/namespace"}
 XID = "{http://www.w3.org/XML/1998/namespace}id"
@@ -83,3 +84,31 @@ def load():
                             lon=float(geo[1]) if len(geo) == 2 else None, kind=_txt(el, "t:note[@type='type']"),
                             ids={k: v for k, v in ids.items() if v}, docs=n, years=yrs, url=SITE))
     return persons, places
+
+
+def _aside(el) -> bool:
+    """Marginal numbers and the later notes on the back of a charter are no part of its text."""
+    return el.get("type") == "marginal" or (el.get("rend") or "").startswith(("dorsual", "Nummerierung", "StAAG"))
+
+
+def documents():
+    """Every transcribed document, copies in the cartularies included: a copy is a document of its own."""
+    for f in sorted((RAW / "kf" / "docs").glob("*.xml")):
+        root = xml(f.read_bytes())
+        body = root.find(".//t:body", NS)
+        text = tei_text(body, skip=_aside) if body is not None else ""
+        d = root.find(".//t:origDate", NS)
+        when = d.get("when") if d is not None else None
+        date_text = " ".join("".join(d.itertext()).split()) if d is not None else None
+        if when and re.fullmatch(r"\d{4}", date_text or ""):  # «1329» is given as when="1329-01-01"
+            when = None
+        first, last = (_year(d.get("from") or when or date_text), _year(d.get("to"))) if d is not None else (None, None)
+        regest = next((t for s in root.iterfind(".//t:summary", NS) if (t := tei_text(s))), None)
+        at = _txt(root, ".//t:origPlace")
+        yield document("kf", f.stem, _txt(root, ".//t:titleStmt/t:title"), date=when, date_text=date_text, year=first,
+                       year_to=last, place=None if re.fullmatch(r"(?i)o\.? ?o\.?", at or "") else at,
+                       regest=cut(regest),
+                       lang=lang(_txt(root, ".//t:textLang")) or guess_lang(text),
+                       kind="Urkunde" if f.stem.startswith("U-") else "Akte",
+                       text_kind="wortlaut" if text else "nur regest" if regest else None,
+                       url=f"{SITE}data/docs/{f.stem}.xml"), text

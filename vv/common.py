@@ -22,6 +22,10 @@ SITE = ROOT / "site"
 
 UA = "vernetzte-vormoderne/0.1 (research project, DH Bern; cached, gentle)"
 SOURCES = ("ssrq", "kf", "sg", "thun", "bullinger", "turm", "qsg")
+DOC_SOURCES = (*SOURCES, "ea", "qw")  # these two deliver documents only, their registers come later
+KINDS = ("Urkunde", "Satzung", "Rechtsquelle", "Abschied", "Herrschaftsartikel", "Beilage", "Brief", "Akte", "Verhör",
+         "Urteil", "Urfehde", "Urbar", "Rechnung", "Chronik", "Darstellung", "Andere")
+TEXT_KINDS = ("wortlaut", "referat", "nur regest")  # None: the source prints or holds no text
 
 
 def sources() -> dict:
@@ -46,6 +50,20 @@ def place(source: str, local_id: str, name: str, **kw) -> dict:
            "url": None}
     rec.update({k: v for k, v in kw.items() if v not in (None, "", [], {})})
     rec["forms"] = sorted({f for f in [name, *rec["forms"]] if f})
+    return rec
+
+
+def document(source: str, local_id: str, title: str | None, **kw) -> dict:
+    """A document as one source describes it. date is the source's own full date (or its first day), never a guess;
+    year the first year. machine: fields written by a language model and unchecked."""
+    rec = {"id": f"{source}:{local_id}", "source": source, "local_id": local_id, "title": title or None,
+           "date": None, "date_text": None, "year": None, "year_to": None, "place": None, "regest": None,
+           "lang": None, "kind": None, "text_kind": None, "words": 0, "url": None, "machine": []}
+    rec.update({k: v for k, v in kw.items() if v not in (None, "", [], {})})
+    if rec["date"] and not rec["year"]:
+        rec["year"] = int(rec["date"][:4])
+    if rec["year_to"] is not None and rec["year_to"] == rec["year"]:
+        rec["year_to"] = None
     return rec
 
 

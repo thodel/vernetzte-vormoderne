@@ -9,7 +9,9 @@ from collections import defaultdict
 
 from lxml import etree
 
-from ..common import RAW, norm_id, person, place
+from ..common import RAW, document, norm_id, person, place
+from ..gittree import files
+from ..texts import lang, tei_text, xml
 
 NS = {"t": "http://www.tei-c.org/ns/1.0"}
 XID = "{http://www.w3.org/XML/1998/namespace}id"
@@ -77,3 +79,46 @@ def load():
                             lon=float(geo[1]) if len(geo) == 2 else None, ids=ids,
                             kind=el.findtext("t:country", namespaces=NS), url=f"{SITE}localities/{lid}"))
     return persons, places
+
+
+def documents():
+    """The letters and their enclosures, without the corpus' mere pointers («Verweis», «Hinweis»).
+
+    The text is evaluated but not passed on (decided 17.12.2026): the record names the correspondents with the corpus'
+    own index of persons, date, place and link. No title, regest or text of the edition goes into the list."""
+    names = {p["local_id"]: p["name"] for p in load()[0]}
+    raw = etree.parse(str(RAW / "bullinger" / "data" / "index" / "localities.xml"))
+    where = {el.get(XID): el.findtext("t:settlement", namespaces=NS) for el in raw.iterfind(".//t:place", NS)}
+    where = {k.lower(): v for k, v in where.items()}
+    names = {k.lower(): v for k, v in names.items()}
+    for path, data in files("bullinger", "data/letters/*.xml"):
+        root = xml(data)
+        if root.get("type") not in ("Brief", "Beilage"):
+            continue
+        lid = path.rsplit("/", 1)[1].removesuffix(".xml")
+        who, at, d = {}, None, None
+        for a in root.iterfind(".//t:correspDesc/t:correspAction", NS):
+            who[a.get("type")] = ", ".join(filter(None, (names.get((p.get("ref") or "").lower())
+                                                         for p in a.iterfind("t:persName", NS))))
+            if a.get("type") == "sent":
+                d = a.find("t:date", NS)
+                pn = a.find("t:placeName", NS)
+                at = where.get((pn.get("ref") or "").lower()) if pn is not None else None
+        when = (d.get("when") or "") if d is not None else ""
+        first = when or ((d.get("notBefore") or d.get("notAfter") or "") if d is not None else "")
+        last = (d.get("notAfter") or "") if d is not None else ""
+        body = root.find(".//t:body", NS)
+        text = tei_text(body) if body is not None else ""
+        if text.startswith("[Keine Transkription"):
+            text = ""
+        langs = sorted(root.iterfind(".//t:langUsage/t:language", NS), key=lambda x: -float(x.get("usage") or 0))
+        has_regest = any(tei_text(p) for p in root.iterfind(".//t:summary", NS))
+        yield document("bullinger", lid, " an ".join(x for x in (who.get("sent"), who.get("received")) if x),
+                       date=when if re.fullmatch(r"\d{4}-\d\d-\d\d", when) else None,
+                       date_text=when or "/".join(x for x in (first, last) if x),
+                       year=int(first[:4]) if first[:4].isdigit() else None,
+                       year_to=int(last[:4]) if last[:4].isdigit() else None, place=at,
+                       lang=lang(langs[0].get("ident")) if langs else None,
+                       kind="Brief" if root.get("type") == "Brief" else "Beilage",
+                       text_kind="wortlaut" if text else "nur regest" if has_regest else None,
+                       machine=["text"] if root.get("source") == "HTR" else [], url=f"{SITE}letter/{lid}"), text

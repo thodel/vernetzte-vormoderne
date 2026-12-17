@@ -14,8 +14,11 @@ only by such forms are left out.
 from __future__ import annotations
 
 import json
+import re
 
-from ..common import RAW, person
+from ..common import RAW, document, person
+from ..gittree import one
+from ..texts import cut
 
 SITE = "https://dhbern.github.io/turmbuecher-data/"
 
@@ -33,3 +36,32 @@ def load():
                               occupation=", ".join(p.get("offices") or []) or None,
                               docs=len(p.get("entries") or []), url=f"{SITE}#/register/personen/{pid}"))
     return persons, []
+
+
+KIND = {"verhoer": "Verhör", "urteil": "Urteil", "urfehde": "Urfehde", "anderes": "Andere"}
+
+
+def documents():
+    """The entries, without empty pages, title pages and the volumes' own indexes. Text: the joint reading where it has
+    the same lines as the reading the entries were cut from. Pages whose transcription is withheld until 1.7.2027 stand
+    in that repository as raw machine reading, so nothing withheld can get in here."""
+    def rows(path):
+        return [json.loads(x) for x in one("turm", path).decode().splitlines() if x.strip()]
+    read = [{r["key"]: r["text"].split("\n") for r in rows(f"readings/{n}.jsonl")}
+            for n in ("beste", "joint", "transkribus-bestand")]
+    for e in rows("entries/entries.jsonl"):
+        if e["kind"] not in KIND:
+            continue
+        lines = []
+        for key, a, b in e["spans"]:
+            base = read[2].get(key) or read[1].get(key) or []
+            best = next((r[key] for r in read if key in r and len(r[key]) == len(base)), base)
+            lines += best[a:b + 1]
+        text = "\n".join(lines).strip()
+        full = e.get("datum") if re.fullmatch(r"\d{4}-\d\d-\d\d", e.get("datum") or "") else None
+        if full and int(full[:4]) != e.get("year"):  # the year was corrected from the volume's dates
+            full = None
+        yield document("turm", e["id"], e.get("title"), date=full, date_text=e.get("datum_text"), year=e.get("year"),
+                       regest=cut(e.get("regest")), lang="de", kind=KIND[e["kind"]],
+                       text_kind="wortlaut" if text else None, machine=["title", "date", "year", "regest", "text"],
+                       url=f"{SITE}#/e/{e['id']}/1", extra={"volume": e["volume"], "no": e["nr"]}), text
