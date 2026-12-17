@@ -69,7 +69,9 @@ aller Dokumente. Entschieden am 17.12.2026:
 
 Stand: Die Dokumentenliste steht (101 998 Dokumente aus neun Quellen, #2). Der Vergleich
 des Wortlauts (#3) findet 3 253 Paare zwischen den Quellen und 12 848 innerhalb einer Quelle
-(`docs/textstellen.md`).
+(`docs/textstellen.md`). Gemeinsame Einbettungen (#5) und die Karte (#7, `dokumente.html`) sind gebaut; rund die Hälfte
+der bekannten Paare steht unter den ersten zehn Nachbarn ([docs/aehnlichkeit.md](docs/aehnlichkeit.md)). Offen: Filter der
+Karte nach Person und Ort aus dem Index, Prüfung je Sprache, Stufen der Verweise (#6).
 
 **M6 — Verweisnetz.** ✔ ausdrückliche Verweise, 17.12.2026: 94 956 zwischen SSRQ, QW, EA, QSG, weiteren Werken und
 Zeitschriften, mit Filtern auf `verweise.html`. Die impliziten Verweise gehören zu M5. Offen: von Hand ausgezählte Genauigkeit der

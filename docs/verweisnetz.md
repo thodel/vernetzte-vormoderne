@@ -133,7 +133,7 @@ sie standardmässig ausgeblendet und gestrichelt gezeichnet. Nie wird aus einer 
 | B | **gleiche Person, gleicher Ort** | gemeinsamer Index dieses Repos: Stücke mit denselben Personen; nur Zusammenführungen der Stufe «sicher»; seltene Namen zählen mehr, häufige (Zürich, der König) kaum | Belegstellen von QW und EA im Index | mittel |
 | C | **dasselbe Ereignis** | gleicher Ort und Tag oder gleiche Tagsatzung ± 3 Tage | Tagesdaten der vier Editionen, Kalenderstil | mittel |
 | D | **übernommener Text** | gleiche Wortfolgen nach Angleichung der Schreibung, danach Ausrichtung der Kandidaten | Volltexte, einige Stunden Rechenzeit | gering bei langen Stellen; Formeln müssen ausgeschlossen werden |
-| E | **ähnlicher Inhalt** | nächste Nachbarn der Einbettungen über alle vier Editionen, nur gegenseitige | ein gemeinsames Modell für alle; Rechenzeit auf GPUStack nach den Projekten mit Vorrang | hoch, nur Vorschlag |
+| E | **ähnlicher Inhalt** (Stand: [aehnlichkeit.md](aehnlichkeit.md)) | nächste Nachbarn der Einbettungen über alle vier Editionen, nur gegenseitige | ein gemeinsames Modell für alle; Rechenzeit auf GPUStack nach den Projekten mit Vorrang | hoch, nur Vorschlag |
 
 Reihenfolge: A (nur vorhandene Daten, höchster Ertrag), dann C und B, dann D, zuletzt E.
 

@@ -1,0 +1,76 @@
+"""Embedding texts, neighbours and the files of the map."""
+import json
+
+import numpy as np
+
+from vv import docmap, embed, neighbours
+
+
+def doc(**kw):
+    return {"kind": "Urkunde", "title": "", "regest": None, **kw}
+
+
+def test_sections_cover_the_text_and_keep_the_size():
+    text = "Item ein satz von dem weidgang und der allmend zu Baden. " * 100
+    parts = embed.sections(text)
+    assert all(embed.MIN_CHUNK <= len(p) <= embed.CHUNK for p in parts)
+    assert " ".join(parts) == text.strip()
+    assert all(p.endswith(".") for p in parts)
+    assert embed.sections("12 . . . . 13 " * 50) == []          # figures and dots are no text
+
+
+def test_long_documents_give_evenly_spread_sections():
+    got = embed.spread(list(range(1000)))
+    assert len(got) == embed.MAX_SECTIONS and got[0] == 0 and got[-1] == 999
+
+
+def test_content_takes_what_tells_the_matter():
+    regest = "Schultheiss und Rat zu Bern bitten um Nachricht über den Zoll."
+    letter = doc(kind="Brief", title="Bern an Thun, 1450", regest=regest)
+    assert embed.content(letter, "") == ("regest", regest)      # correspondents would draw all their letters together
+    assert embed.content(doc(title="Landesharzer.", regest=regest), "")[1].startswith("Landesharzer. Schultheiss")
+    assert embed.content(doc(title="Landesharzer."), "Es soll niemand " * 20)[0] == "titel und textanfang"
+    long = "Vergleich zwischen den Bauern und Tagnauern betr. den Weidgang auf dem Gemeinderied."
+    assert embed.content(doc(title=long), "Es soll niemand " * 20) == ("titel", long)
+    assert embed.content(doc(kind="Brief", title="Heinrich Bullinger an Théodor de Bèze (Beza)"), "") is None
+    assert embed.content(doc(title="StAAG U.17/0304"), "") is None
+    letter = "Gnad und frid von got. " * 10 + "Nüwes von dem krieg. " * 60
+    assert "Gnad" not in embed.content(doc(kind="Brief", title="A an B"), letter)[1][30:]
+
+
+def test_centring_takes_the_voice_of_the_source_off():
+    rng = np.random.default_rng(0)
+    matter = rng.normal(size=(300, 32))
+    x = neighbours.unit(np.vstack([matter + 6 * np.eye(32)[0], matter + 6 * np.eye(32)[1]]))
+    groups = [("a", "de")] * 300 + [("b", "de")] * 300
+    first = lambda v: np.concatenate([k[:, 0] for _, k, _ in neighbours.nearest(v, np.arange(300), 1)])  # noqa: E731
+    assert (first(x) >= 300).mean() < .5                        # the own source hides the counterpart
+    assert (first(neighbours.centred(x, groups)) == np.arange(300, 600)).mean() > .95
+
+
+def test_nearest_leaves_out_the_document_itself_and_what_is_not_allowed():
+    x = neighbours.unit(np.array([[1, 0], [1, .1], [0, 1]], float))
+    _, k, _ = next(neighbours.nearest(x, np.arange(3), 1))
+    assert k[:, 0].tolist() == [1, 0, 1]
+    _, k, _ = next(neighbours.nearest(x, np.arange(3), 1, lambda r: np.array([[0, 0, 1], [0, 0, 1], [1, 0, 0]], bool)))
+    assert k[:, 0].tolist() == [2, 2, 0]
+
+
+def test_groups_are_named_by_their_own_words():
+    texts = ["Weidgang auf der Allmend zu Baden"] * 10 + ["Verhör wegen Zauberei zu Baden"] * 10
+    a, b = docmap.names(np.array([0] * 10 + [1] * 10), texts)
+    assert "Weidgang" in a and "Zauberei" in b and "Baden" not in a + b
+
+
+def test_published_files_fit_together_and_hold_no_protected_volume():
+    if not (docmap.DEST / "stand.json").exists():
+        return
+    s = json.loads((docmap.DEST / "stand.json").read_text())
+    size = lambda f: (docmap.DEST / f).stat().st_size  # noqa: E731
+    assert size("punkte.bin") == 6 * s["n"] and size("linien.bin") == 12 * s["lines"]
+    assert size("inhalt.bin") == size("text.bin") == 12 * s["n"]
+    chunks = [docmap.DEST / "t" / f"{c}.json" for c in range(-(-s["n"] // s["chunk"]))]
+    rows = [r for c in chunks for r in json.loads(c.read_text())]
+    assert len(rows) == s["n"] == sum(x["n"] for x in s["sources"])
+    assert max(len(r[0]) for r in rows) <= docmap.TITLE + 2
+    assert not any("QSG_NF" in r[3] or "QSG_AF_15_2" in r[3] for r in rows)

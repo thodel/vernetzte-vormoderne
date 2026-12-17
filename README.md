@@ -3,11 +3,13 @@
 Seite: https://thodel.github.io/vernetzte-vormoderne/
 
 Ein gemeinsamer Index der Personen und Orte aus Rechtsquellen, Klosterakten, Briefwechseln und
-Chroniken der Schweiz, etwa 1200–1800. Dazu kommen eine gemeinsame Karte und Steckbriefe der Personen. Das Repo ist das
+Chroniken der Schweiz, etwa 1200–1800. Dazu kommen eine gemeinsame Karte, Steckbriefe der Personen und
+eine [Karte aller Dokumente](https://thodel.github.io/vernetzte-vormoderne/dokumente.html) nach Ähnlichkeit. Das Repo ist das
 Gegenstück zu [vernetzte-schweiz](https://github.com/thodel/vernetzte-schweiz) für die Vormoderne.
 
 Plan, Entscheide und offene Fragen: [PLAN.md](PLAN.md). Weitere Dokumentation:
-[Datenvertrag](docs/datenvertrag.md), [Verknüpfung](docs/verknuepfung.md), [Biografien](docs/biografien.md), [Verweisnetz](docs/verweisnetz.md).
+[Datenvertrag](docs/datenvertrag.md), [Verknüpfung](docs/verknuepfung.md), [Biografien](docs/biografien.md), [Verweisnetz](docs/verweisnetz.md),
+[Gleicher Wortlaut](docs/textstellen.md), [Ähnlichkeit und Dokumentenkarte](docs/aehnlichkeit.md).
 
 ## Quellen
 
@@ -59,6 +61,7 @@ make fetch      # Quellen am gepinnten Stand -> data/raw/
 make norm       # Adapter -> data/norm/<quelle>/{persons,places}.jsonl
 make docs       # alle Dokumente -> data/norm/<quelle>/documents.jsonl; Texte nur nach data/raw/texts/
 make textlinks  # gleicher Wortlaut -> links/document_edges.csv (docs/textstellen.md; braucht 8 GB Arbeitsspeicher)
+make docmap     # Karte der Dokumente -> site/data/dok/ (Einbettungen und Nachbarn zuerst: docs/aehnlichkeit.md)
 make metagrid   # Konkordanzen (gedrosselt, kumulativ) -> links/metagrid.jsonl
 make qlever     # owl:sameAs und Verwandtschaft aus dem Bestandsgraphen -> links/qlever*.jsonl
 make link       # gemeinsamer Index -> links/{persons,places}.jsonl, links/*_edges.csv

@@ -1,0 +1,54 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="dokumente.css"><title>Dokumente · Vernetzte Vormoderne</title></head>
+<body data-page="docs"><header class="top">
+  <div class="wrap row">
+    <a class="brand" href="index.html">Vernetzte <span class="accent">Vormoderne</span></a>
+    <span class="tagline">Personen und Orte der Schweiz, etwa 1200–1800</span>
+    <span class="badge-alpha">Demonstrator</span>
+  </div>
+  <div class="band"><nav class="wrap">
+    <a href="index.html">Personen</a>
+    <a href="karte.html">Karte</a>
+    <a href="dokumente.html" aria-current="page">Dokumente</a>
+    <a href="verweise.html">Verweise</a>
+    <a href="https://github.com/thodel/vernetzte-vormoderne">Daten und Code</a>
+  </nav></div>
+</header>
+<main>
+<div class="wrap">
+<p class="kicker">Karte aller Dokumente</p><h1>Was steht wem nahe?</h1>
+<p class="lead">Jeder Punkt ist ein Dokument: ein Stück der Rechtsquellen, ein Abschied, eine Urkunde, ein Brief, ein Verhör. Was Ähnliches behandelt, liegt nahe beieinander, auch über Editionen und Sprachen hinweg. Linien verbinden Dokumente, die denselben Wortlaut haben.</p>
+<form id="dctl" class="dctl" aria-label="Darstellung und Filter">
+  <label>Grundlage <select name="satz"><option value="inhalt">Inhalt (Regest, Titel)</option><option value="text">Quellentext</option></select></label>
+  <label>Ansicht <select name="sicht"><option value="2d">2D</option><option value="3d">3D</option><option value="zeit">3D mit Zeitachse</option></select></label>
+  <label>Farbe <select name="farbe"><option value="quelle">Quelle</option><option value="jh">Jahrhundert</option><option value="art">Art des Dokuments</option><option value="sprache">Sprache</option></select></label>
+  <label>Linien <select name="linien"><option value="0">gleicher Wortlaut</option><option value="1">gleiche Textstelle</option><option value="2">nur Verweis der Herausgeber</option><option value="alle">alle drei</option><option value="aus">keine</option></select></label>
+  <label>Jahr von <input type="number" name="von" min="500" max="1950" step="10"></label>
+  <label>bis <input type="number" name="bis" min="500" max="1950" step="10"></label>
+  <label>Suche in Titel und Ort <input type="search" name="q" placeholder="z. B. Weidgang, Baden" autocomplete="off"></label>
+  <label class="q"><input type="checkbox" name="zwischen" checked> Linien nur zwischen Quellen</label>
+  <label class="q"><input type="checkbox" name="neu"> nur, was kein Herausgeber verweist</label>
+  <label class="q"><input type="checkbox" name="namen" id="mitnamen" checked> Themen anschreiben</label>
+</form>
+<div id="dlegende" role="group" aria-label="Legende: anklicken, um nur diese Dokumente zu zeigen"></div>
+<p id="dzahl"><span id="dpunkte" aria-live="polite">Karte wird geladen …</span><span id="dlinien"></span> <button type="button" id="dzurueck" hidden>Filter zurücksetzen</button></p>
+</div>
+<div class="dflaeche">
+  <div id="buehne" tabindex="0" role="application" aria-label="Karte der Dokumente. Pfeiltasten verschieben oder drehen, Plus und Minus zoomen."><canvas></canvas><div id="namen"></div>
+    <div id="zoom"><button type="button" data-z="1.6" aria-label="Vergrössern">+</button><button type="button" data-z="0.625" aria-label="Verkleinern">−</button><button type="button" data-z="0" aria-label="Startansicht">⌂</button></div>
+    <div id="achse"></div><div class="dtip" hidden></div></div>
+  <aside id="blatt" aria-live="polite"><h2>Ein Dokument wählen</h2><p class="small">Ein Klick auf einen Punkt zeigt Titel, Datum und Gegenstücke mit Beleg. Ziehen verschiebt oder dreht die Karte, das Mausrad oder zwei Finger zoomen. Einige kleine Gruppen liegen ausserhalb der Startansicht; Verkleinern zeigt sie. Ein Klick in die Legende oder auf ein Thema zeigt nur diese Dokumente.</p></aside>
+</div>
+<div class="wrap">
+<section><h2>Verweise zwischen den Quellen</h2>
+<p class="small">Zahl der Dokumentpaare je zwei Quellen. <label>Gezählt: <select id="dmart"><option value="0">gleicher Wortlaut</option><option value="1">gleiche Textstelle</option><option value="neu">beides, ohne Verweis der Herausgeber</option><option value="2">nur Verweis der Herausgeber</option><option value="alle">alle drei</option></select></label></p>
+<div class="rollen"><table id="dmatrix"></table></div></section>
+<section><h2>Wie die Karte entsteht und was sie nicht sagt</h2>
+<p>Jeder Punkt ist ein Dokument. Ein Sprachmodell vergleicht entweder den <strong>Inhalt</strong> (Regest, sonst Titel oder Textanfang) oder den <strong>Quellentext</strong>. Dokumente zu ähnlichen Sachen liegen nahe beisammen. Grosse Abstände bedeuten nichts.</p>
+<ul><li><strong>Nähe ist kein Beleg.</strong> Von 640 Paaren, welche die Herausgeber als dasselbe Stück ausweisen, steht rund die Hälfte unter den zehn ähnlichsten Dokumenten, die andere Hälfte nicht.</li>
+<li><strong>Linien sind Belege.</strong> Sie zeigen gleichen Wortlaut, gleiche Textstellen oder einen Verweis der Herausgeber. Die ersten beiden findet ein Textvergleich, niemand hat sie einzeln bestätigt.</li>
+<li><strong>Editionen liegen oft beisammen</strong>, weil jede ihre eigene Sprache und Art des Regests hat. Das ist ein Befund über die Editionen, nicht über die Vergangenheit.</li>
+<li><strong>Die Namen der Gebiete</strong> sind maschinell vorgeschlagen und durchgesehen. Sie treffen auf viele, nicht auf alle Dokumente eines Gebiets zu.</li></ul>
+<p class="small">Verfahren und Messwerte: <a href="https://github.com/thodel/vernetzte-vormoderne/blob/main/docs/aehnlichkeit.md">docs/aehnlichkeit.md</a>.</p></section>
+</div></main><footer class="foot"><div class="wrap"><p>Code MIT · Verweise CC0 · Stücktitel und Bände unter den Rechten der Editionen (siehe deren Seiten).</p></div></footer>
+<script src="app.js"></script><script src="dokumente.js"></script></body></html>
