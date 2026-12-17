@@ -19,10 +19,10 @@ bullinger-P1046,ssrq-per027349,bullinger:P1046,ssrq:person5027349,möglich,name
 bullinger-P1046,ssrq-per027350,bullinger:P1046,ssrq:person5027350,möglich,name
 bullinger-P1046,ssrq-person018112,bullinger:P1046,ssrq:person018112,möglich,name
 bullinger-P1057,ssrq-person078585,bullinger:P1057,ssrq:person078585,möglich,name
-bullinger-P1120,hls-014117,bullinger:P1120,ssrq:person016771,möglich,name
 bullinger-P1120,sg-stadtasg-actors-803,bullinger:P1120,sg:stadtasg-actors-803,möglich,name
 bullinger-P1120,ssrq-per005142,bullinger:P1120,ssrq:person016803,möglich,name
 bullinger-P1120,ssrq-person016770,bullinger:P1120,ssrq:person016770,möglich,name
+bullinger-P1120,ssrq-person016771,bullinger:P1120,ssrq:person016771,möglich,name
 bullinger-P1120,ssrq-person089518,bullinger:P1120,ssrq:person089518,möglich,name
 bullinger-P1393,ssrq-per014937,bullinger:P1393,ssrq:person5014937,möglich,name
 bullinger-P1399,qsg-pe4f55229,bullinger:P1399,qsg:pe4f55229,möglich,name
@@ -86,6 +86,8 @@ bullinger-P18003,ssrq-person087379,bullinger:P18003,ssrq:person087379,möglich,n
 bullinger-P18003,ssrq-person087908,bullinger:P18003,ssrq:person087908,möglich,name
 bullinger-P18003,ssrq-person103315,bullinger:P18003,ssrq:person103315,möglich,name
 bullinger-P18003,ssrq-person103316,bullinger:P18003,ssrq:person103316,möglich,name
+bullinger-P18003,ssrq-person103319,bullinger:P18003,ssrq:person103319,möglich,name
+bullinger-P18003,ssrq-person103320,bullinger:P18003,ssrq:person103320,möglich,name
 bullinger-P18005,ssrq-per028517,bullinger:P18005,kf:per028517,möglich,name
 bullinger-P18005,ssrq-person063537,bullinger:P18005,ssrq:person063537,möglich,name
 bullinger-P18012,ssrq-per000803,bullinger:P18012,ssrq:person025555,möglich,name
@@ -618,13 +620,16 @@ bullinger-P20860,ssrq-person027833,bullinger:P20860,ssrq:person027833,möglich,n
 bullinger-P20860,ssrq-person027834,bullinger:P20860,ssrq:person027834,möglich,name
 bullinger-P20860,ssrq-person087279,bullinger:P20860,ssrq:person087279,möglich,name
 bullinger-P20860,ssrq-person098599,bullinger:P20860,ssrq:person098599,möglich,name
+bullinger-P20860,ssrq-person098601,bullinger:P20860,ssrq:person098601,möglich,name
 bullinger-P20860,ssrq-person098602,bullinger:P20860,ssrq:person098602,möglich,name
 bullinger-P20860,ssrq-person098603,bullinger:P20860,ssrq:person098603,möglich,name
 bullinger-P20860,ssrq-person098605,bullinger:P20860,ssrq:person098605,möglich,name
 bullinger-P20860,ssrq-person098606,bullinger:P20860,ssrq:person098606,möglich,name
+bullinger-P20860,ssrq-person098607,bullinger:P20860,ssrq:person098607,möglich,name
 bullinger-P20860,ssrq-person098608,bullinger:P20860,ssrq:person098608,möglich,name
 bullinger-P20860,ssrq-person098609,bullinger:P20860,ssrq:person098609,möglich,name
 bullinger-P20860,ssrq-person098610,bullinger:P20860,ssrq:person098610,möglich,name
+bullinger-P20860,ssrq-person098611,bullinger:P20860,ssrq:person098611,möglich,name
 bullinger-P20860,ssrq-person098612,bullinger:P20860,ssrq:person098612,möglich,name
 bullinger-P20860,turm-tb-cdaa3f6487,bullinger:P20860,turm:tb-cdaa3f6487,möglich,name
 bullinger-P20865,ssrq-per007285,bullinger:P20865,kf:per007285,möglich,name
@@ -1022,10 +1027,10 @@ bullinger-P2245,turm-tb-98f136d4b6,bullinger:P2245,turm:tb-98f136d4b6,möglich,n
 bullinger-P2245,turm-tb-c97b168327,bullinger:P2245,turm:tb-c97b168327,möglich,name
 bullinger-P2269,ssrq-person090883,bullinger:P2269,ssrq:person090883,möglich,name
 bullinger-P2269,ssrq-person090919,bullinger:P2269,ssrq:person090919,möglich,name
-bullinger-P2292,hls-014268,bullinger:P2292,ssrq:person077115,möglich,name
 bullinger-P2292,qsg-pfab34030,bullinger:P2292,qsg:pfab34030,möglich,name
 bullinger-P2292,sg-stadtasg-actors-1101,bullinger:P2292,sg:stadtasg-actors-1101,möglich,name
 bullinger-P2292,ssrq-per000869,bullinger:P2292,kf:per000869,möglich,name
+bullinger-P2292,ssrq-per009102,bullinger:P2292,ssrq:person077115,möglich,name
 bullinger-P2292,ssrq-per024163,bullinger:P2292,ssrq:person5024163,möglich,name
 bullinger-P2292,ssrq-person001282,bullinger:P2292,ssrq:person001282,möglich,name
 bullinger-P2292,ssrq-person001392,bullinger:P2292,ssrq:person001392,möglich,name
@@ -1173,9 +1178,9 @@ bullinger-P3716,qsg-p74bed512,bullinger:P3716,qsg:p74bed512,möglich,name
 bullinger-P3856,ssrq-per013627,bullinger:P3856,kf:per013627,möglich,name
 bullinger-P3856,ssrq-person085845,bullinger:P3856,ssrq:person085845,möglich,name
 bullinger-P3876,gnd-1089563728,bullinger:P3876,ssrq:person5026076,möglich,name
-bullinger-P3876,hls-029422,bullinger:P3876,ssrq:person066359,möglich,name
 bullinger-P3876,sg-stadtasg-actors-823,bullinger:P3876,sg:stadtasg-actors-823,möglich,name
 bullinger-P3876,ssrq-per014998,bullinger:P3876,ssrq:person5014998,möglich,name
+bullinger-P3876,ssrq-per024265,bullinger:P3876,ssrq:person066359,möglich,name
 bullinger-P3876,ssrq-person066360,bullinger:P3876,ssrq:person066360,möglich,name
 bullinger-P3906,qsg-p06c3983f,bullinger:P3906,qsg:p06c3983f,möglich,name
 bullinger-P3906,ssrq-per024208,bullinger:P3906,ssrq:person5024208,möglich,name
@@ -1260,7 +1265,7 @@ bullinger-P4390,ssrq-per015459,bullinger:P4390,ssrq:person5015459,möglich,name
 bullinger-P4390,ssrq-person085056,bullinger:P4390,ssrq:person085056,möglich,name
 bullinger-P4390,ssrq-person085103,bullinger:P4390,ssrq:person085103,möglich,name
 bullinger-P4390,turm-tb-aaa3d14476,bullinger:P4390,turm:tb-aaa3d14476,möglich,name
-bullinger-P4404,hls-020857,bullinger:P4404,ssrq:person5004702,möglich,name
+bullinger-P4404,ssrq-per004702,bullinger:P4404,ssrq:person5004702,möglich,name
 bullinger-P4404,ssrq-person007468,bullinger:P4404,ssrq:person007468,möglich,name
 bullinger-P4404,ssrq-person007469,bullinger:P4404,ssrq:person007469,möglich,name
 bullinger-P4406,ssrq-per015030,bullinger:P4406,ssrq:person5015030,möglich,name
@@ -1606,7 +1611,8 @@ bullinger-P5791,ssrq-person083266,bullinger:P5791,ssrq:person083266,möglich,nam
 bullinger-P5793,sg-stadtasg-actors-596,bullinger:P5793,sg:stadtasg-actors-596,möglich,name
 bullinger-P5793,ssrq-per010347,bullinger:P5793,sg:stadtasg-actors-26,möglich,name
 bullinger-P5793,ssrq-per010384,bullinger:P5793,sg:stadtasg-actors-181,möglich,name
-bullinger-P5806,hls-017107,bullinger:P5806,kf:per028495,möglich,name
+bullinger-P5806,hls-017107,bullinger:P5806,ssrq:person102557,möglich,name
+bullinger-P5806,ssrq-per028495,bullinger:P5806,kf:per028495,möglich,name
 bullinger-P5806,ssrq-person076362,bullinger:P5806,ssrq:person076362,möglich,name
 bullinger-P5825,ssrq-person057162,bullinger:P5825,ssrq:person057162,möglich,name
 bullinger-P5827,ssrq-person040806,bullinger:P5827,ssrq:person040806,möglich,name
@@ -2326,7 +2332,7 @@ bullinger-P7808,ssrq-person058478,bullinger:P7808,ssrq:person058478,möglich,nam
 bullinger-P7808,ssrq-person094339,bullinger:P7808,ssrq:person094339,möglich,name
 bullinger-P7808,ssrq-person094340,bullinger:P7808,ssrq:person094340,möglich,name
 bullinger-P7831,ssrq-per012184,bullinger:P7831,kf:per012184,möglich,name
-bullinger-P7861,hls-017300,bullinger:P7861,ssrq:person066270,möglich,name
+bullinger-P7861,ssrq-per013597,bullinger:P7861,ssrq:person066270,möglich,name
 bullinger-P7861,ssrq-person066271,bullinger:P7861,ssrq:person066271,möglich,name
 bullinger-P7861,ssrq-person071557,bullinger:P7861,ssrq:person071557,möglich,name
 bullinger-P7863,qsg-p79dd157c,bullinger:P7863,qsg:p79dd157c,möglich,name
@@ -2378,13 +2384,16 @@ bullinger-P8039,ssrq-person027834,bullinger:P8039,ssrq:person027834,möglich,nam
 bullinger-P8039,ssrq-person027891,bullinger:P8039,ssrq:person027891,möglich,name
 bullinger-P8039,ssrq-person087279,bullinger:P8039,ssrq:person087279,möglich,name
 bullinger-P8039,ssrq-person098599,bullinger:P8039,ssrq:person098599,möglich,name
+bullinger-P8039,ssrq-person098601,bullinger:P8039,ssrq:person098601,möglich,name
 bullinger-P8039,ssrq-person098602,bullinger:P8039,ssrq:person098602,möglich,name
 bullinger-P8039,ssrq-person098603,bullinger:P8039,ssrq:person098603,möglich,name
 bullinger-P8039,ssrq-person098605,bullinger:P8039,ssrq:person098605,möglich,name
 bullinger-P8039,ssrq-person098606,bullinger:P8039,ssrq:person098606,möglich,name
+bullinger-P8039,ssrq-person098607,bullinger:P8039,ssrq:person098607,möglich,name
 bullinger-P8039,ssrq-person098608,bullinger:P8039,ssrq:person098608,möglich,name
 bullinger-P8039,ssrq-person098609,bullinger:P8039,ssrq:person098609,möglich,name
 bullinger-P8039,ssrq-person098610,bullinger:P8039,ssrq:person098610,möglich,name
+bullinger-P8039,ssrq-person098611,bullinger:P8039,ssrq:person098611,möglich,name
 bullinger-P8039,ssrq-person098612,bullinger:P8039,ssrq:person098612,möglich,name
 bullinger-P8039,turm-tb-cdaa3f6487,bullinger:P8039,turm:tb-cdaa3f6487,möglich,name
 bullinger-P8042,hls-010443,bullinger:P8042,qsg:p1e88d362,möglich,name
@@ -2546,7 +2555,7 @@ gnd-104279850,qsg-p9bca4377,bullinger:P5382,qsg:p9bca4377,möglich,name
 gnd-104279850,ssrq-person028385,bullinger:P5382,ssrq:person028385,möglich,name
 gnd-104279850,ssrq-person059320,bullinger:P5382,ssrq:person059320,möglich,name
 gnd-104279850,ssrq-person088173,bullinger:P5382,ssrq:person088173,möglich,name
-gnd-104286547,hls-025995,bullinger:P1628,ssrq:person079416,möglich,name
+gnd-104286547,ssrq-per013945,bullinger:P1628,ssrq:person079416,möglich,name
 gnd-104286547,ssrq-person079417,bullinger:P1628,ssrq:person079417,möglich,name
 gnd-104332417,qsg-pc948eb7d,bullinger:P8024,qsg:pc948eb7d,möglich,name
 gnd-104354097,turm-tb-964b166691,bullinger:P7449,turm:tb-964b166691,möglich,name
@@ -2584,8 +2593,8 @@ gnd-1063210011,qsg-p8ddd7e7d,bullinger:P8318,qsg:p8ddd7e7d,möglich,name
 gnd-1069581607,qsg-p5a35f771,bullinger:P8066,qsg:p5a35f771,möglich,name
 gnd-1070284009,ssrq-per024294,bullinger:P6732,ssrq:person5024294,möglich,name
 gnd-1072037084,ssrq-person064423,bullinger:P17833,ssrq:person064423,möglich,name
-gnd-1072468360,hls-018116,bullinger:P20476,ssrq:person087634,möglich,name
 gnd-1072468360,qsg-p31159715,bullinger:P20476,qsg:p31159715,möglich,name
+gnd-1072468360,ssrq-per020545,bullinger:P20476,ssrq:person087634,möglich,name
 gnd-1072468360,ssrq-person002403,bullinger:P20476,ssrq:person002403,möglich,name
 gnd-1072468360,ssrq-person002404,bullinger:P20476,ssrq:person002404,möglich,name
 gnd-1072468360,ssrq-person087217,bullinger:P20476,ssrq:person087217,möglich,name
@@ -2791,6 +2800,8 @@ gnd-108945161X,ssrq-person087379,qsg:p3a5e1890,ssrq:person087379,möglich,name
 gnd-108945161X,ssrq-person087908,qsg:p3a5e1890,ssrq:person087908,möglich,name
 gnd-108945161X,ssrq-person103315,qsg:p3a5e1890,ssrq:person103315,möglich,name
 gnd-108945161X,ssrq-person103316,qsg:p3a5e1890,ssrq:person103316,möglich,name
+gnd-108945161X,ssrq-person103319,qsg:p3a5e1890,ssrq:person103319,möglich,name
+gnd-108945161X,ssrq-person103320,qsg:p3a5e1890,ssrq:person103320,möglich,name
 gnd-1089462417,ssrq-person079792,qsg:pffc3c9a4,ssrq:person079792,möglich,name
 gnd-1089466099,qsg-p3fda98e6,bullinger:P1012,qsg:p3fda98e6,möglich,name
 gnd-1089466218,ssrq-person063329,qsg:pbb7712af,ssrq:person063329,möglich,name
@@ -3329,10 +3340,10 @@ gnd-119130025,ssrq-person029998,sg:stadtasg-actors-961,ssrq:person029998,wahrsch
 gnd-119130025,ssrq-person102320,sg:stadtasg-actors-961,ssrq:person102320,wahrscheinlich,name+jahre
 gnd-119133199,qsg-p2f0d5db7,bullinger:P8485,qsg:p2f0d5db7,möglich,name
 gnd-119133199,qsg-p346ece4b,bullinger:P8485,qsg:p346ece4b,möglich,name
-gnd-119135930,hls-010454,bullinger:P5013,ssrq:person021803,möglich,name
 gnd-119135930,hls-018072,bullinger:P5013,qsg:p780d6771,möglich,name
 gnd-119135930,hls-018147,bullinger:P5013,ssrq:person022533,möglich,name
 gnd-119135930,ssrq-per014521,bullinger:P5013,ssrq:person5014521,möglich,name
+gnd-119135930,ssrq-person021803,bullinger:P5013,ssrq:person021803,möglich,name
 gnd-119135930,ssrq-person069333,bullinger:P5013,ssrq:person069333,möglich,name
 gnd-119135930,ssrq-person084634,bullinger:P5013,ssrq:person084634,möglich,name
 gnd-119199335,qsg-pe335df49,bullinger:P9046,qsg:pe335df49,möglich,name
@@ -3774,9 +3785,9 @@ gnd-138672946,ssrq-person078293,qsg:p0b3fab59,ssrq:person078293,möglich,name
 gnd-138672946,ssrq-person084460,qsg:p0b3fab59,ssrq:person084460,möglich,name
 gnd-138673306,hls-028636,bullinger:P5981,ssrq:person042955,möglich,name
 gnd-138673306,ssrq-person102689,bullinger:P5981,ssrq:person102689,möglich,name
-gnd-139103147,hls-029422,bullinger:P7018,ssrq:person066359,möglich,name
 gnd-139103147,sg-stadtasg-actors-823,bullinger:P7018,sg:stadtasg-actors-823,möglich,name
 gnd-139103147,ssrq-per014998,bullinger:P7018,ssrq:person5014998,möglich,name
+gnd-139103147,ssrq-per024265,bullinger:P7018,ssrq:person066359,möglich,name
 gnd-139103147,ssrq-person066360,bullinger:P7018,ssrq:person066360,möglich,name
 gnd-139323724,ssrq-person081599,bullinger:P8026,ssrq:person081599,möglich,name
 gnd-139489606,qsg-pc98dcbc2,bullinger:P3619,qsg:pc98dcbc2,möglich,name
@@ -3877,14 +3888,16 @@ hls-010752,ssrq-per014543,bullinger:P8412,ssrq:person5014543,wahrscheinlich,name
 hls-010775,qsg-pdee16af0,bullinger:P2336,qsg:pdee16af0,möglich,name
 hls-010781,qsg-pf0a15208,bullinger:P8127,qsg:pf0a15208,wahrscheinlich,name+jahre
 hls-010838,ssrq-person054605,qsg:pce4f2798,ssrq:person054605,möglich,name
-hls-010867,hls-017956,bullinger:P3050,ssrq:person100992,möglich,name
 hls-010867,ssrq-per005070,bullinger:P3050,ssrq:person5005070,möglich,name
 hls-010867,ssrq-per023967,bullinger:P3050,ssrq:person5023967,möglich,name
 hls-010867,ssrq-per023977,bullinger:P3050,ssrq:person5023977,möglich,name
 hls-010867,ssrq-person058158,bullinger:P3050,ssrq:person058158,möglich,name
 hls-010867,ssrq-person058159,bullinger:P3050,ssrq:person058159,möglich,name
 hls-010867,ssrq-person071182,bullinger:P3050,ssrq:person071182,möglich,name
+hls-010867,ssrq-person100992,bullinger:P3050,ssrq:person100992,möglich,name
+hls-010867,ssrq-person103151,bullinger:P3050,ssrq:person103151,möglich,name
 hls-010867,ssrq-person103152,bullinger:P3050,ssrq:person103152,möglich,name
+hls-010867,ssrq-person103153,bullinger:P3050,ssrq:person103153,möglich,name
 hls-010867,ssrq-person103160,bullinger:P3050,ssrq:person103160,möglich,name
 hls-010867,turm-tb-2921bafcf7,bullinger:P3050,turm:tb-2921bafcf7,möglich,name
 hls-010867,turm-tb-fe1096a90f,bullinger:P3050,turm:tb-fe1096a90f,möglich,name
@@ -3899,7 +3912,6 @@ hls-010905,turm-tb-fafd4ea08b,bullinger:P8467,turm:tb-fafd4ea08b,möglich,name+j
 hls-010923,ssrq-per012335,bullinger:P3988,kf:per012335,möglich,name+jahre
 hls-010923,ssrq-person065338,bullinger:P3988,ssrq:person065338,möglich,name
 hls-010926,hls-018064,qsg:p092c30c5,ssrq:person103325,möglich,name
-hls-010942,sg-stadtasg-actors-1029,sg:stadtasg-actors-1029,ssrq:person068170,wahrscheinlich,name+jahre
 hls-010942,ssrq-person068171,bullinger:P4079,ssrq:person068171,möglich,name+jahre
 hls-011048,qsg-pe523da25,bullinger:P8033,qsg:pe523da25,möglich,name
 hls-011048,ssrq-person005309,bullinger:P8033,ssrq:person005309,möglich,name
@@ -3974,9 +3986,6 @@ hls-012692,thun-per-f9da6e69,thun:per-f9da6e69,ssrq:person025750,möglich,thun-k
 hls-012699,ssrq-person022483,kf:per005100,ssrq:person022483,möglich,name
 hls-012699,ssrq-person023318,kf:per005100,ssrq:person023318,möglich,name+jahre
 hls-012703,qsg-p79052013,qsg:p79052013,sg:stadtasg-actors-1039,wahrscheinlich,qsg-kandidat:qsg_print:gnd:104070072
-hls-012736,ssrq-person033364,kf:per011258,ssrq:person033364,möglich,name+jahre
-hls-012736,ssrq-person033366,kf:per011258,ssrq:person033366,möglich,name+jahre
-hls-012736,ssrq-person075053,kf:per011258,ssrq:person075053,wahrscheinlich,name+jahre
 hls-012738,ssrq-person033567,kf:per015549,ssrq:person033567,möglich,name+jahre
 hls-012758,qsg-pfe907ade,qsg:pfe907ade,ssrq:person035873,wahrscheinlich,qsg-kandidat:qsg_print:hls:012758
 hls-012790,thun-per-9e943b56,ssrq:person102673,thun:per-9e943b56,möglich,name+jahre
@@ -4045,6 +4054,8 @@ hls-013535,ssrq-person063329,qsg:p0f40cb0c,ssrq:person063329,möglich,name
 hls-013535,ssrq-person076462,qsg:p0f40cb0c,ssrq:person076462,möglich,name
 hls-014084,qsg-p6c5d3023,qsg:p6c5d3023,ssrq:person101702,wahrscheinlich,qsg-kandidat:qsg_print:hls:014084
 hls-014095,ssrq-person069457,sg:stadtasg-actors-1351,ssrq:person069457,möglich,name+jahre
+hls-014095,ssrq-person096825,sg:stadtasg-actors-1351,ssrq:person096825,möglich,name+jahre
+hls-014095,ssrq-person101779,sg:stadtasg-actors-1351,ssrq:person101779,möglich,name+jahre
 hls-014095,turm-tb-7d3eca6444,sg:stadtasg-actors-1351,turm:tb-7d3eca6444,möglich,name+jahre
 hls-014100,ssrq-person006986,kf:per016238,ssrq:person006986,möglich,name+jahre
 hls-014133,qsg-pac72b21d,qsg:pac72b21d,bullinger:P4981,wahrscheinlich,qsg-kandidat:qsg_print:gnd:1034267574
@@ -4061,7 +4072,7 @@ hls-014150,qsg-p639d4c50,qsg:p639d4c50,ssrq:person079570,möglich,name
 hls-014150,qsg-pd1ff2475,qsg:pd1ff2475,ssrq:person026572,wahrscheinlich,qsg-kandidat:qsg_print:hls:014150
 hls-014151,qsg-paf369a38,qsg:paf369a38,ssrq:person026579,wahrscheinlich,qsg-kandidat:qsg_print:gnd:136194494
 hls-014154,hls-025898,bullinger:P8381,ssrq:person027313,möglich,name
-hls-014156,hls-014157,sg:stadtasg-actors-1367,ssrq:person098607,wahrscheinlich,name+jahre
+hls-014156,hls-014157,bullinger:P20859,sg:stadtasg-actors-1367,möglich,name
 hls-014156,qsg-p270f9a4a,kf:per003881,qsg:p270f9a4a,wahrscheinlich,name+jahre
 hls-014156,ssrq-per014635,bullinger:P20859,ssrq:person5014635,möglich,name
 hls-014156,ssrq-person024155,bullinger:P20859,ssrq:person024155,möglich,name
@@ -4070,23 +4081,29 @@ hls-014156,ssrq-person027833,bullinger:P20859,ssrq:person027833,möglich,name
 hls-014156,ssrq-person027834,bullinger:P20859,ssrq:person027834,möglich,name
 hls-014156,ssrq-person087279,bullinger:P20859,ssrq:person087279,möglich,name
 hls-014156,ssrq-person098599,bullinger:P20859,ssrq:person098599,möglich,name
+hls-014156,ssrq-person098601,bullinger:P20859,ssrq:person098601,möglich,name
 hls-014156,ssrq-person098602,bullinger:P20859,ssrq:person098602,möglich,name
 hls-014156,ssrq-person098603,bullinger:P20859,ssrq:person098603,möglich,name
 hls-014156,ssrq-person098605,bullinger:P20859,ssrq:person098605,möglich,name
 hls-014156,ssrq-person098606,bullinger:P20859,ssrq:person098606,möglich,name
+hls-014156,ssrq-person098607,bullinger:P20859,ssrq:person098607,möglich,name
 hls-014156,ssrq-person098608,bullinger:P20859,ssrq:person098608,möglich,name
 hls-014156,ssrq-person098609,bullinger:P20859,ssrq:person098609,möglich,name
 hls-014156,ssrq-person098610,bullinger:P20859,ssrq:person098610,möglich,name
+hls-014156,ssrq-person098611,bullinger:P20859,ssrq:person098611,möglich,name
 hls-014156,ssrq-person098612,bullinger:P20859,ssrq:person098612,möglich,name
 hls-014156,turm-tb-cdaa3f6487,bullinger:P20859,turm:tb-cdaa3f6487,möglich,name
 hls-014157,qsg-p270f9a4a,qsg:p270f9a4a,sg:stadtasg-actors-1367,möglich,name+jahre
 hls-014157,ssrq-person027834,sg:stadtasg-actors-1367,ssrq:person027834,möglich,name+jahre
 hls-014157,ssrq-person098599,sg:stadtasg-actors-1367,ssrq:person098599,möglich,name+jahre
+hls-014157,ssrq-person098601,sg:stadtasg-actors-1367,ssrq:person098601,möglich,name+jahre
 hls-014157,ssrq-person098602,sg:stadtasg-actors-1367,ssrq:person098602,möglich,name+jahre
 hls-014157,ssrq-person098603,sg:stadtasg-actors-1367,ssrq:person098603,wahrscheinlich,name+jahre
 hls-014157,ssrq-person098605,sg:stadtasg-actors-1367,ssrq:person098605,möglich,name
 hls-014157,ssrq-person098606,sg:stadtasg-actors-1367,ssrq:person098606,möglich,name
+hls-014157,ssrq-person098607,sg:stadtasg-actors-1367,ssrq:person098607,wahrscheinlich,name+jahre
 hls-014157,ssrq-person098608,sg:stadtasg-actors-1367,ssrq:person098608,wahrscheinlich,name+jahre
+hls-014157,ssrq-person098611,sg:stadtasg-actors-1367,ssrq:person098611,möglich,name+jahre
 hls-014157,ssrq-person098612,sg:stadtasg-actors-1367,ssrq:person098612,möglich,name+jahre
 hls-014157,turm-tb-cdaa3f6487,sg:stadtasg-actors-1367,turm:tb-cdaa3f6487,möglich,name+jahre
 hls-014158,ssrq-person028132,kf:per000778,ssrq:person028132,möglich,name+jahre
@@ -4172,7 +4189,6 @@ hls-015042,sg-stadtasg-actors-952,sg:stadtasg-actors-952,ssrq:person058200,mögl
 hls-015042,turm-tb-0860b9e207,ssrq:person103159,turm:tb-0860b9e207,möglich,name+jahre
 hls-015062,ssrq-per029490,kf:per029490,ssrq:person084707,möglich,name+jahre
 hls-015062,turm-tb-964b863595,ssrq:person084707,turm:tb-964b863595,möglich,name+jahre
-hls-015062,turm-tb-abe4bdbcf5,ssrq:person063502,turm:tb-abe4bdbcf5,möglich,name+jahre
 hls-015126,ssrq-person103192,sg:stadtasg-actors-878,ssrq:person103192,möglich,name
 hls-015167,qsg-pea7cdf71,bullinger:P8055,qsg:pea7cdf71,wahrscheinlich,name+jahre
 hls-015188,hls-015189,bullinger:P18093,ssrq:person084610,möglich,name
@@ -4275,7 +4291,6 @@ hls-016691,ssrq-person061915,kf:per012291,ssrq:person061915,möglich,name+jahre
 hls-016691,ssrq-person061917,kf:per012291,ssrq:person061917,möglich,name+jahre
 hls-016691,ssrq-person089341,kf:per012291,ssrq:person089341,möglich,name+jahre
 hls-016698,ssrq-person017639,kf:per011200,ssrq:person017639,möglich,name+jahre
-hls-016704,qsg-p47098bc5,qsg:p47098bc5,ssrq:person084370,möglich,name
 hls-016713,turm-tb-4e291b101c,ssrq:person019507,turm:tb-4e291b101c,möglich,name+jahre
 hls-016713,turm-tb-60ebcc8f86,ssrq:person019507,turm:tb-60ebcc8f86,möglich,name+jahre
 hls-016715,turm-tb-3e6b766984,ssrq:person084738,turm:tb-3e6b766984,möglich,name+jahre
@@ -4375,8 +4390,6 @@ hls-017290,ssrq-person061934,bullinger:P2278,ssrq:person061934,möglich,name+jah
 hls-017290,ssrq-person082845,bullinger:P2278,ssrq:person082845,möglich,name+jahre
 hls-017290,ssrq-person089341,bullinger:P2278,ssrq:person089341,möglich,name+jahre
 hls-017290,turm-tb-9cf3b869be,bullinger:P2278,turm:tb-9cf3b869be,möglich,name+jahre
-hls-017300,ssrq-person066392,kf:per013597,ssrq:person066392,möglich,name+jahre
-hls-017300,ssrq-person071557,kf:per013597,ssrq:person071557,möglich,name+jahre
 hls-017311,ssrq-person063142,kf:per004130,ssrq:person063142,möglich,name+jahre
 hls-017490,ssrq-person096257,qsg:p182959ba,ssrq:person096257,möglich,name+jahre
 hls-017512,qsg-p2cebef20,qsg:p2cebef20,ssrq:person058628,möglich,name
@@ -4531,13 +4544,11 @@ hls-018111,ssrq-person010207,bullinger:P3493,ssrq:person010207,möglich,name+jah
 hls-018111,ssrq-person010225,bullinger:P3493,ssrq:person010225,möglich,name+jahre
 hls-018111,ssrq-person085602,bullinger:P3493,ssrq:person085602,möglich,name+jahre
 hls-018115,qsg-p01932caa,qsg:p01932caa,ssrq:person063943,wahrscheinlich,qsg-kandidat:qsg_print:hls:018115
-hls-018116,qsg-p31159715,qsg:p31159715,ssrq:person087634,möglich,name
 hls-018118,sg-stadtasg-actors-1074,qsg:p9b486bde,sg:stadtasg-actors-1074,möglich,name+jahre
 hls-018120,qsg-p713d2d63,qsg:p713d2d63,ssrq:person004809,wahrscheinlich,name+jahre
 hls-018120,ssrq-per024900,kf:per024900,ssrq:person5005064,wahrscheinlich,name+jahre
 hls-018121,ssrq-per006166,bullinger:P257,ssrq:person5006166,wahrscheinlich,name+jahre
 hls-018121,ssrq-person008947,bullinger:P257,ssrq:person008947,möglich,name+jahre
-hls-018122,ssrq-per019632,kf:per019632,ssrq:person005322,möglich,name+jahre
 hls-018123,qsg-p8f862cd8,kf:per013614,qsg:p8f862cd8,möglich,name
 hls-018124,ssrq-per026031,bullinger:P8180,ssrq:person5026031,möglich,name
 hls-018124,ssrq-per028067,bullinger:P8180,ssrq:person5028067,möglich,name
@@ -4644,7 +4655,6 @@ hls-018200,ssrq-person059378,bullinger:P8105,ssrq:person059378,möglich,name
 hls-018200,ssrq-person059390,bullinger:P8105,ssrq:person059390,möglich,name
 hls-018201,sg-stadtasg-actors-1306,bullinger:P6793,sg:stadtasg-actors-1306,möglich,name
 hls-018201,ssrq-person059583,bullinger:P6793,ssrq:person059583,möglich,name
-hls-018207,thun-per-5e43ff1e,ssrq:person071434,thun:per-5e43ff1e,möglich,name+jahre
 hls-018208,thun-per-71cd9866,ssrq:person084710,thun:per-71cd9866,möglich,name+jahre
 hls-018211,ssrq-per006529,qsg:pb51a3d82,ssrq:person5006529,möglich,name
 hls-018211,ssrq-per011036,qsg:pb51a3d82,ssrq:person5011036,möglich,name
@@ -4690,7 +4700,6 @@ hls-018418,ssrq-person102347,sg:stadtasg-actors-1143,ssrq:person102347,wahrschei
 hls-018565,ssrq-person060774,kf:per014719,ssrq:person060774,möglich,name+jahre
 hls-018565,ssrq-person082619,kf:per014719,ssrq:person082619,möglich,name+jahre
 hls-018571,ssrq-per010374,sg:stadtasg-actors-32,ssrq:person101991,möglich,name
-hls-018622,qsg-p46a1bbeb,qsg:p46a1bbeb,ssrq:person084183,wahrscheinlich,qsg-kandidat:qsg_print:hls:018622
 hls-018760,ssrq-person042736,bullinger:P8416,ssrq:person042736,möglich,name
 hls-018760,turm-tb-0ef3d71c04,bullinger:P8416,turm:tb-0ef3d71c04,möglich,name
 hls-018760,turm-tb-405c118134,bullinger:P8416,turm:tb-405c118134,möglich,name
@@ -4702,12 +4711,6 @@ hls-018842,thun-per-8753c845,thun:per-8753c845,ssrq:person027216,wahrscheinlich,
 hls-018844,turm-tb-9536248e63,ssrq:person036336,turm:tb-9536248e63,möglich,name+jahre
 hls-018844,turm-tb-dcb2593f37,ssrq:person036336,turm:tb-dcb2593f37,möglich,name+jahre
 hls-018853,ssrq-person067447,bullinger:P4058,ssrq:person067447,möglich,name
-hls-018888,ssrq-per022664,kf:per022664,ssrq:person041835,möglich,name+jahre
-hls-018888,ssrq-per024849,kf:per024849,ssrq:person041835,möglich,name+jahre
-hls-018888,ssrq-per025606,kf:per025606,ssrq:person041835,möglich,name+jahre
-hls-018888,ssrq-per026727,kf:per026727,ssrq:person041835,möglich,name+jahre
-hls-018888,turm-tb-17c94d2177,ssrq:person080792,turm:tb-17c94d2177,möglich,name+jahre
-hls-018888,turm-tb-d351d8755b,ssrq:person080792,turm:tb-d351d8755b,möglich,name+jahre
 hls-018912,ssrq-person103192,sg:stadtasg-actors-1254,ssrq:person103192,möglich,name
 hls-018926,ssrq-per001909,kf:per001909,ssrq:person000112,möglich,name+jahre
 hls-018956,ssrq-person096224,qsg:p20b0917a,ssrq:person096224,möglich,name+jahre
@@ -4857,7 +4860,6 @@ hls-021573,ssrq-person013575,sg:stadtasg-actors-958,ssrq:person013575,möglich,n
 hls-021573,ssrq-person013587,sg:stadtasg-actors-958,ssrq:person013587,möglich,name+jahre
 hls-021573,ssrq-person069005,sg:stadtasg-actors-958,ssrq:person069005,möglich,name+jahre
 hls-021574,qsg-p97d41693,bullinger:P2095,qsg:p97d41693,möglich,name
-hls-021613,ssrq-per027327,sg:stadtasg-actors-161,ssrq:person5027327,möglich,name+jahre
 hls-021614,qsg-p52e19540,bullinger:P4063,qsg:p52e19540,möglich,name
 hls-021614,ssrq-per010756,bullinger:P4063,ssrq:person5010756,möglich,name
 hls-021614,ssrq-per012684,bullinger:P4063,ssrq:person067724,möglich,name
@@ -4887,12 +4889,9 @@ hls-021734,ssrq-person077521,bullinger:P8179,ssrq:person077521,möglich,name
 hls-021750,ssrq-person026025,sg:stadtasg-actors-768,ssrq:person026025,wahrscheinlich,name+jahre
 hls-021753,sg-stadtasg-actors-1331,sg:stadtasg-actors-1331,ssrq:person051605,wahrscheinlich,name+jahre
 hls-021814,qsg-pfc438faf,qsg:pfc438faf,ssrq:person087756,möglich,name
-hls-021817,thun-per-63e0dcd3,ssrq:person056355,thun:per-63e0dcd3,möglich,name
 hls-021828,qsg-p30dbcb88,qsg:p30dbcb88,ssrq:person053287,möglich,name
 hls-022226,qsg-pd6b5a2e1,qsg:pd6b5a2e1,ssrq:person027310,möglich,name+jahre
 hls-022487,ssrq-per014973,qsg:pf2c07bd6,ssrq:person5014973,möglich,name
-hls-022663,turm-tb-30ad04ed4f,ssrq:person100971,turm:tb-30ad04ed4f,möglich,name
-hls-022663,turm-tb-3c54a289c7,ssrq:person100971,turm:tb-3c54a289c7,möglich,name
 hls-022719,ssrq-person070418,qsg:p16c8f4cc,ssrq:person070418,wahrscheinlich,name+jahre
 hls-022720,ssrq-per000906,sg:stadtasg-actors-689,ssrq:person054782,möglich,name+jahre
 hls-022720,ssrq-person100802,sg:stadtasg-actors-689,ssrq:person100802,möglich,name
@@ -4902,8 +4901,7 @@ hls-022720,thun-per-c799edd7,thun:per-c799edd7,sg:stadtasg-actors-689,möglich,t
 hls-022819,ssrq-person053286,bullinger:P20461,ssrq:person053286,möglich,name
 hls-022826,ssrq-person061900,bullinger:P21089,ssrq:person061900,möglich,name
 hls-023161,ssrq-person034505,qsg:p1fc4d717,ssrq:person034505,möglich,name+jahre
-hls-023178,hls-023987,kf:per002056,ssrq:person092288,möglich,name+jahre
-hls-023178,qsg-p6b7d93d7,qsg:p6b7d93d7,ssrq:person092288,möglich,name+jahre
+hls-023178,qsg-p6b7d93d7,kf:per002056,qsg:p6b7d93d7,möglich,name+jahre
 hls-023209,qsg-pfccee201,qsg:pfccee201,ssrq:person5001664,möglich,name+jahre
 hls-023467,qsg-pacfde898,bullinger:P7451,qsg:pacfde898,möglich,name
 hls-023467,ssrq-per012218,bullinger:P7451,kf:per012218,möglich,name
@@ -4930,7 +4928,6 @@ hls-023721,ssrq-person078735,bullinger:P5094,ssrq:person078735,möglich,name
 hls-023722,ssrq-person021016,bullinger:P5087,ssrq:person021016,möglich,name+jahre
 hls-023777,qsg-paa3788bf,qsg:paa3788bf,ssrq:person026571,wahrscheinlich,qsg-kandidat:qsg_print:hls:023777
 hls-023838,ssrq-person053518,bullinger:P20934,ssrq:person053518,möglich,name
-hls-023987,qsg-p6b7d93d7,kf:per002056,qsg:p6b7d93d7,möglich,name+jahre
 hls-024303,ssrq-per007334,qsg:p577b07d8,ssrq:person057419,möglich,name
 hls-024303,ssrq-per010070,qsg:p577b07d8,ssrq:person5010070,möglich,name
 hls-024303,ssrq-per012674,qsg:p577b07d8,ssrq:person5012674,möglich,name
@@ -5162,7 +5159,7 @@ hls-029272,ssrq-person099562,kf:per000348,ssrq:person099562,möglich,name+jahre
 hls-029321,qsg-p78700172,bullinger:P8433,qsg:p78700172,möglich,name
 hls-029321,qsg-pf5c6b1ca,bullinger:P8433,qsg:pf5c6b1ca,möglich,name
 hls-029321,ssrq-person090047,bullinger:P8433,ssrq:person090047,möglich,name
-hls-029378,qsg-p4316383e,qsg:p4316383e,ssrq:person006138,möglich,name
+hls-029378,qsg-p4316383e,qsg:p4316383e,ssrq:person101795,möglich,name
 hls-029381,ssrq-per001923,qsg:pbdc0a070,ssrq:person5001923,möglich,name
 hls-029381,ssrq-per002476,qsg:pbdc0a070,ssrq:person078272,möglich,name
 hls-029381,ssrq-per013363,qsg:pbdc0a070,ssrq:person015992,möglich,name
@@ -5188,8 +5185,6 @@ hls-029461,ssrq-per020648,kf:per000089,ssrq:person5020648,möglich,name+jahre
 hls-029461,ssrq-person050776,bullinger:P20126,ssrq:person050776,möglich,name
 hls-029461,ssrq-person075396,bullinger:P20126,ssrq:person075396,möglich,name
 hls-030370,ssrq-per012227,kf:per012227,ssrq:person088625,möglich,name
-hls-031180,ssrq-per013902,kf:per029003,ssrq:person5013902,möglich,name
-hls-031180,ssrq-person001403,kf:per029003,ssrq:person001403,möglich,name
 hls-032201,ssrq-per011555,kf:per011555,ssrq:person002364,möglich,name+jahre
 hls-032375,ssrq-per022754,kf:per022754,qsg:p7c169594,möglich,name
 hls-032375,ssrq-person087275,qsg:p7c169594,ssrq:person087275,möglich,name
@@ -5615,12 +5610,15 @@ qsg-p26a1ba8e,ssrq-per004478,qsg:p26a1ba8e,ssrq:person5004478,möglich,name
 qsg-p26a1ba8e,ssrq-per004960,qsg:p26a1ba8e,ssrq:person5004960,möglich,name
 qsg-p270f9a4a,ssrq-person027834,qsg:p270f9a4a,ssrq:person027834,möglich,name+jahre
 qsg-p270f9a4a,ssrq-person098599,qsg:p270f9a4a,ssrq:person098599,wahrscheinlich,name+jahre
+qsg-p270f9a4a,ssrq-person098601,qsg:p270f9a4a,ssrq:person098601,möglich,name+jahre
 qsg-p270f9a4a,ssrq-person098602,qsg:p270f9a4a,ssrq:person098602,wahrscheinlich,name+jahre
 qsg-p270f9a4a,ssrq-person098603,qsg:p270f9a4a,ssrq:person098603,möglich,name+jahre
 qsg-p270f9a4a,ssrq-person098605,qsg:p270f9a4a,ssrq:person098605,möglich,name
 qsg-p270f9a4a,ssrq-person098606,qsg:p270f9a4a,ssrq:person098606,möglich,name
+qsg-p270f9a4a,ssrq-person098607,qsg:p270f9a4a,ssrq:person098607,möglich,name+jahre
 qsg-p270f9a4a,ssrq-person098608,qsg:p270f9a4a,ssrq:person098608,möglich,name+jahre
 qsg-p270f9a4a,ssrq-person098610,qsg:p270f9a4a,ssrq:person098610,wahrscheinlich,name+jahre
+qsg-p270f9a4a,ssrq-person098611,qsg:p270f9a4a,ssrq:person098611,wahrscheinlich,name+jahre
 qsg-p270f9a4a,ssrq-person098612,qsg:p270f9a4a,ssrq:person098612,wahrscheinlich,name+jahre
 qsg-p270f9a4a,turm-tb-cdaa3f6487,qsg:p270f9a4a,turm:tb-cdaa3f6487,möglich,name+jahre
 qsg-p27326f11,thun-per-f2cbee43,qsg:p27326f11,thun:per-f2cbee43,möglich,name
@@ -5719,6 +5717,7 @@ qsg-p30057162,ssrq-person083348,qsg:p30057162,ssrq:person083348,möglich,name
 qsg-p304f2e3c,ssrq-person007617,qsg:p304f2e3c,ssrq:person007617,möglich,name
 qsg-p304f2e3c,ssrq-person007934,qsg:p304f2e3c,ssrq:person007934,möglich,name+jahre
 qsg-p304f2e3c,ssrq-person007941,qsg:p304f2e3c,ssrq:person007941,möglich,name+jahre
+qsg-p31159715,ssrq-per020545,qsg:p31159715,ssrq:person087634,möglich,name
 qsg-p31159715,ssrq-person002403,qsg:p31159715,ssrq:person002403,möglich,name
 qsg-p31159715,ssrq-person002404,qsg:p31159715,ssrq:person002404,möglich,name
 qsg-p31159715,ssrq-person087217,qsg:p31159715,ssrq:person087217,möglich,name
@@ -6041,6 +6040,7 @@ qsg-p426f9d9b,ssrq-per014024,qsg:p426f9d9b,ssrq:person036308,möglich,name+jahre
 qsg-p42a650ba,ssrq-person022184,qsg:p42a650ba,ssrq:person022184,möglich,name+jahre
 qsg-p42a650ba,ssrq-person022185,qsg:p42a650ba,ssrq:person022185,möglich,name+jahre
 qsg-p42d18c9a,ssrq-person053701,qsg:p42d18c9a,ssrq:person053701,wahrscheinlich,name+jahre
+qsg-p4316383e,ssrq-per026089,qsg:p4316383e,ssrq:person006138,möglich,name
 qsg-p4316383e,ssrq-person006134,qsg:p4316383e,ssrq:person006134,möglich,name
 qsg-p432e7b9f,ssrq-per028650,kf:per028650,qsg:p432e7b9f,möglich,name
 qsg-p432e7b9f,ssrq-per029236,kf:per029236,qsg:p432e7b9f,möglich,name+jahre
@@ -6075,6 +6075,7 @@ qsg-p46b23a05,ssrq-person034856,qsg:p46b23a05,ssrq:person034856,möglich,name
 qsg-p46b23a05,ssrq-person093489,qsg:p46b23a05,ssrq:person093489,möglich,name
 qsg-p46d4f16e,ssrq-per007258,qsg:p46d4f16e,ssrq:person5007258,möglich,name
 qsg-p47098bc5,ssrq-person018589,qsg:p47098bc5,ssrq:person018589,möglich,name
+qsg-p47098bc5,ssrq-person084370,qsg:p47098bc5,ssrq:person084370,möglich,name
 qsg-p471bf437,ssrq-person077121,qsg:p471bf437,ssrq:person077121,möglich,name
 qsg-p474420c1,ssrq-person025791,qsg:p474420c1,ssrq:person025791,möglich,name
 qsg-p474420c1,ssrq-person028894,qsg:p474420c1,ssrq:person028894,möglich,name
@@ -7698,6 +7699,7 @@ qsg-pfc8a7e22,ssrq-person030476,qsg:pfc8a7e22,ssrq:person030476,möglich,name
 qsg-pfde624d6,ssrq-person022814,qsg:pfde624d6,ssrq:person022814,möglich,name
 qsg-pfde624d6,ssrq-person023277,qsg:pfde624d6,ssrq:person023277,möglich,name
 sg-stadtasg-actors-1000,ssrq-person050307,sg:stadtasg-actors-1000,ssrq:person050307,möglich,name+jahre
+sg-stadtasg-actors-1029,ssrq-person068170,sg:stadtasg-actors-1029,ssrq:person068170,wahrscheinlich,name+jahre
 sg-stadtasg-actors-1029,ssrq-person068171,sg:stadtasg-actors-1029,ssrq:person068171,möglich,name+jahre
 sg-stadtasg-actors-1035,ssrq-per011487,kf:per011487,sg:stadtasg-actors-1035,möglich,name+jahre
 sg-stadtasg-actors-1037,ssrq-person037786,sg:stadtasg-actors-1037,ssrq:person037786,wahrscheinlich,name+jahre
@@ -7956,6 +7958,7 @@ ssrq-per003839,turm-tb-7ef820c254,ssrq:person098588,turm:tb-7ef820c254,möglich,
 ssrq-per003882,ssrq-person016011,kf:per003882,ssrq:person016011,möglich,name+jahre
 ssrq-per003882,ssrq-person017304,kf:per003882,ssrq:person017304,möglich,name+jahre
 ssrq-per003882,ssrq-person025594,kf:per003882,ssrq:person025594,möglich,name+jahre
+ssrq-per004017,thun-per-63e0dcd3,ssrq:person100862,thun:per-63e0dcd3,möglich,name
 ssrq-per004019,ssrq-per029284,kf:per029284,ssrq:person061526,möglich,name
 ssrq-per004097,turm-tb-9d09f4a5ac,ssrq:person087538,turm:tb-9d09f4a5ac,möglich,name+jahre
 ssrq-per004202,turm-tb-7b82d3d89e,ssrq:person050694,turm:tb-7b82d3d89e,möglich,name+jahre
@@ -8185,6 +8188,8 @@ ssrq-per009171,turm-tb-5dd3d607a1,ssrq:person5009171,turm:tb-5dd3d607a1,möglich
 ssrq-per009208,ssrq-per029277,kf:per029277,ssrq:person5009208,möglich,name+jahre
 ssrq-per009233,turm-tb-545c533e3b,ssrq:person5009233,turm:tb-545c533e3b,wahrscheinlich,name+jahre
 ssrq-per009341,turm-tb-7abde04500,ssrq:person050734,turm:tb-7abde04500,möglich,name
+ssrq-per009433,turm-tb-30ad04ed4f,ssrq:person100971,turm:tb-30ad04ed4f,möglich,name
+ssrq-per009433,turm-tb-3c54a289c7,ssrq:person100971,turm:tb-3c54a289c7,möglich,name
 ssrq-per009472,turm-tb-2a04367121,ssrq:person022632,turm:tb-2a04367121,möglich,name+jahre
 ssrq-per009472,turm-tb-35c9d48dce,ssrq:person022632,turm:tb-35c9d48dce,möglich,name+jahre
 ssrq-per009472,turm-tb-469b677574,ssrq:person022632,turm:tb-469b677574,möglich,name+jahre
@@ -8234,6 +8239,7 @@ ssrq-per010349,ssrq-person100228,sg:stadtasg-actors-156,ssrq:person100228,mögli
 ssrq-per010349,ssrq-person102736,sg:stadtasg-actors-156,ssrq:person102736,möglich,name
 ssrq-per010349,thun-per-63428a1f,thun:per-63428a1f,sg:stadtasg-actors-156,wahrscheinlich,thun-kandidat:ssrq:ssrq:per010349
 ssrq-per010349,thun-per-68a3c6c0,thun:per-68a3c6c0,sg:stadtasg-actors-156,möglich,thun-kandidat:sg-register:ssrq:per010349
+ssrq-per010357,ssrq-per027327,sg:stadtasg-actors-161,ssrq:person5027327,möglich,name+jahre
 ssrq-per010362,ssrq-per015196,kf:per015196,sg:stadtasg-actors-164,möglich,name+jahre
 ssrq-per010362,ssrq-per019505,kf:per019505,sg:stadtasg-actors-164,möglich,name+jahre
 ssrq-per010362,ssrq-per029057,kf:per029057,sg:stadtasg-actors-164,möglich,name
@@ -8345,6 +8351,10 @@ ssrq-per011199,ssrq-person049317,kf:per011199,ssrq:person049317,möglich,name+ja
 ssrq-per011199,thun-per-110a63d1,kf:per011199,thun:per-110a63d1,möglich,name+jahre
 ssrq-per011201,ssrq-person059372,kf:per011201,ssrq:person059372,wahrscheinlich,name+jahre
 ssrq-per011203,ssrq-person102109,kf:per011203,ssrq:person102109,möglich,name+jahre
+ssrq-per011258,ssrq-person033363,kf:per011258,ssrq:person033363,möglich,name+jahre
+ssrq-per011258,ssrq-person033364,kf:per011258,ssrq:person033364,möglich,name+jahre
+ssrq-per011258,ssrq-person033366,kf:per011258,ssrq:person033366,möglich,name+jahre
+ssrq-per011258,ssrq-person075053,kf:per011258,ssrq:person075053,wahrscheinlich,name+jahre
 ssrq-per011267,ssrq-person085877,sg:stadtasg-actors-144,ssrq:person085877,möglich,name
 ssrq-per011267,ssrq-person091065,sg:stadtasg-actors-144,ssrq:person091065,möglich,name
 ssrq-per011270,ssrq-per027245,kf:per027245,sg:stadtasg-actors-140,möglich,name+jahre
@@ -9022,6 +9032,8 @@ ssrq-per013573,turm-tb-cadf430d21,kf:per013573,turm:tb-cadf430d21,möglich,name
 ssrq-per013582,ssrq-per016431,kf:per016431,ssrq:person5013582,möglich,name+jahre
 ssrq-per013590,ssrq-per024993,kf:per013590,ssrq:person5024993,möglich,name+jahre
 ssrq-per013590,ssrq-person070941,kf:per013590,ssrq:person070941,möglich,name+jahre
+ssrq-per013597,ssrq-person066392,kf:per013597,ssrq:person066392,möglich,name+jahre
+ssrq-per013597,ssrq-person071557,kf:per013597,ssrq:person071557,möglich,name+jahre
 ssrq-per013604,ssrq-person027161,kf:per013604,ssrq:person027161,möglich,name+jahre
 ssrq-per013606,ssrq-person073091,kf:per013606,ssrq:person073091,möglich,name+jahre
 ssrq-per013606,ssrq-person073096,kf:per013606,ssrq:person073096,möglich,name+jahre
@@ -9142,6 +9154,7 @@ ssrq-per013900,ssrq-per014219,kf:per013900,ssrq:person5014219,möglich,name+jahr
 ssrq-per013900,ssrq-per024629,kf:per013900,ssrq:person5024629,möglich,name+jahre
 ssrq-per013900,ssrq-per027306,kf:per013900,ssrq:person101438,möglich,name+jahre
 ssrq-per013900,ssrq-person084652,kf:per013900,ssrq:person084652,möglich,name+jahre
+ssrq-per013902,ssrq-per029003,kf:per029003,ssrq:person5013902,möglich,name
 ssrq-per013913,ssrq-per019844,kf:per019844,ssrq:person5013913,möglich,name+jahre
 ssrq-per013922,ssrq-per029253,kf:per029253,ssrq:person5013922,möglich,name+jahre
 ssrq-per013949,ssrq-person024058,kf:per013949,ssrq:person024058,möglich,name
@@ -10017,6 +10030,7 @@ ssrq-per019551,ssrq-per028085,kf:per019551,ssrq:person5028085,möglich,name+jahr
 ssrq-per019553,ssrq-per023598,kf:per019553,ssrq:person5023598,möglich,name+jahre
 ssrq-per019553,ssrq-per028085,kf:per019553,ssrq:person5028085,möglich,name+jahre
 ssrq-per019610,ssrq-per023598,kf:per019610,ssrq:person5023598,möglich,name+jahre
+ssrq-per019632,ssrq-person005322,kf:per019632,ssrq:person005322,möglich,name+jahre
 ssrq-per019689,ssrq-person007979,kf:per019689,ssrq:person007979,möglich,name+jahre
 ssrq-per019689,ssrq-person068803,kf:per019689,ssrq:person068803,möglich,name+jahre
 ssrq-per019690,ssrq-person073472,kf:per019690,ssrq:person073472,möglich,name+jahre
@@ -10145,6 +10159,7 @@ ssrq-per022661,ssrq-person097799,kf:per022661,ssrq:person097799,möglich,name
 ssrq-per022661,ssrq-person097800,kf:per022661,ssrq:person097800,möglich,name
 ssrq-per022661,ssrq-person097801,kf:per022661,ssrq:person097801,möglich,name
 ssrq-per022662,ssrq-person023643,kf:per022662,ssrq:person023643,möglich,name
+ssrq-per022664,ssrq-person041835,kf:per022664,ssrq:person041835,möglich,name+jahre
 ssrq-per022664,ssrq-person041864,kf:per022664,ssrq:person041864,möglich,name+jahre
 ssrq-per022664,ssrq-person050732,kf:per022664,ssrq:person050732,möglich,name
 ssrq-per022668,ssrq-person073742,kf:per022668,ssrq:person073742,wahrscheinlich,name+jahre
@@ -10332,6 +10347,7 @@ ssrq-per024792,ssrq-person097885,kf:per024792,ssrq:person097885,möglich,name+ja
 ssrq-per024792,ssrq-person102030,kf:per024792,ssrq:person102030,möglich,name
 ssrq-per024796,ssrq-per029488,kf:per029488,ssrq:person103287,möglich,name
 ssrq-per024830,ssrq-person022059,kf:per024830,ssrq:person022059,möglich,name+jahre
+ssrq-per024849,ssrq-person041835,kf:per024849,ssrq:person041835,möglich,name+jahre
 ssrq-per024849,ssrq-person050732,kf:per024849,ssrq:person050732,möglich,name
 ssrq-per024874,ssrq-person060918,kf:per024874,ssrq:person060918,möglich,name+jahre
 ssrq-per024900,ssrq-person004810,kf:per024900,ssrq:person004810,möglich,name+jahre
@@ -10370,6 +10386,7 @@ ssrq-per025475,ssrq-per027017,kf:per025475,ssrq:person5027017,möglich,name+jahr
 ssrq-per025501,ssrq-per029505,kf:per029505,ssrq:person077756,möglich,name
 ssrq-per025548,ssrq-person036497,kf:per025548,ssrq:person036497,möglich,name+jahre
 ssrq-per025548,ssrq-person088722,kf:per025548,ssrq:person088722,möglich,name+jahre
+ssrq-per025606,ssrq-person041835,kf:per025606,ssrq:person041835,möglich,name+jahre
 ssrq-per025606,ssrq-person050732,kf:per025606,ssrq:person050732,möglich,name
 ssrq-per025610,ssrq-person073742,kf:per025610,ssrq:person073742,wahrscheinlich,name+jahre
 ssrq-per025619,ssrq-person047837,kf:per025619,ssrq:person047837,möglich,name+jahre
@@ -10562,6 +10579,7 @@ ssrq-per026719,ssrq-person102061,kf:per026719,ssrq:person102061,möglich,name
 ssrq-per026719,ssrq-person102064,kf:per026719,ssrq:person102064,möglich,name
 ssrq-per026719,thun-per-7ffb76da,kf:per026719,thun:per-7ffb76da,möglich,name
 ssrq-per026720,ssrq-person103421,kf:per026720,ssrq:person103421,möglich,name
+ssrq-per026727,ssrq-person041835,kf:per026727,ssrq:person041835,möglich,name+jahre
 ssrq-per026727,ssrq-person041864,kf:per026727,ssrq:person041864,möglich,name+jahre
 ssrq-per026727,ssrq-person050732,kf:per026727,ssrq:person050732,möglich,name
 ssrq-per026735,ssrq-person096201,kf:per026735,ssrq:person096201,möglich,name+jahre
@@ -10827,6 +10845,7 @@ ssrq-per028889,ssrq-person007804,kf:per028889,ssrq:person007804,möglich,name+ja
 ssrq-per028908,ssrq-person075819,kf:per028908,ssrq:person075819,möglich,name+jahre
 ssrq-per028957,ssrq-person063067,kf:per028957,ssrq:person063067,möglich,name
 ssrq-per028957,ssrq-person100582,kf:per028957,ssrq:person100582,möglich,name
+ssrq-per029003,ssrq-person001403,kf:per029003,ssrq:person001403,möglich,name
 ssrq-per029009,ssrq-person027758,kf:per029009,ssrq:person027758,möglich,name
 ssrq-per029009,ssrq-person027759,kf:per029009,ssrq:person027759,möglich,name
 ssrq-per029009,ssrq-person102263,kf:per029009,ssrq:person102263,möglich,name
@@ -11086,6 +11105,8 @@ ssrq-per029505,ssrq-person031639,kf:per029505,ssrq:person031639,möglich,name
 ssrq-per029505,ssrq-person033437,kf:per029505,ssrq:person033437,möglich,name
 ssrq-per029505,ssrq-person096962,kf:per029505,ssrq:person096962,möglich,name
 ssrq-per029506,ssrq-person073021,kf:per029506,ssrq:person073021,möglich,name+jahre
+ssrq-per029506,ssrq-person086666,kf:per029506,ssrq:person086666,möglich,name+jahre
+ssrq-per029506,ssrq-person086670,kf:per029506,ssrq:person086670,möglich,name+jahre
 ssrq-per029507,turm-tb-2b622c47e1,kf:per029507,turm:tb-2b622c47e1,möglich,name+jahre
 ssrq-per029507,turm-tb-3f65954ffb,kf:per029507,turm:tb-3f65954ffb,wahrscheinlich,name+jahre
 ssrq-per029507,turm-tb-73541bf210,kf:per029507,turm:tb-73541bf210,möglich,name+jahre
@@ -11827,6 +11848,7 @@ ssrq-person052797,thun-per-ee31c22f,ssrq:person052797,thun:per-ee31c22f,möglich
 ssrq-person052836,thun-per-d67096e0,ssrq:person052836,thun:per-d67096e0,möglich,name+jahre
 ssrq-person052836,thun-per-ee31c22f,ssrq:person052836,thun:per-ee31c22f,möglich,name+jahre
 ssrq-person052837,thun-per-3d211505,ssrq:person052837,thun:per-3d211505,möglich,name
+ssrq-person052997,thun-per-0f2fc94e,ssrq:person052997,thun:per-0f2fc94e,möglich,name+jahre
 ssrq-person053000,thun-per-3df17deb,ssrq:person053000,thun:per-3df17deb,möglich,name+jahre
 ssrq-person053000,thun-per-991bd29f,ssrq:person053000,thun:per-991bd29f,möglich,name
 ssrq-person053000,thun-per-bc10b610,ssrq:person053000,thun:per-bc10b610,möglich,name+jahre
@@ -11918,6 +11940,7 @@ ssrq-person056308,turm-tb-ec25af2cd4,ssrq:person056308,turm:tb-ec25af2cd4,mögli
 ssrq-person056308,turm-tb-fe336570a4,ssrq:person056308,turm:tb-fe336570a4,möglich,name+jahre
 ssrq-person056332,thun-per-60a7528c,ssrq:person056332,thun:per-60a7528c,möglich,name+jahre
 ssrq-person056333,thun-per-5fab2118,ssrq:person056333,thun:per-5fab2118,möglich,name+jahre
+ssrq-person056355,thun-per-63e0dcd3,ssrq:person056355,thun:per-63e0dcd3,möglich,name
 ssrq-person057253,turm-tb-8b69a951ed,ssrq:person057253,turm:tb-8b69a951ed,möglich,name+jahre
 ssrq-person057330,thun-per-dfb9268a,ssrq:person057330,thun:per-dfb9268a,möglich,name+jahre
 ssrq-person057382,turm-tb-de4dba6b17,ssrq:person057382,turm:tb-de4dba6b17,möglich,name+jahre
@@ -12009,6 +12032,7 @@ ssrq-person063140,turm-tb-39b5141de1,ssrq:person063140,turm:tb-39b5141de1,mögli
 ssrq-person063140,turm-tb-3d92506556,ssrq:person063140,turm:tb-3d92506556,möglich,name+jahre
 ssrq-person063140,turm-tb-7fe7af630c,ssrq:person063140,turm:tb-7fe7af630c,möglich,name+jahre
 ssrq-person063258,thun-per-f51b0df2,ssrq:person063258,thun:per-f51b0df2,möglich,name+jahre
+ssrq-person063502,turm-tb-abe4bdbcf5,ssrq:person063502,turm:tb-abe4bdbcf5,möglich,name+jahre
 ssrq-person063539,turm-tb-74fc0df0e0,ssrq:person063539,turm:tb-74fc0df0e0,möglich,name+jahre
 ssrq-person063539,turm-tb-cd88bed459,ssrq:person063539,turm:tb-cd88bed459,möglich,name+jahre
 ssrq-person063540,turm-tb-74fc0df0e0,ssrq:person063540,turm:tb-74fc0df0e0,möglich,name+jahre
@@ -12225,6 +12249,7 @@ ssrq-person071154,turm-tb-fd173f4d6e,ssrq:person071154,turm:tb-fd173f4d6e,mögli
 ssrq-person071182,turm-tb-2921bafcf7,ssrq:person071182,turm:tb-2921bafcf7,möglich,name+jahre
 ssrq-person071187,turm-tb-0860b9e207,ssrq:person071187,turm:tb-0860b9e207,möglich,name+jahre
 ssrq-person071201,turm-tb-1e1ad5c0e2,ssrq:person071201,turm:tb-1e1ad5c0e2,möglich,name+jahre
+ssrq-person071434,thun-per-5e43ff1e,ssrq:person071434,thun:per-5e43ff1e,möglich,name+jahre
 ssrq-person071453,thun-per-96456841,ssrq:person071453,thun:per-96456841,möglich,name
 ssrq-person071453,turm-tb-997f458b8f,ssrq:person071453,turm:tb-997f458b8f,möglich,name+jahre
 ssrq-person071453,turm-tb-b00d7aadd2,ssrq:person071453,turm:tb-b00d7aadd2,möglich,name+jahre
@@ -12368,6 +12393,8 @@ ssrq-person080267,turm-tb-e73b1275d5,ssrq:person080267,turm:tb-e73b1275d5,mögli
 ssrq-person080267,turm-tb-f83a8cec32,ssrq:person080267,turm:tb-f83a8cec32,möglich,name
 ssrq-person080292,turm-tb-ea1e6248eb,ssrq:person080292,turm:tb-ea1e6248eb,möglich,name+jahre
 ssrq-person080730,turm-tb-4984383225,ssrq:person080730,turm:tb-4984383225,möglich,name
+ssrq-person080792,turm-tb-17c94d2177,ssrq:person080792,turm:tb-17c94d2177,möglich,name+jahre
+ssrq-person080792,turm-tb-d351d8755b,ssrq:person080792,turm:tb-d351d8755b,möglich,name+jahre
 ssrq-person080800,thun-per-f91dc176,ssrq:person080800,thun:per-f91dc176,möglich,name
 ssrq-person080833,turm-tb-0235c3a11e,ssrq:person080833,turm:tb-0235c3a11e,möglich,name+jahre
 ssrq-person080833,turm-tb-1439a43d54,ssrq:person080833,turm:tb-1439a43d54,möglich,name+jahre
@@ -13112,6 +13139,7 @@ ssrq-person096354,turm-tb-7f0c7daeec,ssrq:person096354,turm:tb-7f0c7daeec,mögli
 ssrq-person096354,turm-tb-a4b430f519,ssrq:person096354,turm:tb-a4b430f519,möglich,name
 ssrq-person096409,turm-tb-a0df1bf19e,ssrq:person096409,turm:tb-a0df1bf19e,möglich,name
 ssrq-person096727,thun-per-f27fe795,ssrq:person096727,thun:per-f27fe795,möglich,name
+ssrq-person096825,turm-tb-7d3eca6444,ssrq:person096825,turm:tb-7d3eca6444,möglich,name+jahre
 ssrq-person096946,thun-per-a70f71a0,ssrq:person096946,thun:per-a70f71a0,möglich,name+jahre
 ssrq-person096947,thun-per-a70f71a0,ssrq:person096947,thun:per-a70f71a0,möglich,name+jahre
 ssrq-person096948,thun-per-a70f71a0,ssrq:person096948,thun:per-a70f71a0,möglich,name+jahre
@@ -13163,6 +13191,7 @@ ssrq-person098586,turm-tb-7ef820c254,ssrq:person098586,turm:tb-7ef820c254,mögli
 ssrq-person098603,turm-tb-cdaa3f6487,ssrq:person098603,turm:tb-cdaa3f6487,möglich,name+jahre
 ssrq-person098605,turm-tb-cdaa3f6487,ssrq:person098605,turm:tb-cdaa3f6487,möglich,name
 ssrq-person098606,turm-tb-cdaa3f6487,ssrq:person098606,turm:tb-cdaa3f6487,möglich,name
+ssrq-person098607,turm-tb-cdaa3f6487,ssrq:person098607,turm:tb-cdaa3f6487,möglich,name+jahre
 ssrq-person098608,turm-tb-cdaa3f6487,ssrq:person098608,turm:tb-cdaa3f6487,möglich,name+jahre
 ssrq-person098683,turm-tb-2b626e400c,ssrq:person098683,turm:tb-2b626e400c,möglich,name+jahre
 ssrq-person098683,turm-tb-3f8a4b4024,ssrq:person098683,turm:tb-3f8a4b4024,möglich,name+jahre

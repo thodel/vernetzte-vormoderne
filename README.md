@@ -33,7 +33,7 @@ Plan, Entscheide und offene Fragen: [PLAN.md](PLAN.md). Weitere Dokumentation:
 - **Konkordanzen:**
   - [Metagrid](https://metagrid.ch) (SAGW);
   - der Bestandsgraph des Agentic Historian (QLever, mit Human-Lineage-Schicht).
-- **Biografien:** HLS (CC BY-SA 4.0) und HBLS, über die Datenbanken von `hls_mcp` und `hbls_mcp`.
+- **Biografien:** HLS (CC BY-SA 4.0), über die Datenbank von `hls_mcp`. Zurzeit sind keine veröffentlicht ([Stand](docs/biografien.md)).
 
 Jede Quelle ist in [config/sources.toml](config/sources.toml) an einen Commit bzw. eine Version gebunden.
 

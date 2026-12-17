@@ -11,7 +11,7 @@ zusammengeführt, auf einer gemeinsamen Karte gezeigt und mit Kurzbiografien ver
 | Was wird zusammengeführt? | Nur «sicher»: gleiche Id aus einer Quelle oder eine Konkordanz (Metagrid, Bestandsgraph). Bei «wahrscheinlich» oder weniger entstehen zwei Personen mit einer Kante «möglicherweise dieselbe Person». |
 | Gemeinsame Achse | Das SSRQ-Personen- und Ortsregister (`per…`, `loc…`). Königsfelden, die St. Galler Missiven und Teile des Thuner Registers verwenden es. Daneben gelten HLS, GND, Wikidata und Bullinger-Ids. |
 | Konkordanzen | Metagrid (für `ssrq`- und `bullinger`-Ids) und der QLever-Bestandsgraph des Agentic Historian (`owl:sameAs`, Human Lineage). |
-| Biografien | Für Personen mit HLS-Artikel oder mehreren Quellen. Das HLS ist erste Grundlage, angereichert mit HBLS und den Quellbelegen. Jeder Satz trägt Belegkürzel. Maschinell erstellt und so gekennzeichnet. |
+| Biografien | Für Personen mit eigenem HLS-Artikel, allein aus diesem Artikel und Satz für Satz geprüft; die Belege der Quellen stehen daneben (seit 17.12.2026, vorher auch HBLS und alle Registereinträge). Maschinell erstellt und so gekennzeichnet. |
 | HLS-Zugang | Über die Datenbank von `hls_mcp`, nicht über die Website: die lehnt automatisierte Abrufe ab. |
 | Modell | gpt-oss-120b über GPUStack. Die Grenze wird mit `ssrq_print` geteilt: 2 Aufrufe gleichzeitig tags, 4 nachts. |
 | Karte | Gemeinsame Orte mit Koordinaten, Farbe nach Quelle. Orte in mehreren Quellen dunkel; nur möglicherweise gleiche Orte bleiben eigene Punkte. |
@@ -41,12 +41,10 @@ Stand der ersten Läufe:
 **M2 — Prüfstichprobe.** Je Stufe und Quellpaar 50 Kanten von Hand prüfen. Daraus folgt, ob
 «wahrscheinlich» bei Namen + Jahren + Ort zu einer Zusammenführung werden darf.
 
-**M3 — Biografien.** Alle Personen mit HLS-Artikel oder mehreren Quellen. Eine Stichprobe von 50
-Biografien wird gegen die Belege gelesen: falsche Angaben, übernommene Sätze, Angaben aus nicht
-zusammengeführten Personen. **Stichprobe vom 17.12.2026 nicht bestanden:** 17 von 50 Texten mit falschen
-Angaben, 4 weitere über falsch verknüpfte Personen. Die 23 Biografien der ersten Probe sind entfernt. Vor einer
-neuen Stichprobe: Heiraten im HLS-Text kennzeichnen, «erstmals erwähnt» nicht als Geburt ausgeben, Abkürzungen
-auflösen, Registereinträge ausserhalb der Lebensdaten aussortieren.
+**M3 — Biografien.** Personen mit eigenem HLS-Artikel. Vor jeder Veröffentlichung werden 50 Texte gegen die
+Artikel gelesen. **Stand 17.12.2026: noch nicht bestanden.** Erste Probe: 17 von 50 Texten mit falschen Angaben; die 23
+veröffentlichten Biografien sind entfernt. Ursachen behoben, zweites Modell als Prüfer: noch 4 von 41 falsch
+([docs/biografien.md](docs/biografien.md), «Messung»).
 
 **M4 — weitere Quellen.** Kandidaten:
 - Zürcher Ratsmanuale und Editionen (Zentrale Serien);

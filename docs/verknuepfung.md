@@ -61,3 +61,24 @@ Umgekehrt geht das nicht, ohne dass jemand eine Zusammenführung zurücknimmt.
 - **Orte:** Die Zuordnung stützt sich auf Koordinaten unterschiedlicher Güte. SSRQ-Koordinaten sind
   gradiert, die Thuner sind automatisch. Eine Ortskante mit «≤ 3 km» ist darum nur so gut wie die
   schlechtere der beiden Koordinaten.
+
+## Verknüpfungen mit unmöglichen Jahren
+
+`make checkids` (auf tei, braucht die HLS-Datenbank) zeigt Registereinträge, die vor der Geburt der verknüpften
+HLS-Person enden oder mehr als 60 Jahre nach ihrem Tod beginnen. Nicht jeder Treffer ist ein Fehler: Die Register der
+Rechtsquellen zählen das Jahr des gedruckten Stücks, auch wenn nur der Kommentar jemanden nennt, etwa einen Historiker
+des 19. Jahrhunderts. Darum wird jeder Treffer gelesen.
+
+**Durchsicht vom 17.12.2026:** 169 Personen, beurteilt nach Amt, Ort, Verwandtschaft und Jahr im Register und im
+HLS-Artikel, nicht an den Editionen selbst.
+
+| Urteil | Personen |
+|---|---|
+| mindestens ein Eintrag falsch verknüpft | 90 |
+| richtig (Kommentar, zitierte Literatur, Datum des Stücks) | 69 |
+| nicht zu entscheiden | 10 |
+
+- **Falsche:** `config/id_sperren.tsv`, 133 Einträge mit Grund. Davon fielen 95 durch die Jahre auf; 38 weitere standen
+  bei denselben Personen und passten nach Amt oder Ort nicht. Die Einträge bleiben im Index, ohne die fremde HLS-Nummer.
+- **Richtige und offene:** `config/id_geprueft.tsv`. Sie werden nicht wieder gemeldet.
+- **Grenze der Prüfung:** Namensvettern mit passenden Jahren findet sie nicht. Dass es sie gibt, zeigen die 38.
