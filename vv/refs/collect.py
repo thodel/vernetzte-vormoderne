@@ -144,7 +144,11 @@ def from_href(ed: str, vol: str, href: str) -> tuple[str, str, int | None, str] 
         return (pid, "stueck", None, m["a"] or "") if pid in e.pieces else ("", "", None, "")
     if m["i"]:
         back = {i: n for n, i in e.page_index(m["vol"]).items()}
-        return m["vol"], "seite", back.get(int(m["i"])), m["i"]
+        n = back.get(int(m["i"]))
+        on = e.by_page.get((m["vol"], n), []) if ed == "qw" else []
+        if len(on) == 1:  # as for the citations read here: the only piece on the page
+            return on[0].id, "stueck", n, ""
+        return m["vol"], "seite", n, m["i"]
     return m["vol"], "band", None, ""
 
 

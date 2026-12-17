@@ -37,3 +37,11 @@ def test_role():
     t = "Druck: Gfr. 8, 5. Regest: Oe. 3"
     assert read.role(t, t.index("Gfr")) == "druck"
     assert read.role(t, t.index("Oe")) == "regest"
+
+
+def test_notes_of_the_website_are_no_citations():
+    from vv.refs import text
+
+    note = '<aside class="rueck"><h2>In Zeitschriften</h2><p>Gfr. 16, 86</p></aside>'
+    page = text.parse(f"<main><p>Druck: Gfr. 8, 5</p>{note}</main><footer>")
+    assert "Gfr. 8, 5" in page.text and "16, 86" not in page.text

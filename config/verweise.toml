@@ -5,7 +5,7 @@
 kurz = "SSRQ"
 titel = "Sammlung Schweizerischer Rechtsquellen"
 repo = "thodel/ssrq_print_pages"
-commit = "5f424ae1aeec03420559cf11306ad128e6323c4d"
+commit = "5a22aeaf30722d9f44344d6833bf3ed701855d6b"
 site = "https://thodel.github.io/ssrq_print_pages/"
 
 [editionen.qw]
@@ -19,20 +19,19 @@ site = "https://thodel.github.io/qw_print_pages/"
 kurz = "EA"
 titel = "Amtliche Sammlung der älteren Eidgenössischen Abschiede"
 repo = "thodel/ea_print_pages"
-commit = "629d9870153d77db6dac767b9651e9cdb5f3c592"
+commit = "80820d783179499f360f1c4cccc4320966beda80"
 site = "https://thodel.github.io/ea_print_pages/"
 
 [editionen.qsg]
 kurz = "QSG"
 titel = "Quellen zur Schweizer Geschichte, Alte Folge (ohne Bd. 15/2)"
 repo = "thodel/qsg_print_pages"
-commit = "bf1b94bf1993403249e5825d6db7244f4a7093e5"
+commit = "3905a2d3e8bf4083790ad23c8631d0dbb8b4b7d9"
 site = "https://thodel.github.io/qsg_print_pages/"
 
 # Verweise, die ein Projekt selbst ausgewertet und noch nicht (ganz) auf seiner Seite hat. Pfade unter ~/Repos bzw. absolut;
 # sha256 (16 Zeichen) bindet den Stand: eine andere Datei bricht `make verweise` ab. VV_AUSWERTUNGEN nennt einen anderen Ordner.
-# Am 17.12.2026 gelesen: ssrq.jsonl aus ea_print main (b8be318) und eperiodica*.jsonl aus dem Zweig eperiodica von ea_print;
-# beides ist noch nicht nach ~/Repos/ea_print/out übernommen.
+# Am 17.12.2026 gelesen aus ~/Repos/ea_print/out am Stand c2a0b4b von ea_print.
 [auswertungen.ea_intern]
 sha256 = "6ea12ec7aecea823"
 pfad = "ea_print/out/verweise/intern.jsonl"
@@ -46,7 +45,7 @@ sha256 = "26c78cfa2c7ea75a"
 pfad = "ea_print/config/gleicher_text.tsv"
 was = "EA: derselbe Text in SSRQ oder QW"
 [auswertungen.eperiodica]
-sha256 = "f5401e0df64654ef"
+sha256 = "0ea787a8f89ae4b7"
 pfad = "ea_print/out/verweise/eperiodica.jsonl"
 was = "Aufsätze auf e-periodica -> EA (nur die Zitatform, kein Text)"
 [auswertungen.eperiodica_apparat]

@@ -1,10 +1,10 @@
 {
  "erzeugt": "2026-12-17",
  "editionen": {
-  "ssrq": "5f424ae1aeec03420559cf11306ad128e6323c4d",
+  "ssrq": "5a22aeaf30722d9f44344d6833bf3ed701855d6b",
   "qw": "f79af0cec1b186f52c8f88d6069487e531aaaab6",
-  "ea": "629d9870153d77db6dac767b9651e9cdb5f3c592",
-  "qsg": "bf1b94bf1993403249e5825d6db7244f4a7093e5"
+  "ea": "80820d783179499f360f1c4cccc4320966beda80",
+  "qsg": "3905a2d3e8bf4083790ad23c8631d0dbb8b4b7d9"
  },
  "auswertungen": {
   "ea_intern": {
@@ -25,7 +25,7 @@
   },
   "eperiodica": {
    "datei": "ea_print/out/verweise/eperiodica.jsonl",
-   "sha256": "f5401e0df64654ef"
+   "sha256": "0ea787a8f89ae4b7"
   },
   "eperiodica_apparat": {
    "datei": "ea_print/out/verweise/eperiodica_apparat.jsonl",
@@ -33,19 +33,19 @@
   }
  },
  "verworfen": {
-  "doppelt": 6194,
+  "doppelt": 6251,
   "SSRQ → EA: aus der Auswertung von ea_print übernommen": 830,
-  "e-periodica → EA: ohne Band": 514,
+  "e-periodica → EA: ohne Band": 512,
   "EA intern: ohne Ziel": 226,
   "auf den eigenen Band": 191,
   "auf sich selbst": 168,
   "Link auf einen Katalog oder eine Gesamtausgabe": 116,
   "SSRQ → EA: ohne Band oder Stück": 75,
   "ssrq: Link des Projekts ohne Ziel": 17,
-  "ssrq → qw: Ziel nicht gefunden": 7,
+  "ssrq → qw: Ziel nicht gefunden": 2,
   "ssrq → ssrq: Ziel nicht gefunden": 1
  },
- "verweise": 94822,
+ "verweise": 94956,
  "nach_paar": {
   "ea → ea": 31572,
   "ea → qw": 2,
@@ -64,29 +64,29 @@
   "qw → zeitschrift": 2978,
   "ssrq → ea": 5972,
   "ssrq → qsg": 88,
-  "ssrq → qw": 437,
+  "ssrq → qw": 489,
   "ssrq → ssrq": 10160,
   "ssrq → werk": 6022,
   "ssrq → zeitschrift": 1487,
-  "zeitschrift → ea": 10738
+  "zeitschrift → ea": 10820
  },
  "nach_stufe": {
-  "stueck": 61921,
+  "stueck": 62010,
   "stelle": 24200,
-  "seite": 7286,
-  "band": 1415
+  "seite": 7370,
+  "band": 1376
  },
  "nach_art": {
-  "verweis": 48847,
-  "druck": 8495,
-  "regest": 5784,
+  "verweis": 48955,
+  "druck": 8499,
+  "regest": 5806,
   "literatur": 108,
   "abschied": 10585,
   "artikel": 20987,
   "gleicher Text": 16
  },
  "nach_herkunft": {
-  "projekt": 60171,
-  "muster": 34651
+  "projekt": 60738,
+  "muster": 34218
  }
 }

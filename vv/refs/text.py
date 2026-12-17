@@ -30,6 +30,7 @@ DROP_CLASS = {
     "weights",
     "archsel",
     "fn",
+    "rueck",  # EA: notes added by the website (cited by the SSRQ, in journals), not by the editors
 }
 DROP_H2 = re.compile(
     r"^(Im Register|Auf dieses Stück|Möglicher Verweis|Verwandte|Kette|Zitiert|"

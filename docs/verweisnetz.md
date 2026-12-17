@@ -40,24 +40,27 @@ Zählungen, Verworfenes mit Grund).
 
 ### Stand 17.12.2026
 
-94 822 Verweise; davon sind 31 572 die EA-internen Verbindungen von Sachartikel und
+94 956 Verweise; davon sind 31 572 die EA-internen Verbindungen von Sachartikel und
 Abschied, die auf der Seite erst der Filter «Art» zuschaltet. Ohne sie und ohne Verweise innerhalb desselben Bandes zeigt die
-Seite 45 741.
+Seite 45 875.
 
 | von \ nach | SSRQ | EA | QW | QSG | Zeitschriften | weitere Werke |
 |---|---:|---:|---:|---:|---:|---:|
-| SSRQ | 10 160 | 5 972 | 437 | 88 | 1 487 | 6 022 |
+| SSRQ | 10 160 | 5 972 | 489 | 88 | 1 487 | 6 022 |
 | EA | 14 | 31 572 | 2 | – | 494 | 284 |
 | QW | 30 | 372 | 8 330 | 534 | 2 978 | 8 672 |
 | QSG | – | 801 | – | 1 388 | 1 684 | 2 763 |
-| Zeitschriften | – | 10 738 | – | – | – | – |
+| Zeitschriften | – | 10 820 | – | – | – | – |
 
 Geprüft:
-- Alle 27 723 Stücke und alle Bände haben eine Seite; in einer Stichprobe von 6 000 Verweisen fehlte kein Anker.
+- Alle 27 733 Stücke und alle Bände haben eine Seite; in einer Stichprobe von 6 000 Verweisen fehlte kein Anker.
 - Vergleich der Jahre bei «Regest» und «Druck», wo beide Stücke datiert sind: QW → EA 88 % und 98 % gleich (± 1 Jahr),
-  SSRQ → QW 78 % und 46 %. Die Abweichungen sind zum Teil echt (Sammelstücke wie das Habsburger Urbar, spätere
+  SSRQ → QW 77 % und 43 %. Die Abweichungen sind zum Teil echt (Sammelstücke wie das Habsburger Urbar, spätere
   Erneuerungen), zum Teil Lesefehler in Jahreszahlen der EA.
-- Eine von Hand ausgezählte Genauigkeit der mit Mustern gelesenen Verweise gibt es noch nicht; gesichtet sind Stichproben.
+- Gegenprobe SSRQ → QW: Am 17.12.2026 hat `ssrq_print` seine Verweise auf das Quellenwerk selbst ausgewertet. Von 335 hier
+  mit Mustern stückgenau gelesenen Verweisen bestätigt sie 327 (98 %). Wo der Druck die falsche Abteilung nennt (QW II/2 statt
+  I/2), ist sie genauer; ihre Links sind jetzt übernommen.
+- Für die übrigen mit Mustern gelesenen Verweise gibt es noch keine ausgezählte Genauigkeit; gesichtet sind Stichproben.
 
 Dabei gefunden, in `ea_print` zu prüfen: vermutlich verlesene Jahre (3 als 5) im Band EA 1 (2. Aufl.): Nr. 50 (1351 statt 1331),
 Anhang 122 (1522), 124 und 125 (1525, statt 132x), 148–150 und 154–158 (135x statt 133x).

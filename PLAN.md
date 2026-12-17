@@ -70,7 +70,7 @@ Stand: Die Dokumentenliste steht (101 998 Dokumente aus neun Quellen, #2). Der V
 des Wortlauts (#3) findet 3 253 Paare zwischen den Quellen und 12 848 innerhalb einer Quelle
 (`docs/textstellen.md`).
 
-**M6 — Verweisnetz.** ✔ ausdrückliche Verweise, 17.12.2026: 94 822 zwischen SSRQ, QW, EA, QSG, weiteren Werken und
+**M6 — Verweisnetz.** ✔ ausdrückliche Verweise, 17.12.2026: 94 956 zwischen SSRQ, QW, EA, QSG, weiteren Werken und
 Zeitschriften, mit Filtern auf `verweise.html`. Die impliziten Verweise gehören zu M5. Offen: von Hand ausgezählte Genauigkeit der
 Muster, weitere Ausgangspunkte. Konzept: [docs/verweisnetz.md](docs/verweisnetz.md).
 

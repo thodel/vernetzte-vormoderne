@@ -12055,7 +12055,6 @@ EA_6_2_I/0752,752,Conferenz zwischen Freiburg und Wallis (Monthey),1712,v/EA_6_2
 EA_6_2_II/A0002,2,"II. Zu Abschied 435, m. (Seite 847.)",,v/EA_6_2_II/d/A0002.html
 EA_6_2_II/A0004,4,"IV. Zu Abschied 488, a. (Seite 976.)",,v/EA_6_2_II/d/A0004.html
 EA_6_2_II/A0007,7,VII. Zu Abschied 520. (Seite 1075.),,v/EA_6_2_II/d/A0007.html
-EA_6_2_II/A0023,23,"O. 146. 1706, 22. December. Antistes Anton Klingler im Namen sämmtlicher Schul- und Kirchendiener der Stadt … (XXIII)",1356,v/EA_6_2_II/d/A0023.html
 EA_6_2_II/B0001,1,Glarner Landesvertrag (Baden),1683,v/EA_6_2_II/d/B0001.html
 EA_6_2_II/B0002,2,"Vergleich zwischen Kaiser Leopold I., als Erzherzog von Österreich, Namens der Stadt Constanz einerseits, und den VII das Thurgau regierende",1685,v/EA_6_2_II/d/B0002.html
 EA_6_2_II/B0004,4,Eidgenössische Wehrverfassung; Verwahrung des gemeinen Vaterlands wider äußere Potenzen (Baden),1702,v/EA_6_2_II/d/B0004.html
@@ -12083,6 +12082,7 @@ EA_6_2_II/H16,,"Bellenz oder Bellinzona, Bollenz oder Blegno, und Riviera.*)",16
 EA_6_2_II/H17,,Utznach und Gaster.,1682,v/EA_6_2_II/d/H17.html
 EA_6_2_II/H18,,Rapperswyl.,1682,v/EA_6_2_II/d/H18.html
 EA_6_2_II/H19,,Abtei St. Gallen.,1681,v/EA_6_2_II/d/H19.html
+EA_6_2_II/S01-0004,4,) Carthäuserpriore,,v/EA_6_2_II/d/S01-0004.html
 EA_7_1/0001,1,Gemeineidgenössische Tagsatzung (Baden),1712,v/EA_7_1/d/0001.html
 EA_7_1/0002,2,Conferenzen der katholischen Gesandtschaften,1712,v/EA_7_1/d/0002.html
 EA_7_1/0004,4,Conferenzialverhandlung zwischen Zürich und Bern,1712,v/EA_7_1/d/0004.html
@@ -22674,6 +22674,7 @@ QW_I_3a/999,999,1352 August 3,1352,v/QW_I_3a/d/999.html
 QW_I_3b/N1,N1,1064 November 3. · Schaffhausen,1064,v/QW_I_3b/d/N1.html
 QW_I_3b/N10,N10,1256 November 14. · Zürich,1256,v/QW_I_3b/d/N10.html
 QW_I_3b/N103,N103,1331 Juli 17. · Wien,1331,v/QW_I_3b/d/N103.html
+QW_I_3b/N106,N106,1331,1331,v/QW_I_3b/d/N106.html
 QW_I_3b/N110,N110,1334 Mai 2,1334,v/QW_I_3b/d/N110.html
 QW_I_3b/N111,N111,"1334 August 2. · Sitten, im Saale des Schlosses Tourbillon",1334,v/QW_I_3b/d/N111.html
 QW_I_3b/N115,N115,1349 September 14,1349,v/QW_I_3b/d/N115.html
@@ -22713,8 +22714,10 @@ QW_I_3b/N65,N65,1308 März 1,1308,v/QW_I_3b/d/N65.html
 QW_I_3b/N68,N68,1311 Juli 24,1311,v/QW_I_3b/d/N68.html
 QW_I_3b/N69,N69,1313 Oktober 24. · Basel,1313,v/QW_I_3b/d/N69.html
 QW_I_3b/N7,N7,1212,1212,v/QW_I_3b/d/N7.html
+QW_I_3b/N70,N70,1314 Februar 3,1314,v/QW_I_3b/d/N70.html
 QW_I_3b/N73,N73,1319 April 23. · Zürich,1319,v/QW_I_3b/d/N73.html
 QW_I_3b/N74,N74,1319 Juli 7. · (Bologna),1319,v/QW_I_3b/d/N74.html
+QW_I_3b/N76,N76,1321 März 19,1321,v/QW_I_3b/d/N76.html
 QW_I_3b/N8,N8,1229. · Rapperswil,1229,v/QW_I_3b/d/N8.html
 QW_I_3b/N83,N83,1324 Juni 6. · Avignon,1324,v/QW_I_3b/d/N83.html
 QW_I_3b/N84,N84,1324 Juni 30. · Avignon,1324,v/QW_I_3b/d/N84.html
@@ -22725,6 +22728,7 @@ QW_I_3b/N9,N9,1252 Januar 5. · Disentis,1252,v/QW_I_3b/d/N9.html
 QW_I_3b/N90,N90,1325 März 5. · Avignon,1325,v/QW_I_3b/d/N90.html
 QW_I_3b/N91,N91,1325 Juni 2. · Avignon,1325,v/QW_I_3b/d/N91.html
 QW_I_3b/N92,N92,1325 November 3. · Avignon,1325,v/QW_I_3b/d/N92.html
+QW_I_3b/N95,N95,1327 März 20,1327,v/QW_I_3b/d/N95.html
 QW_I_3b/N96,N96,1327 April 4. · Avignon,1327,v/QW_I_3b/d/N96.html
 QW_I_3b/N97,N97,1327 Juli 3. · Avignon,1327,v/QW_I_3b/d/N97.html
 Registrum_Lombardorum/1,1,"Jacques Studer, fils de Guillaume Studer, bourgeois de Fribourg, avec l'autorité de son père, et Isabelle, sa femme, vendent à Guibert, fils",,v/Registrum_Lombardorum/d/1.html
@@ -23591,6 +23595,7 @@ Rheintal_mit_Links/96,96,"Die Gesandten der sieben eidgenössischen Orte gestatt
 Rheintal_mit_Links/97,97,"Der Abt von St. Gallen setzt Gregorius Gerung von St. Gallen als Vogt auf Rosenberg sowie in den Höfen und Gerichten Berneck, St. Johann- un",1514,v/Rheintal_mit_Links/d/97.html
 Rheintal_mit_Links/98,98,Eid des Landvogts im Rheintal an die eidgenössischen Orte,1518,v/Rheintal_mit_Links/d/98.html
 Rheintal_mit_Links/99,99,Der Abt von St. Gallen und die Hofleute im oberen Hof Kriessern vereinbaren eine Öffnung,1519,v/Rheintal_mit_Links/d/99.html
+SG_III_1/1-2,1,"Genoßsame verschiedener Klöster, u. a. Schänis und Einsiedeln.",1276,v/SG_III_1/d/1-2.html
 SG_III_1/1-3,1,Das man uns für kein frömbd gericht laden soll noch äächten.,1564,v/SG_III_1/d/1-3.html
 SG_III_1/10,10,Walenstadt wird von der Herrschaft Windegg abgetrennt.,1462,v/SG_III_1/d/10.html
 SG_III_1/10-3,10,Wesen.,,v/SG_III_1/d/10-3.html
@@ -23600,6 +23605,8 @@ SG_III_1/121-2,121,Bewilligung des Wochenmarktes zu Kaltbrunnen.,1762,v/SG_III_1
 SG_III_1/13,13,"Grenze gegen Sargans, Hohe Gerichtsbarkeit in Quarten, Murg und Quinten.",1519,v/SG_III_1/d/13.html
 SG_III_1/14,14,Die Vögte dürfen der Landschaft nicht mehr schwören.,1520,v/SG_III_1/d/14.html
 SG_III_1/140-2,140,Salzvertrag.,1793,v/SG_III_1/d/140-2.html
+SG_III_1/147-2,147,Freiheitsbrief König Heinrich III. für das Kloster Schänis.,1045,v/SG_III_1/d/147-2.html
+SG_III_1/148-2,148,Papst Alexander III. bestätigt dem Frauenkloster Schänis seine Besitzungen.,1178,v/SG_III_1/d/148-2.html
 SG_III_1/149-2,149,Schirmbrief der Herzogin Johanna von Österreich für das Stift.,1347,v/SG_III_1/d/149-2.html
 SG_III_1/153-2,153,Schirmbrief König Sigmunds für das Kloster.,1418,v/SG_III_1/d/153-2.html
 SG_III_1/154-2,154,König Friedrich bestätigt dem Kloster seine Freiheiten.,1442,v/SG_III_1/d/154-2.html
@@ -25887,8 +25894,10 @@ ZG_1.1/26,26,Zehnt der Propstei zu Aegeri.,1380,v/ZG_1.1/d/26.html
 ZG_1.1/260,260,Testament zugunsten der Herren von Hallwil.,1405,v/ZG_1.1/d/260.html
 ZG_1.1/261,261,Immo de Bochunnaso und Sohn Waldfried.,1130,v/ZG_1.1/d/261.html
 ZG_1.1/262,262,Werner von Hertenstein.,1213,v/ZG_1.1/d/262.html
+ZG_1.1/263,263,Adelheid von Buenas.,1261,v/ZG_1.1/d/263.html
 ZG_1.1/264,264,Ritter Ulrich von Hertenstein und Söhne.,1261,v/ZG_1.1/d/264.html
 ZG_1.1/265,265,Ritter Werner von Hertenstein.,1284,v/ZG_1.1/d/265.html
+ZG_1.1/266,266,Vergabung des Nikolaus von Hertenstein.,1314,v/ZG_1.1/d/266.html
 ZG_1.1/267,267,Vergabung des Berchtold von Hertenstein.,1321,v/ZG_1.1/d/267.html
 ZG_1.1/268,268,Vergabung des Johannes von Hertenstein.,1337,v/ZG_1.1/d/268.html
 ZG_1.1/269,269,Meßmerlehen zu Risch.,1357,v/ZG_1.1/d/269.html
@@ -26372,6 +26381,7 @@ ZG_1.2/1631,1631,Zehnt.,1483,v/ZG_1.2/d/1631.html
 ZG_1.2/1632,1632,Zug kauft die Rechtsame Kappels.,1485,v/ZG_1.2/d/1632.html
 ZG_1.2/1633,1633,Zehnt.,1525,v/ZG_1.2/d/1633.html
 ZG_1.2/1634,1634,Dorfrecht.,1527,v/ZG_1.2/d/1634.html
+ZG_1.2/1664,1664,Rechte zu Walchwil und Emmeten (Oberdorf).,1352,v/ZG_1.2/d/1664.html
 ZG_1.2/1665,1665,Zug kauft Steuer und Gericht.,1379,v/ZG_1.2/d/1665.html
 ZG_1.2/1666,1666,Harnischbrief.,1398,v/ZG_1.2/d/1666.html
 ZG_1.2/1667,1667,Zehnt.,1434,v/ZG_1.2/d/1667.html
