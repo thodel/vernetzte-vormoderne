@@ -3,7 +3,7 @@
 Seite: https://thodel.github.io/vernetzte-vormoderne/
 
 Ein gemeinsamer Index der Personen und Orte aus Rechtsquellen, Klosterakten, Briefwechseln und
-Chroniken der Schweiz, etwa 1200–1800. Dazu kommen eine gemeinsame Karte und Kurzbiografien. Das Repo ist das
+Chroniken der Schweiz, etwa 1200–1800. Dazu kommen eine gemeinsame Karte und Steckbriefe der Personen. Das Repo ist das
 Gegenstück zu [vernetzte-schweiz](https://github.com/thodel/vernetzte-schweiz) für die Vormoderne.
 
 Plan, Entscheide und offene Fragen: [PLAN.md](PLAN.md). Weitere Dokumentation:

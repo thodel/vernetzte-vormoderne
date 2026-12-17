@@ -38,7 +38,7 @@ async function startPage() {
   $("#tiles").innerHTML = [
     [p.joint.toLocaleString("de-CH"), "Personen im gemeinsamen Index"],
     [p.joint_several_sources.toLocaleString("de-CH"), "davon in mehreren Quellen"],
-    [st.bios.toLocaleString("de-CH"), "Kurzbiografien"],
+    ...(st.bios ? [[st.bios.toLocaleString("de-CH"), "Kurzbiografien"]] : []),
     [st.map_places.toLocaleString("de-CH"), "Orte auf der Karte"],
   ].map(([n, t]) => `<div class="tile"><b>${n}</b><span>${t}</span></div>`).join("");
   $("#sources").innerHTML = ORDER.map((k) => {
@@ -46,7 +46,8 @@ async function startPage() {
     return `<li>${chips([k])} <a href="${esc(s.site)}">${esc(s.title)}</a> <span class="small">· ${(st.persons_by_source[k] || 0).toLocaleString("de-CH")} Personen · ${esc(s.license)}</span></li>`;
   }).join("");
   $("#filters").innerHTML = ORDER.map((k) => `<label><input type="checkbox" name="src" value="${k}" checked> ${SRC[k]}</label>`).join("")
-    + `<label><input type="checkbox" id="multi"> nur in mehreren Quellen</label><label><input type="checkbox" id="withbio"> mit Biografie</label>`;
+    + `<label><input type="checkbox" id="multi"> nur in mehreren Quellen</label>`
+    + (st.bios ? `<label><input type="checkbox" id="withbio"> mit Biografie</label>` : "");
   const cache = {};
   const q = $("#q");
   let timer;
@@ -57,7 +58,7 @@ async function startPage() {
     const letter = /[a-z]/.test(term[0]) ? term[0] : "_";
     cache[letter] ??= await json(`data/index/${letter}.json`).catch(() => []);
     const want = new Set([...document.querySelectorAll("input[name=src]:checked")].map((x) => x.value));
-    const multi = $("#multi").checked, bio = $("#withbio").checked;
+    const multi = $("#multi").checked, bio = $("#withbio")?.checked;
     const words = term.split(" ");
     const hits = cache[letter].filter((r) => {
       const f = fold(r[1]);

@@ -1,5 +1,8 @@
 # Kurzbiografien
 
+**Stand 17.12.2026:** Zurzeit ist keine Kurzbiografie veröffentlicht. Die Stichprobe gegen die Belege war nicht
+bestanden (siehe `PLAN.md`, M3); die 23 Texte der ersten Probe sind entfernt. Die Steckbriefe bleiben.
+
 Code: `vv/bio.py`, `vv/hls.py`, `vv/hbls.py`.
 
 ## Was geschrieben wird

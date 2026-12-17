@@ -43,7 +43,10 @@ Stand der ersten Läufe:
 
 **M3 — Biografien.** Alle Personen mit HLS-Artikel oder mehreren Quellen. Eine Stichprobe von 50
 Biografien wird gegen die Belege gelesen: falsche Angaben, übernommene Sätze, Angaben aus nicht
-zusammengeführten Personen.
+zusammengeführten Personen. **Stichprobe vom 17.12.2026 nicht bestanden:** 17 von 50 Texten mit falschen
+Angaben, 4 weitere über falsch verknüpfte Personen. Die 23 Biografien der ersten Probe sind entfernt. Vor einer
+neuen Stichprobe: Heiraten im HLS-Text kennzeichnen, «erstmals erwähnt» nicht als Geburt ausgeben, Abkürzungen
+auflösen, Registereinträge ausserhalb der Lebensdaten aussortieren.
 
 **M4 — weitere Quellen.** Kandidaten:
 - Zürcher Ratsmanuale und Editionen (Zentrale Serien);
