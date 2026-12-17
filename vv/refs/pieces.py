@@ -12,7 +12,7 @@ import re
 import subprocess
 import tomllib
 from bisect import bisect_right
-from collections import defaultdict
+from collections import Counter, defaultdict
 from dataclasses import dataclass, field
 from functools import cached_property
 from pathlib import Path
@@ -98,19 +98,34 @@ class Edition:
                 out[p.vol, n].append(p)
         return out
 
-    def page_index(self, vol: str) -> dict[int, int]:
-        """Printed page -> index in the page view (p.html#index)."""
-        if vol not in self._pages:
+    def page_index(self, vol: str, part: int = 0) -> dict[int, int]:
+        """Printed page -> index in the page view (p.html#index); `part`: of the n-th run of page numbers alone."""
+        if vol not in self._runs:
             f = self.root / "v" / vol / "pages.json"
-            idx: dict[int, int] = {}
-            if f.exists():
-                for p in json.loads(f.read_text())["pages"]:
-                    if str(p.get("n") or "").isdigit():
-                        idx.setdefault(int(p["n"]), int(p["i"]))
-            self._pages[vol] = idx
-        return self._pages[vol]
+            runs: list[dict[int, int]] = [{}]
+            last = 0
+            for p in json.loads(f.read_text())["pages"] if f.exists() else []:
+                if str(p.get("n") or "").isdigit():
+                    n = int(p["n"])
+                    if n < last - 20:  # the pages start again
+                        runs.append({})
+                    runs[-1].setdefault(n, int(p["i"]))
+                    last = n
+            self._runs[vol] = runs
+            whole: dict[int, int] = {}
+            for r in runs:
+                whole = r | whole
+            self._pages[vol] = whole
+        return self._runs[vol][part - 1] if part else self._pages[vol]
+
+    def twice(self, vol: str) -> set[int]:
+        """Printed pages the volume has more than once: such a number alone does not name a page."""
+        self.page_index(vol)
+        seen = Counter(n for r in self._runs[vol] for n in r)
+        return {n for n, k in seen.items() if k > 1}
 
     _pages: dict
+    _runs: dict
 
 
 def _volume_labels(root: Path) -> dict[str, str]:
@@ -125,7 +140,7 @@ def _volume_labels(root: Path) -> dict[str, str]:
 
 def load(ed: str) -> Edition:
     e = Edition(ed)
-    e._pages = {}
+    e._pages, e._runs = {}, {}
     e.labels = _volume_labels(e.root)
     short = CONFIG["editionen"][ed]["kurz"]
     e.labels = {v: (x if x.startswith(short) else f"{short} {x}") for v, x in e.labels.items()}

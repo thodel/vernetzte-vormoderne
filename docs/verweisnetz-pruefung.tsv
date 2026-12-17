@@ -1,0 +1,892 @@
+stichprobe	nr	schicht	umfang	von	nach	stufe	art	zitat	seite	urteil	fehler
+1	1	qw>qw	8281	QW_I_1/175	QW_I_1/173	stueck	verweis	S. Nr. 173		richtig	
+1	2	qw>qw	8281	QW_I_3a/1002	QW_I_3a/263	stueck	verweis	Vgl. Nr. 263		richtig	
+1	3	qw>qw	8281	QW_I_3a/414	QW_I_3a/628	stueck	verweis	vgl. Nr. 628		richtig	
+1	4	qw>qw	8281	QW_I_1/1431	QW_I_1/1425	stueck	verweis	S. Nr. 1425		richtig	
+1	5	qw>qw	8281	QW_I_2/649	QW_I_2/249	stueck	verweis	S. Nr. 249		richtig	
+1	6	qw>qw	8281	QW_I_3a/324	QW_I_3a/234	stueck	verweis	Vgl. Nr. 234		richtig	
+1	7	qw>qw	8281	QW_I_1/975	QW_I_1/622	stueck	verweis	vgl. Nr. 622		richtig	
+1	8	qw>qw	8281	QW_I_1/1275	QW_I_1/1375	stueck	verweis	vgl. Nr. 1375		richtig	
+1	9	qw>qw	8281	QW_I_2/953	QW_I_2/926	stueck	verweis	s. Nr. 926		richtig	
+1	10	qw>qw	8281	QW_I_1/1323	QW_I_1/1303	stueck	verweis	S. Nr. 1303		richtig	
+1	11	qw>qw	8281	QW_I_1/158	QW_I_1/178	stueck	verweis	Vgl. unten Nr. 178		richtig	
+1	12	qw>qw	8281	QW_I_3a/272	QW_I_3a/72	stueck	verweis	Vgl. Nr. 72		richtig	
+1	13	qw>qw	8281	QW_I_3a/935	QW_I_3a/446	stueck	verweis	vgl. Nr. 446		richtig	
+1	14	qw>qw	8281	QW_I_3a/396	QW_I_3a/299	stueck	verweis	vgl. Nr. 299		richtig	
+1	15	qw>qw	8281	QW_I_3a/997	QW_I_3a/959	stueck	verweis	vgl. Nr. 959		richtig	
+1	16	qw>qw	8281	QW_I_2/474	QW_I_2/335	stueck	verweis	S. Nr. 335		richtig	
+1	17	qw>qw	8281	QW_I_3a/975	QW_I_3a/638	stueck	verweis	vgl. Nr. 638		richtig	
+1	18	qw>qw	8281	QW_I_2/1615	QW_I_2/1611	stueck	verweis	S. Nr. 1611		richtig	
+1	19	qw>qw	8281	QW_I_1/458	QW_I_1/439	stueck	verweis	s. oben Nr. 439		richtig	
+1	20	qw>qw	8281	QW_I_3a/402	QW_I_3a/656	stueck	verweis	vgl. Nr. 656		richtig	
+1	21	qw>qw	8281	QW_I_3a/745	QW_I_3a/21	stueck	verweis	vgl. Nr. 21		richtig	
+1	22	qw>qw	8281	QW_I_1/104	QW_I_1/69	stueck	verweis	s. Nr. 69		richtig	
+1	23	qw>qw	8281	QW_I_2/277	QW_I_2/358	stueck	verweis	s. Nr. 358		richtig	
+1	24	qw>qw	8281	QW_I_2/197	QW_I_2/13	stueck	verweis	S. Nr. 13		richtig	
+1	25	qw>qw	8281	QW_I_2/112	QW_I_2/76	stueck	verweis	S. Nr. 76		richtig	
+1	26	qw>qw	8281	QW_I_2/1053	QW_I_1/1062	stueck	verweis	s. Bd. I, Nr. 1062		richtig	
+1	27	qw>qw	8281	QW_I_3a/122	QW_I_3a/129	stueck	verweis	vgl. Nr. 129		richtig	
+1	28	qw>qw	8281	QW_I_1/363	QW_I_1/334	stueck	verweis	S. Nr. 334		richtig	
+1	29	qw>qw	8281	QW_I_2/185	QW_I_1/335	stueck	verweis	Vgl. dazu Bd. I, Nr. 335		richtig	
+1	30	qw>qw	8281	QW_I_1/1264	QW_I_1/1263	stueck	verweis	s. Nr. 1263		richtig	
+1	31	qw>qw	8281	QW_I_1/417	QW_I_1/158	stueck	verweis	S. Nr. 158		richtig	
+1	32	qw>qw	8281	QW_I_3a/730	QW_I_3a/261	stueck	verweis	vgl. Nr. 261		richtig	
+1	33	qw>qw	8281	QW_I_2/1646	QW_I_2/1414	stueck	verweis	S. Nr. 1414		richtig	
+1	34	qw>qw	8281	QW_I_1/1695	QW_I_1/1625	stueck	verweis	Vgl. Nr. 1625		richtig	
+1	35	qw>qw	8281	QW_I_2/750	QW_I_2/603	stueck	verweis	Vgl. Nr. 603		richtig	
+1	36	qw>qw	8281	QW_I_3a/468	QW_I_3a/19	stueck	verweis	Vgl. Nr. 19		richtig	
+1	37	qw>qw	8281	QW_I_1/1096	QW_I_1/732	stueck	verweis	s. Nr. 732		richtig	
+1	38	qw>qw	8281	QW_I_3a/946	QW_I_3a/337	stueck	verweis	Vgl. Nr. 337		richtig	
+1	39	qw>qw	8281	QW_I_1/1689	QW_I_1/1510	stueck	verweis	Vgl. Nr. 1510		richtig	
+1	40	qw>qw	8281	QW_I_3a/1012	QW_I_3a/79	stueck	verweis	vgl. Nr. 79		richtig	
+1	41	qw>qw	8281	QW_I_3a/323	QW_I_3a/412	stueck	verweis	s. Nr. 412		richtig	
+1	42	qw>qw	8281	QW_I_1/1421	QW_I_1/263	stueck	verweis	S. Nr. 263		richtig	
+1	43	qw>qw	8281	QW_I_3a/605	QW_I_3a/87	stueck	verweis	Vgl. Nr. 87		richtig	
+1	44	qw>qw	8281	QW_I_3a/478	QW_I_3a/490	stueck	verweis	vgl. Nr. 425 und 490		richtig	
+1	45	qw>qw	8281	QW_I_3a/930	QW_I_3a/488	stueck	verweis	Vgl. Nr. 488		richtig	
+1	46	qw>qw	8281	QW_I_3a/605	QW_I_3a/477	stueck	verweis	vgl. Nr. 477		richtig	
+1	47	qw>qw	8281	QW_I_1/130	QW_I_1/128	stueck	verweis	s. Nr. 128		richtig	
+1	48	qw>qw	8281	QW_I_3a/83	QW_I_3a/73	stueck	verweis	Vgl. Nr. 73		richtig	
+1	49	qw>qw	8281	QW_I_2/1246	QW_I_2/1205	stueck	verweis	s. Nr. 1205		richtig	
+1	50	qw>qw	8281	QW_I_3a/479	QW_I_3a/800	stueck	verweis	vgl. Nr. 800		richtig	
+1	51	qw>qw	8281	QW_I_3a/297	QW_I_3a/468	stueck	verweis	Vgl. Nr. 312, 313, 468		richtig	
+1	52	qw>qw	8281	QW_I_2/342	QW_I_2/176	stueck	verweis	Vgl. Nr. 176		richtig	
+1	53	qw>qw	8281	QW_I_2/349	QW_I_2/169	stueck	verweis	S. Nr. 169		richtig	
+1	54	qw>qw	8281	QW_I_3a/884	QW_I_3a/227	stueck	verweis	vgl. Nr. 227 und 363		richtig	
+1	55	qw>qw	8281	QW_I_3a/238	QW_I_3a/150	stueck	verweis	Vgl. Nr. 150		richtig	
+1	56	qw>qw	8281	QW_I_3a/957	QW_I_3a/122	stueck	verweis	vgl. Nr. 122		richtig	
+1	57	qw>qw	8281	QW_I_2/1410	QW_I_2/1409	stueck	verweis	S. Nr. 1409		richtig	
+1	58	qw>qw	8281	QW_I_1/1411	QW_I_1/1410	stueck	verweis	s. Nr. 1410		richtig	
+1	59	qw>qw	8281	QW_I_2/1050	QW_I_1/1092	stueck	verweis	s. Bd. I, Nr. 1092		richtig	
+1	60	qw>qw	8281	QW_I_3a/866	QW_I_3a/94	stueck	verweis	vgl. Nr. 94		richtig	
+1	61	qsg>qsg	1388	QSG_AF_20/422	QSG_AF_20/415	stueck	verweis	Vgl. oben Nr. 415		richtig	
+1	62	qsg>qsg	1388	QSG_AF_25/243	QSG_AF_25/241	stueck	verweis	Vgl. Nr. 241		richtig	
+1	63	qsg>qsg	1388	QSG_AF_24/140	QSG_AF_24/129	stueck	verweis	Vgl. Nr. 129		richtig	
+1	64	qsg>qsg	1388	QSG_AF_16/76	QSG_AF_16/62	stueck	verweis	Vergl. Nr. 58, 61, 62, 74		richtig	
+1	65	qsg>qsg	1388	QSG_AF_20/118	QSG_AF_20/113	stueck	verweis	S. oben Nr. 113		richtig	
+1	66	qsg>qsg	1388	QSG_AF_20/C-C.9	QSG_AF_20/118	stueck	verweis	Vgl. Nr. 118		richtig	
+1	67	qsg>qsg	1388	QSG_AF_20/652	QSG_AF_20/110	stueck	verweis	Vgl. oben Nr. 110		richtig	
+1	68	qsg>qsg	1388	QSG_AF_20/284	QSG_AF_20/277	stueck	verweis	Vgl. oben Nr. 277		richtig	
+1	69	qsg>qsg	1388	QSG_AF_16/309	QSG_AF_16/307	stueck	verweis	Vergl. Nr. 307		richtig	
+1	70	qsg>qsg	1388	QSG_AF_23/313	QSG_AF_23/2	stueck	verweis	S. oben Nr. 251,2		falsch	Anmerkung als Nummer gelesen
+1	71	qsg>qsg	1388	QSG_AF_13/S3	QSG_AF_03	seite	verweis	Quellen z. Schweiz. Gesch. III, 20	20	falsch	QSG 3, falscher Teil
+1	72	qsg>qsg	1388	QSG_AF_04/362	QSG_AF_04/340	stueck	verweis	Vergl. Nr. 340		richtig	
+1	73	qsg>qsg	1388	QSG_AF_23/134	QSG_AF_23/131	stueck	verweis	Vgl. Nr. 128, 129, 131		richtig	
+1	74	qsg>qsg	1388	QSG_AF_20/255	QSG_AF_20/266	stueck	verweis	Vgl. unten Nr. 266		richtig	
+1	75	qsg>qsg	1388	QSG_AF_04/78	QSG_AF_04/73	stueck	verweis	oben Nr. 73		richtig	
+1	76	qsg>qsg	1388	QSG_AF_14/47	QSG_AF_03	seite	verweis	Quellen zur Schweiz. Geschichte III, 2	2	falsch	QSG 3, falscher Teil
+1	77	qsg>qsg	1388	QSG_AF_23/136	QSG_AF_23/135	stueck	verweis	Vgl. Nr. 135		richtig	
+1	78	qsg>qsg	1388	QSG_AF_23/251	QSG_AF_23/1	stueck	verweis	vgl. Nr. 243, 1		falsch	Anmerkung als Nummer gelesen
+1	79	qsg>qsg	1388	QSG_AF_20/C-C.9	QSG_AF_20/98	stueck	verweis	Vgl. oben Nr. 98		richtig	
+1	80	qsg>qsg	1388	QSG_AF_20/60	QSG_AF_20/58	stueck	verweis	oben Nr. 58		richtig	
+1	81	qsg>qsg	1388	QSG_AF_20/577	QSG_AF_20/575	stueck	verweis	S. oben Nr. 575		richtig	
+1	82	qsg>qsg	1388	QSG_AF_20/426	QSG_AF_20/413	stueck	verweis	Vgl. oben Nr. 413		richtig	
+1	83	qsg>qsg	1388	QSG_AF_24/704	QSG_AF_24/706	stueck	verweis	vgl. Nr. 706		richtig	
+1	84	qsg>qsg	1388	QSG_AF_20/594	QSG_AF_20/592	stueck	verweis	Vgl. Nr. 592		richtig	
+1	85	qsg>qsg	1388	QSG_AF_20/256	QSG_AF_20/175	stueck	verweis	Vgl. oben Nr. 175		richtig	
+1	86	qsg>qsg	1388	QSG_AF_20/C-C.3	QSG_AF_20/14	stueck	regest	oben Nr. 14		richtig	
+1	87	qsg>qsg	1388	QSG_AF_20/246	QSG_AF_20/208	stueck	verweis	vgl. oben Nr. 208		richtig	
+1	88	qsg>qsg	1388	QSG_AF_21/421	QSG_AF_21/424	stueck	verweis	Vergl. auch Nr. 424		richtig	
+1	89	qsg>qsg	1388	QSG_AF_20/482	QSG_AF_20/479	stueck	verweis	Vgl. Nr. 479		richtig	
+1	90	qsg>qsg	1388	QSG_AF_20/414	QSG_AF_20/403	stueck	verweis	Vgl. oben Nr. 403		richtig	
+1	91	qsg>qsg	1388	QSG_AF_20/453	QSG_AF_20/457	stueck	verweis	unten Nr. 457		richtig	
+1	92	qsg>qsg	1388	QSG_AF_20/167	QSG_AF_20/164	stueck	verweis	oben Nr. 164		richtig	
+1	93	qsg>qsg	1388	QSG_AF_20/709	QSG_AF_20/687	stueck	verweis	vgl. oben Nr. 687		richtig	
+1	94	qsg>qsg	1388	QSG_AF_20/641	QSG_AF_20/76	stueck	verweis	Vgl. oben Nr. 76		richtig	
+1	95	qsg>qsg	1388	QSG_AF_20/697	QSG_AF_20/95	stueck	verweis	Vgl. oben Nr. 95		richtig	
+1	96	qsg>qsg	1388	QSG_AF_20/597	QSG_AF_20/593	stueck	verweis	s. oben Nr. 593		richtig	
+1	97	qsg>qsg	1388	QSG_AF_20/440	QSG_AF_20/10	stueck	verweis	Vgl. oben Nr. 10		richtig	
+1	98	qsg>qsg	1388	QSG_AF_20/464	QSG_AF_20/454	stueck	verweis	Vgl. oben Nr. 454		richtig	
+1	99	qsg>qsg	1388	QSG_AF_21/366	QSG_AF_21/368	stueck	verweis	Vergl. Nr. 368		richtig	
+1	100	qsg>qsg	1388	QSG_AF_20/437	QSG_AF_20/426	stueck	verweis	Vgl. dazu oben Nr. 426		richtig	
+1	101	qsg>qsg	1388	QSG_AF_25/374	QSG_AF_25/371	stueck	verweis	Vgl. Nr. 371		richtig	
+1	102	qsg>qsg	1388	QSG_AF_23/312	QSG_AF_23/314	stueck	verweis	Vgl. Nr. 314		richtig	
+1	103	qsg>qsg	1388	QSG_AF_20/250	QSG_AF_20/236	stueck	verweis	Vgl. oben Nr. 236		richtig	
+1	104	qsg>qsg	1388	QSG_AF_20/681	QSG_AF_20/661	stueck	verweis	oben Nr. 661		richtig	
+1	105	qsg>qsg	1388	QSG_AF_20/379	QSG_AF_20/363	stueck	verweis	oben Nr. 363		richtig	
+1	106	ssrq>ssrq	872	BE_II_9/6	BE_I_7.2	seite	verweis	RQ Bern VII 815	815	richtig	
+1	107	ssrq>ssrq	872	BE_II_5/128b	BE_II_4/133	stueck	druck	RQ Konolfingen 341 Nr. 133	341	richtig	
+1	108	ssrq>ssrq	872	BE_I_7.1/12k	BE_II_3	seite	verweis	RQ Saanen 267 N 120	267	richtig	
+1	109	ssrq>ssrq	872	BE_II_11/352	BE_II_4/199	stueck	druck	RQ Konolfingen, 531 Nr. 199	531	richtig	
+1	110	ssrq>ssrq	872	BE_I_5/20i-alpha	BE_II_4/49	stueck	verweis	RQ Konolfingen 92 N 49	92	richtig	
+1	111	ssrq>ssrq	872	BE_II_9/6	BE_I_7.2	seite	verweis	RQ Bern VII 756	756	richtig	
+1	112	ssrq>ssrq	872	BE_II_7/166	BE_II_6/333	stueck	regest	RQ Interlaken-Unterseen 585 N 333	585	richtig	
+1	113	ssrq>ssrq	872	BE_II_5/37	BE_I_1_und_2	band	verweis	RQ Bern I		richtig	
+1	114	ssrq>ssrq	872	BE_I_7.1/8t	BE_II_4	seite	druck	RQ Konolfingen 588	588	richtig	
+1	115	ssrq>ssrq	872	BE_II_9/309	BE_II_8/244a	stueck	druck	RQ Emmental Nr. 244a		richtig	
+1	116	ssrq>ssrq	872	TG_I_1-2/2-16	SG_II_2_1	band	druck	SSRQ SG II/2/1		richtig	
+1	117	ssrq>ssrq	872	BE_II_11/324	BE_II_4/183	stueck	druck	RQ Konolfingen, 495 Nr. 183	495	richtig	
+1	118	ssrq>ssrq	872	BE_I_8.2/256ad	BE_II_4/252	stueck	druck	RQ Konolfingen 624 N 252	624	richtig	
+1	119	ssrq>ssrq	872	BE_II_5/164a	BE_II_4/189	stueck	druck	RQ Konolfingen 506 Nr. 189	506	richtig	
+1	120	ssrq>ssrq	872	BE_II_11/354d	BE_II_4/197	stueck	druck	RQ Konolfingen, 528 Nr. 197	528	richtig	
+1	121	ssrq>ssrq	872	BE_I_4.1/184f	BE_II_5/77b	stueck	druck	RQ Laupen 126 Nr. 77b	126	richtig	
+1	122	ssrq>ssrq	872	BE_II_8/411b	BE_II_4/240	stueck	druck	RQ Konolfingen 586 Nr. 240	586	richtig	
+1	123	ssrq>ssrq	872	BE_I_5/B_2-2	BE_I_1_und_2	seite	verweis	RQ Bern I 111 f. N 170	111	falsch	Seite der Erstausgabe (RQ Bern I)
+1	124	ssrq>ssrq	872	BE_I_9.2/209	BE_II_4/108	stueck	verweis	RQ Konolfingen 263 Nr 108	263	richtig	
+1	125	ssrq>ssrq	872	BE_I_8.1/125c	BE_II_6	band	verweis	RQ Interlaken		richtig	
+1	126	ssrq>ssrq	872	BE_II_11/620b	BE_II_6/284	stueck	druck	RQ Interlaken, 516 Nr. 284	516	richtig	
+1	127	ssrq>ssrq	872	BE_I_5/79	BE_I_1_und_2	seite	verweis	RQ Bern I 198 N 317	198	falsch	Seite der Erstausgabe (RQ Bern I)
+1	128	ssrq>ssrq	872	BE_I_4.2/192a	GE_2/628	stueck	verweis	RQ Genf II 265 Nr. 628	265	richtig	
+1	129	ssrq>ssrq	872	BE_II_8/419	BE_II_4/231	stueck	druck	RQ Konolfingen 576 Nr. 231	576	richtig	
+1	130	ssrq>ssrq	872	BE_I_4.1/136e	BE_I_3/135	stueck	verweis	SSRQ BE I/3, Nr. 135		richtig	
+1	131	ssrq>ssrq	872	BE_I_8.2/236f	BE_II_5	band	druck	RQ Laupen		richtig	
+1	132	ssrq>ssrq	872	BE_I_8.1/146	BE_II_4/231	stueck	verweis	RQ Konolfingen 576 N 231	576	richtig	
+1	133	ssrq>ssrq	872	BE_I_9.2/298	GE_4/1647	stueck	verweis	RQ Genf IV 52f Nr 1647	52	richtig	
+1	134	ssrq>ssrq	872	BE_I_7.1/40p	BE_II_4	seite	verweis	RQ Konolfingen 597–602, N 240	597	richtig	
+1	135	ssrq>ssrq	872	BE_II_5/46ac	BE_II_4/35	stueck	druck	RQ Konolfingen 62 ff. Nr. 35	62	richtig	
+1	136	ssrq>ssrq	872	BE_II_11/121	BE_II_4/118	stueck	druck	RQ Konolfingen, Nr. 118		richtig	
+1	137	ssrq>ssrq	872	BE_II_9/6	BE_I_7.2/51_Titel_XIV-2	stueck	verweis	RQ Bern VII 807	807	richtig	
+1	138	ssrq>ssrq	872	BE_I_4.1/166c	BE_I_3/102	stueck	verweis	SSRQ BE I/3, Nr. 102		richtig	
+1	139	ssrq>ssrq	872	BE_I_9.1/190	BE_II_4	band	verweis	RQ Konolfingen		richtig	
+1	140	ssrq>ssrq	872	BE_II_11/572	BE_II_6/146	stueck	druck	RQ Interlaken 247 Nr. 146	247	richtig	
+1	141	ssrq>ssrq	872	BE_I_4.1/188d	BE_II_2/43	stueck	druck	RQ Frutigen 143 Nr. 43	143	richtig	
+1	142	ssrq>ssrq	872	BE_I_4.1/172c	BE_II_4/24	stueck	verweis	RQ Konolfingen (S. 38 Nr. 24	38	richtig	
+1	143	ssrq>ssrq	872	BE_I_4.1/185a	BE_II_3/59	stueck	verweis	RQ Saanen 146 Nr. 59	146	richtig	
+1	144	ssrq>ssrq	872	BE_II_5/61	BE_II_4/48	stueck	druck	RQ Konolfingen 92 Nr. 48	92	richtig	
+1	145	ssrq>ssrq	872	Rheintal_mit_Links/45	SG_I_2_4.1/4	stueck	verweis	SSRQ, SG I/2/4.1, Nr. 4, S. 21	21	richtig	
+1	146	ssrq>ssrq	872	BE_I_7.1/2	BE_II_3/14	stueck	regest	RQ Saanen 19 N 14	19	richtig	
+1	147	ssrq>ssrq	872	BE_I_8.2/245ae	BE_II_5	band	verweis	RQ Laupen		richtig	
+1	148	ssrq>ssrq	872	BE_I_4.1/161c	BE_II_1.1/25	stueck	druck	RQ Obersimmental 65 Nr. 25	65	richtig	
+1	149	ssrq>ssrq	872	BE_I_10/91h	BE_II_6	seite	verweis	RQ Interlaken 408 Nr 198	408	richtig	
+1	150	ssrq>ssrq	872	BE_II_9/614	BE_II_8/456	stueck	druck	RQ Emmental Nr. 456		richtig	
+1	151	ssrq>ssrq	872	BE_II_9/6	BE_I_7.2/51_Titel_XX	stueck	verweis	RQ Bern VII 778	778	richtig	
+1	152	ssrq>ssrq	872	BE_II_7/146	BE_II_6/261	stueck	druck	RQ Interlaken-Unterseen 484 N 261	484	richtig	
+1	153	ssrq>ssrq	872	BE_I_4.1/172d	BE_I_1_und_2/C	stueck	verweis	RQ Bern I 209 ff.	209	falsch	Seite der Erstausgabe (RQ Bern I)
+1	154	ssrq>ssrq	872	BE_II_9/6	BE_I_7.2/51_Titel_XIII	stueck	verweis	RQ Bern VII 758	758	richtig	
+1	155	ssrq>ssrq	872	BE_II_10/431	BE_II_8	band	druck	RQ Emmental Nr. 512		richtig	
+1	156	ssrq>ssrq	872	BE_I_5/20k	BE_II_3/93	stueck	verweis	RQ Saanen 201 f. N 93	201	richtig	
+1	157	ssrq>ssrq	872	BE_I_9.2/224e	BE_II_5/95c	stueck	druck	RQ Laupen 152 Nr 95c	152	richtig	
+1	158	ssrq>ssrq	872	BE_II_10/60	BE_II_9/273	stueck	verweis	RQ Burgdorf Nr. 273		richtig	
+1	159	ssrq>ssrq	872	BE_I_6.1/16k	BE_II_5/101	stueck	verweis	RQ Laupen 177 ff. N 101	177	richtig	
+1	160	ssrq>ssrq	872	BE_II_6/285	BE_II_2/78	stueck	druck	RQ Frutigen 217 Nr. 78	217	richtig	
+1	161	ssrq>qsg	88	AG_I_4/2-2	QSG_AF_14	band	druck	Quellen z. Schweiz. Geschichte XIV		richtig	
+1	162	ssrq>qsg	88	AG_II_1/12c	QSG_AF_15_1/4.6.1	stueck	verweis	Habsb. Urbar II 1 672	672	richtig	
+1	163	ssrq>qsg	88	SH_I_1/171_b	QSG_AF_18	seite	verweis	QSG XVIII S. 174	174	richtig	
+1	164	ssrq>qsg	88	ZG_1.1/248	QSG_AF_15_1/4.6.1	stueck	verweis	QSG XV, 1, 606	606	richtig	
+1	165	ssrq>qsg	88	AG_II_1/269	QSG_AF_14/25	stueck	verweis	Habsb. Urbar I 171	171	richtig	
+1	166	ssrq>qsg	88	ZG_1.1/223	QSG_AF_15_1	seite	druck	Habsb. Urbar II, 1, S. 170– 171	170	richtig	
+1	167	ssrq>qsg	88	ZG_1.1/255	QSG_AF_15_1/1.1.1	stueck	regest	QSG XV, 1	1	falsch	Teilband als Seite gelesen
+1	168	ssrq>qsg	88	BE_I_4.1/140d	QSG_AF_14	band	verweis	Quellen zur Schweiz. Geschichte XIV 1894		richtig	
+1	169	ssrq>qsg	88	AG_I_1/1	QSG_AF_14	band	verweis	Quellen z. Schweiz. Gesch. XIV		richtig	
+1	170	ssrq>qsg	88	SH_I_1/70	QSG_AF_18	seite	verweis	QSG XVIII S. 51	51	richtig	
+1	171	ssrq>qsg	88	ZG_1.1/224	QSG_AF_15_1/2.13	stueck	druck	Habsb. Urbar II, 1, 193–194	193	richtig	
+1	172	ssrq>qsg	88	AG_I_1/6	QSG_AF_14	band	druck	Quellen z. Schweiz. Gesch. XIV		richtig	
+1	173	ssrq>qsg	88	AG_II_3/120	QSG_AF_03	seite	verweis	Quellen z. Schweiz. Gesch. III1 121	121	richtig	
+1	174	ssrq>qsg	88	AG_II_1/12c	QSG_AF_15_1/2.16.1	stueck	verweis	Habsb. Urbar II 1 199	199	richtig	
+1	175	ssrq>qsg	88	SH_I_1/34	QSG_AF_15_1/1.1.1	stueck	verweis	QSG XV, 1	1	falsch	Teilband als Seite gelesen
+1	176	ssrq>qsg	88	VD_B_1/81	QSG_AF_21	band	verweis	Quellen zur Schweizer Geschichte, XXI, n° 15		richtig	
+1	177	ssrq>qsg	88	ZG_1.1/256	QSG_AF_15_1/4.2	stueck	regest	QSG XV, 1, 408 ff.	408	richtig	
+1	178	ssrq>qsg	88	ZG_1.1/59	QSG_AF_03	seite	druck	QSG III, 67	67	falsch	QSG 3, falscher Teil
+1	179	ssrq>qsg	88	AG_II_1/15-3	QSG_AF_15_1/5.1	stueck	verweis	Habsb. Urbar II 763	763	richtig	
+1	180	ssrq>qsg	88	ZG_1.1/225	QSG_AF_14	seite	druck	Habsb. Urbar I, S. 149–154	149	richtig	
+1	181	ssrq>qsg	88	ZG_1.1/226	QSG_AF_14	band	druck	QSG XIV		richtig	
+1	182	ssrq>qsg	88	ZG_1.1/56	QSG_AF_03	seite	druck	QSG III, 27	27	falsch	QSG 3, falscher Teil
+1	183	ssrq>qsg	88	BE_I_6.1/9C	QSG_AF_01/T-68	stueck	verweis	Quellen zur Schweizer Geschichte I (1877) 262ff.	262	richtig	
+1	184	ssrq>qsg	88	GR_B_II_2/470	QSG_AF_04	band	regest	QSG IV		falsch	Neue Folge
+1	185	ssrq>qsg	88	ZH_NF_II_1/118	QSG_AF_14/38	stueck	verweis	HU I S. 249 f.	249	richtig	
+1	186	ssrq>werk	6894	LU_I_1/282	segesser	stelle	verweis	Segesser, Rechtsgeschichte 2,505 Anm. 2		richtig	
+1	187	ssrq>werk	6894	BE_I_11/195	stecktob	stelle	druck	Steck und Tobler 1236 Nr 2750		richtig	
+1	188	ssrq>werk	6894	Registrum_Lombardorum/411	frb	stelle	druck	FRB 8, p. 153 n° 417		richtig	
+1	189	ssrq>werk	6894	GL_1.1/51	blumer	stelle	druck	Blumer I Nr. 121		richtig	
+1	190	ssrq>werk	6894	GR_B_III_1_34/383	idiot	stelle	verweis	Idiot. 14		richtig	
+1	191	ssrq>werk	6894	BE_II_3/66	gremaud	stelle	verweis	Gremaud II 170 Nr. 270		falsch	anderes Werk (Monuments Gruyère)
+1	192	ssrq>werk	6894	SO_I_1/96	sowobl	stelle	druck	SWB 1811, S. 372		richtig	
+1	193	ssrq>werk	6894	LU_I_2/210	segesser	stelle	verweis	Segesser, Rechtsgeschichte 2,563 Anm. 1		richtig	
+1	194	ssrq>werk	6894	ZG_1.1/213	ubzh	stelle	druck	UZ III, Nr. 1182		richtig	
+1	195	ssrq>werk	6894	BE_I_4.1/185h	anshelm	stelle	verweis	ANSHELM II 427		richtig	
+1	196	ssrq>werk	6894	ZG_1.1/56	reghabsb	stelle	regest	Steinacker 16		richtig	
+1	197	ssrq>werk	6894	ZG_1.1/78	koppgesch	stelle	regest	Kopp, Gesch. II, 1, 228		richtig	
+1	198	ssrq>werk	6894	Rheintal_mit_Links/1-4	csg	stelle	literatur	CS VII, Nr. 4101		richtig	
+1	199	ssrq>werk	6894	GL_1.1/112C	strickler	stelle	verweis	Strickler II Nr. 503		richtig	
+1	200	ssrq>werk	6894	LU_I_2/35	segesser	stelle	verweis	Segesser, Rechtsgeschichte 2,211 Anm. 1		richtig	
+1	201	ssrq>werk	6894	AG_II_1/22-3	ubbs	stelle	verweis	UB Basel II		richtig	
+1	202	ssrq>werk	6894	Registrum_Lombardorum/727	frb	stelle	druck	FRB 8, p. 240 n° 644		richtig	
+1	203	ssrq>werk	6894	Registrum_Lombardorum/538	frb	stelle	druck	FRB 8, p. 179 n° 495		richtig	
+1	204	ssrq>werk	6894	GR_B_III_1_34/750	thommen	stelle	regest	Thommen V, Nr. 275		richtig	
+1	205	ssrq>werk	6894	LU_I_1/128	segesser	stelle	verweis	Segesser, Rechtsgeschichte 2, 397 Anm. 2		richtig	
+1	206	ssrq>werk	6894	Entlebuch_mit_Links/30	segesser	stelle	druck	Segesser, Rechtsgeschichte, Bd. 2, S. 644		richtig	
+1	207	ssrq>werk	6894	BE_I_4.1/171c	anshelm	stelle	verweis	ANSHELM I. 437		richtig	
+1	208	ssrq>werk	6894	BE_I_7.1/45c	anshelm	stelle	verweis	ANSHELM V 184		richtig	
+1	209	ssrq>werk	6894	Sargans_mit_Links/55	lichn	stelle	regest	Lichnowsky, VI 499		richtig	
+1	210	ssrq>werk	6894	ZH_AF_I_2/12-4	arg	stelle	verweis	Argovia IV, 263		richtig	
+1	211	ssrq>werk	6894	ZG_1.1/1046	ubzg	stelle	verweis	UBZG Nr. 889		richtig	
+1	212	ssrq>werk	6894	GL_1.1/6C	blumer	stelle	druck	Blumer I Nr. 21		richtig	
+1	213	ssrq>werk	6894	AR_AI_1/2	ubaub	stelle	verweis	AUB 2, Nr. 2980, S. 454		richtig	
+1	214	ssrq>werk	6894	BE_I_6.1/15r	anshelm	stelle	verweis	ANSHELM V 57 ff		richtig	
+1	215	ssrq>werk	6894	ZG_1.1/92	ubzh	stelle	druck	UZ II, Nr. 585		richtig	
+1	216	ssrq>werk	6894	AG_I_5/16	koppgesch	stelle	regest	Kopp II1 550		richtig	
+1	217	ssrq>werk	6894	ZG_1.1/560	ubzg	stelle	druck	UBZG Nr. 535		richtig	
+1	218	ssrq>werk	6894	FR_I_1_1/5	frb	stelle	druck	FRB II 260		richtig	
+1	219	ssrq>werk	6894	ZG_1.1/229	ubzh	stelle	druck	UZ XI, Nr. 4519		richtig	
+1	220	ssrq>werk	6894	ZG_1.1/8	gfr	stelle	druck	Gfd 8, 8		richtig	
+1	221	ssrq>werk	6894	LU_II_2.1/5	segesser	stelle	verweis	Segesser, Rechtsgeschichte, Bd. 1, 624		richtig	
+1	222	ssrq>werk	6894	GR_A_1/I_Die_Lex_Romana_Curiensis_mit-27	mgh	stelle	verweis	MG LL. V, S. 83		richtig	
+1	223	ssrq>werk	6894	ZG_1.1/48	regeins	stelle	regest	Reg. Einsiedeln 333		richtig	
+1	224	ssrq>werk	6894	ZG_1.1/119	ubzh	stelle	druck	UZ XI, Nr. 4047		richtig	
+1	225	ssrq>werk	6894	ZG_1.2/1502	ubzg	stelle	regest	UBZG Nr. 1162		richtig	
+1	226	ssrq>werk	6894	Sargans_mit_Links/91	wegelin	stelle	regest	Wegelin, 800		richtig	
+1	227	ssrq>werk	6894	AR_AI_1/2	ubaub	stelle	verweis	AUB 2, S. 379, Nr. 2742		richtig	
+1	228	ssrq>werk	6894	Rheintal_mit_Links/1-4	csg	stelle	druck	CS VII, Nr. 4179		richtig	
+1	229	ssrq>werk	6894	LU_I_1/27	gfr	stelle	druck	Gfr. 11		richtig	
+1	230	ssrq>werk	6894	SH_I_1/31	regimp	stelle	regest	Reg. imp. VIII 587		richtig	
+1	231	ssrq>werk	6894	ZH_AF_I_2/9-9	arg	stelle	verweis	Argovia IV, 433		richtig	
+1	232	ssrq>werk	6894	SO_I_1/59	sowobl	stelle	druck	SWB 1814, S. 223		richtig	
+1	233	ssrq>werk	6894	BE_I_6.1/16o	stecktob	stelle	druck	STECK und TOBLER 462 N 1282		richtig	
+1	234	ssrq>werk	6894	SH_I_1/72	regimp	stelle	regest	Reg. imp. VIII		richtig	
+1	235	ssrq>werk	6894	GL_1.1/1E	blumer	stelle	druck	Blumer I		richtig	
+1	236	ssrq>werk	6894	Rheintal_mit_Links/12	ubsg	stelle	druck	UBSG V, Nr. 2696		richtig	
+1	237	ssrq>werk	6894	SG_II_2_1/26	csg	stelle	druck	CS IX, 5501		richtig	
+1	238	ssrq>werk	6894	ZG_1.1/262	gfr	stelle	druck	Gfd 8, 251		richtig	
+1	239	ssrq>werk	6894	Hinterrhein_mit_Links/60	idiot	stelle	verweis	Idiot. XIV		richtig	
+1	240	ssrq>werk	6894	AG_I_2.1/146	asg	stelle	regest	Arch. f. Schw. Gesch. II 175 f		richtig	
+1	241	ssrq>werk	6894	ZG_1.1/48	rec	stelle	regest	REC II, 5827		richtig	
+1	242	ssrq>werk	6894	ZG_1.1/150	gfr	stelle	regest	Gfd 1, 366		richtig	
+1	243	ssrq>werk	6894	Bischofszell_Teil_2/18	csg	stelle	druck	Chartularium Sangallense VIII, Nr. 4841, S. 57 f		richtig	
+1	244	ssrq>werk	6894	SH_I_1/50	anz	stelle	verweis	Anz. f. Schweiz. Gesch. XVII, 1919 S. 112f		richtig	
+1	245	ssrq>werk	6894	BE_I_13/7	frb	stelle	druck	FRB III, 626 Nr. 637		richtig	
+1	246	qw>werk	11650	QW_I_1/9	gfr	stelle	druck	Gfr. 1,155 ff		richtig	
+1	247	qw>werk	11650	QW_I_3a/361	gfr	stelle	verweis	Gfr. 4, S. 104		richtig	
+1	248	qw>werk	11650	QW_I_2/669	mgh	stelle	druck	MG. Constitut. IV2, Nr. 1137		richtig	
+1	249	qw>werk	11650	QW_I_2/864	thommen	stelle	druck	Thommen I, Nr. 248		richtig	
+1	250	qw>werk	11650	QW_I_2/1440	ubzh	stelle	regest	Urk. Zürich XI, Nr. 4171		richtig	
+1	251	qw>werk	11650	QW_III_3/185	gfr	stelle	verweis	Gfd. 22 (1867) 159		richtig	
+1	252	qw>werk	11650	QW_I_1/770	rec	stelle	regest	Ladewig 1905		richtig	
+1	253	qw>werk	11650	QW_I_1/477	koppgesch	stelle	verweis	Kopp, Gesch. II 1, 142 ff		richtig	
+1	254	qw>werk	11650	QW_I_2/1234	gfr	stelle	verweis	Gfr. 45, 111		richtig	
+1	255	qw>werk	11650	QW_I_3a/389	hbls	stelle	verweis	HBLex. 3, S. 738		richtig	
+1	256	qw>werk	11650	QW_I_3a/721	idiot	stelle	verweis	Idiotikon 1		richtig	
+1	257	qw>werk	11650	QW_I_2/885	oechsli	stelle	regest	Oe. 570		richtig	
+1	258	qw>werk	11650	QW_I_2/147	oechsli	stelle	regest	Oe. 404		richtig	
+1	259	qw>werk	11650	QW_I_1/1442	idiot	stelle	verweis	Idiotikon II 1746		richtig	
+1	260	qw>werk	11650	QW_I_2/607	ubberom	stelle	druck	Urk. Berom. I, Nr. 299		richtig	
+1	261	qw>werk	11650	QW_I_1/427	reghabsb	stelle	regest	Steinacker 185		richtig	
+1	262	qw>werk	11650	QW_I_1/573	frb	stelle	verweis	Fontes rer. Bern. II, Nr. 336		richtig	
+1	263	qw>werk	11650	QW_I_2/1392	gfr	stelle	druck	Gfr. 52, 252		richtig	
+1	264	qw>werk	11650	QW_I_1/203	ubberom	stelle	druck	Urk. Berom. I, Nr. 11		richtig	
+1	265	qw>werk	11650	QW_II_2/engelberg-2	gfr	stelle	verweis	Gfr. 53, 137		richtig	
+1	266	qw>werk	11650	QW_I_1/431	gfr	stelle	druck	Gfr. 11, 105		richtig	
+1	267	qw>werk	11650	QW_I_1/1024	regimp	stelle	regest	Reg. imp. V², 5453		richtig	
+1	268	qw>werk	11650	QW_II_2/engelberg-3	gfr	stelle	verweis	Gfr. 51, 142		richtig	
+1	269	qw>werk	11650	QW_I_3a/695	frb	stelle	verweis	Fontes 7		richtig	
+1	270	qw>werk	11650	QW_I_1/548	ubberom	stelle	regest	Urk. Berom. I, Nr. 69		richtig	
+1	271	qw>werk	11650	QW_I_1/1434	rec	stelle	regest	Ladewig 2608		richtig	
+1	272	qw>werk	11650	QW_I_3a/531	rec	stelle	verweis	Reg. ep. Const. 2 Nr. 4678		richtig	
+1	273	qw>werk	11650	QW_I_2/937	koppgesch	stelle	regest	Kopp, Gesch. IV², 225 ff		richtig	
+1	274	qw>werk	11650	QW_I_2/593	hbls	stelle	verweis	HBLex. V, 90		richtig	
+1	275	qw>werk	11650	QW_I_3a/369	genhdb	stelle	verweis	Gen. Hdb. 1, S. 283 Nr. 29		richtig	
+1	276	qw>werk	11650	QW_I_2/1518	koppgesch	stelle	regest	Kopp, Gesch. V2, 221		richtig	
+1	277	qw>werk	11650	QW_I_3a/388	mgh	stelle	verweis	MG Necrol. 1, S. 349 A. 17		richtig	
+1	278	qw>werk	11650	QW_II_2/einsiedeln-3	gfr	stelle	druck	Gfr. 43, 320		richtig	
+1	279	qw>werk	11650	QW_I_1/610	koppgesch	stelle	regest	Kopp, Gesch. II1, 152		richtig	
+1	280	qw>werk	11650	QW_I_3a/88	gfr	stelle	regest	Gfr. 3, S. 81		richtig	
+1	281	qw>werk	11650	QW_I_3a/942	tschudi	stelle	druck	TSCHUDI, Chronik 1, S. 391 ff		richtig	
+1	282	qw>werk	11650	QW_I_1/480	ubzh	stelle	druck	Urk. Zürich II, Nr. 611		richtig	
+1	283	qw>werk	11650	QW_I_2/941	oechsli	stelle	regest	Oe. 589		richtig	
+1	284	qw>werk	11650	QW_I_2/1345	rec	stelle	regest	Reg. ep. Const. II, 4101		richtig	
+1	285	qw>werk	11650	QW_I_1/528	rec	stelle	regest	Ladewig 1647		richtig	
+1	286	qw>werk	11650	QW_I_2/643	genhdb	stelle	verweis	Gen. Hdb. I, 71		richtig	
+1	287	qw>werk	11650	QW_I_2/1421	genhdb	stelle	verweis	Gen. Hdb. I		richtig	
+1	288	qw>werk	11650	QW_I_3a/346	ubberom	stelle	druck	Urk. Berom. 2 Nr. 449		richtig	
+1	289	qw>werk	11650	QW_I_2/1629	gfr	stelle	verweis	Gfr. 60, 225		richtig	
+1	290	qw>werk	11650	QW_I_1/443	genhdb	stelle	verweis	Gen. Hdb. I, 133		richtig	
+1	291	qw>werk	11650	QW_I_1/1681	frb	stelle	verweis	Fontes IV, Nr. 303		richtig	
+1	292	qw>werk	11650	QW_I_3a/936	gfr	stelle	verweis	Gfr. 1, S. 4		richtig	
+1	293	qw>werk	11650	QW_I_2/1479	koppgesch	stelle	regest	Kopp, Gesch. V1, 379		richtig	
+1	294	qw>werk	11650	QW_I_1/389	gfr	stelle	druck	Gfr. 2, 161		richtig	
+1	295	qw>werk	11650	QW_I_2/675	ubzh	stelle	druck	Urk. Zürich IX, Nr. 3212		richtig	
+1	296	qw>werk	11650	QW_I_1/199	mgh	stelle	verweis	MG. SS. XVII, 280		richtig	
+1	297	qw>werk	11650	QW_I_2/1117	ubberom	stelle	druck	Urk. Berom. II, Nr. 356		richtig	
+1	298	qw>werk	11650	QW_I_2/784	koppgesch	stelle	regest	Kopp, Gesch. IV², 105		richtig	
+1	299	qw>werk	11650	QW_I_2/1477	ubzh	stelle	regest	Urk. Zürich XI, Nr. 4224		richtig	
+1	300	qw>werk	11650	QW_I_3a/926	hbls	stelle	verweis	HBLex. 4, S. 16		richtig	
+1	301	qw>werk	11650	QW_I_2/472	oechsli	stelle	regest	Oe. 480		richtig	
+1	302	qw>werk	11650	QW_I_1/1689	frb	stelle	druck	Fontes III, Nr. 531		richtig	
+1	303	qw>werk	11650	QW_I_2/1256	gfr	stelle	druck	Gfr. 17, 25		richtig	
+1	304	qw>werk	11650	QW_I_2/485	hbls	stelle	verweis	HBLex. II, 742		richtig	
+1	305	qw>werk	11650	QW_I_1/386	ubberom	stelle	druck	Urk. Berom. I, Nr. 41		richtig	
+1	306	qsg>werk	4447	QSG_AF_20/C-C.17	anshelm	stelle	verweis	Anshelm II, 189		richtig	
+1	307	qsg>werk	4447	QSG_AF_15_1/2.4.B.4	koppurk	stelle	verweis	Kopp, Urkunden I, 10		richtig	
+1	308	qsg>werk	4447	QSG_AF_15_1/4.6.2	gfr	stelle	verweis	Geschichtsfreund XX, 176		richtig	
+1	309	qsg>werk	4447	QSG_AF_14/34	gfr	stelle	verweis	Geschichtsfreund XXXV, 55 ff		richtig	
+1	310	qsg>werk	4447	QSG_AF_15_1/4.3.1	trouillat	stelle	verweis	Trouillat IV. 167		richtig	
+1	311	qsg>werk	4447	QSG_AF_15_1/4.3.4	frb	stelle	verweis	Fontes rer. Bernens. VI, 530		richtig	
+1	312	qsg>werk	4447	QSG_AF_14/55	zgor	stelle	verweis	Zeitschrift für Geschichte des Oberrheins XXXV, 469		richtig	
+1	313	qsg>werk	4447	QSG_AF_13/S3	regeins	stelle	verweis	Reg. Eins. Nr. 6		richtig	
+1	314	qsg>werk	4447	QSG_AF_15_1/4.3.3	herrgott	stelle	regest	Herrgott, Geneal. Habsburg. III, 549		richtig	
+1	315	qsg>werk	4447	QSG_AF_15_1/4.6.2	koppgesch	stelle	verweis	Kopp, Gesch. IV, 2, S. 47		richtig	
+1	316	qsg>werk	4447	QSG_AF_15_1/4.6.1	arg	stelle	verweis	Argovia X, 92 ff		richtig	
+1	317	qsg>werk	4447	QSG_AF_14/25	arg	stelle	verweis	Argovia XXI, 9 ff		richtig	
+1	318	qsg>werk	4447	QSG_AF_14/6	trouillat	stelle	verweis	Trouillat III, 627		richtig	
+1	319	qsg>werk	4447	QSG_AF_15_1/2.4.B.1	ubzh	stelle	regest	Zürcher Urkundenbuch III, 156		richtig	
+1	320	qsg>werk	4447	QSG_AF_14/36	gfr	stelle	verweis	Geschichtsfreund XXII, 20		richtig	
+1	321	qsg>werk	4447	QSG_AF_22/P.II.29	anshelm	stelle	verweis	Anshelm, III, 103		richtig	
+1	322	qsg>werk	4447	QSG_AF_03/R-7	neugart	stelle	regest	Neugart I, 354		richtig	
+1	323	qsg>werk	4447	QSG_AF_15_1/4.6.1	anz	stelle	verweis	Anzeiger f. Schweiz. Gesch. VII, 360		richtig	
+1	324	qsg>werk	4447	QSG_AF_15_1/3.B.2.a.3	ubzh	stelle	verweis	Zürcher Urkundenbuch I, 353		richtig	
+1	325	qsg>werk	4447	QSG_AF_18/57	baschron	stelle	verweis	Basler Chroniken V		richtig	
+1	326	qsg>werk	4447	QSG_AF_15_1/4.3.4	koppgesch	stelle	verweis	Kopp IV, 1. S. 262		richtig	
+1	327	qsg>werk	4447	QSG_AF_20/C-C.7	anshelm	stelle	verweis	Anshelm II, 116		richtig	
+1	328	qsg>werk	4447	QSG_AF_15_1/3.B.2.a.11	koppgesch	stelle	verweis	Kopp, Gesch. V, 2. 1, S. 659, 661		richtig	
+1	329	qsg>werk	4447	QSG_AF_15_1/4.6.1	arg	stelle	verweis	Argovia X, 219, Nr. 542		richtig	
+1	330	qsg>werk	4447	QSG_AF_14/10	zgor	stelle	regest	Zeitschrift für Gesch. des Oberrheins VI, 240		richtig	
+1	331	qsg>werk	4447	QSG_AF_15_1/4.6.1	herrgott	stelle	verweis	Herrgott, Geneal. Habsburg. III, 628		richtig	
+1	332	qsg>werk	4447	QSG_AF_07/37	mohr	stelle	verweis	Mohr, Cod. dipl. II, No. 47		richtig	
+1	333	qsg>werk	4447	QSG_AF_15_1/4.6.1	koppgesch	stelle	verweis	Kopp, Geschichte IV, 212		richtig	
+1	334	qsg>werk	4447	QSG_AF_15_1/4.3.4	arg	stelle	verweis	Argovia II, 135		richtig	
+1	335	qsg>werk	4447	QSG_AF_14/17	arg	stelle	verweis	Argovia IX, 6, 7		richtig	
+1	336	qsg>werk	4447	QSG_AF_18/183	baschron	stelle	verweis	Basler Chroniken IV, 431		richtig	
+1	337	qsg>werk	4447	QSG_AF_13/S3	regeins	stelle	verweis	Reg. Eins. 732		richtig	
+1	338	qsg>werk	4447	QSG_AF_03/R-1	neugart	stelle	verweis	Neugart Bd. II, S. 22		richtig	
+1	339	qsg>werk	4447	QSG_AF_15_1/4.3.4	frb	stelle	verweis	Fontes rer. Bernens. V, 105		richtig	
+1	340	qsg>werk	4447	QSG_AF_03/M	lichn	stelle	regest	Lichnowsky Nr. 22		richtig	
+1	341	qsg>werk	4447	QSG_AF_13/S3	gfr	stelle	verweis	Geschichtsfreund 27, 159 ff		richtig	
+1	342	qsg>werk	4447	QSG_AF_15_1/4.6.1	jsg	stelle	verweis	Jahrbuch für Schweizer. Geschichte XVIII, 105		richtig	
+1	343	qsg>werk	4447	QSG_AF_14/28	arg	stelle	verweis	Argovia II		richtig	
+1	344	qsg>werk	4447	QSG_AF_14/6	trouillat	stelle	verweis	Trouillat III, 781		richtig	
+1	345	qsg>werk	4447	QSG_AF_03/M	tschudi	stelle	druck	Tschudi, Chronicon I, 50		richtig	
+1	346	qsg>werk	4447	QSG_AF_15_1/4.7	lichn	stelle	verweis	Lichnowsky V, Nr. 119		richtig	
+1	347	qsg>werk	4447	QSG_AF_15_1/2.5.1	koppgesch	stelle	verweis	Kopp, Gesch. III, 1. S. 135, Anm. 6		richtig	
+1	348	qsg>werk	4447	QSG_AF_15_1/3.B.2.b.7	ubzh	stelle	verweis	Zürcher Urkundenbuch I, 208, Anm. 7		richtig	
+1	349	qsg>werk	4447	QSG_AF_15_1/3.B.2.a.12	lichn	stelle	regest	Lichnowsky III, Nr. 639		richtig	
+1	350	qsg>werk	4447	QSG_AF_14/54	zgor	stelle	verweis	Zeitschrift für Geschichte des Oberrheins XXXVIII, 408		richtig	
+1	351	qsg>werk	4447	QSG_AF_15_1/4.6.1	frb	stelle	verweis	Fontes rer. Bernens. V, 791		richtig	
+1	352	qsg>werk	4447	QSG_AF_18/F.III	gfr	stelle	druck	Geschichtsfreund IV, 303		richtig	
+1	353	qsg>werk	4447	QSG_AF_18/58	frb	stelle	verweis	Fontes IV, 282		falsch	anderes Werk (Böhmers Fontes)
+1	354	qsg>werk	4447	QSG_AF_22/P.II.2	anshelm	stelle	verweis	Anshelm III. 6		richtig	
+1	355	qsg>werk	4447	QSG_AF_15_1/3.B.2.b.10	ubzh	stelle	verweis	Zürcher Urkundenbuch II, 13		richtig	
+1	356	ea>werk	594	EA_1/0163	sowobl	stelle	druck	Solothurner Wochenblatt 1826, S. 255		richtig	
+1	357	ea>werk	594	EA_1/B0002	gfr	stelle	verweis	Geschichtsfreund VI		richtig	
+1	358	ea>werk	594	EA_2/0368	lichn	stelle	verweis	Lichnowsky VI		richtig	
+1	359	ea>werk	594	EA_1/0001	koppgesch	stelle	verweis	Kopp, Geschichte II		richtig	
+1	360	ea>werk	594	EA_1/0112	sowobl	stelle	druck	Solothurner Wochenblatt, 1830 S. 361		richtig	
+1	361	ea>werk	594	EA_1/A0009	koppgesch	stelle	verweis	Kopp, Geschichte, III		richtig	
+1	362	ea>werk	594	EA_1/A0191	sowobl	stelle	druck	Soloth. Wochenblatt 1826. S. 425		richtig	
+1	363	ea>werk	594	EA_1/A0268	trouillat	stelle	verweis	Trouillat IV. No. 100		richtig	
+1	364	ea>werk	594	EA_1/A0043	gfr	stelle	verweis	Geschichtsfreund XX. S. 310		richtig	
+1	365	ea>werk	594	EA_3_1/B0012	gfr	stelle	druck	Geschichtsfreund Band 6		richtig	
+1	366	ea>werk	594	EA_1/A0201	sowobl	stelle	verweis	Soloth. Wochenblatt 1830. S. 331		richtig	
+1	367	ea>werk	594	EA_1/A0212	mohr	stelle	verweis	Mohr, Cod. dipl. II. p. 376		richtig	
+1	368	ea>werk	594	EA_1/B0048	asg	stelle	regest	Archiv für schweizerische Geschichte II. S. 85		richtig	
+1	369	ea>werk	594	EA_1/A0099	sowobl	stelle	verweis	Soloth. Wochenbl. 1831. S. 556		richtig	
+1	370	ea>werk	594	EA_2/0710	lichn	stelle	verweis	Lichnowsky VII		richtig	
+1	371	ea>werk	594	EA_1/A0090	koppurk	stelle	verweis	Kopp, Urkb. I. S. 107		richtig	
+1	372	ea>werk	594	EA_1/A0053	sowobl	stelle	verweis	Solothurner Wochenblatt 1827. S. 289		richtig	
+1	373	ea>werk	594	EA_1/B0020	tschudi	stelle	druck	Tschudi I, 391 ff		richtig	
+1	374	ea>werk	594	EA_1/A0315	lichn	stelle	verweis	Lichnowsky IV. Reg. 1779		richtig	
+1	375	ea>werk	594	EA_2/0097	sowobl	stelle	verweis	Solothurner Wochenblatt 1830		richtig	
+1	376	ea>werk	594	EA_1/A0276	trouillat	stelle	verweis	Trouillat IV. No. 126		richtig	
+1	377	ea>werk	594	EA_5_2_I/0058	asg	stelle	druck	Archiv für schweiz. Geschichte Bd. I. S. 213		richtig	
+1	378	ea>werk	594	EA_1/A0048	sowobl	stelle	druck	Solothurner Wochenblatt 1828. S. 94		richtig	
+1	379	ea>werk	594	EA_1/A0318	sowobl	stelle	druck	Soloth. Wochenblatt 1830. S. 206		richtig	
+1	380	ea>werk	594	EA_1/0059	koppurk	stelle	verweis	Kopp, Urkundenbuch I. 179, 180		richtig	
+1	381	ea>werk	594	EA_3_1/B0010	gfr	stelle	druck	Geschichtsfreund Band 9		richtig	
+1	382	ea>werk	594	EA_1/0012	gfr	stelle	druck	Geschichtsfreund IX. 126		richtig	
+1	383	ea>werk	594	EA_1/A0170	sowobl	stelle	druck	Solothurner Wochenblatt 1826. S. 482		richtig	
+1	384	ea>werk	594	EA_1/A0206	sowobl	stelle	druck	Soloth. Wochenblatt 1826. S. 457		richtig	
+1	385	ea>werk	594	EA_1/B0035	tschudi	stelle	druck	Tschudi I, 516		richtig	
+1	386	ea>werk	594	EA_1/0027	koppgesch	stelle	verweis	Kopp, Geschichte, X		richtig	
+1	387	ea>werk	594	EA_1/A0343	trouillat	stelle	verweis	Trouillat IV. p. 515		richtig	
+1	388	ea>werk	594	EA_1/0291	lichn	stelle	verweis	Lichnowsky V		richtig	
+1	389	ea>werk	594	EA_1/0256	tschudi	stelle	verweis	Tschudi I, 571		richtig	
+1	390	ea>werk	594	EA_1/A0019	trouillat	stelle	druck	Trouillat II. No. 141		richtig	
+2	1	qw>qw	10855	QW_I_1/325	QW_I_1/69	stueck	verweis	vgl. Nr. 69		richtig	
+2	2	qw>qw	10855	QW_I_3a/385	QW_I_3a/555	stueck	verweis	Vgl. Nr. 555		richtig	
+2	3	qw>qw	10855	QW_I_3a/622	QW_II_3/stadtluzern-1	stueck	verweis	QW II/3, S. 251 Z. 36	251	richtig	
+2	4	qw>qw	10855	QW_I_1/1001	QW_I_1/998	stueck	verweis	Vgl. Nr. 998		richtig	
+2	5	qw>qw	10855	QW_I_2/719	QW_I_2/676	stueck	verweis	Vgl. dazu Nr. 676		richtig	
+2	6	qw>qw	10855	QW_I_2/587	QW_I_2/525	stueck	verweis	S. Nr. 525		richtig	
+2	7	qw>qw	10855	QW_I_1/1173	QW_I_1/883	stueck	verweis	s. Nr. 883		richtig	
+2	8	qw>qw	10855	QW_I_2/210	QW_I_2/28	stueck	verweis	oben Nr. 28. 66		richtig	
+2	9	qw>qw	10855	QW_II_3/hofluzern-4	QW_I_2/1530	stueck	verweis	QW I 2 Nr. 1530		richtig	
+2	10	qw>qw	10855	QW_I_3a/162	QW_I_2/923	stueck	verweis	QW I/2 Nr. 923		richtig	
+2	11	qw>qw	10855	QW_I_2/186	QW_I_2/115	stueck	verweis	S. Nr. 115		richtig	
+2	12	qw>qw	10855	QW_I_2/485	QW_I_2/192	stueck	verweis	S. Nr. 192		richtig	
+2	13	qw>qw	10855	QW_I_3a/567	QW_I_2/1639	stueck	verweis	QW I/2 Nr. 1639		richtig	
+2	14	qw>qw	10855	QW_I_2/278	QW_I_1/1324	stueck	verweis	s. Bd. I, Nr. 1324		richtig	
+2	15	qw>qw	10855	QW_I_1/701	QW_I_1/346	stueck	verweis	vgl. Nr. 346		richtig	
+2	16	qw>qw	10855	QW_I_1/477	QW_I_1/208	stueck	verweis	s. Nr. 208		richtig	
+2	17	qw>qw	10855	QW_I_1/1074	QW_I_1/474	stueck	verweis	S. Nr. 321 A. 1. 474. 788. 817		richtig	
+2	18	qw>qw	10855	QW_I_3a/574	QW_I_3a/148	stueck	verweis	Vgl. Nr. 148		richtig	
+2	19	qw>qw	10855	QW_I_3a/447	QW_I_3a/458	stueck	verweis	Vgl. Nr. 458		richtig	
+2	20	qw>qw	10855	QW_I_2/840	QW_I_2/38	stueck	verweis	vgl. Nr. 38		richtig	
+2	21	qw>qw	10855	QW_I_1/736-737	QW_I_1/618	stueck	verweis	vgl. Nr. 618		richtig	
+2	22	qw>qw	10855	QW_I_3a/194	QW_I_3a/191	stueck	verweis	s. Nr. 191		richtig	
+2	23	qw>qw	10855	QW_I_3a/894	QW_I_3a/848	stueck	verweis	Vgl. Nr. 839, 848, 891		richtig	
+2	24	qw>qw	10855	QW_I_1/1567	QW_I_1/177	stueck	verweis	S. Nr. 177		richtig	
+2	25	qw>qw	10855	QW_I_2/1016	QW_I_2/778	stueck	verweis	S. Nr. 778		richtig	
+2	26	qw>qw	10855	QW_I_2/1472	QW_I_2/531	stueck	verweis	S. Nr. 531		richtig	
+2	27	qw>qw	10855	QW_II_3/hofluzern-12	QW_II_2/blasien-8	stueck	verweis	QW II 2 35	35	falsch	Rodelnummer als Seite gelesen
+2	28	qw>qw	10855	QW_I_1/341	QW_I_1/329	stueck	verweis	Vgl. oben Nr. 329		richtig	
+2	29	qw>qw	10855	QW_I_1/247	QW_I_1/163	stueck	verweis	Vgl. Nr. 163		richtig	
+2	30	qw>qw	10855	QW_I_1/1526	QW_I_1/1522	stueck	verweis	s. Nr. 1522		richtig	
+2	31	qw>qw	10855	QW_I_3b/N46	QW_I_1/1092	stueck	verweis	QW I/1 Nr. 1092		richtig	
+2	32	qw>qw	10855	QW_III_4/liber-3	QW_I_3a/72	stueck	verweis	QW I, 3, N 72		falsch	Nachtragsnummer als Nummer gelesen
+2	33	qw>qw	10855	QW_II_1/beromuenster-5	QW_I_1/1084	stueck	verweis	QW I 1 Nr. 1084		richtig	
+2	34	qw>qw	10855	QW_I_2/1160	QW_I_2/1061	stueck	verweis	vgl. Nr. 1061		richtig	
+2	35	qw>qw	10855	QW_I_1/193	QW_I_1/104	stueck	verweis	vgl. Nr. 104		richtig	
+2	36	qw>qw	10855	QW_I_1/449	QW_I_1/139	stueck	verweis	s. Nr. 139		richtig	
+2	37	qw>qw	10855	QW_I_3a/329	QW_I_3a/149	stueck	verweis	s. Nr. 149		richtig	
+2	38	qw>qw	10855	QW_I_1/175	QW_I_1/139	stueck	verweis	s. Nr. 139		richtig	
+2	39	qw>qw	10855	QW_I_2/1482	QW_I_2/1412	stueck	verweis	S. Nr. 1412		richtig	
+2	40	qw>qw	10855	QW_I_3a/331	QW_I_3a/249	stueck	verweis	Vgl. Nr. 249		richtig	
+2	41	qw>qw	10855	QW_I_3a/136	QW_I_3a/122	stueck	verweis	Vgl. Nr. 122		richtig	
+2	42	qw>qw	10855	QW_I_3a/61	QW_I_2/1218	stueck	verweis	QW I/2 Nr. 1218		richtig	
+2	43	qw>qw	10855	QW_I_1/263	QW_I_1/312	stueck	verweis	unten Nr. 312		richtig	
+2	44	qw>qw	10855	QW_I_3a/592	QW_I_3a/812	stueck	verweis	vgl. Nr. 768, 812, 857		richtig	
+2	45	qw>qw	10855	QW_I_1/194	QW_I_1/229	stueck	verweis	vgl. Nr. 229		richtig	
+2	46	qw>qw	10855	QW_I_2/11	QW_I_1/1497	stueck	verweis	Vgl. Bd. I, Nr. 1489 und 1497		richtig	
+2	47	qw>qw	10855	QW_I_1/1540	QW_I_1/1501	stueck	verweis	s. Nr. 1501		richtig	
+2	48	qw>qw	10855	QW_I_1/259	QW_I_1/139	stueck	verweis	s. Nr. 139		richtig	
+2	49	qw>qw	10855	QW_I_1/971	QW_I_1/516	stueck	verweis	S. Nr. 516		richtig	
+2	50	qw>qw	10855	QW_I_2/1052	QW_I_2/531	stueck	verweis	s. Nr. 531		richtig	
+2	51	qw>qw	10855	QW_I_2/356	QW_I_2/197	stueck	verweis	S. Nr. 197		richtig	
+2	52	qw>qw	10855	QW_I_1/1546	QW_I_1/1545	stueck	verweis	S. Nr. 1545		richtig	
+2	53	qw>qw	10855	QW_I_2/727	QW_I_2/659	stueck	verweis	S. Nr. 659		richtig	
+2	54	qw>qw	10855	QW_I_3a/730	QW_I_3a/261	stueck	verweis	vgl. Nr. 261		richtig	
+2	55	qw>qw	10855	QW_I_3a/595	QW_I_3a/624	stueck	verweis	Vgl. Nr. 624		richtig	
+2	56	qw>qw	10855	QW_I_2/43	QW_I_2/42	stueck	verweis	s. Nr. 42. 44. 74		richtig	
+2	57	qw>qw	10855	QW_I_1/84	QW_I_1/91	stueck	verweis	Vgl. unten Nr. 91		richtig	
+2	58	qw>qw	10855	QW_I_2/1364	QW_I_2/1348	stueck	verweis	Vgl. Nr. 1348		richtig	
+2	59	qw>qw	10855	QW_I_2/776	QW_I_2/765	stueck	verweis	s. Nr. 611 u. 765		richtig	
+2	60	qw>qw	10855	QW_I_1/793	QW_I_1/288	stueck	verweis	s. Nr. 288		richtig	
+2	61	qw>qw	10855	QW_I_3a/529	QW_I_2/24	stueck	verweis	QW I/2 Nr. 24		richtig	
+2	62	qw>qw	10855	QW_I_3a/879	QW_I_3a/336	stueck	verweis	vgl. Nr. 336		richtig	
+2	63	qw>qw	10855	QW_I_2/597	QW_I_2/584	stueck	verweis	vgl. dazu Nr. 571 A. 3 und Nr. 584		richtig	
+2	64	qw>qw	10855	QW_I_3a/628	QW_I_1/635	stueck	verweis	QW I/1 Nr. 635		richtig	
+2	65	qw>qw	10855	QW_I_1/892	QW_I_1/808	stueck	verweis	vgl. Nr. 808. 902. 964. 1046		richtig	
+2	66	qw>qw	10855	QW_I_2/321	QW_I_2/326	stueck	verweis	s. Nr. 326		richtig	
+2	67	qw>qw	10855	QW_I_3a/440	QW_I_3a/494	stueck	verweis	Vgl. auch Nr. 494, 569, 613, 870		richtig	
+2	68	qw>qw	10855	QW_I_3a/812	QW_I_3a/567	stueck	verweis	s. Nr. 567 A. 3, 878		richtig	
+2	69	qw>qw	10855	QW_I_2/235	QW_I_2/233	stueck	verweis	Vgl. Nr. 233		richtig	
+2	70	qw>qw	10855	QW_I_3a/748	QW_I_2/1026	stueck	verweis	QW I/2 Nr. 1026		richtig	
+2	71	qw>qw	10855	QW_I_2/454	QW_I_2/264	stueck	verweis	S. Nr. 264 A. 1. 330		richtig	
+2	72	qw>qw	10855	QW_I_3a/1058	QW_II_3/stadtluzern-1	stueck	verweis	QW II/3, S. 256 Z. 24	256	richtig	
+2	73	qw>qw	10855	QW_I_1/1344	QW_I_1/728	stueck	verweis	S. Nr. 728		richtig	
+2	74	qw>qw	10855	QW_I_3a/897	QW_I_3a/728	stueck	verweis	Vgl. Nr. 728		richtig	
+2	75	qw>qw	10855	QW_I_2/925	QW_I_2/601	stueck	verweis	s. Nr. 601. 761		richtig	
+2	76	qw>qw	10855	QW_I_3a/881	QW_I_3a/888	stueck	verweis	Vgl. Nr. 888, 889, 892		richtig	
+2	77	qw>qw	10855	QW_I_2/1207	QW_I_2/1249	stueck	verweis	s. Nr. 1249		richtig	
+2	78	qw>qw	10855	QW_I_3a/613	QW_II_2/fraumuenster-5	stueck	druck	QW II/2, S. 256	256	richtig	
+2	79	qw>qw	10855	QW_I_3a/245	QW_I_2/1345	stueck	verweis	QW I/2 Nr. 1345		richtig	
+2	80	qw>qw	10855	QW_I_2/1513	QW_I_2/1295	stueck	verweis	Vgl. Nr. 1295 u. 910		richtig	
+2	81	qsg>qsg	1706	QSG_AF_20/C-C.15	QSG_AF_20/687	stueck	verweis	Vgl. oben Nr. 687		richtig	
+2	82	qsg>qsg	1706	QSG_AF_20/641	QSG_AF_20/76	stueck	verweis	Vgl. oben Nr. 76		richtig	
+2	83	qsg>qsg	1706	QSG_AF_20/C-C.16	QSG_AF_20/688	stueck	verweis	Vgl. oben Nr. 216. 688. 689		richtig	
+2	84	qsg>qsg	1706	QSG_AF_16/83	QSG_AF_16/9	stueck	verweis	s. Nr. 9		richtig	
+2	85	qsg>qsg	1706	QSG_AF_25/174	QSG_AF_25/135	stueck	verweis	Vgl. Nr. 135		richtig	
+2	86	qsg>qsg	1706	QSG_AF_20/529	QSG_AF_20/522	stueck	verweis	s. oben Nr. 522		richtig	
+2	87	qsg>qsg	1706	QSG_AF_04/326	QSG_AF_04/321	stueck	verweis	vergl. Nr. 321		richtig	
+2	88	qsg>qsg	1706	QSG_AF_20/355	QSG_AF_20/179	stueck	verweis	s. oben Nr. 179		richtig	
+2	89	qsg>qsg	1706	QSG_AF_24/319	QSG_AF_24/318	stueck	verweis	vgl. Nr. 310, 315, 318		richtig	
+2	90	qsg>qsg	1706	QSG_AF_14/46	QSG_AF_03	seite	verweis	Quellen zur Schweiz. Geschichte III, 2., S. 13	13	richtig	
+2	91	qsg>qsg	1706	QSG_AF_20/337	QSG_AF_20/334	stueck	verweis	Vgl. oben Nr. 330. 334		richtig	
+2	92	qsg>qsg	1706	QSG_AF_21/415	QSG_AF_21/422	stueck	verweis	S. Nr. 422		richtig	
+2	93	qsg>qsg	1706	QSG_AF_14/25	QSG_AF_03	seite	verweis	Quellen z. Schweiz. Gesch. III, 121	121	richtig	
+2	94	qsg>qsg	1706	QSG_AF_20/114	QSG_AF_20/102	stueck	verweis	Vgl. oben Nr. 102		richtig	
+2	95	qsg>qsg	1706	QSG_AF_20/C-C.3	QSG_AF_20/21	stueck	verweis	vgl. oben Nr. 15. 16. 18. 21. 24. 28. 32. 41. 630		richtig	
+2	96	qsg>qsg	1706	QSG_AF_25/353	QSG_AF_25/358	stueck	verweis	unten Nr. 358		richtig	
+2	97	qsg>qsg	1706	QSG_AF_23/127	QSG_AF_23/129	stueck	verweis	s. Nr. 129		richtig	
+2	98	qsg>qsg	1706	QSG_AF_20/271	QSG_AF_20/264	stueck	verweis	s. oben Nr. 264		richtig	
+2	99	qsg>qsg	1706	QSG_AF_20/641	QSG_AF_20/642	stueck	verweis	oben Nr. 642		richtig	
+2	100	qsg>qsg	1706	QSG_AF_20/628	QSG_AF_20/618	stueck	verweis	Vgl. Nr. 618		richtig	
+2	101	qsg>qsg	1706	QSG_AF_20/201	QSG_AF_20/199	stueck	verweis	Vgl. oben Nr. 199		richtig	
+2	102	qsg>qsg	1706	QSG_AF_20/704	QSG_AF_20/401	stueck	verweis	Vgl. oben Nr. 243. 271. 340. 353. 398. 401		richtig	
+2	103	qsg>qsg	1706	QSG_AF_20/420	QSG_AF_20/409	stueck	verweis	Vgl. oben Nr. 403. 408. 409. 410. 413		richtig	
+2	104	qsg>qsg	1706	QSG_AF_16/148	QSG_AF_16/157	stueck	verweis	vergl. Nr. 157		richtig	
+2	105	qsg>qsg	1706	QSG_AF_20/C-C.11	QSG_AF_20/154	stueck	verweis	Vgl. oben Nr. 154		richtig	
+2	106	qsg>qsg	1706	QSG_AF_20/C-C.3	QSG_AF_20/6	stueck	verweis	Vgl. oben Nr. 6. 9. 614. 622		richtig	
+2	107	qsg>qsg	1706	QSG_AF_23/174	QSG_AF_23/200	stueck	verweis	Vgl. unten Nr. 200 und 201		richtig	
+2	108	qsg>qsg	1706	QSG_AF_20/37	QSG_AF_20/43	stueck	verweis	Vgl. Nr. 43		richtig	
+2	109	qsg>qsg	1706	QSG_AF_14/25	QSG_AF_03	seite	verweis	Quellen zur Schweiz. Gesch. III, 117	117	richtig	
+2	110	qsg>qsg	1706	QSG_AF_20/362	QSG_AF_20/358	stueck	verweis	S. oben Nr. 358		richtig	
+2	111	qsg>qsg	1706	QSG_AF_16/182	QSG_AF_16/93	stueck	verweis	Vergl. auch Nr. 93		richtig	
+2	112	qsg>qsg	1706	QSG_AF_20/69	QSG_AF_20/60	stueck	verweis	Vgl. Nr. 59, 60 u. 63		richtig	
+2	113	qsg>qsg	1706	QSG_AF_20/C-C.6	QSG_AF_20/41	stueck	verweis	Vgl. oben Nr. 41		richtig	
+2	114	qsg>qsg	1706	QSG_AF_20/99	QSG_AF_20/97	stueck	verweis	Vgl. oben Nr. 93, 97		richtig	
+2	115	qsg>qsg	1706	QSG_AF_20/436	QSG_AF_20/430	stueck	verweis	Vgl. oben Nr. 430		richtig	
+2	116	qsg>qsg	1706	QSG_AF_24/195	QSG_AF_24/194	stueck	verweis	s. Nr. 194		richtig	
+2	117	qsg>qsg	1706	QSG_AF_21/A-35	QSG_AF_21/224	stueck	verweis	Vergl. Nr. 224		richtig	
+2	118	qsg>qsg	1706	QSG_AF_20/386	QSG_AF_20/381	stueck	verweis	oben Nr. 381		richtig	
+2	119	qsg>qsg	1706	QSG_AF_20/59	QSG_AF_20/49	stueck	verweis	Vgl. Nr. 49		richtig	
+2	120	qsg>qsg	1706	QSG_AF_20/560	QSG_AF_20/563	stueck	verweis	Vgl. Nr. 563		richtig	
+2	121	qsg>qsg	1706	QSG_AF_20/28	QSG_AF_20/20	stueck	verweis	Vgl. oben Nr. 20		richtig	
+2	122	qsg>qsg	1706	QSG_AF_20/659	QSG_AF_20/649	stueck	verweis	Vgl. oben Nr. 649		richtig	
+2	123	qsg>qsg	1706	QSG_AF_20/216	QSG_AF_20/181	stueck	verweis	Vgl. oben Nr. 181		richtig	
+2	124	qsg>qsg	1706	QSG_AF_20/C-C.4	QSG_AF_20/11	stueck	verweis	Vgl. oben Nr. 11 und 617		richtig	
+2	125	qsg>qsg	1706	QSG_AF_04/534	QSG_AF_04/531	stueck	verweis	Vergl. Nr. 531		richtig	
+2	126	qsg>qsg	1706	QSG_AF_20/27	QSG_AF_20/3	stueck	verweis	S. oben Nr. 2 u. 3		richtig	
+2	127	qsg>qsg	1706	QSG_AF_20/C-C.5	QSG_AF_20/634	stueck	verweis	s. oben Nr. 66. 626. 634. 635. 638		richtig	
+2	128	qsg>qsg	1706	QSG_AF_20/C-C.3	QSG_AF_20/14	stueck	regest	oben Nr. 14		richtig	
+2	129	qsg>qsg	1706	QSG_AF_20/330	QSG_AF_20/334	stueck	verweis	unten Nr. 334. 351		richtig	
+2	130	qsg>qsg	1706	QSG_AF_20/565	QSG_AF_20/182	stueck	verweis	S. oben Nr. 182		richtig	
+2	131	ssrq>ssrq	875	BE_I_4.1/185p	BE_II_3/17	stueck	verweis	RQ Saanen 37 Nr. 17	37	richtig	
+2	132	ssrq>ssrq	875	SG_II_2_1/186	ZG_1.1	band	regest	RQ ZG I, 1026		richtig	
+2	133	ssrq>ssrq	875	BE_I_8.2/219	BE_II_6/219	stueck	druck	RQ Interlaken 441 N 219	441	richtig	
+2	134	ssrq>ssrq	875	BE_II_8/201a	BE_II_4/97a	stueck	druck	RQ Konolfingen 219 Nr. 97 a	219	richtig	
+2	135	ssrq>ssrq	875	BE_I_7.1/40l	BE_II_3/113	stueck	verweis	RQ Saanen 245 N 113	245	richtig	
+2	136	ssrq>ssrq	875	BE_II_5/130a	BE_II_4/131	stueck	druck	RQ Konolfingen 333 Nr. 131	333	richtig	
+2	137	ssrq>ssrq	875	BE_I_6.1/16a	BE_I_1_und_2	seite	verweis	RQ Bern I 274 N 19	274	richtig	
+2	138	ssrq>ssrq	875	BE_I_4.1/188c	BE_II_2/42	stueck	druck	RQ Frutigen 142 Nr. 42	142	richtig	
+2	139	ssrq>ssrq	875	BE_II_11/5	BE_II_9/6	stueck	verweis	RQ Burgdorf, S. 78–80, Nr. 6	78	richtig	
+2	140	ssrq>ssrq	875	BE_I_4.1/188k	BE_II_6/162	stueck	druck	RQ Interlaken Nr. 162		richtig	
+2	141	ssrq>ssrq	875	BE_I_5/2-8	BE_II_4/27	stueck	verweis	RQ Konolfingen 45 N 27	45	richtig	
+2	142	ssrq>ssrq	875	BE_I_4.2/193i	BE_II_1.2/62	stueck	verweis	RQ Niedersimmental 123 Nr.62	123	richtig	
+2	143	ssrq>ssrq	875	BE_I_8.2/221	BE_II_4/167	stueck	verweis	RQ Konolfingen 458 N 167	458	richtig	
+2	144	ssrq>ssrq	875	BE_II_9/54	BE_II_6/147	stueck	druck	RQ Interlaken 248 Nr. 147	248	richtig	
+2	145	ssrq>ssrq	875	BE_I_9.2/278	BE_II_4/133	stueck	verweis	RQ Konolfingen 342 Nr 133	342	richtig	
+2	146	ssrq>ssrq	875	BE_I_9.1/155	BE_II_5/149b	stueck	verweis	RQ Laupen 287 Nr 149b	287	richtig	
+2	147	ssrq>ssrq	875	BE_I_7.1/8t	BE_II_4	seite	druck	RQ Konolfingen 588	588	richtig	
+2	148	ssrq>ssrq	875	BE_II_11/36b	BE_II_9/29	stueck	verweis	RQ Burgdorf 125, Nr. 29	125	richtig	
+2	149	ssrq>ssrq	875	BE_I_6.1/1l	BE_II_5/7	stueck	verweis	RQ Laupen 13 N 7	13	richtig	
+2	150	ssrq>ssrq	875	BE_I_9.2/262b	BE_II_6/244	stueck	verweis	RQ Interlaken 467 Nr 244	467	richtig	
+2	151	ssrq>ssrq	875	BE_II_11/620b	BE_II_6/284	stueck	druck	RQ Interlaken, 516 Nr. 284	516	richtig	
+2	152	ssrq>ssrq	875	BE_I_4.2/190q	GE_3/1201	stueck	druck	RQ Genf III 356 Nr. 1201	356	richtig	
+2	153	ssrq>ssrq	875	BE_I_4.1/169a	BE_II_1.1	band	verweis	RQ Obersimmental		richtig	
+2	154	ssrq>ssrq	875	BE_I_4.2/194h	BE_II_4/224	stueck	druck	RQ Konolfingen 560 Nr. 224	560	richtig	
+2	155	ssrq>ssrq	875	BE_II_5/60	BE_II_4/47	stueck	druck	RQ Konolfingen 91 Nr. 47	91	richtig	
+2	156	ssrq>ssrq	875	BE_II_8/152a	BE_II_4/35	stueck	druck	RQ Konolfingen Nr. 35		richtig	
+2	157	ssrq>ssrq	875	Rheintal_mit_Links/45	SG_I_2_4.1/4	stueck	verweis	SSRQ, SG I/2/4.1, Nr. 4, S. 21	21	richtig	
+2	158	ssrq>ssrq	875	BE_II_5/104	BE_II_4/82	stueck	druck	RQ Konolfingen 162 Nr. 82	162	richtig	
+2	159	ssrq>ssrq	875	BE_II_9/6	BE_I_7.2	seite	verweis	RQ Bern VII 808	808	richtig	
+2	160	ssrq>ssrq	875	BE_I_9.2/209	BE_II_4/108	stueck	verweis	RQ Konolfingen 263 Nr 108	263	richtig	
+2	161	ssrq>ssrq	875	BE_I_9.2/301e	BE_II_6/278	stueck	verweis	RQ Interlaken 508 Nr 278	508	richtig	
+2	162	ssrq>ssrq	875	BE_I_4.1/184c	BE_II_5/76b	stueck	druck	RQ Laupen, 119 Nr. 76b	119	richtig	
+2	163	ssrq>ssrq	875	BE_I_4.1/148k	BE_I_1_und_2	seite	verweis	RQ Bern I 205 Nr. 325	205	falsch	Seite der Erstausgabe (RQ Bern I)
+2	164	ssrq>ssrq	875	BE_I_5/B_2-2	BE_I_1_und_2	seite	verweis	RQ Bern I 104 N 156	104	falsch	Seite der Erstausgabe (RQ Bern I)
+2	165	ssrq>ssrq	875	BE_I_4.1/154c	BE_II_1.2	band	verweis	RQ Niedersimmental		richtig	
+2	166	ssrq>ssrq	875	BE_II_9/6	BE_I_7.2/51_Titel_XIX	stueck	verweis	RQ Bern VII 774	774	richtig	
+2	167	ssrq>ssrq	875	BE_II_11/17c	BE_II_6/53	stueck	druck	RQ Interlaken 57 Nr. 53	57	richtig	
+2	168	ssrq>ssrq	875	BE_I_8.1/10	BE_II_4/47	stueck	verweis	RQ Konolfingen 91 N 47	91	richtig	
+2	169	ssrq>ssrq	875	BE_II_5/169a	BE_II_4/211	stueck	druck	RQ Konolfingen 548 Nr. 211	548	richtig	
+2	170	ssrq>ssrq	875	BE_I_9.1/.-3	BE_II_4/24	stueck	verweis	RQ Konolfingen 38 Nr 24 und 1483	38	richtig	
+2	171	ssrq>ssrq	875	BE_I_8.2/209ae	BE_II_1.1	band	verweis	RQ Obersimmental		richtig	
+2	172	ssrq>ssrq	875	BE_I_11/160	BE_II_4/57	stueck	verweis	RQ Konolfingen 99 Nr 57	99	richtig	
+2	173	ssrq>ssrq	875	BE_II_9/3	BE_II_8/66	stueck	verweis	RQ Emmental Nr. 66		richtig	
+2	174	ssrq>ssrq	875	BE_I_6.1/9Ca	BE_II_4/33	stueck	verweis	RQ Konolfingen 59 N 33c	59	richtig	
+2	175	ssrq>ssrq	875	BE_I_8.2/236f	BE_II_5	band	druck	RQ Laupen		richtig	
+2	176	ssrq>ssrq	875	BE_I_6.1/24l	BE_II_4/103	stueck	druck	RQ Konolfingen 259 N 103d	259	richtig	
+2	177	ssrq>ssrq	875	BE_I_4.2/191o	BE_II_6	band	druck	RQ Interlaken		richtig	
+2	178	ssrq>ssrq	875	BE_II_9/626	BE_II_8/456	stueck	druck	RQ Emmental Nr. 456		richtig	
+2	179	ssrq>ssrq	875	BE_II_11/17g	BE_II_6/66	stueck	druck	RQ Interlaken 74 Nr. 66	74	richtig	
+2	180	ssrq>ssrq	875	BE_I_7.1/47l	BE_II_4/75	stueck	druck	RQ Konolfingen 144 N 75	144	richtig	
+2	181	ssrq>qsg	86	SH_I_1/153_a	QSG_AF_15_1/4.6.2	stueck	verweis	QSG XV,1 S. 676ff.	676	richtig	
+2	182	ssrq>qsg	86	AG_II_1/273	QSG_AF_14/25	stueck	verweis	Habsb. Urbar I 172	172	richtig	
+2	183	ssrq>qsg	86	AG_II_1/19-3	QSG_AF_15_1/2.16.1	stueck	verweis	Habsb. Urbar II 207 f.	207	richtig	
+2	184	ssrq>qsg	86	VD_B_1/160	QSG_AF_21	band	verweis	Quellen zur Schweizer Geschichte XXI		richtig	
+2	185	ssrq>qsg	86	ZG_1.1/225	QSG_AF_14	band	druck	QSG XIV		richtig	
+2	186	ssrq>qsg	86	ZG_1.1/383	QSG_AF_18	seite	verweis	QSG XVIII, S. 167	167	richtig	
+2	187	ssrq>qsg	86	AG_II_1/B	QSG_AF_03	seite	verweis	Quellen z. Schweiz. Gesch. III10 107	107	richtig	
+2	188	ssrq>qsg	86	AG_II_1/6-3	QSG_AF_15_1/2.5.1	stueck	verweis	Habsb. Urbar II 103	103	richtig	
+2	189	ssrq>qsg	86	AG_II_1/15-3	QSG_AF_15_1/5.1	stueck	verweis	Habsb. Urbar II 763	763	richtig	
+2	190	ssrq>qsg	86	SH_I_1/149	QSG_AF_18	band	verweis	QSG XVIII		richtig	
+2	191	ssrq>qsg	86	AG_II_1/263	QSG_AF_14/25	stueck	verweis	Habsb. Urbar I 170	170	richtig	
+2	192	ssrq>qsg	86	GL_1.1/11	QSG_AF_14	band	verweis	QSG XIV		richtig	
+2	193	ssrq>qsg	86	BE_I_4.1/173c	QSG_AF_01	seite	verweis	Quellen zur Schweizer Gesch. I 219	219	richtig	
+2	194	ssrq>qsg	86	ZG_1.1/225	QSG_AF_14	seite	druck	Habsb. Urbar I, S. 149–154	149	richtig	
+2	195	ssrq>qsg	86	AG_II_1/11a	QSG_AF_03	seite	verweis	Quellen z. Schweiz. Gesch. III3 121	121	richtig	
+2	196	ssrq>qsg	86	AG_II_1/144	QSG_AF_14/24	stueck	verweis	Habsb. Urbar I 161 f	161	richtig	
+2	197	ssrq>qsg	86	ZH_AF_I_1/12-6	QSG_AF_14/43	stueck	verweis	Habsb. Urb. I, 301	301	richtig	
+2	198	ssrq>qsg	86	ZG_1.1/347	QSG_AF_18/80	stueck	verweis	QSG XVIII, 77 f., Nr. 80	77	richtig	
+2	199	ssrq>qsg	86	AG_II_1/12c	QSG_AF_15_1/2.16.1	stueck	verweis	Habsb. Urbar II 1 199	199	richtig	
+2	200	ssrq>qsg	86	VD_B_1/81	QSG_AF_21	band	verweis	Quellen zur Schweizer Geschichte, XXI, n° 15		richtig	
+2	201	ssrq>qsg	86	AG_II_1/B	QSG_AF_01	seite	verweis	Quellen z. Schweiz. Gesch. I 295 ff.	295	richtig	
+2	202	ssrq>qsg	86	AG_II_3/120	QSG_AF_03	band	verweis	Quellen z. Schweiz. Gesch. III1 121		richtig	
+2	203	ssrq>qsg	86	ZG_1.1/226	QSG_AF_14/33	stueck	druck	Habsb. Urbar I, S. 214	214	richtig	
+2	204	ssrq>qsg	86	ZG_1.1/248	QSG_AF_15_1/4.6.1	stueck	verweis	QSG XV, 1, 606	606	richtig	
+2	205	ssrq>qsg	86	ZG_1.1/255	QSG_AF_15_1/4.6.1	stueck	regest	QSG XV, 1, S. 618 f.	618	richtig	
+2	206	ssrq>qsg	86	SH_I_1/146	QSG_AF_18	seite	verweis	QSG XVIII S. 163	163	richtig	
+2	207	ssrq>qsg	86	ZG_1.1/226	QSG_AF_14	band	druck	QSG XIV		richtig	
+2	208	ssrq>qsg	86	SH_I_1/182	QSG_AF_18	seite	verweis	QSG XVIII S. 179f.	179	richtig	
+2	209	ssrq>qsg	86	BE_II_5/82	QSG_AF_01	seite	verweis	Quellen zur Schweizer Geschichte I 5	5	richtig	
+2	210	ssrq>qsg	86	ZG_1.1/254	QSG_AF_15_1/4.6.1	stueck	druck	QSG XV, 1, S. 602 f.	602	richtig	
+2	211	ssrq>qsg	86	BE_I_4.1/172d	QSG_AF_01	seite	druck	Quellen zur Schweizer Gesch. I (1877) 295f. 2	295	richtig	
+2	212	ssrq>qsg	86	SH_I_1/75	QSG_AF_18/71	stueck	verweis	QSG XVIII S. 72	72	richtig	
+2	213	ssrq>qsg	86	ZG_1.1/63	QSG_AF_03	seite	druck	QSG III, 98 f.	98	richtig	
+2	214	ssrq>qsg	86	AG_II_3/72	QSG_AF_14	seite	druck	Habsb. Urbar I 92–102	92	richtig	
+2	215	ssrq>qsg	86	AG_II_2/2-2	QSG_AF_03	seite	verweis	Quellen z. Schweiz. Gesch. III² 89	89	richtig	
+2	216	ssrq>qsg	86	AG_I_4/2-2	QSG_AF_14	band	druck	Quellen z. Schweiz. Geschichte XIV		richtig	
+2	217	ssrq>qsg	86	LU_II_2.1/10b	QSG_AF_14/63	stueck	verweis	HU I, S. 491f. 2	491	richtig	
+2	218	ssrq>qsg	86	AG_II_1/1c-2	QSG_AF_15_1/4.3.4	stueck	verweis	Habsb. Urbar II 566	566	richtig	
+2	219	ssrq>qsg	86	AG_II_1/1e	QSG_AF_14/64	stueck	verweis	Habsb. Urbar I 497	497	richtig	
+2	220	ssrq>qsg	86	GR_B_II_2/82	QSG_AF_08/10	stueck	verweis	QSG VIII, S. 103	103	richtig	
+2	221	ssrq>qsg	86	AG_II_1/16-3	QSG_AF_15_1/4.3.4	stueck	verweis	Habsb. Urbar II 572 N. 5, 573	572	richtig	
+2	222	ssrq>qsg	86	SG_II_2_1/4	QSG_AF_14	seite	verweis	Habsburgische Urbar, Bd. 1, 285	285	richtig	
+2	223	ssrq>qsg	86	AG_I_1/72	QSG_AF_14/18	stueck	verweis	Quellen zur Schweizer Geschichte XIV 137	137	richtig	
+2	224	ssrq>qsg	86	AG_II_1/22-3	QSG_AF_15_1/4.3.4	stueck	verweis	Habsb. Urbar II 1 569	569	richtig	
+2	225	ssrq>qsg	86	AG_II_1/17-3	QSG_AF_15_1/4.6.1	stueck	verweis	Habsb. Urbar II 616 n° 52	616	richtig	
+2	226	ssrq>qsg	86	ZG_1.1/223	QSG_AF_15_1	seite	druck	Habsb. Urbar II, 1, S. 170– 171	170	richtig	
+2	227	ssrq>qsg	86	AG_I_1/1	QSG_AF_14	band	verweis	Quellen z. Schweiz. Gesch. XIV		richtig	
+2	228	ssrq>qsg	86	AG_II_1/148	QSG_AF_14/24	stueck	verweis	Habsb. Urbar I 159 ff.	159	richtig	
+2	229	ssrq>qsg	86	ZG_1.1/402	QSG_AF_15_1/4.6.1	stueck	druck	QSG XV, 1, 617	617	richtig	
+2	230	ssrq>qsg	86	VD_B_1/212	QSG_AF_21	band	verweis	Quellen zur Schweizer Geschichte, XXI		richtig	
+2	231	ssrq>qsg	86	BE_II_8/10	QSG_AF_14/31	stueck	verweis	HU I 192ff.	192	richtig	
+2	232	ssrq>qsg	86	SH_I_1/70	QSG_AF_18	seite	verweis	QSG XVIII S. 51	51	richtig	
+2	233	ssrq>qsg	86	ZG_1.1/224	QSG_AF_15_1/2.13	stueck	druck	Habsb. Urbar II, 1, 193–194	193	richtig	
+2	234	ssrq>qsg	86	GR_B_II_2/4b	QSG_AF_07/37	stueck	verweis	QSG VII, S. 301 f.	301	richtig	
+2	235	ssrq>qsg	86	AG_I_1/6	QSG_AF_14	band	druck	Quellen z. Schweiz. Gesch. XIV		richtig	
+2	236	ssrq>qsg	86	BE_I_7.1/28a	QSG_AF_01	seite	verweis	Quellen zur Schweizer Geschichte I (1877) 201ff.	201	richtig	
+2	237	ssrq>qsg	86	ZH_AF_I_2/33-2	QSG_AF_14/40	stueck	verweis	Habsb. Urb. I 267	267	richtig	
+2	238	ssrq>qsg	86	BE_I_4.1/140d	QSG_AF_14	band	verweis	Quellen zur Schweiz. Geschichte XIV 1894		richtig	
+2	239	ssrq>qsg	86	SH_I_1/171_b	QSG_AF_18	seite	verweis	QSG XVIII S. 174	174	richtig	
+2	240	ssrq>qsg	86	ZG_1.1/231	QSG_AF_15_1/4.11	stueck	druck	Habsb. Urb. II, 1, S. 756 f	756	richtig	
+2	241	ssrq>qsg	86	AG_II_1/12c	QSG_AF_15_1/4.6.1	stueck	verweis	Habsb. Urbar II 1 672	672	richtig	
+2	242	ssrq>qsg	86	AG_II_1/269	QSG_AF_14/25	stueck	verweis	Habsb. Urbar I 171	171	richtig	
+2	243	ssrq>qsg	86	ZG_1.1/256	QSG_AF_15_1/4.2	stueck	regest	QSG XV, 1, 408 ff.	408	richtig	
+2	244	ssrq>qsg	86	AG_II_1/215	QSG_AF_14/28	stueck	verweis	Habsb. Urbar 1 185	185	richtig	
+2	245	ssrq>qsg	86	BE_I_4.1/177c	QSG_AF_01/T-64	stueck	verweis	Quellen zur Schweizer Gesch. I 259	259	richtig	
+2	246	ssrq>qsg	86	SH_I_1/34	QSG_AF_15_1/4.6.2	stueck	verweis	QSG XV, 1 S. 690	690	richtig	
+2	247	ssrq>qsg	86	ZG_1.1/56	QSG_AF_03	seite	druck	QSG III, 27	27	richtig	
+2	248	ssrq>qsg	86	ZG_1.1/222	QSG_AF_15_1/2.8.1	stueck	druck	Habsb. Urbar II, 1, S. 168–170	168	richtig	
+2	249	ssrq>qsg	86	AG_II_1/3-2	QSG_AF_14	band	druck	Quellen z. Schweiz. Geschichte XIV		richtig	
+2	250	ssrq>qsg	86	GL_1.1/11	QSG_AF_14/65	stueck	verweis	Habsburgisches Urbar I S. 504	504	richtig	
+2	251	ssrq>qsg	86	AG_I_4/4	QSG_AF_03	band	druck	Quellen z. Schweizer Geschichte III		richtig	
+2	252	ssrq>qsg	86	AG_II_1/12a	QSG_AF_15_1/4.3.4	stueck	verweis	Habsb. Urbar II 550	550	richtig	
+2	253	ssrq>qsg	86	AG_II_8/193	QSG_AF_14/25	stueck	verweis	HU I 165	165	richtig	
+2	254	ssrq>qsg	86	ZG_1.1/207	QSG_AF_03	seite	druck	QSG III, 1, S. 18	18	richtig	
+2	255	ssrq>qsg	86	SH_I_1/44	QSG_AF_15_1/4.6.2	stueck	verweis	QSG XV, 1 S. 679	679	richtig	
+2	256	ssrq>qsg	86	BE_I_6.1/9C	QSG_AF_01/T-68	stueck	verweis	Quellen zur Schweizer Geschichte I (1877) 262ff.	262	richtig	
+2	257	ssrq>qsg	86	AG_I_7/42	QSG_AF_15_1/4.6.1	stueck	verweis	Habsburgische Urbar II 650 f.	650	richtig	
+2	258	ssrq>qsg	86	AG_I_4/1	QSG_AF_03	seite	verweis	Quellen z. Schweiz. Geschichte III8 74	74	richtig	
+2	259	ssrq>qsg	86	AG_I_4/1	QSG_AF_03	seite	verweis	Quellen z. Schweiz. Gesch. III8 114	114	richtig	
+2	260	ssrq>qsg	86	ZG_1.1/234	QSG_AF_15_1/4.6.1	stueck	regest	QSG XV, 1, 646	646	richtig	
+2	261	ssrq>qsg	86	AG_II_2/42	QSG_AF_14/24	stueck	druck	Habsb. Urbar 1 160	160	richtig	
+2	262	ssrq>qsg	86	ZH_NF_II_1/118	QSG_AF_14/38	stueck	verweis	HU I S. 249 f.	249	richtig	
+2	263	ssrq>qsg	86	ZG_1.1/59	QSG_AF_03	seite	druck	QSG III, 67	67	richtig	
+2	264	ssrq>qsg	86	AG_II_1/B	QSG_AF_03	seite	verweis	Quellen z. Schweiz. Gesch. III2 41	41	richtig	
+2	265	ssrq>qsg	86	ZG_1.1/57	QSG_AF_03	seite	druck	QSG III, 79	79	richtig	
+2	266	ssrq>qsg	86	LU_II_2.3/2-3	QSG_AF_14/6	stueck	verweis	Habsburgische Urbar 1 40	40	richtig	
+2	267	ssrq>werk	6888	BE_I_1_und_2/134-3	anshelm	stelle	verweis	ANSHELM I 272 (7		richtig	
+2	268	ssrq>werk	6888	GL_1.1/93A	blumer	stelle	druck	Blumer I Nr. 155		richtig	
+2	269	ssrq>werk	6888	SG_I_2_3/23d	ubsg	stelle	druck	UBSG Bd. 4, Nr. 1750, S. 179		richtig	
+2	270	ssrq>werk	6888	BE_I_4.1/186m	anshelm	stelle	verweis	ANSHELM IV 159 ff		richtig	
+2	271	ssrq>werk	6888	LU_II_2.3/3	jsg	stelle	verweis	Jahrbuch für schweizerische Geschichte. 45		falsch	Abkürzungsverzeichnis, kein Verweis
+2	272	ssrq>werk	6888	ZG_1.1/95	ubzh	stelle	druck	UZ III, Nr. 926		richtig	
+2	273	ssrq>werk	6888	ZG_1.2/1206	ubzg	stelle	verweis	UBZG Nr. 2401		richtig	
+2	274	ssrq>werk	6888	SO_I_1/114b	sowobl	stelle	verweis	SWB 1813, S. 240		richtig	
+2	275	ssrq>werk	6888	ZG_1.1/448	ubzg	stelle	druck	UBZG 2540 A. 7		richtig	
+2	276	ssrq>werk	6888	Rheintal_mit_Links/38	ubaub	stelle	regest	AUB I, Nr. 956		richtig	
+2	277	ssrq>werk	6888	Entlebuch_mit_Links/8	segesser	stelle	verweis	Segesser, Rechtsgeschichte, Bd. 1, S. 572		richtig	
+2	278	ssrq>werk	6888	LU_II_1/25a	gfr	stelle	druck	Gfr. 9, Nr. 26a, S. 226 f		richtig	
+2	279	ssrq>werk	6888	AG_I_6/57	thommen	stelle	druck	Thommen II 243 n° 261		richtig	
+2	280	ssrq>werk	6888	AG_I_6/9	herrgott	stelle	druck	Herrgott 3, 636 ff		richtig	
+2	281	ssrq>werk	6888	SH_I_1/17	ubzh	stelle	verweis	UB ZH I Nr. 277		richtig	
+2	282	ssrq>werk	6888	AG_I_2.2/2	arg	stelle	verweis	Argovia I 153. 20		richtig	
+2	283	ssrq>werk	6888	BE_II_8/25b	thommen	stelle	druck	Thommen, Urkunden zur Schweizer Geschichte aus österreichischen Archiven II Nr. 220		richtig	
+2	284	ssrq>werk	6888	AG_II_1/2-4	arg	stelle	verweis	Argovia XXVI 27		richtig	
+2	285	ssrq>werk	6888	SG_II_2_1/26	csg	stelle	druck	CS IX, 5501		richtig	
+2	286	ssrq>werk	6888	LU_I_3/196a	segesser	stelle	verweis	Segesser, Rechtsgeschichte 4,255 Anm. 4		richtig	
+2	287	ssrq>werk	6888	Rheintal_mit_Links/267	Rheintal_mit_Links/266	stueck	verweis	SSRQ SG III/3 Nr. 266		falsch	Kolumnentitel, kein Verweis
+2	288	ssrq>werk	6888	SG_II_2_1/6	csg	stelle	verweis	CS IV, 2306		richtig	
+2	289	ssrq>werk	6888	BE_II_8/3c	frb	stelle	druck	Fontes III 176		richtig	
+2	290	ssrq>werk	6888	ZG_1.1/217	koppurk	stelle	regest	Kopp, Urk. I, Nr. 5		richtig	
+2	291	ssrq>werk	6888	BE_I_4.1/186f	anshelm	stelle	verweis	ANSHELM II 379		richtig	
+2	292	ssrq>werk	6888	LU_I_3/298a	gfr	stelle	verweis	Gfr. 97		richtig	
+2	293	ssrq>werk	6888	SG_I_2_3/50	ubsg	stelle	regest	UBSG Bd. 6, Nr. 5339, S. 322		richtig	
+2	294	ssrq>werk	6888	GL_1.1/4A	blumer	stelle	druck	Blumer I Nr. 2		richtig	
+2	295	ssrq>werk	6888	LU_I_3/94	segesser	stelle	verweis	Segesser, Rechtsgeschichte 2,231 Anm. 4		richtig	
+2	296	ssrq>werk	6888	AG_II_1/8-3	arg	stelle	verweis	Argovia V 47		richtig	
+2	297	ssrq>werk	6888	BE_II_3/36	gruyere	stelle	druck	Gremaud II 416 Nr. 527		richtig	
+2	298	ssrq>werk	6888	BE_I_1_und_2/B_1	justinger	stelle	verweis	Justinger 118		richtig	
+2	299	ssrq>werk	6888	LU_I_3/19	segesser	stelle	verweis	Segesser, Rechtsgeschichte 2,165 f. Anm. 2		richtig	
+2	300	ssrq>werk	6888	BE_I_8.1/154	anshelm	stelle	verweis	ANSHELM I 392		richtig	
+2	301	ssrq>werk	6888	GR_B_III_1_34/328	idiot	stelle	verweis	Idiot. I		richtig	
+2	302	ssrq>werk	6888	Entlebuch_mit_Links/28	idiot	stelle	verweis	Idiotikon, Bd. 7		richtig	
+2	303	ssrq>werk	6888	ZH_NF_I_1_1/10_4	ubzh	stelle	verweis	UBZ Bd. 3, Nr. 957		richtig	
+2	304	ssrq>werk	6888	ZG_1.2/1379	ubzg	stelle	regest	UBZG Nr. 2003		richtig	
+2	305	ssrq>werk	6888	GL_1.1/6A	blumer	stelle	druck	Blumer I Nr. 20		richtig	
+2	306	ssrq>werk	6888	ZG_1.1/219	gfr	stelle	druck	Gfd 5, 3		richtig	
+2	307	ssrq>werk	6888	BE_I_8.1/65	stecktob	stelle	druck	STECK und TOBLER 1269 N 2826		richtig	
+2	308	ssrq>werk	6888	Hinterrhein_mit_Links/1	bub	stelle	druck	BUB III		richtig	
+2	309	ssrq>werk	6888	GR_B_III_1_12/1-8	bub	stelle	verweis	BUB I, Nr. 17		richtig	
+2	310	ssrq>werk	6888	SO_I_1/133	sowobl	stelle	druck	SWB 1825, S. 575		richtig	
+2	311	ssrq>werk	6888	LU_I_1/228	segesser	stelle	verweis	Segesser, Rechtsgeschichte 2,305 Anm. 1		richtig	
+2	312	ssrq>werk	6888	BE_I_13/16	frb	stelle	druck	FRB V, 685 Nr. 656		richtig	
+2	313	ssrq>werk	6888	LU_I_1/137	segesser	stelle	verweis	Segesser, Rechtsgeschichte 2,623 Anm. 2		richtig	
+2	314	ssrq>werk	6888	ZG_1.2/1623	ubzg	stelle	druck	UBZG Nr. 673		richtig	
+2	315	ssrq>werk	6888	LU_I_2/40	gfr	stelle	druck	Gfr. 75		richtig	
+2	316	ssrq>werk	6888	ZH_AF_I_2/9-9	arg	stelle	verweis	Argovia IV, 433		richtig	
+2	317	qw>werk	11650	QW_I_3a/488	hbls	stelle	verweis	HBLex. 4, S. 546 Nr. 11		richtig	
+2	318	qw>werk	11650	QW_I_1/1375	genhdb	stelle	verweis	Gen. Hdb. III, 815		richtig	
+2	319	qw>werk	11650	QW_I_3a/27	frb	stelle	druck	Fontes rer. Bern. 6 Nr. 77		richtig	
+2	320	qw>werk	11650	QW_I_2/1372	mgh	stelle	verweis	MG. Necrol. I, 352		richtig	
+2	321	qw>werk	11650	QW_I_3a/281	hbls	stelle	verweis	HBLex. 5, S. 194		richtig	
+2	322	qw>werk	11650	QW_I_3a/808	gfr	stelle	druck	Gfr. 43, S. 392		richtig	
+2	323	qw>werk	11650	QW_I_2/428	koppgesch	stelle	regest	Kopp, Gesch. III2, 253		richtig	
+2	324	qw>werk	11650	QW_I_1/590	frb	stelle	druck	Fontes rer. Bern. II, Nr. 273		richtig	
+2	325	qw>werk	11650	QW_I_1/1576	regimp	stelle	verweis	Reg. imp. V 2, 6177		richtig	
+2	326	qw>werk	11650	QW_I_1/175	rec	stelle	verweis	Ladewig 1073		richtig	
+2	327	qw>werk	11650	QW_I_2/649	rec	stelle	regest	Reg. ep. Const. II, 3631		richtig	
+2	328	qw>werk	11650	QW_II_2/fraumuenster-10	gfr	stelle	verweis	Gfr. 8, 49		richtig	
+2	329	qw>werk	11650	QW_I_1/420	gfr	stelle	druck	Gfr. 3, 226		richtig	
+2	330	qw>werk	11650	QW_III_4/einleitung-1	gfr	stelle	verweis	Gfr 10 (1854) 204, Anm. 3		richtig	
+2	331	qw>werk	11650	QW_I_1/938	frb	stelle	druck	Fontes rer. Bern. II, Nr. 533		richtig	
+2	332	qw>werk	11650	QW_I_1/1488	gfr	stelle	druck	Gfr. 1, 67		richtig	
+2	333	qw>werk	11650	QW_I_1/1096	hbls	stelle	verweis	HBLex. II, 307		richtig	
+2	334	qw>werk	11650	QW_II_3/stadtluzern-5	arg	stelle	verweis	Argovia Bd. 2 S. 1		richtig	
+2	335	qw>werk	11650	QW_I_2/765	genhdb	stelle	verweis	Gen. Hdb. III, 277		richtig	
+2	336	qw>werk	11650	QW_I_1/808	segesser	stelle	verweis	Segesser, Rechtsgesch. I, 14		richtig	
+2	337	qw>werk	11650	QW_I_1/263	oechsli	stelle	regest	Oe. 60		richtig	
+2	338	qw>werk	11650	QW_I_2/685	koppgesch	stelle	regest	Kopp, Gesch. IV1, 290		richtig	
+2	339	qw>werk	11650	QW_I_2/585	gfr	stelle	druck	Gfr. 26, 324		richtig	
+2	340	qw>werk	11650	QW_I_3a/434	gfr	stelle	verweis	Gfr. 62, S. 232		richtig	
+2	341	qw>werk	11650	QW_I_1/1689	koppgesch	stelle	regest	Kopp, Gesch. III₁, 8 f		richtig	
+2	342	qw>werk	11650	QW_I_3a/739	gfr	stelle	verweis	Gfr. 85, S. 62		richtig	
+2	343	qw>werk	11650	QW_I_1/345	koppgesch	stelle	verweis	Kopp, Gesch. II 1, 261 A. 8		richtig	
+2	344	qw>werk	11650	QW_I_2/866	rec	stelle	verweis	Reg. ep. Const. II, 3699		richtig	
+2	345	qw>werk	11650	QW_I_2/317	rec	stelle	regest	Reg. ep. Const. III, 3301		richtig	
+2	346	qw>werk	11650	QW_I_1/302	mgh	stelle	verweis	MG. SS. XV2, 1285		richtig	
+2	347	qw>werk	11650	QW_I_3a/175	sowobl	stelle	verweis	Sol. Wochenbl. 1830, S. 393		richtig	
+2	348	qw>werk	11650	QW_I_2/1575	koppgesch	stelle	regest	Kopp, Gesch. V2, 218		richtig	
+2	349	qw>werk	11650	QW_I_1/581	ubzh	stelle	druck	Urk. Zürich II, Nr. 730		richtig	
+2	350	qw>werk	11650	QW_I_2/804	frb	stelle	regest	Fontes rer. Bern. IV, Nr. 627		richtig	
+2	351	qw>werk	11650	QW_I_3a/23	hbls	stelle	verweis	HBLex. 3, S. 57		richtig	
+2	352	qw>werk	11650	QW_I_1/1188	hbls	stelle	verweis	HBLex. V, 713		richtig	
+2	353	qw>werk	11650	QW_I_2/1519	koppgesch	stelle	regest	Kopp, Gesch. V2, 230		richtig	
+2	354	qw>werk	11650	QW_I_2/406	ubzh	stelle	druck	Urk. Zürich VIII, Nr. 2842		richtig	
+2	355	qw>werk	11650	QW_I_2/640	koppgesch	stelle	regest	Kopp, Gesch. IV1, 190		richtig	
+2	356	qw>werk	11650	QW_I_2/74	koppgesch	stelle	regest	Kopp, Gesch. III1, 104		richtig	
+2	357	qw>werk	11650	QW_I_2/1594	genhdb	stelle	verweis	Gen. Hdb. III		richtig	
+2	358	qw>werk	11650	QW_I_1/1309	arg	stelle	verweis	Argovia 10, 164		richtig	
+2	359	qw>werk	11650	QW_I_1/832	hbls	stelle	verweis	HBLex. II, 776		richtig	
+2	360	qw>werk	11650	QW_I_1/308	reghabsb	stelle	regest	Steinacker 135		richtig	
+2	361	qw>werk	11650	QW_I_1/1352	regkap	stelle	regest	Reg. Kappel 117		richtig	
+2	362	qw>werk	11650	QW_I_2/940	koppgesch	stelle	regest	Kopp, Gesch. IV², 230		richtig	
+2	363	qw>werk	11650	QW_I_3a/917	frb	stelle	verweis	Fontes 7 Nr. 513		richtig	
+2	364	qw>werk	11650	QW_I_1/986	ubzh	stelle	verweis	Urk. Zürich IV, Nr. 1398		richtig	
+2	365	qw>werk	11650	QW_I_2/203	lichn	stelle	regest	Lichnowsky II, Reg. 201		richtig	
+2	366	qw>werk	11650	QW_I_3a/840	genhdb	stelle	verweis	Gen. Hdb. 3, S. 321 Nr. 28		richtig	
+2	367	qsg>werk	4437	QSG_AF_15_1/4.3.4	arg	stelle	verweis	Argovia V, 66		richtig	
+2	368	qsg>werk	4437	QSG_AF_15_1/4.6.1	herrgott	stelle	verweis	Herrgott, Geneal. Habsburg. III, 698		richtig	
+2	369	qsg>werk	4437	QSG_AF_15_1/4.3.4	herrgott	stelle	verweis	Herrgott, Geneal. Habsburg. III, 748		richtig	
+2	370	qsg>werk	4437	QSG_AF_14/33	segesser	stelle	verweis	Segesser, Rechtsgesch. von Luzern I, 369		richtig	
+2	371	qsg>werk	4437	QSG_AF_14/57	zgor	stelle	verweis	Zeitschrift für Geschichte des Oberrheins XXXIX, 226		richtig	
+2	372	qsg>werk	4437	QSG_AF_15_1/4.7	arg	stelle	verweis	Argovia VI, 154 ff		richtig	
+2	373	qsg>werk	4437	QSG_AF_22/P.II.9	anshelm	stelle	verweis	Anshelm II. 415. III. 102		richtig	
+2	374	qsg>werk	4437	QSG_AF_14/28	segesser	stelle	verweis	Segesser, Rechtsgesch. von Luzern I, 657		richtig	
+2	375	qsg>werk	4437	QSG_AF_14/44	ubzh	stelle	verweis	Zürcher Urkundenbuch II, 51		richtig	
+2	376	qsg>werk	4437	QSG_AF_14/23	ubzh	stelle	verweis	Zürcher Urkundenbuch I, 319		richtig	
+2	377	qsg>werk	4437	QSG_AF_15_1/4.6.1	arg	stelle	verweis	Argovia VIII, 5		richtig	
+2	378	qsg>werk	4437	QSG_AF_15_1/4.3.1	arg	stelle	verweis	Argovia XI, 183, Nr. 191		richtig	
+2	379	qsg>werk	4437	QSG_AF_15_1/4.6.2	gfr	stelle	verweis	Geschichtsfreund XIII, 247, 248		richtig	
+2	380	qsg>werk	4437	QSG_AF_15_1/4.3.4	arg	stelle	verweis	Argovia VI, 391		richtig	
+2	381	qsg>werk	4437	QSG_AF_15_1/3.B.2.a.9	ubzh	stelle	verweis	Zürcher Urkundenbuch I, 85		richtig	
+2	382	qsg>werk	4437	QSG_AF_22/P.I.3	anshelm	stelle	verweis	Anshelm III, 100		richtig	
+2	383	qsg>werk	4437	QSG_AF_14/61	koppgesch	stelle	verweis	Kopp, Geschichte I, 1, 384, 385		richtig	
+2	384	qsg>werk	4437	QSG_AF_14/43	arg	stelle	regest	Argovia XVI, 53		richtig	
+2	385	qsg>werk	4437	QSG_AF_15_1/4.3.4	arg	stelle	verweis	Argovia XX, 153		richtig	
+2	386	qsg>werk	4437	QSG_AF_15_1/3.B.2.b.9	arg	stelle	verweis	Argovia X, 184		richtig	
+2	387	qsg>werk	4437	QSG_AF_20/C-C.9	anshelm	stelle	verweis	Anshelm II, 127		richtig	
+2	388	qsg>werk	4437	QSG_AF_14/36	gfr	stelle	verweis	Geschichtsfreund XXVIII, 315 ff		richtig	
+2	389	qsg>werk	4437	QSG_AF_15_1/2.5.8	zgor	stelle	verweis	Zeitschrift f. Gesch. des Oberrheins V, 239		richtig	
+2	390	qsg>werk	4437	QSG_AF_14/64	sowobl	stelle	verweis	Solothurner Wochenblatt 1824, S. 26 ff		richtig	
+2	391	qsg>werk	4437	QSG_AF_15_1/1.2	koppgesch	stelle	verweis	Kopp, Gesch. II, 1, S. 633 ff		richtig	
+2	392	qsg>werk	4437	QSG_AF_15_1/4.6.1	arg	stelle	verweis	Argovia VIII, 257, Nr. 96		richtig	
+2	393	qsg>werk	4437	QSG_AF_15_1/4.6.2	koppgesch	stelle	verweis	Kopp, Gesch. IV, 1, S. 175		richtig	
+2	394	qsg>werk	4437	QSG_AF_14/38	anz	stelle	verweis	Anzeiger für Schweiz. Geschichte, 1890, Nr. 6, S. 108		richtig	
+2	395	qsg>werk	4437	QSG_AF_15_1/4.3.4	gfr	stelle	verweis	Geschichtsfreund XXV, 311, Anm. 7		richtig	
+2	396	qsg>werk	4437	QSG_AF_15_1/4.3.4	segesser	stelle	verweis	Segesser, Rechtsgeschichte von Luzern I, 654		richtig	
+2	397	qsg>werk	4437	QSG_AF_14/46	ubzh	stelle	verweis	Zürcher Urkundenbuch II, 62		richtig	
+2	398	qsg>werk	4437	QSG_AF_14/40	ubzh	stelle	verweis	Zürcher Urkundenbuch II, 335		richtig	
+2	399	qsg>werk	4437	QSG_AF_15_1/4.3.4	segesser	stelle	verweis	Segesser, Rechtsgeschichte von Luzern I, 606		richtig	
+2	400	qsg>werk	4437	QSG_AF_14/43	anz	stelle	verweis	Anzeiger für Schweiz. Geschichte, 1890, Nr. 6, S. 113		richtig	
+2	401	qsg>werk	4437	QSG_AF_15_1/4.3.3	koppgesch	stelle	verweis	Kopp, Geschichte V, 2. S. 664		richtig	
+2	402	qsg>werk	4437	QSG_AF_15_1/3.B.2.b.3	gfr	stelle	verweis	Geschichtsfreund IV, 102		richtig	
+2	403	qsg>werk	4437	QSG_AF_15_1/4.3.4	gfr	stelle	verweis	Geschichtsfreund X, 77		richtig	
+2	404	qsg>werk	4437	QSG_AF_15_1/4.2	asg	stelle	verweis	Archiv für Schweizer. Geschichte, S. 81		richtig	
+2	405	qsg>werk	4437	QSG_AF_15_1/4.9.1	arg	stelle	verweis	Argovia XIV, 105, 106		richtig	
+2	406	qsg>werk	4437	QSG_AF_15_1/3.B.2.b.12	frb	stelle	verweis	Fontes IV, 619		richtig	
+2	407	qsg>werk	4437	QSG_AF_14/31	gfr	stelle	verweis	Geschichtsfreund XIX, 258. 1306		richtig	
+2	408	qsg>werk	4437	QSG_AF_07/28	mohr	stelle	verweis	Cod. dipl. I, Nr. 263		richtig	
+2	409	qsg>werk	4437	QSG_AF_18/34	oechsli	stelle	verweis	Oechsli, Reg. 551		richtig	
+2	410	qsg>werk	4437	QSG_AF_15_1/4.3.1	trouillat	stelle	verweis	Trouillat V, 25		richtig	
+2	411	qsg>werk	4437	QSG_AF_14/12	ubzh	stelle	verweis	Zürcher Urkundenbuch II, 296		richtig	
+2	412	qsg>werk	4437	QSG_AF_20/77	idiot	stelle	verweis	Idiotikon IV, 1210		richtig	
+2	413	qsg>werk	4437	QSG_AF_06/S	koppgesch	stelle	verweis	Kopp II, 1. p. 525		richtig	
+2	414	qsg>werk	4437	QSG_AF_15_1/2.5.5	ubzh	stelle	verweis	Zürcher Urkundenbuch III, 90		richtig	
+2	415	qsg>werk	4437	QSG_AF_15_1/4.6.1	lichn	stelle	verweis	Lichnowsky IV, Nr. 753		richtig	
+2	416	qsg>werk	4437	QSG_AF_15_1/1.2	ubzh	stelle	verweis	Zürcher Urkundenbuch III, 89		richtig	
+2	417	ea>werk	594	EA_1/A0063	sowobl	stelle	verweis	Solothurner Wochenblatt 1829. S. 633		richtig	
+2	418	ea>werk	594	EA_1/A0100	sowobl	stelle	druck	Solothurner Wochenblatt 1830. S. 572		richtig	
+2	419	ea>werk	594	EA_1/0241	gfr	stelle	druck	Geschichtsfreund XXII. 292		richtig	
+2	420	ea>werk	594	EA_1/A0021	sowobl	stelle	druck	Solothurner Wochenblatt 1831		richtig	
+2	421	ea>werk	594	EA_1/B0041	tschudi	stelle	druck	Tschudi I, 574		richtig	
+2	422	ea>werk	594	EA_2/0143	lichn	stelle	verweis	Lichnowsky V		richtig	
+2	423	ea>werk	594	EA_1/A0430	trouillat	stelle	regest	Trouillat I. 748		richtig	
+2	424	ea>werk	594	EA_4_1b/0301	arg	stelle	druck	Argovia, VI. 88		richtig	
+2	425	ea>werk	594	EA_1/A0288	mohr	stelle	verweis	Mohr, Cod. dipl. III. p. 294		richtig	
+2	426	ea>werk	594	EA_1/A0151	sowobl	stelle	verweis	Solothurner Wochenblatt 1829. S. 683		richtig	
+2	427	ea>werk	594	EA_1/0062	gfr	stelle	druck	Geschichtsfreund, V. 254		richtig	
+2	428	ea>werk	594	EA_1/0126	sowobl	stelle	druck	Solothurner Wochenblatt, 1817, S. 44		richtig	
+2	429	ea>werk	594	EA_1/A0046	koppgesch	stelle	verweis	Kopp, Geschichte, VI		richtig	
+2	430	ea>werk	594	EA_1/0127	sowobl	stelle	druck	Solothurner Wochenblatt, 1814 S. 313		richtig	
+2	431	ea>werk	594	EA_4_1c/0132	arg	stelle	druck	Argovia 1862		richtig	
+2	432	ea>werk	594	EA_1/B0038	lichn	stelle	regest	Lichnowsky Nr. 236		richtig	
+2	433	ea>werk	594	EA_1/0304	sowobl	stelle	druck	Solothurner Wochenblatt 1824, S. 349 ff		richtig	
+2	434	ea>werk	594	EA_1/A0057	koppgesch	stelle	verweis	Kopp, Geschichte, VI		richtig	
+2	435	ea>werk	594	EA_2/0758	asg	stelle	druck	Archiv für schweizerische Geschichte V. 125, 126		richtig	
+2	436	ea>werk	594	EA_1/A0016	sowobl	stelle	druck	Solothurner Wochenblatt 1827. S. 389		richtig	
+2	437	ea>werk	594	EA_1/A0108	asg	stelle	verweis	Archiv für schweiz. Geschichte, Band XVI. S. 8		richtig	
+2	438	ea>werk	594	EA_1/A0042	tschudi	stelle	verweis	Tschudi, Chronik I. 210		richtig	
+2	439	ea>werk	594	EA_1/0140	arg	stelle	verweis	Argovia VIII. 363		richtig	
+2	440	ea>werk	594	EA_1/0115	sowobl	stelle	druck	Solothurner Wochenblatt, 1829, S. 385		richtig	
+2	441	ea>werk	594	EA_1/A0348	asg	stelle	druck	Archiv für schweiz. Geschichte III. S. 165 ff		richtig	
+3	1	ssrq>ssrq	875	BE_II_10/209d	BE_II_8/381	stueck	druck	RQ Emmental Nr. 381		richtig	
+3	2	ssrq>ssrq	875	BE_II_9/54	BE_II_4/43	stueck	druck	RQ Konolfingen 83 Nr. 43	83	richtig	
+3	3	ssrq>ssrq	875	BE_II_10/44	BE_II_8/68	stueck	verweis	RQ Emmental 81 Nr. 68	81	richtig	
+3	4	ssrq>ssrq	875	BE_I_7.1/29q	BE_II_5/180	stueck	druck	RQ Laupen 375 N 180	375	richtig	
+3	5	ssrq>ssrq	875	BE_II_9/6	BE_I_7.2/51_Titel_IV-2	stueck	verweis	RQ Bern VII 787	787	richtig	
+3	6	ssrq>ssrq	875	BE_I_13/85	BE_I_1_und_2	band	druck	RQ Bern I 4		falsch	Bandangabe I 4/1 nicht erkannt
+3	7	ssrq>ssrq	875	BE_I_4.2/194h	BE_II_4/224	stueck	druck	RQ Konolfingen 560 Nr. 224	560	richtig	
+3	8	ssrq>ssrq	875	BE_II_5/37	BE_I_1_und_2	band	verweis	RQ Bern I		richtig	
+3	9	ssrq>ssrq	875	BE_I_5/2a	BE_I_1_und_2	band	verweis	RQ Bern I 220 N 341		richtig	
+3	10	ssrq>ssrq	875	BE_I_6.1/19d-gamma	BE_II_6/194	stueck	druck	RQ Interlaken 383 N 194	383	richtig	
+3	11	ssrq>ssrq	875	BE_II_11/4	BE_II_9	band	verweis	RQ Burgdorf		richtig	
+3	12	ssrq>ssrq	875	BE_I_7.2/51_Titel_XXXII	BE_II_1.2	band	verweis	RQ Niedersimmental		richtig	
+3	13	ssrq>ssrq	875	BE_I_9.1/165	BE_II_5/149a	stueck	verweis	RQ Laupen 284 Nr 149a	284	richtig	
+3	14	ssrq>ssrq	875	BE_I_9.2/319d	BE_II_1.1/16	stueck	druck	RQ Obersimmental 33 Nr 16	33	richtig	
+3	15	ssrq>ssrq	875	BE_I_9.2/301d	BE_II_2	band	verweis	RQ Frutigen		richtig	
+3	16	ssrq>ssrq	875	BE_II_7/65	BE_II_6/119	stueck	druck	RQ Interlaken-Unterseen 200 N 119	200	richtig	
+3	17	ssrq>ssrq	875	BE_II_7/176	BE_I_5	band	druck	RQ Bern Stadt V		richtig	
+3	18	ssrq>ssrq	875	BE_I_9.2/301b	BE_II_1.2/46	stueck	druck	RQ Niedersimmental 92ff Nr 46	92	richtig	
+3	19	ssrq>ssrq	875	BE_II_8/93a	BE_II_4/70	stueck	druck	RQ Konolfingen 129 Nr. 70	129	richtig	
+3	20	ssrq>ssrq	875	BE_I_4.1/183g	BE_II_5/77a	stueck	druck	RQ Laupen 123 Nr. 77a	123	richtig	
+3	21	ssrq>ssrq	875	BE_II_7/156	BE_II_3/115	stueck	druck	RQ Saanen 246 N 115	246	richtig	
+3	22	ssrq>ssrq	875	BE_II_10/590	BE_II_9/613	stueck	druck	RQ Burgdorf Nr. 613		richtig	
+3	23	ssrq>ssrq	875	BE_I_4.1/139c	BE_I_1_und_2	band	verweis	RQ Bern I (1902		richtig	
+3	24	ssrq>ssrq	875	BE_I_4.2/190n	GE_2	band	verweis	RQ Genf II		richtig	
+3	25	ssrq>ssrq	875	BE_II_11/17a	BE_II_6/38	stueck	druck	RQ Interlaken 42 Nr. 38	42	richtig	
+3	26	ssrq>ssrq	875	BE_II_8/311b	BE_II_3/115	stueck	druck	RQ Saanen 246 Nr. 115	246	richtig	
+3	27	ssrq>ssrq	875	BE_I_7.1/2	BE_II_4/7	stueck	verweis	RQ Konolfingen 9ff. N 7	9	richtig	
+3	28	ssrq>ssrq	875	BE_I_5/78	BE_I_1_und_2	band	verweis	RQ Bern I 103 N 154		richtig	
+3	29	ssrq>ssrq	875	BE_II_7/131	BE_II_6/240	stueck	druck	RQ Interlaken 465 N 240	465	richtig	
+3	30	ssrq>ssrq	875	BE_II_9/6	BE_I_7.2/51_Titel_I-3	stueck	verweis	RQ Bern VII 797	797	richtig	
+3	31	ssrq>ssrq	875	BE_II_5/60	BE_II_4/47	stueck	druck	RQ Konolfingen 91 Nr. 47	91	richtig	
+3	32	ssrq>ssrq	875	BE_II_5/135	BE_II_4/143	stueck	druck	RQ Konolfingen 374	374	richtig	
+3	33	ssrq>ssrq	875	BE_I_9.2/228b	BE_II_6/351	stueck	verweis	RQ Interlaken 599 Nr 351	599	richtig	
+3	34	ssrq>ssrq	875	BE_I_8.2/246ad	BE_II_4	seite	verweis	RQ Konolfingen 511 N 190	511	richtig	
+3	35	ssrq>ssrq	875	BE_I_9.2/274b	BE_II_4/133	stueck	druck	RQ Konolfingen 342	342	richtig	
+3	36	ssrq>ssrq	875	BE_II_8/92	BE_II_4/53	stueck	druck	RQ Konolfingen 95 Nr. 53	95	richtig	
+3	37	ssrq>ssrq	875	BE_I_4.2/190r	GE_3/1236	stueck	druck	RQ Genf III 403 Nr. 1236	403	richtig	
+3	38	ssrq>ssrq	875	BE_I_4.2/203a	BE_II_2/79	stueck	verweis	RQ Frutigen S. 224 Nr. 79	224	richtig	
+3	39	ssrq>ssrq	875	BE_I_4.1/139c	BE_I_1_und_2	band	verweis	RQ Bern I 66 Nr. 74 und 75		richtig	
+3	40	ssrq>ssrq	875	BE_II_8/411b	BE_II_4/240	stueck	druck	RQ Konolfingen 586 Nr. 240	586	richtig	
+3	41	ssrq>ssrq	875	BE_II_5/68	BE_II_4/56	stueck	druck	RQ Konolfingen 97 Nr. 56	97	richtig	
+3	42	ssrq>ssrq	875	BE_II_7/143	BE_II_6/308	stueck	druck	RQ Interlaken-Unterseen 551 N 308	551	richtig	
+3	43	ssrq>ssrq	875	BE_I_7.1/12k	BE_II_3	seite	verweis	RQ Saanen 267 N 120	267	richtig	
+3	44	ssrq>ssrq	875	BE_I_9.1/104	BE_II_4/86	stueck	regest	RQ Konolfingen 172 Nr 86	172	richtig	
+3	45	ssrq>ssrq	875	BE_II_7/156	BE_II_6/278	stueck	druck	RQ Interlaken-Unterseen 508–510 N 278	508	richtig	
+3	46	ssrq>ssrq	875	BE_I_4.1/172d	BE_I_1_und_2	band	verweis	RQ Bern I 209 ff.		richtig	
+3	47	ssrq>ssrq	875	BE_I_4.1/B.-2	BE_II_1.1/18	stueck	druck	RQ Obersimmental 43 Nr. 18	43	richtig	
+3	48	ssrq>ssrq	875	BE_I_5/5	BE_I_1_und_2	band	verweis	RQ Bern I 58 f. N 59 und 60		richtig	
+3	49	ssrq>ssrq	875	BE_II_11/234	BE_II_10/21	stueck	druck	RQ Oberaargau 33	33	richtig	
+3	50	ssrq>ssrq	875	BE_I_6.1/16i	BE_I_1_und_2	band	verweis	RQ Bern I 61 N 66		richtig	
+3	51	ssrq>ssrq	875	BE_II_5/46ae	BE_II_4/53	stueck	druck	RQ Konolfingen 95 Nr. 53	95	richtig	
+3	52	ssrq>ssrq	875	Registrum_Lombardorum/L20	FR_I_1_1/30	stueck	verweis	SSRQ FR I/1/1, p. 32 n° 30	32	richtig	
+3	53	ssrq>ssrq	875	BE_II_9/6	BE_I_7.2	seite	verweis	RQ Bern VII 741	741	richtig	
+3	54	ssrq>ssrq	875	TG_I_1-2/2-81	SG_I_2_1	band	druck	SSRQ SG I/2/1		richtig	
+3	55	ssrq>ssrq	875	BE_I_5/8	BE_I_1_und_2	band	verweis	RQ Bern I 54 ff.		richtig	
+3	56	ssrq>ssrq	875	BE_II_10/268	BE_II_9/356	stueck	druck	RQ Burgdorf, Nr. 356		richtig	
+3	57	ssrq>ssrq	875	BE_II_5/46ac	BE_II_4/35	stueck	druck	RQ Konolfingen 62 ff. Nr. 35	62	richtig	
+3	58	ssrq>ssrq	875	BE_I_9.2/213	BE_II_6/329	stueck	druck	RQ Interlaken 580 Nr 329	580	richtig	
+3	59	ssrq>ssrq	875	BE_II_7/65	BE_II_6/185	stueck	verweis	RQ Interlaken-Unterseen 322	322	richtig	
+3	60	ssrq>ssrq	875	BE_I_7.1/47h	BE_II_1.1/67	stueck	verweis	RQ Obersimmental 169 N 67	169	richtig	

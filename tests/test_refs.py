@@ -23,7 +23,9 @@ def test_rq_page_is_not_split():
 
 def test_qsg_footnote_digit_is_no_page():
     c = one(read.qsg("Quellen z. Schweiz. Gesch. III2 41; vgl."))
-    assert (c.vols, c.page) == (("QSG_AF_03",), 41)
+    assert (c.vols, c.page) == (("QSG_AF_03",), None)  # which of its three parts is not said
+    c = one(read.qsg("in comitatu Rore, quod Mure nuncupatum est. — Quellen z. Schweiz. Gesch. III2 41; vgl."))
+    assert (c.part, c.page) == (3, 41)
 
 
 def test_work_needs_a_place():
@@ -45,3 +47,83 @@ def test_notes_of_the_website_are_no_citations():
     note = '<aside class="rueck"><h2>In Zeitschriften</h2><p>Gfr. 16, 86</p></aside>'
     page = text.parse(f"<main><p>Druck: Gfr. 8, 5</p>{note}</main><footer>")
     assert "Gfr. 8, 5" in page.text and "16, 86" not in page.text
+
+
+def test_lists_of_numbers():
+    nrs = lambda t: [c.nrs for c in read.own(t, "QW_I_2")]  # noqa: E731
+    assert nrs("1 S. Nr. 335. 391. ¶2 Ohmstal") == [("335", "391")]
+    assert nrs("7 S. Nr. 173 und 176.") == [("173", "176")]
+    assert nrs("S. Nr. 249 A. 6. 598. ¶3 Heinrich") == [("249", "598")]
+    assert nrs("Vgl. oben Nr. 10. 11. 16. 50. 325.") == [("10", "11", "16", "50", "325")]
+
+
+def test_a_note_or_a_date_is_no_number():
+    nrs = lambda t: [c.nrs for c in read.own(t, "QSG_AF_23")]  # noqa: E731
+    assert nrs("vgl. Nr. 243, 1 Anm. — ¶1 Gemeint") == [("243",)]
+    assert nrs("S. oben Nr. 251,2, Anm. 1.") == [("251",)]
+    assert nrs("S. Nr. 24 A. 3. 5. ¶2") == [("24",)]
+    assert nrs("Vgl. Nr. 12. 24. Februar 1499.") == [("12",)]
+    assert nrs("s. Nr. 12 und 24. Februar 1499.") == [("12",)]
+
+
+def test_qsg_part_before_the_page():
+    c = one(read.qsg("Reg.: QSG XV, 1, S. 618 f.; QW"))
+    assert (c.vols, c.page) == (("QSG_AF_15_1",), 618)
+    assert not list(read.qsg("Regest: QSG IV/IV, S. 71"))  # N. F., IV. Abt.
+
+
+def test_qsg_3_has_three_parts():
+    c = one(read.qsg("StAAarau, Acta Murensia, fol. 6. – Druck: QSG III, 27."))
+    assert (c.part, c.page) == (3, 27)
+    c = one(read.qsg("Besitzungen von Rheinau (Quellen zur Schweiz. Geschichte III, 2., S. 65; Zürcher"))
+    assert (c.part, c.page) == (2, 65)
+    c = one(read.qsg("Urkunde von 1116 (Quellen zur Schweiz. Geschichte III, 52)"))
+    assert (c.part, c.page) == (0, None)  # only the volume is certain
+
+
+def test_role_ends_with_its_bracket():
+    t = "1289 (Regesten von Einsiedeln S. 141, Nr. 115), 1292 (Herrgott III, 549)"
+    assert read.role(t, t.index("Herrgott")) == "verweis"
+    t = "Druck: Tschudi I, 4 (zum Jahr 1291); Kopp, Urk. I, Nr. 52"
+    assert read.role(t, t.index("Kopp")) == "druck"
+
+
+def test_two_fontes():
+    assert one(read.works("Cont. Matthiæ Nüwenb. 201 (Fontes IV, 282)")).key == "boehmer"
+    assert one(read.works("Druck: Fontes IV, Nr. 123")).key == "frb"
+
+
+def test_lists_go_on():
+    nrs = lambda t: [c.nrs for c in read.own(t, "QW_I_1")]  # noqa: E731
+    assert nrs("vgl. Nr. 344 und 1264 Nov. 1.") == [("344", "1264")]
+    assert nrs("vgl. Nr. 422, 2 und 425 f.") == [("422", "425")]
+    assert nrs("vgl. Nr. 229, 3 und 4.") == [("229",)]
+    assert nrs("vgl. Nr. 399, 453 a, 932. ¶9") == [("399", "453a", "932")]
+
+
+def test_role_of_a_series_in_brackets():
+    t = "Druck: P. X. Weber, Bürgerbuch (Gfr. 75) 103 ff."
+    assert read.role(t, t.index("Gfr")) == "druck"
+    t = "Druck: Jecklin, Nr. 21, irrig (Teildruck); Thommen III, Nr. 301"
+    assert read.role(t, t.index("Thommen")) == "druck"
+    t = "Druck: Neugart II, 258 (Verbesserungen Gfr. 2, 62 Anm.)"
+    assert read.role(t, t.index("Gfr")) == "verweis"
+
+
+def test_qw_first_part_is_cited_by_number():
+    c = one(read.qw("des Bundesbriefes von 1315 (QW I/2, 807) entspricht"))
+    assert (c.page, c.nrs) == (None, ("807",))
+    assert one(read.qsg("Acta Murensia ed. Kiem in Quellen z. Schweiz. Geschichte III8 74.")).page == 74
+
+
+def test_qw_supplement_and_roll_number():
+    assert one(read.qw("Kirchherr von Neu-Rapperswil: QW I, 3, N 72.")).nrs == ("N72",)
+    assert one(read.qw("Nachtherberge (QW II 2 35 S. 159 Anm. 2)")).page == 159
+
+
+def test_bern_first_edition():
+    assert one(read.ssrq("RQ Bern I 104 N 156", {})).older
+    assert not one(read.ssrq("RQ Bern I/II 694 Nr. 177", {})).older
+    assert not one(read.ssrq("RQ Bern III 71 Nr. 40", {})).older
+    c = one(read.ssrq("Druck: RQ Bern I 4/1, 425 Nr. 167 f.", {}))
+    assert (c.vols, c.page, c.nrs) == (("BE_I_4.1",), 425, ("167",))

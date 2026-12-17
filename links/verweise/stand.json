@@ -33,19 +33,20 @@
   }
  },
  "verworfen": {
-  "doppelt": 6251,
+  "doppelt": 6720,
   "SSRQ → EA: aus der Auswertung von ea_print übernommen": 830,
   "e-periodica → EA: ohne Band": 512,
   "EA intern: ohne Ziel": 226,
-  "auf den eigenen Band": 191,
+  "auf den eigenen Band": 194,
   "auf sich selbst": 168,
   "Link auf einen Katalog oder eine Gesamtausgabe": 116,
+  "qw → qw: Ziel nicht gefunden": 76,
   "SSRQ → EA: ohne Band oder Stück": 75,
   "ssrq: Link des Projekts ohne Ziel": 17,
   "ssrq → qw: Ziel nicht gefunden": 2,
   "ssrq → ssrq: Ziel nicht gefunden": 1
  },
- "verweise": 94956,
+ "verweise": 97812,
  "nach_paar": {
   "ea → ea": 31572,
   "ea → qw": 2,
@@ -53,40 +54,40 @@
   "ea → werk": 284,
   "ea → zeitschrift": 494,
   "qsg → ea": 801,
-  "qsg → qsg": 1388,
-  "qsg → werk": 2763,
-  "qsg → zeitschrift": 1684,
-  "qw → ea": 372,
-  "qw → qsg": 534,
-  "qw → qw": 8330,
+  "qsg → qsg": 1706,
+  "qsg → werk": 2758,
+  "qsg → zeitschrift": 1679,
+  "qw → ea": 371,
+  "qw → qsg": 532,
+  "qw → qw": 10903,
   "qw → ssrq": 30,
-  "qw → werk": 8672,
-  "qw → zeitschrift": 2978,
-  "ssrq → ea": 5972,
-  "ssrq → qsg": 88,
+  "qw → werk": 8673,
+  "qw → zeitschrift": 2977,
+  "ssrq → ea": 5973,
+  "ssrq → qsg": 86,
   "ssrq → qw": 489,
-  "ssrq → ssrq": 10160,
-  "ssrq → werk": 6022,
+  "ssrq → ssrq": 10147,
+  "ssrq → werk": 6014,
   "ssrq → zeitschrift": 1487,
   "zeitschrift → ea": 10820
  },
  "nach_stufe": {
-  "stueck": 62011,
-  "stelle": 24200,
-  "seite": 7369,
-  "band": 1376
+  "stueck": 64723,
+  "stelle": 24182,
+  "seite": 7346,
+  "band": 1561
  },
  "nach_art": {
-  "verweis": 48955,
-  "druck": 8499,
-  "regest": 5806,
-  "literatur": 108,
+  "verweis": 52268,
+  "druck": 8298,
+  "regest": 5568,
+  "literatur": 90,
   "abschied": 10585,
   "artikel": 20987,
   "gleicher Text": 16
  },
  "nach_herkunft": {
-  "projekt": 60738,
-  "muster": 34218
+  "projekt": 60720,
+  "muster": 37092
  }
 }

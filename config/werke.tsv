@@ -19,7 +19,7 @@ ubberom	UB Beromünster	edition	Urkundenbuch des Stiftes Beromünster			Urk\. ?B
 ubaub	App. UB	edition	Appenzeller Urkundenbuch			AUB\b|Appenz\w*\.? ?(?:Urkundenbuch|UB)\b
 wirt	Wirt. UB	edition	Wirtembergisches Urkundenbuch			W[iü]rt(?:emb\w*)?\.? ?(?:Urk(?:undenbuch|\.)|UB)
 trouillat	Trouillat	edition	J. Trouillat, Monuments de l'histoire de l'ancien évêché de Bâle			Trouillat
-gremaud	Gremaud	edition	J. Gremaud, Documents relatifs à l'histoire du Vallais			Gremaud
+gremaud	Gremaud	edition	J. Gremaud, Documents relatifs à l'histoire du Vallais			(?<!Collection )Gremaud
 herrgott	Herrgott	edition	M. Herrgott, Genealogia diplomatica augustae gentis Habsburgicae			Herrgott(?:,? ?\(?(?:Gen\w*\.?(?: ?[Dd]ipl\w*\.?)?(?: Habsb\w*\.?)?|Cod\w*\.?))?(?=,? ?[IV\d])
 neugart	Neugart	edition	T. Neugart, Codex diplomaticus Alemanniae			Neugart(?:,? ?(?:Cod\w*\.? ?[Dd]ipl\w*\.?|Episc\w*\.? Const\w*\.?)(?: Alem\w*\.?)?)?
 thommen	Thommen	edition	R. Thommen, Urkunden zur Schweizer Geschichte aus österreichischen Archiven			Thommen(?:, ?(?:Urk\w*\.?|Briefe)[^;]{0,60}?)?(?=,? ?(?:Bd\. ?)?(?:[IV]+|\d|Nr))
@@ -51,3 +51,5 @@ idiot	Idiotikon	lexikon	Schweizerisches Idiotikon	https://www.idiotikon.ch/		[Ii
 mgh	MGH	edition	Monumenta Germaniae Historica	https://www.dmgh.de/		M\.? ?G\.? ?(?:H\.?)?,? ?(?:SS\.?|Const\w*\.?|D[DKOH]\w*\.?|Epp\.?|Necrol\w*\.?|Script\w*\.?|LL\.?)
 zgor	ZGO	zeitschrift	Zeitschrift für die Geschichte des Oberrheins			ZGOR?h?\b|Z(?:eit)?s(?:chr(?:ift|\.)?|\.)? ?f(?:ür|\.)? ?(?:die )?Gesch\w*\.? ?d(?:es|\.) ?Oberrh\w*\.?
 sowobl	Solothurner Wochenbl.	zeitschrift	Solothurnisches Wochenblatt			SWB\b|Sol(?:oth\w*)?\.? ?Wochenbl\w*\.?
+gruyere	Gremaud, Gruyère	edition	J. J. Hisely, J. Gremaud, Monuments de l'histoire de l'ancien comté de Gruyère (MDR 22/23)			(?!)
+boehmer	Böhmer, Fontes	edition	J. F. Böhmer, Fontes rerum Germanicarum			(?!)

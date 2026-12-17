@@ -3232,6 +3232,7 @@ BE_II_6/389,389,Unterseen. Neuordnung des Amtskaufs.,1788,v/BE_II_6/d/389.html
 BE_II_6/39,39,Unterseen tritt in den Schirm Berns.,1337,v/BE_II_6/d/39.html
 BE_II_6/390,390,Marchbrief zwischen der äußersten Bäuert auf Beatenberg und der Gemeinde Oberhofen wegen deren Βalmholzwaldung.,1788,v/BE_II_6/d/390.html
 BE_II_6/391,391,Neues Schiffreglement für Thuner- und Brienzersee.,1790,v/BE_II_6/d/391.html
+BE_II_6/392,392,Reglement betr. den Schifflohn auf dem Thunersee.,1790,v/BE_II_6/d/392.html
 BE_II_6/4,4,Berchtold von Eschenbach erhält die Schirmvogtei über das Kloster.,1226,v/BE_II_6/d/4.html
 BE_II_6/40,40,"Unterseen, Uspunnen. Verpflichtung des Freiherrn Johannes von Weißenburg gegenüber der Stadt Bern.",1337,v/BE_II_6/d/40.html
 BE_II_6/400,400,"Anhang. «Ehrerbietigste Vorstellung der landschaft Interlaken und der herrschaften Uspunnen, Ringgenberg und Brienz im oberamt Interlaken an",1810,v/BE_II_6/d/400.html
@@ -4249,7 +4250,6 @@ BE_I_1_und_2/16-4,16,Gastgrichts recht.,1539,v/BE_I_1_und_2/d/16-4.html
 BE_I_1_und_2/160-4,160,"Waͤr pfannd gyt, das einer nit bhan mag.",1539,v/BE_I_1_und_2/d/160-4.html
 BE_I_1_und_2/161-4,161,Waͤr iemants in sinem huß v̈berfalt vmb geltschuld.,1539,v/BE_I_1_und_2/d/161-4.html
 BE_I_1_und_2/162-4,162,Waͤr vß dem rechten wycht.,1539,v/BE_I_1_und_2/d/162-4.html
-BE_I_1_und_2/163-2,163,"Das man nieman behulffen sin sol vmb stoͤß, die si uff inen hatten, e si burger wurden.",1437,v/BE_I_1_und_2/d/163-2.html
 BE_I_1_und_2/163-4,163,Waͤr zu uil bystaͤnder hat.,1539,v/BE_I_1_und_2/d/163-4.html
 BE_I_1_und_2/167-4,167,Verwegne kundtschafft.,1539,v/BE_I_1_und_2/d/167-4.html
 BE_I_1_und_2/168-4,168,Kundtschafft gellt.,1539,v/BE_I_1_und_2/d/168-4.html
@@ -13316,6 +13316,7 @@ GE_3/960,960,Traité d'alliance et de combourgeoisie entre Berne et Genève.,155
 GE_3/992,992,Cries et édits.,1560,v/GE_3/d/992.html
 GE_3/993,993,Cries pour les terres de Saint-Victor et Chapitre.,1560,v/GE_3/d/993.html
 GE_4/1647,1647,Traite foraine entre Berne et Genève.,1627,v/GE_4/d/1647.html
+GE_4/1650,1650,Traite foraine entre Berne et Genève.,1627,v/GE_4/d/1650.html
 GE_4/2104,2104,Confirmation du traité de Soleure.,1658,v/GE_4/d/2104.html
 GL_1.1/100A,100A,Mühlebach.,1416,v/GL_1.1/d/100A.html
 GL_1.1/101,101,Glarus wird Hauptort.,1419,v/GL_1.1/d/101.html
@@ -14276,7 +14277,6 @@ GR_B_II_1/191-195,191-195,Bündnisse.,1436,v/GR_B_II_1/d/191-195.html
 GR_B_II_1/196,196,Bundessatzungen.,1469,v/GR_B_II_1/d/196.html
 GR_B_II_1/197-201,197-201,Rechtsprechung der Zehn Gerichte.,1481,v/GR_B_II_1/d/197-201.html
 GR_B_II_1/202-206,202-206,"Institutionen des Zehngerichtenbundes (Abschiede, Bundesämter).",1561,v/GR_B_II_1/d/202-206.html
-GR_B_II_1/207-215,207-215,"Institutionen der Drei Bünde (Abschiede-Unikate, Kriegsämter, Veltlinerämter.",1525,v/GR_B_II_1/d/207-215.html
 GR_B_II_1/28-54,28-54,Praden: Besiedlung und Erblehen - Verhältnis zu Langwies. - Verhältnis zur Pfarrei Tschiertschen. - Nachbarschaftsrecht. - Alpfahrtsrecht de,1409,v/GR_B_II_1/d/28-54.html
 GR_B_II_1/55-89,55-89,"Herrschaftsrechte der Freiherren von Vaz, der Grafen von Werdenberg-Sargans, Toggenburg, Montfort und der Vögte von Matsch - Schanfigg als b",1289,v/GR_B_II_1/d/55-89.html
 GR_B_II_1/90-128,90-128,Herrschaft Österreich und Auskauf der österreichischen Hoheits- und bischöflichen Lehensrechte.,1477,v/GR_B_II_1/d/90-128.html
@@ -14284,7 +14284,6 @@ GR_B_II_2/1,1,"Herrschaftsrechte: Aufbau, reichsrechtliche Sicherung, Landeshohe
 GR_B_II_2/1-11,1,Der Bund als Kläger und Beklagter; Fürstand und Schirmer der Gerichte und Bundsleute.,,v/GR_B_II_2/d/1-11.html
 GR_B_II_2/1-3,1,Herrschaftsrechte; reichsrechtliche Sicherung.,,v/GR_B_II_2/d/1-3.html
 GR_B_II_2/1-4,1,Herrschaftsrechte: Huldung und Freiheitsbriefe. – Reichsrechtliche Sicherung.,1437,v/GR_B_II_2/d/1-4.html
-GR_B_II_2/10,10,Teilung der Besitzungen Hartmann III. und Rudolf IV. von Werdenberg-Sargans.,1342,v/GR_B_II_2/d/10.html
 GR_B_II_2/100,100,Verkauf eines Zinses ab dem Gericht Schiers.,1481,v/GR_B_II_2/d/100.html
 GR_B_II_2/101,101,Bestätigung der Gerichte Castels und Schiers dem Vogt von Matsch.,1482,v/GR_B_II_2/d/101.html
 GR_B_II_2/102,102,Erzherzog Sigmund gestattet den Gerichtsleuten von Schiers und Castels das ius de non evocando auf das Landgericht Rankweil.,1486,v/GR_B_II_2/d/102.html
@@ -14339,6 +14338,7 @@ GR_B_II_2/204,204,Schreiben von Ammann und Rat auf Davos an den Gotteshaus- und 
 GR_B_II_2/214,214,"Vogt Gaudenz von Matsch sendet die Gerichte Davos, Klosters, Lenz und Churwalden, die er an Herzog Sigmund von Österreich verkauft hat, als ",1479,v/GR_B_II_2/d/214.html
 GR_B_II_2/215,215,"Graf Georg von Werdenberg-Sargans, Freiherr Ulrich von Brandis und Peter von Hewen, Vogt zu Neuburg, treffen einen gütlichen Vergleich zwisc",1479,v/GR_B_II_2/d/215.html
 GR_B_II_2/217,217,"Erzherzog Sigmunvon Österreich bestätigt den Gerichten Churwalden, Lenz, Vorderem Gericht im Schanfigg und Hinterem zu Langwies, die er von ",1479,v/GR_B_II_2/d/217.html
+GR_B_II_2/218,218,"Erzherzog Sigmund von Österreich bestimmt die Punkte, die im Streit mit dem Bischof von Chur Gegenstand eines Rechtstages unter dem Obmann G",1479,v/GR_B_II_2/d/218.html
 GR_B_II_2/22,22,"Ursula von Vaz, Gräfin von Werdenberg-Sargans und ihr Sohn Johann I. von Werdenberg-Sargans urkunden, dass sie um 1000 Pf. Pfennig Konstanze",1363,v/GR_B_II_2/d/22.html
 GR_B_II_2/221,221,"Erzherzog Sigmund von Öerreich verspricht Ammann, Räten und Gemeinden auf Davos und zu Klosters, sie in Bezug auf das Landgericht Rankweil g",1479,v/GR_B_II_2/d/221.html
 GR_B_II_2/222b,222b,"Erzherzog Sigmund teilt allen Untertanen in Vorarlberg und den Sechs Gerichten in Churwalchen mit, dass er seine Länder und Herrschaften an ",1490,v/GR_B_II_2/d/222b.html
@@ -16248,6 +16248,7 @@ QSG_AF_03/R-7,7,"Der Priester Swab überträgt seinen Besitz in Waldkirch an Rhe
 QSG_AF_03/R-9,9,"Wolven überträgt dem König Ludwig seinen Besitz im Thurgau, mit Ausnahme desjenigen zu …, Ulm",858,v/QSG_AF_03/d/R-9.html
 QSG_AF_04/1,1,"Mémoire au sieur Moulier s'en allant de la part du roy en Suisse, Fontainebleau",1664,v/QSG_AF_04/d/1.html
 QSG_AF_04/10,10,"Mouslier à Lionne, Bade",1664,v/QSG_AF_04/d/10.html
+QSG_AF_04/11,11,"Mouslier à Lionne, Bade",1664,v/QSG_AF_04/d/11.html
 QSG_AF_04/118,118,"Mouslier à Lionne, Soleure",1666,v/QSG_AF_04/d/118.html
 QSG_AF_04/120,120,"Landaman Reding à Mouslier, Schwitz",1666,v/QSG_AF_04/d/120.html
 QSG_AF_04/126,126,"Mouslier à Lionne, Soleure",1666,v/QSG_AF_04/d/126.html
@@ -16282,9 +16283,11 @@ QSG_AF_04/283,283,"Die Landammänner Schmidt von Uri, Reding von Schwiz, Stulz v
 QSG_AF_04/284,284,"Mouslier à Lionne, Soleure",1668,v/QSG_AF_04/d/284.html
 QSG_AF_04/286,286,Die Bürgermeister und Schultheisse von Zürich und Luzern an Lionne,1668,v/QSG_AF_04/d/286.html
 QSG_AF_04/288,288,"Mouslier à Lionne, Soleure",1668,v/QSG_AF_04/d/288.html
+QSG_AF_04/289,289,"Bürgermeister, Schultheiss und Räthe von Zürich und Luzern an Ludwig XIV",1668,v/QSG_AF_04/d/289.html
 QSG_AF_04/29,29,"Baron à Lionne, Soleure",1664,v/QSG_AF_04/d/29.html
 QSG_AF_04/30,30,"Baron à Lionne, Soleure",1664,v/QSG_AF_04/d/30.html
 QSG_AF_04/301,301,"Lionne à Mouslier, St. Germain",1668,v/QSG_AF_04/d/301.html
+QSG_AF_04/303,303,"Mouslier à Lionne, Soleure",1668,v/QSG_AF_04/d/303.html
 QSG_AF_04/306,306,"Mouslier à Lionne, Soleure",1668,v/QSG_AF_04/d/306.html
 QSG_AF_04/307,307,"Louis XIV au canton de Soleure, St.-Germain-en-Laye",1668,v/QSG_AF_04/d/307.html
 QSG_AF_04/308,308,"Lionne à Mouslier, St. Germain",1668,v/QSG_AF_04/d/308.html
@@ -17000,6 +17003,7 @@ QSG_AF_20/176,176,Bern an Freiburg,1499,v/QSG_AF_20/d/176.html
 QSG_AF_20/177,177,Bern an Hans Kutler,1499,v/QSG_AF_20/d/177.html
 QSG_AF_20/178,178,"Hauptleute etc. von Zürich an Zürich, Werdenberg",1499,v/QSG_AF_20/d/178.html
 QSG_AF_20/179,179,Bern an Spitalmeister und Räte des Prinzen von Oranien,1499,v/QSG_AF_20/d/179.html
+QSG_AF_20/18,18,Unterwalden ob und nid dem Wald an Schwiz,1499,v/QSG_AF_20/d/18.html
 QSG_AF_20/180,180,Freiburg an Dietrich von Endlisberg und Jakob von Garmiswil,1499,v/QSG_AF_20/d/180.html
 QSG_AF_20/181,181,"Wilhelm Reif an Freiburg, Zürich",1499,v/QSG_AF_20/d/181.html
 QSG_AF_20/182,182,"Bern an Wilhelm von Vergie, Marschall und Deputierte der Grafschaft Burgund",1499,v/QSG_AF_20/d/182.html
@@ -17056,6 +17060,7 @@ QSG_AF_20/229,229,"Graf Heinrich von Fürstenberg an König Maximilian, Freiburg
 QSG_AF_20/230,230,"Augustin Somenza an den Herzog von Mailand, Ueberlingen",1499,v/QSG_AF_20/d/230.html
 QSG_AF_20/231,231,"Bernardin de Vegiis an den Herzog von Mailand, Varese",1499,v/QSG_AF_20/d/231.html
 QSG_AF_20/232,232,Bern an Soloturn,1499,v/QSG_AF_20/d/232.html
+QSG_AF_20/233,233,Soloturn an Bern,1499,v/QSG_AF_20/d/233.html
 QSG_AF_20/234,234,"Augustin Somenza an den Herzog von Mailand, Ueberlingen",1499,v/QSG_AF_20/d/234.html
 QSG_AF_20/235,235,"Dietrich von Endlisberg etc. im Feld an Freiburg, Vor Blumenfeld",1499,v/QSG_AF_20/d/235.html
 QSG_AF_20/236,236,Bern an seine Hauptleute im Felde,1499,v/QSG_AF_20/d/236.html
@@ -17084,6 +17089,7 @@ QSG_AF_20/257,257,"Der König von Frankreich an seine Finanzräte (généraulx),
 QSG_AF_20/258,258,Bern an seine Hauptleute im Feld,1499,v/QSG_AF_20/d/258.html
 QSG_AF_20/259,259,Bern an Luzern,1499,v/QSG_AF_20/d/259.html
 QSG_AF_20/26,26,Bern an Luzern,1499,v/QSG_AF_20/d/26.html
+QSG_AF_20/260,260,"König Maximilian an Hans Jakob den ältern von Bodman, Tettnang",1499,v/QSG_AF_20/d/260.html
 QSG_AF_20/261,261,"Graf Heinrich von Fürstenberg an kgl. Statthalter und Räte, Landser",1499,v/QSG_AF_20/d/261.html
 QSG_AF_20/262,262,"Hauptleute etc. der II Bünde im Feld an die Gemeinden des Gotteshaus Bundes, Zuoz",1499,v/QSG_AF_20/d/262.html
 QSG_AF_20/263,263,"Feldhauptmann und Räte an König Maximilian, Glurns",1499,v/QSG_AF_20/d/263.html
@@ -17121,6 +17127,7 @@ QSG_AF_20/294,294,"Johann Colla an den Herzog von Mailand, Innsbruck",1499,v/QSG
 QSG_AF_20/296,296,"Der Herzog von Mailand an Georg von Ebenstein in Mals, Mailand",1499,v/QSG_AF_20/d/296.html
 QSG_AF_20/297,297,Bern an den Herzog von Mailand,1499,v/QSG_AF_20/d/297.html
 QSG_AF_20/298,298,"Johann Colla an den Herzog von Mailand, Innsbruck",1499,v/QSG_AF_20/d/298.html
+QSG_AF_20/3,3,Bern an Zürich. (?),1499,v/QSG_AF_20/d/3.html
 QSG_AF_20/300,300,Schwiz an Freiburg,1499,v/QSG_AF_20/d/300.html
 QSG_AF_20/303,303,"Landvogt Hans Muri an Landvogt Hans Kretz, Werdenberg",1499,v/QSG_AF_20/d/303.html
 QSG_AF_20/304,304,"Hauptleute etc. von Zürich, Uri, Schwiz und Zug an Bern, Zürich",1499,v/QSG_AF_20/d/304.html
@@ -17135,6 +17142,7 @@ QSG_AF_20/312,312,Bern an Freiburg,1499,v/QSG_AF_20/d/312.html
 QSG_AF_20/313,313,"Hans Jakob von Bodmen, Hauptmann, und Ritter Walther von Andlau an Maximilian, Überlingen?",1499,v/QSG_AF_20/d/313.html
 QSG_AF_20/314,314,"Johann Colla an den Herzog von Mailand, Innsbruck",1499,v/QSG_AF_20/d/314.html
 QSG_AF_20/315,315,"Kgl. Statthalter und Räte an den kgl. Vogt in Bludenz, Innsbruck",1499,v/QSG_AF_20/d/315.html
+QSG_AF_20/316,316,"Kgl. Verweser an König Maximilian, Innsbruck",1499,v/QSG_AF_20/d/316.html
 QSG_AF_20/317,317,"Hauptmann und Räte von Cur im Felde an Cur, Glurns",1499,v/QSG_AF_20/d/317.html
 QSG_AF_20/318,318,"Johann Angelus de Baldo an den Herzog von Mailand, Tirano",1499,v/QSG_AF_20/d/318.html
 QSG_AF_20/32,32,"Petermann Fer, Fenner, an Luzern, Wartau?",1499,v/QSG_AF_20/d/32.html
@@ -17158,6 +17166,7 @@ QSG_AF_20/335,335,Bern an Freiburg,1499,v/QSG_AF_20/d/335.html
 QSG_AF_20/336,336,Bern an Kasper Hetzel in Luzern,1499,v/QSG_AF_20/d/336.html
 QSG_AF_20/337,337,"Johann Angelus de Baldo an den Herzog von Mailand, Bormio",1499,v/QSG_AF_20/d/337.html
 QSG_AF_20/338,338,Bern an Freiburg,1499,v/QSG_AF_20/d/338.html
+QSG_AF_20/339,339,Bern an Freiburg,1499,v/QSG_AF_20/d/339.html
 QSG_AF_20/34,34,Frauenfeld an Schwiz,1499,v/QSG_AF_20/d/34.html
 QSG_AF_20/340,340,"Johann Jakob Rusca an den Herzog von Mailand, Treviso",1499,v/QSG_AF_20/d/340.html
 QSG_AF_20/341,341,"Benedikt Hugi an Soloturn, Dorne gg",1499,v/QSG_AF_20/d/341.html
@@ -17214,7 +17223,9 @@ QSG_AF_20/394,394,"Fr. Bernardin Parravicini an Badino von Pavia, Puschlav",1499
 QSG_AF_20/395,395,"Die eidgenössischen Ratsboten an Cur und III Bünde, Zürich",1499,v/QSG_AF_20/d/395.html
 QSG_AF_20/396,396,Soloturn an Bern,1499,v/QSG_AF_20/d/396.html
 QSG_AF_20/397,397,Soloturn an Bern,1499,v/QSG_AF_20/d/397.html
+QSG_AF_20/398,398,"Leonhard von Codeborgo an den herzoglichen Secretär Johann Molo in Mailand, Bellinzona",1499,v/QSG_AF_20/d/398.html
 QSG_AF_20/399,399,"Johann Angelus de Baldo an den Herzog von Mailand, Bormio",1499,v/QSG_AF_20/d/399.html
+QSG_AF_20/40,40,Bern an Freiburg,1499,v/QSG_AF_20/d/40.html
 QSG_AF_20/400,400,"Marchesino Stanga an den Herzog von Mailand, Meran",1499,v/QSG_AF_20/d/400.html
 QSG_AF_20/401,401,"Badino von Pavia an den Herzog von Mailand, Tirano",1499,v/QSG_AF_20/d/401.html
 QSG_AF_20/403,403,"Ammänner von Obervaz und Tiefenkasten und Gemeinde Bergün an die Regenten in Cur, Bergün",1499,v/QSG_AF_20/d/403.html
@@ -17349,6 +17360,7 @@ QSG_AF_20/53,53,"Zürich an Bern, Zürich",1499,v/QSG_AF_20/d/53.html
 QSG_AF_20/530,530,"Landrichter und Boten der Drei Bünde an die Bundesgenossen in Cur, Maienfeld und andere, Zürich",1499,v/QSG_AF_20/d/530.html
 QSG_AF_20/531,531,"Kgl. Statthalter und Räte an Statthalter und Räte in Freiburg i. Br, Ensisheim",1499,v/QSG_AF_20/d/531.html
 QSG_AF_20/532,532,Schultheiss und Rat zu Bern an die Eidgenossen,1499,v/QSG_AF_20/d/532.html
+QSG_AF_20/533,533,Bern an Freiburg,1499,v/QSG_AF_20/d/533.html
 QSG_AF_20/534,534,"Daniel Babenberg an Soloturn, Zürich",1499,v/QSG_AF_20/d/534.html
 QSG_AF_20/535,535,"Hauptleute der Eidgenossen im Felde an Basel, Dornegg",1499,v/QSG_AF_20/d/535.html
 QSG_AF_20/537,537,Soloturn an seine Hauptleute im Feld,1499,v/QSG_AF_20/d/537.html
@@ -17431,6 +17443,7 @@ QSG_AF_20/611,611,Freiburg an Bern,1504,v/QSG_AF_20/d/611.html
 QSG_AF_20/612,612,Bern an Freiburg,1504,v/QSG_AF_20/d/612.html
 QSG_AF_20/613,613,"Landrichter und Rat im Obern Bund an Cur, Disentis?",1499,v/QSG_AF_20/d/613.html
 QSG_AF_20/614,614,"Landammann und Rat zu Disentis an Luzern, Disentis",1499,v/QSG_AF_20/d/614.html
+QSG_AF_20/615,615,"Benedikt von Fontana, Rudolf von Marmels, Hartmann Planta und Balthasar Scheck, Hauptleute, an die Gotteshausleute, Münster",1499,v/QSG_AF_20/d/615.html
 QSG_AF_20/616,616,"Hans Kretz, Landvogt in Sargans, an Cur, Sargans",1499,v/QSG_AF_20/d/616.html
 QSG_AF_20/617,617,"Hauptleute und Räte im Vinstgau an kgl. Statthalter und Regenten zu Innsbruck, Feldlager zu Glurns",1499,v/QSG_AF_20/d/617.html
 QSG_AF_20/618,618,"Heinrich Ammann an Cur, Münster",1499,v/QSG_AF_20/d/618.html
@@ -17439,6 +17452,7 @@ QSG_AF_20/620,620,"Die Gerichte Klosters, Jenatsch, Schiers, Malans, Maienfeld u
 QSG_AF_20/622,622,Cur an Zürich,1499,v/QSG_AF_20/d/622.html
 QSG_AF_20/623,623,Uri an die eidgenössischen Boten in Luzern,1499,v/QSG_AF_20/d/623.html
 QSG_AF_20/624,624,"Jakob Thyg, Vogt zu Eglisau, an Bürgermeister Heinrich Roist in Zürich, Eglisau",1499,v/QSG_AF_20/d/624.html
+QSG_AF_20/625,625,"Melchior von Hohenlandenberg an Zürich, Gaienhofen",1499,v/QSG_AF_20/d/625.html
 QSG_AF_20/626,626,"Fenner Fer, die Vögte Stadler, Hauser und Kretz an Luzern, Sargans?",1499,v/QSG_AF_20/d/626.html
 QSG_AF_20/627,627,Zürich an Cur,1499,v/QSG_AF_20/d/627.html
 QSG_AF_20/628,628,"Heinrich Ammann an Cur, Münstertal",1499,v/QSG_AF_20/d/628.html
@@ -17514,10 +17528,12 @@ QSG_AF_20/696,696,"Hauptleute etc. von Luzern im Feld an Luzern, Vor Blumenfeld"
 QSG_AF_20/697,697,"Die Gemeinde im Walgau, in den vier Herrschaften Bludenz und den Tälern Montafun, Sonnenberg, Jagberg, Blumenegg an König Maximilian, Bluden",1499,v/QSG_AF_20/d/697.html
 QSG_AF_20/698,698,"Aussagen des Hans Rütsch über die Übergabe von Tiengen, Freiburg i. Br",1499,v/QSG_AF_20/d/698.html
 QSG_AF_20/699,699,"Melchior von Hohenlandenberg, Vogt zu Gaienhofen, an Cyprian von Serentin, kgl. Kanzler, Gaienhofen",1499,v/QSG_AF_20/d/699.html
+QSG_AF_20/7,7,Die Hauptleute des Gotteshaus- und Oberrn Bundes an Landvogt Kretz in Sargans,1499,v/QSG_AF_20/d/7.html
 QSG_AF_20/70,70,Bern an Zürich,1499,v/QSG_AF_20/d/70.html
 QSG_AF_20/700,700,"Freiherr Kaspar von Mörsberg an Ritter Anton von Landegg, Hauptmann, Waldshut?",1499,v/QSG_AF_20/d/700.html
 QSG_AF_20/701,701,"Die eidgenössische Tagsatzung an den Dogen von Venedig, Zürich",1499,v/QSG_AF_20/d/701.html
 QSG_AF_20/702,702,"Eidgenössische Hauptleute an Zürich, Sargans",1499,v/QSG_AF_20/d/702.html
+QSG_AF_20/703,703,Schaffhausen an Stein,1499,v/QSG_AF_20/d/703.html
 QSG_AF_20/704,704,"Bericht eines Ungenannten an den Herzog von Mailand, Varese?",1499,v/QSG_AF_20/d/704.html
 QSG_AF_20/705,705,"Gemeiner Eidgenossen Räte an Ammann und Räte in Graubünden, Luzern",1499,v/QSG_AF_20/d/705.html
 QSG_AF_20/707,707,"Hauptleute etc. von Luzern im Feld, an Luzern, Schaffhausen",1499,v/QSG_AF_20/d/707.html
@@ -17602,6 +17618,7 @@ QSG_AF_21/212,212,"Innocentius VIII: Ad Svitenses, Romae",1486,v/QSG_AF_21/d/212
 QSG_AF_21/216,216,"Innocentius VIII: Universis Christi fidelibus praesentes literas inspecturis, Romae",1486,v/QSG_AF_21/d/216.html
 QSG_AF_21/218,218,"Innocentius VIII: Ad perpetuam rei memoriam, Romae",1486,v/QSG_AF_21/d/218.html
 QSG_AF_21/220,220,"Innocentius VIII: Iohanni Balistarii, praeposito ecclesiae S. Vincentii Bernensis, Romae",1487,v/QSG_AF_21/d/220.html
+QSG_AF_21/222,222,"Innocentius VIII: Bernardo Schaffuth, Romae",1488,v/QSG_AF_21/d/222.html
 QSG_AF_21/224,224,"Innocentius VIII: Consulibus et proconsulibus ac communitati Turicensi, Romae",1490,v/QSG_AF_21/d/224.html
 QSG_AF_21/238,238,"Alexander VI: Aimoni, episcopo Lausannensi, Romæ",1497,v/QSG_AF_21/d/238.html
 QSG_AF_21/242,242,"Iulius II: Petro Hertenstein, archidiacono Sedunensi, Romæ",1505,v/QSG_AF_21/d/242.html
@@ -17643,6 +17660,7 @@ QSG_AF_21/405,405,"Pius V: Præsidi, senatui populoque reipublicæ Subsilvaniae,
 QSG_AF_21/407,407,"Pius V: Scultetis, amannis et consiliariis pagorum catholicorum gentis Helvetiorum Lucernæ, Uraniæ, Svitiae, Intersilvaniæ et Tugii …, Romæ",1568,v/QSG_AF_21/d/407.html
 QSG_AF_21/410,410,"Pius V: Commissariis senatuum V cantonum Helvetiorum catholicorum, ecclesiasticæ libertatis defensoribus, Romæ",1570,v/QSG_AF_21/d/410.html
 QSG_AF_21/412,412,"Pius V: Rætis trium Ligarum, Romæ",1571,v/QSG_AF_21/d/412.html
+QSG_AF_21/414,414,"Pius V: Helvetiis V pagorum catholicorum, videlicet Lucernæ, Uraniæ, Svitiae, Subsilvaniæ et Tugii, ecclesiasticæ libertatis defensoribus, R",1572,v/QSG_AF_21/d/414.html
 QSG_AF_21/415,415,"Gregorius XIII: Francisco Sporeno, ordinis S. Francisci de observantia et sacræ theologiæ professori, Romæ",1572,v/QSG_AF_21/d/415.html
 QSG_AF_21/417,417,"Gregorius XIII: Amannis et senatui VI pagorum Helvetiorum catholicorum, videlicet Urania, Svitia, Subsilvania, Tugii, Friburgi et Solodori …",1573,v/QSG_AF_21/d/417.html
 QSG_AF_21/421,421,"Gregorius XIII: Beato, episcopo Curiensi, Romæ",1575,v/QSG_AF_21/d/421.html
@@ -17731,7 +17749,6 @@ QSG_AF_22/P.III.21,P.III.21,Ladung der Angeklagten und der Verteidiger,,v/QSG_AF
 QSG_AF_22/P.III.25,P.III.25,Schuldverschreibung an Graswyl,,v/QSG_AF_22/d/P.III.25.html
 QSG_AF_22/P.III.3,P.III.3,Verhör des Lesemeisters,,v/QSG_AF_22/d/P.III.3.html
 QSG_AF_22/P.III.5,P.III.5,Verhör des Priors,,v/QSG_AF_22/d/P.III.5.html
-QSG_AF_23/1,1,"Martin Seger an Bullinger, Maienfeld.)",1533,v/QSG_AF_23/d/1.html
 QSG_AF_23/10,10,"Johannes Comander an Bullinger, Cur",1537,v/QSG_AF_23/d/10.html
 QSG_AF_23/101,101,"Camillus Renatus an Bullinger, Chiavenna",1548,v/QSG_AF_23/d/101.html
 QSG_AF_23/104,104,"Augustinus Mainardus an Bullinger, Chiavenna",1548,v/QSG_AF_23/d/104.html
@@ -17776,8 +17793,8 @@ QSG_AF_23/191,191,"Petrus Paulus Vergerius an Bullinger, Vicosoprano",1552,v/QSG
 QSG_AF_23/193,193,"Petrus Paulus Vergerius an Bullinger, Vicosoprano",1552,v/QSG_AF_23/d/193.html
 QSG_AF_23/195,195,"Petrus Paulus Vergerius an Bullinger, Vicosoprano",1552,v/QSG_AF_23/d/195.html
 QSG_AF_23/197,197,"Petrus Paulus Vergerius an Bullinger, Vicosoprano",1552,v/QSG_AF_23/d/197.html
-QSG_AF_23/2,2,"Martin Seger an Bullinger, Maienfeld",1533,v/QSG_AF_23/d/2.html
 QSG_AF_23/200,200,"Johannes Comander und Philipp Gallicius an Bullinger, Cur",1553,v/QSG_AF_23/d/200.html
+QSG_AF_23/201,201,"Petrus Paulus Vergerius an Bullinger, Sondrio",1553,v/QSG_AF_23/d/201.html
 QSG_AF_23/207,207,"Petrus Paulus Vergerius an Bullinger, Chiavenna",1552,v/QSG_AF_23/d/207.html
 QSG_AF_23/211,211,"Philipp Gallicius an Bullinger, Cur",1553,v/QSG_AF_23/d/211.html
 QSG_AF_23/214,214,"Johannes Travers an Bullinger, Cur",1553,v/QSG_AF_23/d/214.html
@@ -17815,7 +17832,7 @@ QSG_AF_23/284,284,"Philipp Gallicius an Bullinger, Cur",1555,v/QSG_AF_23/d/284.h
 QSG_AF_23/290,290,"Bullinger an Julius von Mailand, Zürich",1555,v/QSG_AF_23/d/290.html
 QSG_AF_23/291,291,"Philipp Gallicius an Bullinger, Cur",1555,v/QSG_AF_23/d/291.html
 QSG_AF_23/295,295,"Philipp Gallicius an Bullinger, Cur",1555,v/QSG_AF_23/d/295.html
-QSG_AF_23/3,3,"Johannes Comander an Bullinger, Cur",1535,v/QSG_AF_23/d/3.html
+QSG_AF_23/296,296,"Julius von Mailand an Bullinger, Puschlav",1555,v/QSG_AF_23/d/296.html
 QSG_AF_23/30,30,"Johannes Blasius und Johannes Comander an Bullinger, Cur",1542,v/QSG_AF_23/d/30.html
 QSG_AF_23/303,303,"Vere magno viro D. Heinrieho Bullingero etc. Zürich. „ler“. 303. Philipp Gallicius an Bullinger, Cur",1556,v/QSG_AF_23/d/303.html
 QSG_AF_23/308,308,"Philipp Gallicius an Bullinger, Cur",1556,v/QSG_AF_23/d/308.html
@@ -17841,6 +17858,7 @@ QSG_AF_23/94,94,"Bartholomaeus Paravicini an Bullinger, Caspan",1548,v/QSG_AF_23
 QSG_AF_24/101,101,"Bullinger an Johannes Fabricius und Philipp Gallicius, Zürich",1558,v/QSG_AF_24/d/101.html
 QSG_AF_24/118,118,"Jean Jacques de Cambray an Bullinger, Cur",1558,v/QSG_AF_24/d/118.html
 QSG_AF_24/120,120,"Jean Jacques de Cambray an Bullinger, Cur",1558,v/QSG_AF_24/d/120.html
+QSG_AF_24/123,123,"Johannes Fabricius an Bullinger, Cur",1558,v/QSG_AF_24/d/123.html
 QSG_AF_24/125,125,"Friedrich von Salis an Bullinger, Davos",1558,v/QSG_AF_24/d/125.html
 QSG_AF_24/129,129,"Ms. à Porta. 129. Bullinger an Friedrich von Salis, Zürich",1558,v/QSG_AF_24/d/129.html
 QSG_AF_24/140,140,"Bullinger an Johannes Fabricius, Zürich",1559,v/QSG_AF_24/d/140.html
@@ -17853,7 +17871,6 @@ QSG_AF_24/186,186,"Ms. à Porta. 186. Bullinger an Friedrich von Salis, Zürich"
 QSG_AF_24/188,188,"St. B. Z. 188. Johannes Fabricius an Bullinger, Cur",1559,v/QSG_AF_24/d/188.html
 QSG_AF_24/194,194,"Philipp Gallicius an Bullinger, Cur",1559,v/QSG_AF_24/d/194.html
 QSG_AF_24/195,195,"Johannes Fabricius an Bullinger, Cur",1559,v/QSG_AF_24/d/195.html
-QSG_AF_24/2,2,"Friedrich von Salis an Bullinger, Samaden",1557,v/QSG_AF_24/d/2.html
 QSG_AF_24/220,220,"Friedrich von Salis an Bullinger, Chiavenna",1559,v/QSG_AF_24/d/220.html
 QSG_AF_24/223,223,"Johannes Fabricius an Bullinger, Cur",1560,v/QSG_AF_24/d/223.html
 QSG_AF_24/224,224,"Johannes Fabricius an Bullinger, Cur",1560,v/QSG_AF_24/d/224.html
@@ -17876,6 +17893,7 @@ QSG_AF_24/310,310,"St. B. Z. Ms. S 65, 343. 310. Johannes Fabricius an Bullinger
 QSG_AF_24/315,315,"Johannes Fabricius an Bullinger, Cur",1561,v/QSG_AF_24/d/315.html
 QSG_AF_24/316,316,"Augustinus Mainardus an Bullinger, Chiavenna",1561,v/QSG_AF_24/d/316.html
 QSG_AF_24/317,317,"Bullinger an Johannes Fabricius, Zürich",1561,v/QSG_AF_24/d/317.html
+QSG_AF_24/318,318,"Bullinger an Johannes Fabricius, Zürich",1561,v/QSG_AF_24/d/318.html
 QSG_AF_24/319,319,"Bullinger an Johannes Fabricius, Zürich.)",1561,v/QSG_AF_24/d/319.html
 QSG_AF_24/320,320,"Johannes Fabricius an Bullinger, Cur",1561,v/QSG_AF_24/d/320.html
 QSG_AF_24/334,334,"Augustinus Mainardus an Bullinger, Chiavenna",1561,v/QSG_AF_24/d/334.html
@@ -17893,6 +17911,7 @@ QSG_AF_24/362,362,"Bullinger an Johannes Fabricius, Zürich",1561,v/QSG_AF_24/d/
 QSG_AF_24/368,368,"Johannes Fabricius an Bullinger, Cur",1561,v/QSG_AF_24/d/368.html
 QSG_AF_24/371,371,"Johannes Fabricius an Bullinger, Cur",1561,v/QSG_AF_24/d/371.html
 QSG_AF_24/372,372,"Johannes Fabricius an Bullinger, Cur",1561,v/QSG_AF_24/d/372.html
+QSG_AF_24/374,374,"Johannes Fabricius an Bullinger, Cur",1561,v/QSG_AF_24/d/374.html
 QSG_AF_24/382,382,"Johannes Fabricius an Bullinger, Cur",1561,v/QSG_AF_24/d/382.html
 QSG_AF_24/396,396,"Johannes Fabricius an Bullinger, Cur.)",1561,v/QSG_AF_24/d/396.html
 QSG_AF_24/398,398,"Johannes Fabricius an Bullinger, Cur",1561,v/QSG_AF_24/d/398.html
@@ -17914,6 +17933,7 @@ QSG_AF_24/501,501,"Johannes Fabricius an Bullinger, Cur",1563,v/QSG_AF_24/d/501.
 QSG_AF_24/507,507,"Bullinger an Johannes Fabricius, Zürich.)",1563,v/QSG_AF_24/d/507.html
 QSG_AF_24/509,509,"St. B. Z. Ms. F. 62, 221 f. 509. Johannes Fabricius an Bullinger, Cur",1563,v/QSG_AF_24/d/509.html
 QSG_AF_24/511,511,"Bullinger an Johannes Fabricius, Zürich",1563,v/QSG_AF_24/d/511.html
+QSG_AF_24/525,525,"Bullinger an Johannes Fabricius, Zürich.)",1563,v/QSG_AF_24/d/525.html
 QSG_AF_24/568,568,"Ulysses Martinengus an Bullinger, Chiavenna",1563,v/QSG_AF_24/d/568.html
 QSG_AF_24/574,574,"Ulysses Martinengus an Bullinger, Chiavenna",1564,v/QSG_AF_24/d/574.html
 QSG_AF_24/613,613,"Johannes Fabricius an Bullinger, Cur",1564,v/QSG_AF_24/d/613.html
@@ -17927,6 +17947,7 @@ QSG_AF_24/695,695,"Bullinger an Johannes Fabricius, Zürich",1565,v/QSG_AF_24/d/
 QSG_AF_24/7,7,"Johannes Fabricius an Bullinger, Cur",1557,v/QSG_AF_24/d/7.html
 QSG_AF_24/704,704,"Pomponne Bellièvre an Bullinger, Cur",1565,v/QSG_AF_24/d/704.html
 QSG_AF_24/706,706,"Friedrich von Salis an Bullinger. A 248, Cur",1565,v/QSG_AF_24/d/706.html
+QSG_AF_24/707,707,"Johannes Fabricius an Bullinger, Cur",1565,v/QSG_AF_24/d/707.html
 QSG_AF_24/715,715,"Hieronymus Zanchius an Bullinger, Chiavenna",1565,v/QSG_AF_24/d/715.html
 QSG_AF_24/716,716,"Johannes Fabricius an Bullinger, Cur",1565,v/QSG_AF_24/d/716.html
 QSG_AF_24/721,721,"Bullinger an Johannes Fabricius, Zürich.)",1565,v/QSG_AF_24/d/721.html
@@ -17973,6 +17994,7 @@ QSG_AF_25/243,243,"Bullinger an Tobias Egli, Zürich",1571,v/QSG_AF_25/d/243.htm
 QSG_AF_25/247,247,"Tobias Egli an Bullinger, Cur.)",1571,v/QSG_AF_25/d/247.html
 QSG_AF_25/255,255,"Tobias Egli an Bullinger, Cur.)",1571,v/QSG_AF_25/d/255.html
 QSG_AF_25/257,257,"Tobias Egli an Bullinger, Cur.)",1571,v/QSG_AF_25/d/257.html
+QSG_AF_25/258,258,"Bullinger an Tobias Egli, Zürich.)",1571,v/QSG_AF_25/d/258.html
 QSG_AF_25/266,266,"St. B. Z. Ms. S 125, 63. 266. Tobias Egli an Bullinger, Cur",1571,v/QSG_AF_25/d/266.html
 QSG_AF_25/27,27,"Johannes Pontisella an Bullinger, Cur",1567,v/QSG_AF_25/d/27.html
 QSG_AF_25/274,274,"Tobias Egli an Bullinger, Cur",1572,v/QSG_AF_25/d/274.html
@@ -17996,8 +18018,10 @@ QSG_AF_25/372,372,"Tobias Egli an Bullinger, Cur.)",1573,v/QSG_AF_25/d/372.html
 QSG_AF_25/374,374,"Bullinger an Tobias Egli, Zürich",1573,v/QSG_AF_25/d/374.html
 QSG_AF_25/38,38,"Bullinger an Tobias Egli, Zürich",1567,v/QSG_AF_25/d/38.html
 QSG_AF_25/411,411,"Tobias Egli an Bullinger, Cur",1574,v/QSG_AF_25/d/411.html
+QSG_AF_25/413,413,"Tobias Egli an Bullinger, Cur",1574,v/QSG_AF_25/d/413.html
 QSG_AF_25/429,429,"Tobias Egli an Bullinger, Cur.)",1574,v/QSG_AF_25/d/429.html
 QSG_AF_25/430,430,"Ulrich Campell an Bullinger, Cur",1574,v/QSG_AF_25/d/430.html
+QSG_AF_25/431,431,"Bullinger an Tobias Egli, Zürich",1574,v/QSG_AF_25/d/431.html
 QSG_AF_25/436,436,"Tobias Egli an Bullinger, Cur.)",1574,v/QSG_AF_25/d/436.html
 QSG_AF_25/457,457,"Bullinger an Johannes Pontisella, Zürich",1575,v/QSG_AF_25/d/457.html
 QSG_AF_25/59,59,"Bullinger an Tobias Egli, Zürich",1567,v/QSG_AF_25/d/59.html
@@ -18097,6 +18121,7 @@ QW_III_2/herkommen-deutsch,herkommen-deutsch,III. Deutscher Text des «Herkommen
 QW_III_2/lied-2,lied-2,2. Überlieferung,,v/QW_III_2/d/lied-2.html
 QW_III_2/lied-3,lied-3,3. Ursprüngliche Textgestalt,,v/QW_III_2/d/lied-3.html
 QW_III_2/lied-5,lied-5,5. Nachleben und Bedeutung,,v/QW_III_2/d/lied-5.html
+QW_III_2/lied-7,lied-7,7. Die Reste eines alten Tellenliedes,,v/QW_III_2/d/lied-7.html
 QW_III_2/lied-8,lied-8,8. Das Tellenlied und die andern Überlieferungen von Tell und dem Meisterschützen,,v/QW_III_2/d/lied-8.html
 QW_III_2/lied-text,lied-text,Text: Ein hüpsch lied vom vrsprung der Eydgnoschaft,,v/QW_III_2/d/lied-text.html
 QW_III_2/tellenspiel-5,tellenspiel-5,5. Charakteristik des Spiels. Literaturgeschichtliche Bedeutung und Nachleben,,v/QW_III_2/d/tellenspiel-5.html
@@ -18223,12 +18248,15 @@ QW_III_4/prologus,prologus,Prologus (V. 1–46),,v/QW_III_4/d/prologus.html
 QW_II_1/allerheiligen-1,allerheiligen-1,Anfang 12. Jahrhundert,,v/QW_II_1/d/allerheiligen-1.html
 QW_II_1/allerheiligen-2,allerheiligen-2,Um 1300,1300,v/QW_II_1/d/allerheiligen-2.html
 QW_II_1/allerheiligen-3,allerheiligen-3,1331,1331,v/QW_II_1/d/allerheiligen-3.html
+QW_II_1/beromuenster-1,beromuenster-1,Um 1300,1300,v/QW_II_1/d/beromuenster-1.html
 QW_II_1/beromuenster-10,beromuenster-10,1324,1324,v/QW_II_1/d/beromuenster-10.html
 QW_II_1/beromuenster-11,beromuenster-11,1324,1324,v/QW_II_1/d/beromuenster-11.html
 QW_II_1/beromuenster-12,beromuenster-12,1330,1330,v/QW_II_1/d/beromuenster-12.html
 QW_II_1/beromuenster-13,beromuenster-13,Um 1330,1330,v/QW_II_1/d/beromuenster-13.html
+QW_II_1/beromuenster-15,beromuenster-15,1338,1338,v/QW_II_1/d/beromuenster-15.html
 QW_II_1/beromuenster-16,beromuenster-16,1338 und 1339,1338,v/QW_II_1/d/beromuenster-16.html
 QW_II_1/beromuenster-17,beromuenster-17,1346–1347,1346,v/QW_II_1/d/beromuenster-17.html
+QW_II_1/beromuenster-18,beromuenster-18,1346–1347,1346,v/QW_II_1/d/beromuenster-18.html
 QW_II_1/beromuenster-19,beromuenster-19,1346–1347,1346,v/QW_II_1/d/beromuenster-19.html
 QW_II_1/beromuenster-2,beromuenster-2,Um 1300,1300,v/QW_II_1/d/beromuenster-2.html
 QW_II_1/beromuenster-20,beromuenster-20,1346—1347,1346,v/QW_II_1/d/beromuenster-20.html
@@ -18249,6 +18277,7 @@ QW_II_2/einsiedeln-11,einsiedeln-11,Um 1340,1340,v/QW_II_2/d/einsiedeln-11.html
 QW_II_2/einsiedeln-12,einsiedeln-12,Um 1340,1340,v/QW_II_2/d/einsiedeln-12.html
 QW_II_2/einsiedeln-13,einsiedeln-13,1344,1344,v/QW_II_2/d/einsiedeln-13.html
 QW_II_2/einsiedeln-3,einsiedeln-3,1289 März 19,1289,v/QW_II_2/d/einsiedeln-3.html
+QW_II_2/einsiedeln-4,einsiedeln-4,Um 1290,1290,v/QW_II_2/d/einsiedeln-4.html
 QW_II_2/einsiedeln-5,einsiedeln-5,1299 Anfang,1299,v/QW_II_2/d/einsiedeln-5.html
 QW_II_2/einsiedeln-6,einsiedeln-6,Nach 1299,1299,v/QW_II_2/d/einsiedeln-6.html
 QW_II_2/einsiedeln-7,einsiedeln-7,"1330—1342, 1356—1357, 1370",1330,v/QW_II_2/d/einsiedeln-7.html
@@ -18267,6 +18296,7 @@ QW_II_2/fraumuenster-12,fraumuenster-12,1358 Sept. 8. und 1359,1358,v/QW_II_2/d/
 QW_II_2/fraumuenster-13,fraumuenster-13,1361,1361,v/QW_II_2/d/fraumuenster-13.html
 QW_II_2/fraumuenster-14,fraumuenster-14,1370,1370,v/QW_II_2/d/fraumuenster-14.html
 QW_II_2/fraumuenster-15,fraumuenster-15,Um 1370,1370,v/QW_II_2/d/fraumuenster-15.html
+QW_II_2/fraumuenster-16,fraumuenster-16,2. Hälfte des 14. Jahrhunderts,,v/QW_II_2/d/fraumuenster-16.html
 QW_II_2/fraumuenster-17,fraumuenster-17,UM 1400,1400,v/QW_II_2/d/fraumuenster-17.html
 QW_II_2/fraumuenster-18,fraumuenster-18,1402,1402,v/QW_II_2/d/fraumuenster-18.html
 QW_II_2/fraumuenster-2,fraumuenster-2,1278–1280 und um 1285,1278,v/QW_II_2/d/fraumuenster-2.html
@@ -18298,8 +18328,10 @@ QW_II_3/hofluzern-2,hofluzern-2,"1290–1300, 1311–1339",1290,v/QW_II_3/d/hofl
 QW_II_3/hofluzern-3,hofluzern-3,Um 1291,1291,v/QW_II_3/d/hofluzern-3.html
 QW_II_3/hofluzern-4,hofluzern-4,1314,1314,v/QW_II_3/d/hofluzern-4.html
 QW_II_3/hofluzern-5,hofluzern-5,Um 1310,1310,v/QW_II_3/d/hofluzern-5.html
+QW_II_3/hofluzern-6,hofluzern-6,Um 1315,1315,v/QW_II_3/d/hofluzern-6.html
 QW_II_3/hofluzern-7,hofluzern-7,Um 1315,1315,v/QW_II_3/d/hofluzern-7.html
 QW_II_3/hofluzern-8,hofluzern-8,Um 1315,1315,v/QW_II_3/d/hofluzern-8.html
+QW_II_3/hofluzern-9,hofluzern-9,Um 1315,1315,v/QW_II_3/d/hofluzern-9.html
 QW_II_3/konstanz-p393,konstanz-p393,1379,1379,v/QW_II_3/d/konstanz-p393.html
 QW_II_3/muri-1,muri-1,1310—1315,1310,v/QW_II_3/d/muri-1.html
 QW_II_3/muri-2,muri-2,1310–1315,1310,v/QW_II_3/d/muri-2.html
@@ -19368,6 +19400,7 @@ QW_I_1/427,427,Um 1240,1240,v/QW_I_1/d/427.html
 QW_I_1/428,428,Um 1240,1240,v/QW_I_1/d/428.html
 QW_I_1/429,429,1240—1252,1240,v/QW_I_1/d/429.html
 QW_I_1/43,43,972 August 14. · St. Gallen,972,v/QW_I_1/d/43.html
+QW_I_1/430,430,1241 Januar 31. · Basel,1241,v/QW_I_1/d/430.html
 QW_I_1/431,431,1241 Februar 5,1241,v/QW_I_1/d/431.html
 QW_I_1/432,432,1241 Februar 15. · Vor Faenza,1241,v/QW_I_1/d/432.html
 QW_I_1/433,433,1241 März 3. · Baden,1241,v/QW_I_1/d/433.html
@@ -20302,6 +20335,7 @@ QW_I_2/1282,1282,1325 Mai 13. · Münster,1325,v/QW_I_2/d/1282.html
 QW_I_2/1283,1283,1325 Mai 13,1325,v/QW_I_2/d/1283.html
 QW_I_2/1284,1284,1325 Mai 22,1325,v/QW_I_2/d/1284.html
 QW_I_2/1285,1285,1325 Juni 2. · Avignon,1325,v/QW_I_2/d/1285.html
+QW_I_2/1286,1286,1325 Juni 2. · und 3. Avignon,1325,v/QW_I_2/d/1286.html
 QW_I_2/1287,1287,(1325) Juni 8. · Konstanz,1325,v/QW_I_2/d/1287.html
 QW_I_2/1288,1288,1325 Juni 11. · Avignon,1325,v/QW_I_2/d/1288.html
 QW_I_2/1289,1289,1325 Juni 19. · Avignon,1325,v/QW_I_2/d/1289.html
@@ -21141,6 +21175,7 @@ QW_I_2/57,57,Um 1293,1293,v/QW_I_2/d/57.html
 QW_I_2/570,570,Um 1310,1310,v/QW_I_2/d/570.html
 QW_I_2/571,571,1311 Januar 14. · Brugg,1311,v/QW_I_2/d/571.html
 QW_I_2/572,572,1311 Januar 17. · Zofingen,1311,v/QW_I_2/d/572.html
+QW_I_2/573,573,1311 Januar 21. · Zofingen,1311,v/QW_I_2/d/573.html
 QW_I_2/574,574,1311 Januar 23.—April 3. · Mailand,1311,v/QW_I_2/d/574.html
 QW_I_2/575,575,1311 Februar 13. · Pfäffikon,1311,v/QW_I_2/d/575.html
 QW_I_2/576,576,1311 Februar 14. · Wettingen,1311,v/QW_I_2/d/576.html
@@ -21280,6 +21315,7 @@ QW_I_2/698,698,1314 Januar 2. · Zofingen,1314,v/QW_I_2/d/698.html
 QW_I_2/699,699,1314 Januar 6. · —21,1314,v/QW_I_2/d/699.html
 QW_I_2/7,7,1292 Mai 31. · Luzern,1292,v/QW_I_2/d/7.html
 QW_I_2/70,70,1294 Mai 6. · Wien,1294,v/QW_I_2/d/70.html
+QW_I_2/700,700,1314 Januar 28. · Zofingen,1314,v/QW_I_2/d/700.html
 QW_I_2/701,701,1314 Januar 29. · Beromünster,1314,v/QW_I_2/d/701.html
 QW_I_2/702,702,1314 Februar 21. · Basel,1314,v/QW_I_2/d/702.html
 QW_I_2/703,703,1314 März 3. · Altbüron,1314,v/QW_I_2/d/703.html
@@ -21334,6 +21370,7 @@ QW_I_2/748,748,1315 Januar 4. · —6. Winterthur und 6. Baden,1315,v/QW_I_2/d/7
 QW_I_2/749,749,1315 Januar 8. · Zofingen,1315,v/QW_I_2/d/749.html
 QW_I_2/75,75,1294 Mai 25. · Beromünster,1294,v/QW_I_2/d/75.html
 QW_I_2/750,750,1315 Januar 9. · Baden,1315,v/QW_I_2/d/750.html
+QW_I_2/751,751,1315 Januar 30. · Kolmar,1315,v/QW_I_2/d/751.html
 QW_I_2/752,752,1315 Februar 17. · Mellingen,1315,v/QW_I_2/d/752.html
 QW_I_2/753,753,1315 Februar 8. · Konstanz,1315,v/QW_I_2/d/753.html
 QW_I_2/754,754,1315 Februar 27. · Straßburg,1315,v/QW_I_2/d/754.html
@@ -21486,6 +21523,7 @@ QW_I_2/888,888,1317 Mai 20. · (Rheinfelden),1317,v/QW_I_2/d/888.html
 QW_I_2/889,889,1317 Juni 4,1317,v/QW_I_2/d/889.html
 QW_I_2/89,89,1294,1294,v/QW_I_2/d/89.html
 QW_I_2/890,890,1317 Juni 7. · Sempach und Luzern,1317,v/QW_I_2/d/890.html
+QW_I_2/891,891,1317 Juni 9. (?) · Zofingen,1317,v/QW_I_2/d/891.html
 QW_I_2/892,892,1317 Juni 18. · Zofingen,1317,v/QW_I_2/d/892.html
 QW_I_2/893,893,1317 Juni 23. · Zürich,1317,v/QW_I_2/d/893.html
 QW_I_2/894,894,1317 Juli 5. · Baden,1317,v/QW_I_2/d/894.html
@@ -21521,6 +21559,7 @@ QW_I_2/920,920,1318 März 21,1318,v/QW_I_2/d/920.html
 QW_I_2/921,921,1318 März 23. · Baden,1318,v/QW_I_2/d/921.html
 QW_I_2/922,922,1318 März 27. · (Interlaken),1318,v/QW_I_2/d/922.html
 QW_I_2/923,923,1318 März 27. (?) · Brugg,1318,v/QW_I_2/d/923.html
+QW_I_2/924,924,1318 April 1. · Pfaffnau,1318,v/QW_I_2/d/924.html
 QW_I_2/925,925,1318 April 4. · Zürich,1318,v/QW_I_2/d/925.html
 QW_I_2/926,926,1318 April 8. · Baden,1318,v/QW_I_2/d/926.html
 QW_I_2/927,927,1318 April 30. · Avignon,1318,v/QW_I_2/d/927.html
@@ -21853,6 +21892,7 @@ QW_I_3a/238,238,1338 Dezember 14. · Olten,1338,v/QW_I_3a/d/238.html
 QW_I_3a/239,239,1338 Dezember 14. · Wien,1338,v/QW_I_3a/d/239.html
 QW_I_3a/24,24,1333 August 14. · Baden,1333,v/QW_I_3a/d/24.html
 QW_I_3a/240,240,1338 Dezember 20. · Altdorf,1338,v/QW_I_3a/d/240.html
+QW_I_3a/241,241,1338,1338,v/QW_I_3a/d/241.html
 QW_I_3a/242,242,1338,1338,v/QW_I_3a/d/242.html
 QW_I_3a/243,243,1338 und 1339,1338,v/QW_I_3a/d/243.html
 QW_I_3a/244,244,Um 1338–1340,1338,v/QW_I_3a/d/244.html
@@ -21891,6 +21931,7 @@ QW_I_3a/273,273,1339 Juni 24. · Schwyz,1339,v/QW_I_3a/d/273.html
 QW_I_3a/274,274,1339 Juni 24. · Schwyz,1339,v/QW_I_3a/d/274.html
 QW_I_3a/276,276,1339 Juli 5. · Rathausen,1339,v/QW_I_3a/d/276.html
 QW_I_3a/277,277,1339 Juli 24. · Burgdorf,1339,v/QW_I_3a/d/277.html
+QW_I_3a/278,278,1339 Juli 26,1339,v/QW_I_3a/d/278.html
 QW_I_3a/279,279,1339 August 3. · Stans,1339,v/QW_I_3a/d/279.html
 QW_I_3a/28,28,1333 Oktober 12. · Brugg,1333,v/QW_I_3a/d/28.html
 QW_I_3a/280,280,(1339) August 6. · Risch,1339,v/QW_I_3a/d/280.html
@@ -21940,6 +21981,7 @@ QW_I_3a/319,319,1340 Mai 1. · Schwyz,1340,v/QW_I_3a/d/319.html
 QW_I_3a/32,32,1333 Oktober 30. · St. Urban,1333,v/QW_I_3a/d/32.html
 QW_I_3a/320,320,1340 Mai 1. · Bellinzona,1340,v/QW_I_3a/d/320.html
 QW_I_3a/321,321,1340 Mai 15. · Kappel,1340,v/QW_I_3a/d/321.html
+QW_I_3a/322,322,1340 Mai 25,1340,v/QW_I_3a/d/322.html
 QW_I_3a/323,323,1340 Juni 13. · Sursee,1340,v/QW_I_3a/d/323.html
 QW_I_3a/324,324,1340 Juni 17. · Nördlingen,1340,v/QW_I_3a/d/324.html
 QW_I_3a/325,325,1340 Juni 22,1340,v/QW_I_3a/d/325.html
@@ -21959,6 +22001,8 @@ QW_I_3a/337,337,1340 Dezember 17. · Luzern; im Chor des Stifts,1340,v/QW_I_3a/d
 QW_I_3a/338,338,Ende 1340,1340,v/QW_I_3a/d/338.html
 QW_I_3a/339,339,1340,1340,v/QW_I_3a/d/339.html
 QW_I_3a/34,34,1333 November 15. · Wien,1333,v/QW_I_3a/d/34.html
+QW_I_3a/340,340,1340,1340,v/QW_I_3a/d/340.html
+QW_I_3a/341,341,Um 1340,1340,v/QW_I_3a/d/341.html
 QW_I_3a/342,342,Um 1340,1340,v/QW_I_3a/d/342.html
 QW_I_3a/343,343,(1340–1346),1340,v/QW_I_3a/d/343.html
 QW_I_3a/344,344,(Um 1340–1350),1340,v/QW_I_3a/d/344.html
@@ -22124,6 +22168,7 @@ QW_I_3a/489,489,Vor 1343 Dezember 19,1343,v/QW_I_3a/d/489.html
 QW_I_3a/49,49,1334 April 20. · Avignon,1334,v/QW_I_3a/d/49.html
 QW_I_3a/490,490,1343 Dezember 21. · Rapperswil,1343,v/QW_I_3a/d/490.html
 QW_I_3a/491,491,1343. · Beromünster,1343,v/QW_I_3a/d/491.html
+QW_I_3a/493,493,1343,1343,v/QW_I_3a/d/493.html
 QW_I_3a/494,494,1343,1343,v/QW_I_3a/d/494.html
 QW_I_3a/495,495,1344 Januar 7. · Luzern,1344,v/QW_I_3a/d/495.html
 QW_I_3a/496,496,1344 Januar 11. · Luzern,1344,v/QW_I_3a/d/496.html
@@ -22171,6 +22216,7 @@ QW_I_3a/533,533,1344 Juni 25. · Avignon,1344,v/QW_I_3a/d/533.html
 QW_I_3a/534,534,1344 Juni 28. · Burgdorf,1344,v/QW_I_3a/d/534.html
 QW_I_3a/535,535,1344 Juni 29. · Luzern,1344,v/QW_I_3a/d/535.html
 QW_I_3a/536,536,1344 Juli 4. · Burg Scherenberg,1344,v/QW_I_3a/d/536.html
+QW_I_3a/537,537,1344 Juli 14. · Dießenhofen,1344,v/QW_I_3a/d/537.html
 QW_I_3a/538,538,1344 Juli 25. · Zürich,1344,v/QW_I_3a/d/538.html
 QW_I_3a/539,539,1344 Juli 30. · Basel,1344,v/QW_I_3a/d/539.html
 QW_I_3a/54,54,1334 Juni 28. · Uri,1334,v/QW_I_3a/d/54.html
@@ -22206,7 +22252,9 @@ QW_I_3a/566,566,1344,1344,v/QW_I_3a/d/566.html
 QW_I_3a/567,567,1344,1344,v/QW_I_3a/d/567.html
 QW_I_3a/569,569,1344,1344,v/QW_I_3a/d/569.html
 QW_I_3a/57,57,1334 August 8,1334,v/QW_I_3a/d/57.html
+QW_I_3a/570,570,1344,1344,v/QW_I_3a/d/570.html
 QW_I_3a/571,571,(1344–54),1344,v/QW_I_3a/d/571.html
+QW_I_3a/572,572,1344/1360,1344,v/QW_I_3a/d/572.html
 QW_I_3a/573,573,1345 Januar 14,1345,v/QW_I_3a/d/573.html
 QW_I_3a/574,574,1345 Januar 17. · Maschwanden,1345,v/QW_I_3a/d/574.html
 QW_I_3a/575,575,1345 Januar 22. · Rotenburg,1345,v/QW_I_3a/d/575.html
@@ -22251,6 +22299,7 @@ QW_I_3a/609,609,(1345) Dezember 20,1345,v/QW_I_3a/d/609.html
 QW_I_3a/61,61,1334 September 4. · Winterthur,1334,v/QW_I_3a/d/61.html
 QW_I_3a/610,610,1345 Dezember 21. · Luzern,1345,v/QW_I_3a/d/610.html
 QW_I_3a/611,611,1345 Dezember 25. · Luzern,1345,v/QW_I_3a/d/611.html
+QW_I_3a/612,612,1345,1345,v/QW_I_3a/d/612.html
 QW_I_3a/613,613,ca. 1345,1345,v/QW_I_3a/d/613.html
 QW_I_3a/614,614,1346 Januar 2. · Luzern,1346,v/QW_I_3a/d/614.html
 QW_I_3a/615,615,1346 Januar 2. · Trub,1346,v/QW_I_3a/d/615.html
@@ -22321,7 +22370,11 @@ QW_I_3a/673,673,1346 Dezember 5. · Burgdorf,1346,v/QW_I_3a/d/673.html
 QW_I_3a/674,674,1346 Dezember 21. · München,1346,v/QW_I_3a/d/674.html
 QW_I_3a/676,676,1346,1346,v/QW_I_3a/d/676.html
 QW_I_3a/677,677,Um 1346,1346,v/QW_I_3a/d/677.html
+QW_I_3a/678,678,1346/47,1346,v/QW_I_3a/d/678.html
+QW_I_3a/679,679,1346/47,1346,v/QW_I_3a/d/679.html
 QW_I_3a/68,68,1334 September 14. · Winterthur,1334,v/QW_I_3a/d/68.html
+QW_I_3a/680,680,1346/47,1346,v/QW_I_3a/d/680.html
+QW_I_3a/681,681,1346/47,1346,v/QW_I_3a/d/681.html
 QW_I_3a/682,682,1347 Januar 15. · Zofingen,1347,v/QW_I_3a/d/682.html
 QW_I_3a/683,683,1347 Februar 1. · St. Urban,1347,v/QW_I_3a/d/683.html
 QW_I_3a/684,684,1347 Februar 5,1347,v/QW_I_3a/d/684.html
@@ -22673,20 +22726,28 @@ QW_I_3a/998,998,1352 Juli 21 · bis August 7,1352,v/QW_I_3a/d/998.html
 QW_I_3a/999,999,1352 August 3,1352,v/QW_I_3a/d/999.html
 QW_I_3b/N1,N1,1064 November 3. · Schaffhausen,1064,v/QW_I_3b/d/N1.html
 QW_I_3b/N10,N10,1256 November 14. · Zürich,1256,v/QW_I_3b/d/N10.html
+QW_I_3b/N100,N100,1330 Februar 4. · Avignon,1330,v/QW_I_3b/d/N100.html
+QW_I_3b/N101,N101,1330 März 7. · Avignon,1330,v/QW_I_3b/d/N101.html
 QW_I_3b/N103,N103,1331 Juli 17. · Wien,1331,v/QW_I_3b/d/N103.html
+QW_I_3b/N105,N105,1331,1331,v/QW_I_3b/d/N105.html
 QW_I_3b/N106,N106,1331,1331,v/QW_I_3b/d/N106.html
+QW_I_3b/N11,N11,1260,1260,v/QW_I_3b/d/N11.html
 QW_I_3b/N110,N110,1334 Mai 2,1334,v/QW_I_3b/d/N110.html
 QW_I_3b/N111,N111,"1334 August 2. · Sitten, im Saale des Schlosses Tourbillon",1334,v/QW_I_3b/d/N111.html
+QW_I_3b/N112,N112,1335 Oktober 15. · Avignon,1335,v/QW_I_3b/d/N112.html
 QW_I_3b/N115,N115,1349 September 14,1349,v/QW_I_3b/d/N115.html
 QW_I_3b/N12,N12,Vor 1261 April 26,1261,v/QW_I_3b/d/N12.html
+QW_I_3b/N13,N13,1265 Juli 23. · (Bologna),1265,v/QW_I_3b/d/N13.html
 QW_I_3b/N14,N14,1266 November. · Burgdorf,1266,v/QW_I_3b/d/N14.html
 QW_I_3b/N15,N15,1267 Januar 3,1267,v/QW_I_3b/d/N15.html
 QW_I_3b/N16,N16,1267 Januar 3. · Hohenrain,1267,v/QW_I_3b/d/N16.html
+QW_I_3b/N17,N17,1267 Januar 10. · (Bologna),1267,v/QW_I_3b/d/N17.html
 QW_I_3b/N18,N18,1267 September 11. · Burgdorf,1267,v/QW_I_3b/d/N18.html
 QW_I_3b/N19,N19,1268 November 15. · (Bologna),1268,v/QW_I_3b/d/N19.html
 QW_I_3b/N2,N2,1183 Juni 20. · Konstanz,1183,v/QW_I_3b/d/N2.html
 QW_I_3b/N20,N20,1270 Oktober 21. · Aarau,1270,v/QW_I_3b/d/N20.html
 QW_I_3b/N21,N21,1273 Januar 10. · Pfäfers,1273,v/QW_I_3b/d/N21.html
+QW_I_3b/N22,N22,1276 Oktober 27. · (Bologna),1276,v/QW_I_3b/d/N22.html
 QW_I_3b/N24,N24,1278 April 21. · (Bologna),1278,v/QW_I_3b/d/N24.html
 QW_I_3b/N3,N3,(1184) September 22. · Verona,1184,v/QW_I_3b/d/N3.html
 QW_I_3b/N35,N35,1279 Juli 12. · (Bologna),1279,v/QW_I_3b/d/N35.html
@@ -22694,16 +22755,23 @@ QW_I_3b/N39,N39,1279,1279,v/QW_I_3b/d/N39.html
 QW_I_3b/N4,N4,1203 (nach Mai 12),1203,v/QW_I_3b/d/N4.html
 QW_I_3b/N40,N40,1280 Februar 10. · (Bologna),1280,v/QW_I_3b/d/N40.html
 QW_I_3b/N42,N42,1281 März 31. · St. Urban,1281,v/QW_I_3b/d/N42.html
+QW_I_3b/N43,N43,(12)81,,v/QW_I_3b/d/N43.html
 QW_I_3b/N44,N44,(1282?) Februar 25,1282,v/QW_I_3b/d/N44.html
 QW_I_3b/N45,N45,1282 August. · Kloster St. Urban,1282,v/QW_I_3b/d/N45.html
 QW_I_3b/N46,N46,1283 Februar 8. · Thun,1283,v/QW_I_3b/d/N46.html
+QW_I_3b/N47,N47,(Zwischen 1285 und 1291?),1285,v/QW_I_3b/d/N47.html
 QW_I_3b/N48,N48,1286 Januar 12,1286,v/QW_I_3b/d/N48.html
 QW_I_3b/N49,N49,1287 April 18. · Burg Sattel,1287,v/QW_I_3b/d/N49.html
 QW_I_3b/N5,N5,1206. · (Pfäfers),1206,v/QW_I_3b/d/N5.html
 QW_I_3b/N50,N50,1289 Juni 3. · Murten,1289,v/QW_I_3b/d/N50.html
 QW_I_3b/N51,N51,1290 August 26. · Zürich,1290,v/QW_I_3b/d/N51.html
+QW_I_3b/N52,N52,1291 März 8. · Basel,1291,v/QW_I_3b/d/N52.html
+QW_I_3b/N53,N53,1291,1291,v/QW_I_3b/d/N53.html
+QW_I_3b/N54,N54,(Nach 1291 April 16),1291,v/QW_I_3b/d/N54.html
+QW_I_3b/N55,N55,"1299 Juni 22. · Basel, Kreuzgang von St. Peter",1299,v/QW_I_3b/d/N55.html
 QW_I_3b/N56,N56,(2. Hälfte 13. Jahrhundert?),,v/QW_I_3b/d/N56.html
 QW_I_3b/N57,N57,Um 1300,1300,v/QW_I_3b/d/N57.html
+QW_I_3b/N58,N58,1301 Februar 22. · (Bologna),1301,v/QW_I_3b/d/N58.html
 QW_I_3b/N6,N6,1209 Februar 27. · Ragaz,1209,v/QW_I_3b/d/N6.html
 QW_I_3b/N60,N60,1303/1306,1303,v/QW_I_3b/d/N60.html
 QW_I_3b/N61,N61,1304 Januar 31. · Sempach,1304,v/QW_I_3b/d/N61.html
@@ -22711,14 +22779,22 @@ QW_I_3b/N62,N62,1305,1305,v/QW_I_3b/d/N62.html
 QW_I_3b/N63,N63,1306 Januar 21,1306,v/QW_I_3b/d/N63.html
 QW_I_3b/N64,N64,Um 1306,1306,v/QW_I_3b/d/N64.html
 QW_I_3b/N65,N65,1308 März 1,1308,v/QW_I_3b/d/N65.html
+QW_I_3b/N66,N66,1309 März 4. · Sursee,1309,v/QW_I_3b/d/N66.html
+QW_I_3b/N67,N67,1309 Juni 29. · Goßau,1309,v/QW_I_3b/d/N67.html
 QW_I_3b/N68,N68,1311 Juli 24,1311,v/QW_I_3b/d/N68.html
 QW_I_3b/N69,N69,1313 Oktober 24. · Basel,1313,v/QW_I_3b/d/N69.html
 QW_I_3b/N7,N7,1212,1212,v/QW_I_3b/d/N7.html
 QW_I_3b/N70,N70,1314 Februar 3,1314,v/QW_I_3b/d/N70.html
+QW_I_3b/N72,N72,1318 April 14. · Pfäffikon,1318,v/QW_I_3b/d/N72.html
 QW_I_3b/N73,N73,1319 April 23. · Zürich,1319,v/QW_I_3b/d/N73.html
 QW_I_3b/N74,N74,1319 Juli 7. · (Bologna),1319,v/QW_I_3b/d/N74.html
+QW_I_3b/N75,N75,1319 August 21. · Basel,1319,v/QW_I_3b/d/N75.html
 QW_I_3b/N76,N76,1321 März 19,1321,v/QW_I_3b/d/N76.html
+QW_I_3b/N77,N77,1321 März 31. · Avignon,1321,v/QW_I_3b/d/N77.html
+QW_I_3b/N79,N79,1323 Januar 28. · Avignon,1323,v/QW_I_3b/d/N79.html
 QW_I_3b/N8,N8,1229. · Rapperswil,1229,v/QW_I_3b/d/N8.html
+QW_I_3b/N81,N81,1324 Juni 6. · Avignon,1324,v/QW_I_3b/d/N81.html
+QW_I_3b/N82,N82,1324 Juni 6. · Avignon,1324,v/QW_I_3b/d/N82.html
 QW_I_3b/N83,N83,1324 Juni 6. · Avignon,1324,v/QW_I_3b/d/N83.html
 QW_I_3b/N84,N84,1324 Juni 30. · Avignon,1324,v/QW_I_3b/d/N84.html
 QW_I_3b/N85,N85,1324 August 1. · Avignon,1324,v/QW_I_3b/d/N85.html
@@ -22728,9 +22804,12 @@ QW_I_3b/N9,N9,1252 Januar 5. · Disentis,1252,v/QW_I_3b/d/N9.html
 QW_I_3b/N90,N90,1325 März 5. · Avignon,1325,v/QW_I_3b/d/N90.html
 QW_I_3b/N91,N91,1325 Juni 2. · Avignon,1325,v/QW_I_3b/d/N91.html
 QW_I_3b/N92,N92,1325 November 3. · Avignon,1325,v/QW_I_3b/d/N92.html
+QW_I_3b/N93,N93,1325 November 16. · Avignon,1325,v/QW_I_3b/d/N93.html
+QW_I_3b/N94,N94,1326 Juni 7. · Avignon,1326,v/QW_I_3b/d/N94.html
 QW_I_3b/N95,N95,1327 März 20,1327,v/QW_I_3b/d/N95.html
 QW_I_3b/N96,N96,1327 April 4. · Avignon,1327,v/QW_I_3b/d/N96.html
 QW_I_3b/N97,N97,1327 Juli 3. · Avignon,1327,v/QW_I_3b/d/N97.html
+QW_I_3b/N99,N99,1328 März 5. · Avignon,1328,v/QW_I_3b/d/N99.html
 Registrum_Lombardorum/1,1,"Jacques Studer, fils de Guillaume Studer, bourgeois de Fribourg, avec l'autorité de son père, et Isabelle, sa femme, vendent à Guibert, fils",,v/Registrum_Lombardorum/d/1.html
 Registrum_Lombardorum/10-2,10,3 Sources imprimées et regestes,,v/Registrum_Lombardorum/d/10-2.html
 Registrum_Lombardorum/10-5,10,"Conon Ringgenberg, bourgeois de Berne, et Guisine, sa femme ; Conrad Muty et Greda, sa femme ; Antoine Mutzo et Catherine, sa femme, ainsi q",1356,v/Registrum_Lombardorum/d/10-5.html
@@ -25729,7 +25808,6 @@ VS_II_2_1/3,3,Sentence arbitrale précisant les droits respectifs de l’abbé d
 VS_II_2_1/4,4,Boson Piscis et son fils Einard donnent à l’abbaye de Saint-Maurice deux hommes demeurant à Salvan avec leur terre à Illiez.,1180,v/VS_II_2_1/d/4.html
 VS_II_2_1/5,5,"Donation de Guy, chevalier de Langin, à l’abbaye de Saint-Maurice.",1198,v/VS_II_2_1/d/5.html
 VS_II_2_1/57,57,Reconnaissance générale de La Condémine (Choëx).,1327,v/VS_II_2_1/d/57.html
-VS_II_2_1/72,72,Droits reconnus par le major de Monthey à teneur de l’ancienne extente (extrait).,1352,v/VS_II_2_1/d/72.html
 VS_II_2_1/73,73,"Franchises accordées aux bourgeois de Monthey par Amédée [VI], comte de Savoie.",1352,v/VS_II_2_1/d/73.html
 VS_II_2_1/76,76,"Accord conclu entre Rodolphe de Billens, prévôt du Mont-Joux, et les avantiers de la montagne de Tanay au sujet du plait litigieux, désormai",1357,v/VS_II_2_1/d/76.html
 VS_II_2_1/a,a,"Philibert [Ier], duc de Savoie, déclare les habitants de Monthey exempts du paiement de tout impôt et péage pour les dix ans à venir en rais",1481,v/VS_II_2_1/d/a.html

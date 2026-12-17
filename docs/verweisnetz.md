@@ -40,27 +40,51 @@ Zählungen, Verworfenes mit Grund).
 
 ### Stand 17.12.2026
 
-94 956 Verweise; davon sind 31 572 die EA-internen Verbindungen von Sachartikel und
+97 812 Verweise; davon sind 31 572 die EA-internen Verbindungen von Sachartikel und
 Abschied, die auf der Seite erst der Filter «Art» zuschaltet. Ohne sie und ohne Verweise innerhalb desselben Bandes zeigt die
-Seite 45 875.
+Seite 47 647.
 
 | von \ nach | SSRQ | EA | QW | QSG | Zeitschriften | weitere Werke |
 |---|---:|---:|---:|---:|---:|---:|
-| SSRQ | 10 160 | 5 972 | 489 | 88 | 1 487 | 6 022 |
+| SSRQ | 10 147 | 5 973 | 489 | 86 | 1 487 | 6 014 |
 | EA | 14 | 31 572 | 2 | – | 494 | 284 |
-| QW | 30 | 372 | 8 330 | 534 | 2 978 | 8 672 |
-| QSG | – | 801 | – | 1 388 | 1 684 | 2 763 |
+| QW | 30 | 371 | 10 903 | 532 | 2 977 | 8 673 |
+| QSG | – | 801 | – | 1 706 | 1 679 | 2 758 |
 | Zeitschriften | – | 10 820 | – | – | – | – |
 
 Geprüft:
-- Alle 27 733 Stücke und alle Bände haben eine Seite; in einer Stichprobe von 6 000 Verweisen fehlte kein Anker.
+- Alle 27 811 Stücke und alle Bände haben eine Seite; in einer Stichprobe von 6 000 Verweisen fehlte kein Anker.
 - Vergleich der Jahre bei «Regest» und «Druck», wo beide Stücke datiert sind: QW → EA 97 % und 98 % gleich (± 1 Jahr),
   SSRQ → QW 77 % und 43 %. Die Abweichungen sind zum Teil echt (Sammelstücke wie das Habsburger Urbar, spätere
   Erneuerungen). Vor der Berichtigung der EA-Jahre (unten) waren es bei QW → EA 88 % und 98 %.
 - Gegenprobe SSRQ → QW: Am 17.12.2026 hat `ssrq_print` seine Verweise auf das Quellenwerk selbst ausgewertet. Von 335 hier
   mit Mustern stückgenau gelesenen Verweisen bestätigt sie 327 (98 %). Wo der Druck die falsche Abteilung nennt (QW II/2 statt
   I/2), ist sie genauer; ihre Links sind jetzt übernommen.
-- Für die übrigen mit Mustern gelesenen Verweise gibt es noch keine ausgezählte Genauigkeit; gesichtet sind Stichproben.
+- Die übrigen 37 000 mit Mustern gelesenen Verweise sind am 17.12.2026 in geschichteten Zufallsstichproben ausgezählt,
+  Zitat und Zusammenhang gegen das Ziel gehalten. Geurteilt hat ein Sprachmodell (Claude), nicht ein zweiter Mensch;
+  alle Urteile stehen in [verweisnetz-pruefung.tsv](verweisnetz-pruefung.tsv). «Richtig» heisst: Band, Stück und Seite
+  stimmen, soweit angegeben; ein Verweis nur auf den Band ist richtig, wenn der Band stimmt.
+
+  | von → nach | Umfang | 1. Stichprobe | 2. Stichprobe, nach der Korrektur | Vertrauensbereich 95 % |
+  |---|---:|---:|---:|---:|
+  | QW → QW | 10 855 | 60 von 60 | 78 von 80 | 91–99 % |
+  | QSG → QSG | 1 706 | 41 von 45 | 50 von 50 | 93–100 % |
+  | SSRQ → SSRQ | 875 | 52 von 55 | 48 von 50, zuletzt 59 von 60 | 91–100 % |
+  | SSRQ → QSG | 86 | 20 von 25 | 86 von 86 (alle) | – |
+  | SSRQ → Werke, Zeitschriften | 6 888 | 59 von 60 | 48 von 50 | 87–99 % |
+  | QW → Werke, Zeitschriften | 11 650 | 60 von 60 | 50 von 50 | 93–100 % |
+  | QSG → Werke, Zeitschriften | 4 437 | 49 von 50 | 50 von 50 | 93–100 % |
+  | EA → Werke, Zeitschriften | 594 | 35 von 35 | 25 von 25 | 87–100 % |
+  | zusammen | | 376 von 390 | 435 von 441 | nach Umfang gewichtet rund 98 % |
+
+  Nach der ersten Stichprobe berichtigt: Anmerkungen, die als Nummer galten («Nr. 243, 1»), die drei eigens gezählten Teile von
+  QSG 3, «QSG XV, 1, S. 618», Gremauds Greyerzer Urkunden (85 Verweise, vorher als Wallis) und Böhmers Fontes (47, vorher
+  Fontes rerum Bernensium). Neu gelesen werden Aufzählungen («Nr. 335. 391») und «QW I/2 Nr. …» innerhalb des Quellenwerks,
+  zusammen rund 2 900 Verweise. Nach der zweiten: Nachtragsnummern («QW I, 3, N 72»), Rodelnummern, Kolumnentitel und
+  «RQ Bern I» und «II»: Das sind die Seiten der Erstausgabe, die Site hat die gemeinsame 2. Auflage; ein solcher Verweis führt
+  jetzt auf den Band, ausser Seite und Nummer treffen dasselbe Stück.
+- Seite und Nummer zugleich: Wo ein Zitat beides nennt, passt es im Band «RQ Bern I/II» nur für diese Schreibweise
+  zusammen; in den übrigen Bänden liegen die Abweichungen, soweit angesehen, meist innerhalb langer Stücke.
 
 Dabei gefunden und in `ea_print` am Scan berichtigt: 24 verlesene Jahre (3 als 5) im Band EA 1 (2. Aufl.), etwa Nr. 50 (1331) und
 Anhang 121–125 (1322/1323); hier seit dem Stand d246bcd4 übernommen.
@@ -79,6 +103,10 @@ stehen in der Adresse, eine Ansicht lässt sich also verlinken (`verweise.html?p
 - Von e-periodica sind nur Zitate der EA ausgewertet. Aus den Aufsätzen (urheberrechtlich geschützt) werden
   nur Titel, Link und die kurze Zitatform übernommen.
 - Das Solothurner Wochenblatt, das Idiotikon und andere Werke werden als Ganzes geführt, nicht stückweise.
+
+- Nicht jede Schreibweise wird gelesen. Von 5 684 Stellen mit einer Sigle der Rechtsquellen oder der QSG in den Stücken der SSRQ
+  bleiben 3 323 ohne Kante, vor allem «RQ LU 1/3 Nr. 339», «SSRQ TG I/2, Nr. 71» (Teile eines Bandes), «RQ III 183 Nr. 78»
+  (Bern, ohne Ort) und «RQ Vogtei Willisau II». Darunter sind auch Blattsignaturen und Erwähnungen ohne Stelle.
 
 ### Nächste Ausbaustufen über die vier Editionen hinaus
 

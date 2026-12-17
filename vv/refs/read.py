@@ -29,6 +29,8 @@ class Cite(NamedTuple):
     nrs: tuple[str, ...] = ()
     key: str = ""
     place: str = ""
+    part: int = 0  # QSG 3: which of its three separately paged parts
+    older: bool = False  # cites an edition paged differently: a page alone does not lead to its place
 
 
 # what a reference is for: the nearest word before it, within the same paragraph
@@ -43,10 +45,30 @@ NR = r"(?:N(?:r[ns]?|um|o|\b)?[.°]{0,2}|n[.°o]{1,2}) ?"
 
 def role(text: str, at: int) -> str:
     cut = max(text.rfind("¶", 0, at), at - 600, 0)
-    last = "verweis"
-    for m in ROLE.finditer(text, cut, at):
-        last = m.lastgroup
-    return last
+    for m in reversed(list(ROLE.finditer(text, cut, at))):
+        closed, opened = _brackets(text[cut : m.start()], text[m.end() : at])
+        if closed:
+            continue  # «1289 (Regesten von Einsiedeln S. 141), 1292 (Herrgott III, 549)»
+        # «Druck: Weber, Bürgerbuch (Gfr. 75)» is where it is printed, «Regest: Oe. 5 (vgl. Kopp I, 3)» is an aside
+        if opened and m.lastgroup in ("druck", "regest") and re.search(r"\d", re.split(r"[;–—]", opened)[-1]):
+            return "verweis"
+        return m.lastgroup
+    return "verweis"
+
+
+def _brackets(before: str, between: str) -> tuple[bool, str]:
+    """Is the bracket the word stands in closed before the citation; and the text up to one opened since and still open."""
+    inside = before.count("(") > before.count(")")
+    stack: list[int] = []
+    for i, c in enumerate(between):
+        if c == "(":
+            stack.append(i)
+        elif c == ")":
+            if stack:
+                stack.pop()
+            elif inside:
+                return True, ""
+    return False, between[: stack[0]] + " " if stack else ""
 
 
 # ---------------------------------------------------------------- Quellenwerk
@@ -58,7 +80,38 @@ PAGE_NR = re.compile(
     rf"[ ,;(]{{0,3}}(?:(?:S\. ?|p\. ?)?(?P<p>\d{{1,4}}+)(?: ?[–-] ?\d{{1,4}})?(?: ?ff?\b\.?)?(?: (?:Z\. ?)?\d{{1,2}}\b(?! ?[–-]))?)?"
     rf"[ ,;(]{{0,3}}(?:{NR}(?P<n>\d{{1,4}}+(?: ?[a-d]\b)?))?"
 )
-MORE = re.compile(r"(?:,| und| u\.) ?(?:Nr\. ?)?(\d{1,4})(?![\d.]|\w)(?! ?[A-Z]?ff)")
+MONTH = re.compile(r"\.? ?(?:Jan|Feb|März|Mrz|Apr|Mai|Jun|Jul|Aug|Sept|Okt|Oct|Nov|Dez|Dec)")
+# «Nr. 12, 14», «Nr. 12 und 14», and in the notes of QW and QSG also «Nr. 335. 391.», «Nr. 12 A. 3. 45»
+MORE = re.compile(
+    r"(?P<t>,| und| u\.) ?(?:Nr\. ?)?(?P<n>\d{1,4}(?: ?[a-c]\b(?!\.))?)(?![\d\w]|\.\d)(?! ?[A-Z]?ff)"
+)
+DOTS = re.compile(
+    r"(?P<a> ?A(?:nm)?\. ?\d{1,2})?(?P<t>\.|,| und| u\.) ?(?:Nr\. ?)?(?P<n>\d{1,4})"
+    r"(?=[.,;:)]| (?:und|u\.|A\.|Anm\.|f\.|ff\.|¶)| ?¶|\s*$)(?!\.\d)"
+)
+
+
+def _int(nr: str) -> int:
+    return int(re.match(r"\d+", nr)[0])
+
+
+def _more(text: str, end: int, nrs: list[str], dots: bool = False) -> int:
+    """The further numbers of a list. They ascend: in «Nr. 243, 1» the 1 is a note, in «Nr. 24 A. 3. 5» so is the 5."""
+    at, note = end, False
+    while x := MORE.match(text, at) or (DOTS.match(text, at) if dots else None):
+        n, at = _int(x["n"]), x.end()
+        if n <= 31 and MONTH.match(text, at):
+            break  # «Nr. 12 und 24. Februar»
+        if n <= min(_int(nrs[-1]), 31) and (note or x["t"] in (",", ".")):
+            if x["t"] != ",":
+                break
+            note = True  # «Nr. 422, 2 und 425»: a note of 422, the list may go on
+            continue
+        if x.groupdict().get("a") and n < 40:
+            break
+        nrs.append(x["n"].replace(" ", ""))
+        end = at
+    return end
 
 
 def _place(text: str, at: int, bare: str) -> tuple[int | None, tuple[str, ...], int]:
@@ -72,9 +125,7 @@ def _place(text: str, at: int, bare: str) -> tuple[int | None, tuple[str, ...], 
     end, nrs = m.end(), []
     if nr:
         nrs = [nr.replace(" ", "")]
-        while x := MORE.match(text, end):
-            nrs.append(x[1])
-            end = x.end()
+        end = _more(text, end, nrs)
         s = re.match(r"[ ,]{0,2}S\. ?(\d{1,4})", text[end : end + 12])
         if s and not page:
             page, end = s[1], end + s.end()
@@ -89,19 +140,29 @@ def qw(text: str) -> Iterator[Cite]:
             vols = {"1": ("QW_I_3a",), "2": ("QW_I_3b",)}.get(m["teil"] or "", ("QW_I_3a", "QW_I_3b"))
         else:
             vols = (f"QW_{abt}_{b}",)
-        page, nrs, end = _place(text, m.end(), "page")
+        # the first part counts its charters, «QW I/2, 807»; the others are rolls and texts, cited by page
+        page, nrs, end = _place(text, m.end(), "nr" if a == 1 else "page")
+        if a == 1 and b == 3 and re.match(r"[, ]{0,2}N ?\d", text[m.end() : end]):
+            nrs = (f"N{nrs[0]}", *nrs[1:])  # «QW I, 3, N 72» counts in the supplement
+        own = re.match(r" ?S\. ?(\d{1,4})", text[end : end + 8]) if a > 1 and page else None
+        if own:  # «QW II 2 35 S. 159»: the number of the roll, then the page
+            page, end = int(own[1]), end + own.end()
         yield Cite(m.start(), end, "qw", vols, page, nrs)
 
 
 # ---------------------------------------------------------------- Quellen zur Schweizer Geschichte
 QSG = re.compile(
-    r"(?:\bQSG|(?:Q|\bq)uellen (?:z\.|zur) ?Schwei[zt]\w*\.? ?Gesch(?:ichte|\.)?),? ?(?!N\. ?F|NF|Neue)(?:Bd\. ?)?(?P<bd>X{0,2}(?:IX|IV|V?I{0,3})(?![A-Za-z])|\d{1,2}(?!\d))"
-    r"(?:[,/ ]{1,2}(?P<teil>[12I]{1,2})(?=[ ,] ?\d))?(?:[12₁₂¹²](?= ?\d))?(?: ?\(\d{4}\))?"
+    r"(?:\bQSG|(?:Q|\bq)uellen (?:z\.|zur) ?Schwei[zt]\w*\.? ?Gesch(?:ichte|\.)?),? ?(?!N\. ?F|NF|Neue)(?:Bd\. ?)?(?P<bd>X{0,2}(?:IX|IV|V?I{0,3})(?![A-Za-z])|\d{1,2}(?!\d))(?!/(?:[IVX]|\d))"
+    r"(?:[,/ ]{1,2}(?P<teil>[12I]{1,2})(?=[ ,]{1,2}(?:S\. ?|n[.°]{1,2} ?|Nr\. ?)?\d))?(?:[12₁₂¹²](?= ?\d))?(?: ?\(\d{4}\))?"
 )
 HU = re.compile(
     r"\b(?:Habsb(?:urg\w*|\.)? ?Urb(?:ar\w*|\.)?|HU\b)(?: ?\(?ed\. Maag\)?)?[ ,:]{0,2}(?:\(?Quellen z\. Schweiz\. Gesch\. XIV\)? ?)?"
     r"(?:Bd\. ?)?(?P<bd>II|I|1|2)(?![A-Za-z\d])[/ ,]{0,2}(?P<teil>[12₁₂](?=[ ,]))?"
 )
+# vol. 3 holds three editions, each paged from 1: Allerheiligen, Rheinau, Acta Murensia. The digit the citations add is
+# sometimes the part, sometimes a note; what the sentence speaks of decides first, then «III, 2, S. 65».
+QSG3 = re.compile(r"(?P<p3>Acta (?:Mur|Found|Fund)|\bMuri\b|\bMure\b|Kiem)|(?P<p1>Allerheiligen|Schaffhausen)|(?P<p2>Rheinau)")
+QSG3_PART = re.compile(r"III(?:, ?|[ ]?)(?P<t>[123¹²³])(?:[., ]{1,3}(?:besonders )?S\. ?(?P<p>\d{1,3})|(?=[.,]? ?\)))")
 QSG_VOL = {n: (f"QSG_AF_{n:02d}",) for n in range(1, 26) if n != 15} | {15: ("QSG_AF_15_1",)}
 
 
@@ -113,6 +174,10 @@ def qsg(text: str) -> Iterator[Cite]:
         if not n or n > 25 or (n == 15 and (m["teil"] or "1") in ("2", "II")):
             continue
         page, nrs, end = _place(text, m.end(), "page")
+        if n == 3:
+            page, part, end = _qsg3(text, m.start(), page, end)
+            yield Cite(m.start(), end, "qsg", QSG_VOL[n], page, (), part=part)
+            continue
         yield Cite(m.start(), end, "qsg", QSG_VOL[n], page, nrs)
     for m in HU.finditer(text):
         two = m["bd"] in ("II", "2")
@@ -121,6 +186,22 @@ def qsg(text: str) -> Iterator[Cite]:
         page, _, end = _place(text, m.end(), "page")
         if page:
             yield Cite(m.start(), end, "qsg", ("QSG_AF_15_1" if two else "QSG_AF_14",), page)
+
+
+def _qsg3(text: str, at: int, page: int | None, end: int) -> tuple[int | None, int, int]:
+    glued = re.search(r"III(?:\d{1,2}|[¹²³]) (\d{1,3})\b", text[at : end + 8])  # «III8 74»: the 8 is a note
+    if glued:
+        page, end = int(glued[1]), at + glued.end()
+    elif re.search(r"III\d", text[at:end]):
+        page = None
+    x = None if glued else QSG3_PART.search(text, at, end + 24)
+    if x:
+        part = {"¹": 1, "²": 2, "³": 3}.get(x["t"]) or int(x["t"])
+        return (int(x["p"]) if x["p"] else None), part, max(end, x.end()) if x["p"] else x.end()
+    part = 0
+    for m in QSG3.finditer(text, max(text.rfind("¶", 0, at), at - 260, 0), at):
+        part = int(m.lastgroup[1])
+    return (page if part else None), part, end
 
 
 def _roman(s: str) -> int:
@@ -175,6 +256,9 @@ RQ = re.compile(
 )
 
 
+BERN_PART = re.compile(r" (?P<bd>\d)(?:/(?P<t>[12])|, (?P<h>[12])\. Hälfte)(?!\d)")
+
+
 def ssrq(text: str, by_label: dict[str, str]) -> Iterator[Cite]:
     """by_label: the normalised label («lu ii/2.1») -> volume id."""
     for m in SSRQ.finditer(text):
@@ -189,11 +273,17 @@ def ssrq(text: str, by_label: dict[str, str]) -> Iterator[Cite]:
         vol = SIGLA.get(f"{name} {(m['bd'] or '').lower()}".strip())
         if not vol:
             continue
+        half = BERN_PART.match(text, m.end()) if name == "bern" and m["bd"] == "I" else None
+        if half:  # «RQ Bern I 4/1, 425»: part I, volume 4/1
+            page, nrs, end = _place(text, half.end(), "page")
+            yield Cite(m.start(), end, "ssrq", (f"BE_I_{half['bd']}.{half['t'] or half['h']}",), page, nrs)
+            continue
         vols = vol.split("|")
         if m["teil"] and len(vols) == 2 and m["teil"] in "12":
             vols = [vols[int(m["teil"]) - 1]]
         page, nrs, end = _place(text, m.end(), "page")
-        yield Cite(m.start(), end, "ssrq", tuple(vols), page, nrs)
+        # «RQ Bern I» and «II» are the first editions, the site has the joint second one, «RQ Bern I/II»
+        yield Cite(m.start(), end, "ssrq", tuple(vols), page, nrs, older=name == "bern" and m["bd"] in ("I", "II"))
 
 
 def label_key(s: str) -> str:
@@ -219,10 +309,8 @@ def own(text: str, vol: str) -> Iterator[Cite]:
             if not vol.startswith("QW_I_"):
                 continue
             target = {1: "QW_I_1", 2: "QW_I_2", 3: "QW_I_3a"}[b]
-        nrs, end = [m["n"].replace(" ", "")], m.end()
-        while x := MORE.match(text, end):
-            nrs.append(x[1])
-            end = x.end()
+        nrs = [m["n"].replace(" ", "")]
+        end = _more(text, m.end(), nrs, dots=True)
         yield Cite(m.start(), end, target.split("_")[0].lower(), (target,), None, tuple(nrs))
 
 
@@ -242,7 +330,19 @@ def work_list() -> list[dict]:
     return _works()[0]
 
 
-def works(text: str) -> Iterator[Cite]:
+# «Fontes IV, 282» after these names, and everywhere in QSG 18, is Böhmer's collection, not the Bernese one
+BOEHMER = re.compile(r"B[öoœ]hmer|Neuenburg|N[üu]wenb|Die[ßs]{1,2}enhoven|Ensmingen|Victor|Victring")
+
+
+def _meant(key: str, text: str, m: re.Match, vol: str) -> str:
+    if key == "frb" and m[0] == "Fontes" and (vol == "QSG_AF_18" or BOEHMER.search(text, max(0, m.start() - 60), m.start())):
+        return "boehmer"
+    if key == "gremaud" and vol == "BE_II_3":  # the Saanen volume cites his charters of Gruyère
+        return "gruyere"
+    return key
+
+
+def works(text: str, vol: str = "") -> Iterator[Cite]:
     for m in _works()[1].finditer(text):
         p = PLACE.match(text, m.end())
         place = p[0].strip(" ,;(:") if p else ""
@@ -251,4 +351,4 @@ def works(text: str) -> Iterator[Cite]:
         place = place.rstrip(". ,;")
         if re.search(r"\d|^[IVX]+$", place):  # a name without a place is a mention, not a reference
             end = m.end() + p[0].find(place) + len(place)
-            yield Cite(m.start(), end, "werk", key=m.lastgroup[2:], place=place)
+            yield Cite(m.start(), end, "werk", key=_meant(m.lastgroup[2:], text, m, vol), place=place)

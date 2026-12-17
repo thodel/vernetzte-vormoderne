@@ -59,14 +59,14 @@ def scan(arg: tuple[str, str]) -> tuple[str, dict, list[dict], Counter]:
             {"s": a, "e": b, "href": href, "title": title, "raw": page.text[a:b], "art": read.role(page.text, a)}
         )
     cites = []
-    if ed in ("ssrq", "qsg"):
+    if ed != "ea":
         cites += read.qw(page.text)
     if ed in ("ssrq", "qw", "qsg"):
         cites += read.qsg(page.text)
         cites += read.ssrq(page.text, LABELS)
     if ed in ("qw", "qsg"):
         cites += read.own(page.text, p.vol)
-    cites += read.works(page.text)
+    cites += read.works(page.text, p.vol)
     for c in cites:
         hit = next((r for r in rows if r.get("href") and r["s"] < c.end and r["e"] > c.start), None)
         if hit and c.ed != "werk":
@@ -113,7 +113,7 @@ def locate(ed: str, vols: tuple[str, ...], page: int | None, nrs: tuple[str, ...
     if out:
         return out
     if page is not None:
-        vs = [v for v in vols if (v, page) in e.by_page or page in e.page_index(v)]
+        vs = [v for v in vols if page not in e.twice(v) and ((v, page) in e.by_page or page in e.page_index(v))]
         if len(vs) == 1:
             on = e.by_page.get((vs[0], page), [])
             if len(on) == 1 and not nrs:
@@ -122,6 +122,13 @@ def locate(ed: str, vols: tuple[str, ...], page: int | None, nrs: tuple[str, ...
     if len(vols) == 1:
         return [(vols[0], "band", None)]
     return []
+
+
+def confirmed(c: read.Cite, hits: list[tuple[str, str, int | None]]) -> bool:
+    """Page and number both lead to this one piece."""
+    if not (c.page and c.nrs and len(hits) == 1 and hits[0][1] == "stueck"):
+        return False
+    return any(abs(c.page - n) <= 1 for n in EDS[c.ed].pieces[hits[0][0]].pages)
 
 
 def from_href(ed: str, vol: str, href: str) -> tuple[str, str, int | None, str] | None:
@@ -243,16 +250,22 @@ def collect() -> dict:
                     if c.ed == "werk":
                         add(p.id, c.key, "stelle", r["art"], "muster", r["raw"])
                         continue
-                    hits = locate(c.ed, c.vols, c.page, c.nrs)
+                    anker = ""
+                    if c.part and c.page and (i := EDS["qsg"].page_index(c.vols[0], c.part).get(c.page)) is not None:
+                        hits, anker = [(c.vols[0], "seite", c.page)], str(i)
+                    else:
+                        hits = locate(c.ed, c.vols, c.page, c.nrs)
+                        if c.older and not confirmed(c, hits):
+                            hits = [(c.vols[0], "band", None)]
                     if not hits:
                         drop[f"{ed} → {c.ed}: Ziel nicht gefunden"] += 1
                     for nach, stufe, seite in hits:
-                        if stufe == "band" and nach == p.vol:
+                        if nach == p.vol and stufe == "band" or ed == c.ed == "ssrq" and nach.split("/")[0] == p.vol:
                             drop["auf den eigenen Band"] += (
-                                1  # the signature of the sheet, or a number the site does not have
+                                1  # the signature of the sheet, the running head, or a number the site does not have
                             )
                             continue
-                        add(p.id, nach, stufe, r["art"], "muster", r["raw"], seite)
+                        add(p.id, nach, stufe, r["art"], "muster", r["raw"], seite, anker)
                     continue
                 t = from_href(ed, p.vol, r["href"])
                 if t is None:
