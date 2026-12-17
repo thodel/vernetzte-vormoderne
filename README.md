@@ -58,6 +58,7 @@ Ist die Übereinstimmung «wahrscheinlich» oder «möglich», bleiben es **zwei
 make fetch      # Quellen am gepinnten Stand -> data/raw/
 make norm       # Adapter -> data/norm/<quelle>/{persons,places}.jsonl
 make docs       # alle Dokumente -> data/norm/<quelle>/documents.jsonl; Texte nur nach data/raw/texts/
+make textlinks  # gleicher Wortlaut -> links/document_edges.csv (docs/textstellen.md; braucht 8 GB Arbeitsspeicher)
 make metagrid   # Konkordanzen (gedrosselt, kumulativ) -> links/metagrid.jsonl
 make qlever     # owl:sameAs und Verwandtschaft aus dem Bestandsgraphen -> links/qlever*.jsonl
 make link       # gemeinsamer Index -> links/{persons,places}.jsonl, links/*_edges.csv
