@@ -57,6 +57,15 @@ site = "https://dhbern.github.io/turmbuecher-data/"
 license = "Register automatisch erzeugt (qwen3.8, gpt-oss-120b), ungeprüft; Bilder gemeinfrei (StABE)"
 files = ["register/personen_register.json"]
 
+[qsg]
+title = "Quellen zur Schweizer Geschichte, Alte Folge 1877–1906 (neu gelesen), ohne Bd. 11, 12, 15/2 und 19"
+short = "QSG"
+repo = "thodel/qsg_print_pages"
+commit = "1c87f749d7cfbc8405f31a6a40956fc2927870b6"
+site = "https://thodel.github.io/qsg_print_pages/"
+license = "Register gemeinfreier Bände; Verknüpfungen automatisch erzeugt (qsg_print)"
+files = ["g/register.json"]
+
 [qlever]
 title = "Bestandsgraph (Agentic Historian): Dodis, Königsfelden, SSRQ, Musiklexikon, Human Lineage"
 endpoint = "https://tei.dh.unibe.ch/sparql/"

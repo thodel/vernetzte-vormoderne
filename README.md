@@ -2,8 +2,8 @@
 
 Seite: https://thodel.github.io/vernetzte-vormoderne/
 
-Ein gemeinsamer Index der Personen und Orte aus Rechtsquellen, Klosterakten und Briefwechseln der
-Schweiz, etwa 1200–1800. Dazu kommen eine gemeinsame Karte und Kurzbiografien. Das Repo ist das
+Ein gemeinsamer Index der Personen und Orte aus Rechtsquellen, Klosterakten, Briefwechseln und
+Chroniken der Schweiz, etwa 1200–1800. Dazu kommen eine gemeinsame Karte und Kurzbiografien. Das Repo ist das
 Gegenstück zu [vernetzte-schweiz](https://github.com/thodel/vernetzte-schweiz) für die Vormoderne.
 
 Plan, Entscheide und offene Fragen: [PLAN.md](PLAN.md). Weitere Dokumentation:
@@ -24,6 +24,9 @@ Plan, Entscheide und offene Fragen: [PLAN.md](PLAN.md). Weitere Dokumentation:
 - **Berner Turmbücher:** Personen aus den Einträgen mit Ground Truth oder einer Lesung von Claude Fable
   (StABE B IX 422–509), automatisch erzeugt und ungeprüft
   ([turmbuecher-data](https://dhbern.github.io/turmbuecher-data/#/register/personen)).
+- **Quellen zur Schweizer Geschichte (QSG):** Register der Alten Folge 1877–1906, neu gelesen und
+  zusammengeführt ([qsg_print](https://thodel.github.io/qsg_print_pages/)). Ohne die Bände zur Helvetik und
+  zum 19. Jahrhundert (11, 12, 19) und ohne Bd. 15/2 (noch geschützt).
 - **Konkordanzen:**
   - [Metagrid](https://metagrid.ch) (SAGW);
   - der Bestandsgraph des Agentic Historian (QLever, mit Human-Lineage-Schicht).
@@ -36,6 +39,9 @@ Jede Quelle ist in [config/sources.toml](config/sources.toml) an einen Commit bz
 Zusammengeführt wird nur, was **sicher** dieselbe Person ist:
 - eine gleiche Id, die eine Quelle selbst setzt;
 - oder eine Konkordanz (Metagrid, Bestandsgraph).
+
+Ids, die eine Quelle der falschen Person gibt, stehen in
+[config/id_sperren.tsv](config/id_sperren.tsv) und werden nicht verwendet.
 
 Ist die Übereinstimmung «wahrscheinlich» oder «möglich», bleiben es **zwei Personen**. Eine Kante
 «möglicherweise dieselbe Person» verbindet sie und nennt ihren Beleg.

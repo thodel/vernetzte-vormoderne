@@ -51,6 +51,11 @@ zusammengeführten Personen.
 - Dodis (aus dem Bestandsgraphen);
 - weitere Missiven-Bestände.
 
+Eingebaut: Berner Turmbücher; am 17.12.2026 die **QSG, Alte Folge** (7 021 Personen, 2 646 Orte). Damit stehen
+576 Personen (vorher 492) und 401 Orte (vorher 185) in mehreren Quellen. Alle Zusammenführungen von Personen
+mit der QSG wurden durchgelesen; vier beruhten auf falschen HLS-Nummern der anderen Quellen und sind in
+`config/id_sperren.tsv` gesperrt. Von den Kanten wurde nur eine Stichprobe gelesen.
+
 Dazu eine Konkordanz der Dokumente (thodel/ssrq_print#11) und Missiven ↔ Stücke (#12).
 
 ## Offene Fragen

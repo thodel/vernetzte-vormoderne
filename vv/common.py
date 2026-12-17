@@ -21,7 +21,7 @@ LINKS = ROOT / "links"               # edges and the joint index (in git)
 SITE = ROOT / "site"
 
 UA = "vernetzte-vormoderne/0.1 (research project, DH Bern; cached, gentle)"
-SOURCES = ("ssrq", "kf", "sg", "thun", "bullinger", "turm")
+SOURCES = ("ssrq", "kf", "sg", "thun", "bullinger", "turm", "qsg")
 
 
 def sources() -> dict:

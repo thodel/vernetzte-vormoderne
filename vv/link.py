@@ -21,7 +21,7 @@ import math
 from collections import Counter, defaultdict
 from itertools import combinations
 
-from .common import LINKS, NORM, SOURCES, fold, name_key, read_jsonl
+from .common import LINKS, NORM, ROOT, SOURCES, fold, name_key, read_jsonl
 
 #: schemes that identify a person or place; one value per joint entity
 SCHEMES = ("hls", "gnd", "wikidata", "ssrq", "bullinger", "dodis", "histhub", "viaf", "geonames")
@@ -109,17 +109,35 @@ def place_pair(a, b) -> tuple[str, str] | None:
     return "möglich", "name" + (f"+{d:.0f} km" if d is not None else "")
 
 
+def blocked(records: dict, path=ROOT / "config" / "id_sperren.tsv") -> dict:
+    """Ids that a source or a concordance gives to the wrong person, found by reading: record id -> schemes to
+    ignore. The name has to agree: record numbers of a regenerated register can move on to somebody else."""
+    out = {}
+    with path.open() as fh:
+        for row in csv.DictReader(fh, delimiter="\t"):
+            if (r := records.get(row["record"])) is None:
+                continue
+            if r["name"] != row["name"]:
+                print(f"id_sperren.tsv: {row['record']} heisst jetzt «{r['name']}», "
+                      f"nicht «{row['name']}»: Zeile prüfen")
+                continue
+            out[row["record"]] = set(row["schemes"].split())
+    return out
+
+
 def build(kind: str = "persons") -> dict:
     records = {}
     for s in SOURCES:
         for r in read_jsonl(NORM / s / f"{kind}.jsonl"):
             records[r["id"]] = r
-    extra = extra_ids()
+    extra, stop = extra_ids(), blocked(records)
     for r in records.values():  # concordance ids: added to the record, with where they came from
         r["via"] = {}
+        no = stop.get(r["id"], set())
+        r["ids"] = {s: v for s, v in r["ids"].items() if s not in no}
         for s, v in list(r["ids"].items()):
             for s2, (v2, by) in extra.get(f"{s}:{v}", {}).items():
-                if s2 not in r["ids"]:
+                if s2 not in r["ids"] and s2 not in no:
                     r["ids"][s2], r["via"][s2] = v2, by
     joint = Joint(records)
     edges, st = [], Counter()

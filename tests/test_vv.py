@@ -99,3 +99,29 @@ def test_hls_parse():
             '<span class="hls-ddec">2.2.1560</span> Basel. Ratsherr.</p>')
     a = parse(html)
     assert a["author"] == "Hans Muster" and a["birth"] == "1.1.1500" and "Ratsherr" in a["text"]
+
+
+def test_blocked_id_needs_the_name(tmp_path):
+    p = tmp_path / "s.tsv"
+    p.write_text("record\tname\tschemes\tgrund\na:1\tHans Hugi\thls\tx\na:2\tAnna\thls\tx\na:9\tweg\thls\tx\n")
+    assert link.blocked({"a:1": {"name": "Hans Hugi"}, "a:2": {"name": "Otto"}}, p) == {"a:1": {"hls"}}
+
+
+def test_qsg_only_certain_links_are_ids():
+    from vv.adapters import qsg
+    lk = {"conf": "sicher", "kind": "person", "name": "Rudolf Brun", "hls": "018053", "wd": "Q1",
+          "sisters": {"kf": [["per019557", "Rudolf Brun", "sicher"]]}}
+    assert qsg._ids(lk) == ({"hls": "018053", "wikidata": "Q1", "ssrq": "per019557"}, [])
+    ids, cands = qsg._ids({**lk, "conf": "wahrscheinlich"})
+    assert not ids and cands[0]["ids"]["hls"] == "018053" and "ssrq" not in cands[0]["ids"]
+    assert qsg._ids({**lk, "rel": "Ort"}) == ({}, [])
+
+
+def test_qsg_names_and_people_under_places():
+    from vv.adapters import qsg
+    name, forms = qsg._person_forms({"label": "Brun, Rudolf", "surname": "Brun", "fore": ["rudolf"]})
+    assert name_key(name) == name_key(forms[0]) != ("", "")
+    for s in ("Schaffhausen, Abt Sigfrid", "Basel, Bischöfe von", "Frankreich, König v"):
+        assert qsg.PEOPLE.search(s)
+    for s in ("Bischofszell", "Königsfelden", "Burgau, Markgrafschaft", "Kaiserstuhl"):
+        assert not qsg.PEOPLE.search(s)

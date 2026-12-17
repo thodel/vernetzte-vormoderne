@@ -36,7 +36,8 @@ from . import hbls, hls
 from .common import CACHE, LINKS, NORM, SOURCES, env, read_jsonl, sources
 
 SHORT = {k: v.get("short", k) for k, v in sources().items()}
-TAG = {"ssrq": "SSRQ", "kf": "KF", "sg": "SG", "thun": "Thun", "bullinger": "Bullinger"}
+TAG = {"ssrq": "SSRQ", "kf": "KF", "sg": "SG", "thun": "Thun", "bullinger": "Bullinger", "turm": "Turm",
+       "qsg": "QSG"}
 
 PROMPT = """Du schreibst Kurzbiografien für ein Personenregister zur Vormoderne (Schweiz, ca. 1200–1800).
 Grundlage ist ausschliesslich das Belegpaket (JSON). Erfinde nichts, ergänze nichts aus eigenem Wissen.
@@ -46,7 +47,7 @@ Regeln:
   die wichtigsten Ämter und Tätigkeiten (nicht alle), dann, was die Quellen zeigen (z. B. «erscheint 1440–1453
   in Missiven der Stadt St. Gallen als Empfänger»).
 - Jeder Satz endet mit den Kürzeln seiner Belege in eckigen Klammern: [HLS], [HBLS], [SSRQ], [KF], [SG], [Thun],
-  [Bullinger], [Graph]. Mehrere: [HLS][SSRQ]. Ein Kürzel nur, wenn genau dieser Beleg die Aussage stützt.
+  [Bullinger], [Turm], [QSG], [Graph]. Mehrere: [HLS][SSRQ]. Ein Kürzel nur, wenn genau dieser Beleg die Aussage stützt.
 - Titel, Ämter, Orte und Verwandtschaft genau so, wie der Beleg sie nennt; nichts umdeuten (ein Herzog bleibt
   Herzog). Abkürzungen des HLS ausschreiben, wenn eindeutig.
 - Das HLS ist die erste Grundlage, wenn vorhanden. Formuliere mit eigenen Worten, kopiere keine Sätze.
@@ -236,7 +237,7 @@ def run(limit: int | None, use_llm: bool, only: str | None = None) -> dict:
         if k % 100 == 0:
             print(f"  {k}/{len(todo)} {dict(st)}", flush=True)
     with (LINKS / "bios.jsonl").open("w") as fh:
-        for jid in sorted(old):
+        for jid in sorted(old.keys() & joint.keys()):  # a person that got another id leaves no row behind
             fh.write(json.dumps(old[jid], ensure_ascii=False, sort_keys=True) + "\n")
     return dict(st)
 

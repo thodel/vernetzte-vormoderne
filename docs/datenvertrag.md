@@ -38,5 +38,6 @@ Ein Ort hat dieselben Felder ausser den personenbezogenen, dazu `lat`, `lon`, `k
 | Thun Missiven | Commit | automatisch erzeugtes Register | ja, automatisch | nur «sicher» als Id; Rest `cands` |
 | Bullinger | Commit | `persons.xml` | `localities.xml` | GND, HLS, Bullinger `P…`; Briefe (CMIF) über die GND |
 | Berner Turmbücher | Commit | `register/personen_register.json` (automatisch, nur `match_forms`; Personen nur mit Vornamenformen fehlen) | nein | keine; nur Kanten |
+| QSG, Alte Folge | Commit | `g/register.json` der Seite (ohne Verweise, Familien, Bd. 11, 12, 19) | ja, Koordinaten der verknüpften Orte | automatisch verknüpft: nur «sicher» als Id (HLS, GND, Wikidata, `per…` über Königsfelden); Rest `cands` |
 
 Die Rohdaten (`data/raw/`) sind nicht im Repo; `make fetch` lädt sie am gepinnten Stand.
