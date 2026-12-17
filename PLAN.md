@@ -56,11 +56,21 @@ Eingebaut: Berner Turmbücher; am 17.12.2026 die **QSG, Alte Folge** (7 021 Pers
 mit der QSG wurden durchgelesen; vier beruhten auf falschen HLS-Nummern der anderen Quellen und sind in
 `config/id_sperren.tsv` gesperrt. Von den Kanten wurde nur eine Stichprobe gelesen.
 
-**M5 — Verweisnetz.** ✔ ausdrückliche Verweise, 17.12.2026: 94 822 zwischen SSRQ, QW, EA, QSG, weiteren Werken und
-Zeitschriften, mit Filtern auf `verweise.html`. Offen: implizite Beziehungen, von Hand ausgezählte Genauigkeit der
-Muster, weitere Ausgangspunkte. Konzept: [docs/verweisnetz.md](docs/verweisnetz.md).
-
 Dazu eine Konkordanz der Dokumente (thodel/ssrq_print#11) und Missiven ↔ Stücke (#12).
+
+**M5 — Dokumente und implizite Verweise** (Epic [#1](https://github.com/thodel/vernetzte-vormoderne/issues/1)).
+Gesucht werden Dokumente, die in mehreren Quellen vorkommen oder denselben Wortlaut brauchen. Ergebnis ist eine Karte
+aller Dokumente. Entschieden am 17.12.2026:
+- EA und Quellenwerk kommen dazu, zuerst nur ihre Dokumente.
+- Der Text von Bullinger Digital darf ausgewertet werden. Veröffentlicht werden nur Korrespondenten, Datum, Ort,
+  Zahlen und Links.
+- Dokumente werden nie zusammengeführt. Jede Verbindung ist eine Kante mit ihrem Beleg.
+
+Stand: Die Dokumentenliste steht (101 998 Dokumente aus neun Quellen, #2).
+
+**M6 — Verweisnetz.** ✔ ausdrückliche Verweise, 17.12.2026: 94 822 zwischen SSRQ, QW, EA, QSG, weiteren Werken und
+Zeitschriften, mit Filtern auf `verweise.html`. Die impliziten Verweise gehören zu M5. Offen: von Hand ausgezählte Genauigkeit der
+Muster, weitere Ausgangspunkte. Konzept: [docs/verweisnetz.md](docs/verweisnetz.md).
 
 ## Offene Fragen
 

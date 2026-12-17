@@ -11,7 +11,9 @@ from __future__ import annotations
 import json
 import re
 
-from ..common import RAW, norm_id, person, place
+from ..common import RAW, document, norm_id, person, place
+from ..gittree import files, one
+from ..texts import by_class, cut, guess_lang, html_text, iso_date, main_of
 
 SITE = "https://thodel.github.io/ssrq_print_pages/"
 
@@ -58,3 +60,41 @@ def load():
                                 docs=sum(len(v) for v in c["D"].values()), years=_years(c["D"], year_of),
                                 url=f"{SITE}r/eintrag.html#{cid}"))
     return persons, places
+
+
+def _page(volume: str, piece: str, kind: str) -> str:
+    name = piece if kind == "e" else piece.split("-", 1)[1]
+    name = re.sub(r"[^A-Za-z0-9._-]+", "_", name).strip("_") or "x"
+    return f"{'e' if kind == 'e' else 'v'}/{volume}/d/{name}.html"
+
+
+def documents():
+    """Printed and digital pieces. Left out: the introductions and bibliographies of the digital volumes, and pages the
+    site has no piece for. A print piece carries its heading as title; whether it is a charter or a statute the list
+    does not say, so the kind is «Rechtsquelle»."""
+    rows = {}
+    for pid, vol, canton, no, year, date, title, kind, *_ in json.loads(one("ssrq", "s/documents.json")):
+        if kind == "e" and re.search(r"-(?:intro|lit|bailiffs)$", pid):
+            continue
+        rows[_page(vol, pid, kind)] = (pid, vol, canton, no, year, date, title, kind)
+    for folder in ("v", "e"):
+        for path, data in files("ssrq", f"{folder}/*/d/*.html"):
+            if path not in rows:
+                continue
+            pid, vol, canton, no, year, date, title, kind = rows[path]
+            if year and (ys := set(re.findall(r"\b1\d{3}\b", date or ""))) and len(ys) == 1 and str(year) not in ys \
+                    and kind == "e":  # parts of a file carry the year of the whole file
+                year = int(ys.pop())
+            page = main_of(data)
+            eds = page.xpath('.//section[starts-with(@class, "edition")]')
+            mixed = any("mixed" in e.get("class") for e in eds)  # a regest with quotations from the source
+            src = [x for e in eds for x in by_class(e, "SOURCE")] if mixed else eds
+            text = " ".join(html_text(e) for e in src)
+            regest = " ".join(html_text(e) for e in page.xpath('.//section[@class="regest"]'))
+            if mixed and not regest:
+                regest = " ".join(html_text(x) for e in eds for x in by_class(e, "regest"))
+            text_kind = ("referat" if mixed else "wortlaut") if text else "nur regest" if regest else None
+            yield document("ssrq", pid, cut(title), date=iso_date(date, year), date_text=date, year=year,
+                           regest=cut(regest), lang=guess_lang(text), kind="Rechtsquelle", text_kind=text_kind,
+                           url=SITE + path, extra={"volume": vol, "no": no, "canton": canton,
+                                                   "edition": "digital" if kind == "e" else "Druck"}), text

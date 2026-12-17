@@ -88,6 +88,10 @@ stehen in der Adresse, eine Ansicht lässt sich also verlinken (`verweise.html?p
 
 ## 2. Implizite Beziehungen (Plan)
 
+Ausgeführt werden sie unter M5 in [PLAN.md](../PLAN.md)
+([Epic #1](https://github.com/thodel/vernetzte-vormoderne/issues/1)), auf der gemeinsamen Dokumentenliste
+(`data/norm/<quelle>/documents.jsonl`). Dieser Teil ist ein Vorschlag dazu.
+
 Implizit heisst: Zwei Stücke gehören zusammen, ohne dass eines das andere nennt. Solche Kanten kommen in eigene Dateien
 (`links/beziehungen/*.csv`) mit `stufe` (`sicher`, `wahrscheinlich`, `moeglich`), `grund` und `wert`. Auf der Seite sind
 sie standardmässig ausgeblendet und gestrichelt gezeichnet. Nie wird aus einer impliziten Kante ein ausdrücklicher Verweis.

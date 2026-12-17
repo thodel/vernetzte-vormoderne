@@ -11,6 +11,9 @@ license = "Register und Verknüpfungen: siehe ssrq_print; Editionstexte SSRQ CC 
 # Personen und Orte des Superregisters, Orte mit Koordinaten, Stücke mit Jahr
 files = ["r/data/persons-*.json", "r/data/places-*.json", "k/places.json", "s/documents.json"]
 
+[ssrq.documents]
+paths = ["s/documents.json", "v/*/d/*.html", "e/*/d/*.html"]
+
 [kf]
 title = "Die Urkunden und Akten des Klosters und des Oberamts Königsfelden 1308–1662"
 short = "Königsfelden"
@@ -30,6 +33,11 @@ site = "https://dhbern.github.io/sg-missiven-data/"
 license = "Register CC BY-NC 4.0 (Stadtarchiv St. Gallen); Repo CC BY-SA 4.0"
 files = ["person/person.xml", "place/place.xml"]
 
+# Die unedierten Briefe kamen nach dem Stand der Register dazu.
+[sg.documents]
+commit = "f6e3fdcd2b20474f267260f45f9904b6ca655c0e"
+paths = ["data/stasg_missiv_*.xml", "tei_unedited/*.xml"]
+
 [thun]
 title = "Thuner Missiven (Burgerarchiv Thun), maschinell gelesen und registriert"
 short = "Thun Missiven"
@@ -38,6 +46,9 @@ commit = "f743dd30708c47887c599965959e8ed3a3e3742a"
 site = "https://dhbern.github.io/thun-missiven-data/"
 license = "CC BY-SA 4.0; Register automatisch erzeugt, ungeprüft"
 files = ["registers/persons.json", "registers/places.json"]
+
+[thun.documents]
+paths = ["readings/letters.tsv", "readings/joint-qwen3.8.jsonl", "readings/gemini-4-argon.jsonl", "regests/drafts.jsonl", "dates/dates.jsonl"]
 
 [bullinger]
 title = "Bullinger Digital: Briefwechsel Heinrich Bullingers 1523–1575"
@@ -48,6 +59,10 @@ site = "https://www.bullinger-digital.ch/"
 license = "offen (PLAN.md, Frage 3)"
 files = ["data/index/persons.xml", "data/index/localities.xml", "data/cmif/bullinger-korpus-cmif.xml"]
 
+# Der Text wird nur ausgewertet, nicht veröffentlicht (entschieden am 17.12.2026).
+[bullinger.documents]
+paths = ["data/letters/*.xml"]
+
 [turm]
 title = "Berner Turmbücher (StABE B IX 422–509), Personen aus Ground Truth und Lesungen von Claude Fable"
 short = "Turmbücher"
@@ -57,6 +72,9 @@ site = "https://dhbern.github.io/turmbuecher-data/"
 license = "Register automatisch erzeugt (qwen3.8, gpt-oss-120b), ungeprüft; Bilder gemeinfrei (StABE)"
 files = ["register/personen_register.json"]
 
+[turm.documents]
+paths = ["entries/entries.jsonl", "readings/transkribus-bestand.jsonl", "readings/joint.jsonl", "readings/beste.jsonl"]
+
 [qsg]
 title = "Quellen zur Schweizer Geschichte, Alte Folge 1877–1906 (neu gelesen), ohne Bd. 11, 12, 15/2 und 19"
 short = "QSG"
@@ -65,6 +83,32 @@ commit = "1c87f749d7cfbc8405f31a6a40956fc2927870b6"
 site = "https://thodel.github.io/qsg_print_pages/"
 license = "Register gemeinfreier Bände; Verknüpfungen automatisch erzeugt (qsg_print)"
 files = ["g/register.json"]
+
+[qsg.documents]
+paths = ["s/stuecke.json", "s/stuecke.html", "v/*/d/*.html"]
+
+# EA und Quellenwerk liefern vorerst nur ihre Dokumente, keine Register (entschieden am 17.12.2026).
+[ea]
+title = "Amtliche Sammlung der älteren Eidgenössischen Abschiede 1245–1798 (neu gelesen)"
+short = "EA"
+repo = "thodel/ea_print_pages"
+commit = "629d9870153d77db6dac767b9651e9cdb5f3c592"
+site = "https://thodel.github.io/ea_print_pages/"
+license = "Bände gemeinfrei; Aufbereitung siehe ea_print"
+
+[ea.documents]
+paths = ["s/documents.json", "v/*/d/*.html"]
+
+[qw]
+title = "Quellenwerk zur Entstehung der Schweizerischen Eidgenossenschaft (neu gelesen)"
+short = "QW"
+repo = "thodel/qw_print_pages"
+commit = "f79af0cec1b186f52c8f88d6069487e531aaaab6"
+site = "https://thodel.github.io/qw_print_pages/"
+license = "Rechte bei der SGG und den Bearbeitenden; Lizenz der Daten noch nicht festgelegt"
+
+[qw.documents]
+paths = ["v/*/tei/*.xml", "v/*/d/*.html"]
 
 [qlever]
 title = "Bestandsgraph (Agentic Historian): Dodis, Königsfelden, SSRQ, Musiklexikon, Human Lineage"

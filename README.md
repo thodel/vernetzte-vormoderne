@@ -27,6 +27,9 @@ Plan, Entscheide und offene Fragen: [PLAN.md](PLAN.md). Weitere Dokumentation:
 - **Quellen zur Schweizer Geschichte (QSG):** Register der Alten Folge 1877–1906, neu gelesen und
   zusammengeführt ([qsg_print](https://thodel.github.io/qsg_print_pages/)). Ohne die Bände zur Helvetik und
   zum 19. Jahrhundert (11, 12, 19) und ohne Bd. 15/2 (noch geschützt).
+- **Eidgenössische Abschiede (EA)** 1245–1798 ([ea_print](https://thodel.github.io/ea_print_pages/)) und
+  **Quellenwerk zur Entstehung der Schweizerischen Eidgenossenschaft (QW)**
+  ([qw_print](https://thodel.github.io/qw_print_pages/)): vorerst nur die Dokumente, noch keine Personen und Orte.
 - **Konkordanzen:**
   - [Metagrid](https://metagrid.ch) (SAGW);
   - der Bestandsgraph des Agentic Historian (QLever, mit Human-Lineage-Schicht).
@@ -54,6 +57,7 @@ Ist die Übereinstimmung «wahrscheinlich» oder «möglich», bleiben es **zwei
 ```bash
 make fetch      # Quellen am gepinnten Stand -> data/raw/
 make norm       # Adapter -> data/norm/<quelle>/{persons,places}.jsonl
+make docs       # alle Dokumente -> data/norm/<quelle>/documents.jsonl; Texte nur nach data/raw/texts/
 make metagrid   # Konkordanzen (gedrosselt, kumulativ) -> links/metagrid.jsonl
 make qlever     # owl:sameAs und Verwandtschaft aus dem Bestandsgraphen -> links/qlever*.jsonl
 make link       # gemeinsamer Index -> links/{persons,places}.jsonl, links/*_edges.csv

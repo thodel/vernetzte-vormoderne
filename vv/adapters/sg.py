@@ -9,7 +9,9 @@ import re
 
 from lxml import etree
 
-from ..common import RAW, ids_from_urls, norm_id, person, place
+from ..common import RAW, document, ids_from_urls, norm_id, person, place
+from ..gittree import files
+from ..texts import cut, lang, tei_text, xml
 
 NS = {"t": "http://www.tei-c.org/ns/1.0"}
 XID = "{http://www.w3.org/XML/1998/namespace}id"
@@ -60,3 +62,36 @@ def load():
                             lat=float(geo[0]) if len(geo) == 2 else None, lon=float(geo[1]) if len(geo) == 2 else None,
                             kind=el.get("type"), ids=_ids(el), url=f"{SITE}#/places/{num}"))
     return persons, places
+
+
+def documents():
+    """The edited letters, and the letters of the series read by machine. For the latter title, date, place and regest
+    come from a language model that read the machine transcription: marked in `machine`."""
+    for pattern in ("data/stasg_missiv_*.xml", "tei_unedited/*.xml"):
+        machine = pattern.startswith("tei")
+        for path, data in files("sg", pattern):
+            root = xml(data)
+            lid = path.rsplit("/", 1)[1].removesuffix(".xml")
+            who = {}
+            for a in root.iterfind(".//t:correspAction", NS):
+                names = [tei_text(x) for x in a.iterchildren("{*}persName", "{*}orgName", "{*}name")]
+                who[a.get("type")] = ", ".join(n for n in names if n)
+            d = root.find(".//t:correspAction[@type='sent']/t:date", NS)
+            date_text = " ".join("".join(d.itertext()).split()) if d is not None else None
+            when = (d.get("when") or date_text) if d is not None else None
+            full = re.match(r"\d{4}-\d\d-\d\d$", when or "")
+            year = re.match(r"\d{4}", when or "")
+            regest = next((tei_text(a) for a in root.iterfind(".//t:abstract", NS)
+                           if (a.get("{http://www.w3.org/XML/1998/namespace}lang") or "de") == "de"), None)
+            body = root.find(".//t:body", NS)
+            text = tei_text(body) if body is not None else ""
+            title = " an ".join(x for x in (who.get("sent"), who.get("received")) if x)
+            ident = root.find(".//t:langUsage/t:language", NS)
+            yield document("sg", lid, title or _t(root, ".//t:titleStmt/t:title"), date=when if full else None,
+                           date_text=date_text, year=int(year.group(0)) if year else None,
+                           place=_t(root, ".//t:correspAction[@type='sent']/t:placeName"), regest=cut(regest),
+                           lang=lang(ident.get("ident")) if ident is not None else None, kind="Brief",
+                           text_kind="wortlaut" if text else "nur regest" if regest else None,
+                           machine=["title", "date", "place", "regest", "text"] if machine else [],
+                           url=f"{SITE}#/letter/{lid}/1",
+                           extra={"no": _t(root, ".//t:titleStmt/t:title"), "edition": not machine}), text
