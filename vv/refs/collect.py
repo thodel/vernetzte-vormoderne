@@ -34,6 +34,7 @@ HREF = re.compile(
     r"(?P<t>v|e)/(?P<vol>[^/]+)/(?:d/(?P<slug>[^/#]+)\.html(?:#(?P<a>.+))?|p\.html(?:#(?P<i>\d+))?|index\.html.*)?$"
 )
 EDS: dict[str, Edition] = {}
+RUNNING_HEAD = re.compile(r"\s*[–-]\s*\d+\w*\s+\d{1,4}\s*¶")
 LABELS: dict[str, str] = {}
 
 
@@ -63,7 +64,7 @@ def scan(arg: tuple[str, str]) -> tuple[str, dict, list[dict], Counter]:
         cites += read.qw(page.text)
     if ed in ("ssrq", "qw", "qsg"):
         cites += read.qsg(page.text)
-        cites += read.ssrq(page.text, LABELS)
+        cites += read.ssrq(page.text, LABELS, p.vol)
     if ed in ("qw", "qsg"):
         cites += read.own(page.text, p.vol)
     cites += read.works(page.text, p.vol)
@@ -75,6 +76,9 @@ def scan(arg: tuple[str, str]) -> tuple[str, dict, list[dict], Counter]:
             hit["key"], hit["place"] = c.key, c.place  # its link leads to a digital copy of the work
             continue
         if hit:
+            continue
+        if c.ed == "ssrq" and c.vols == (p.vol,) and RUNNING_HEAD.match(page.text, c.end):
+            miss["Kolumnentitel"] += 1  # «SSRQ SG III/3 Nr. 266–267 1177»
             continue
         rows.append(
             {
@@ -260,7 +264,7 @@ def collect() -> dict:
                     if not hits:
                         drop[f"{ed} → {c.ed}: Ziel nicht gefunden"] += 1
                     for nach, stufe, seite in hits:
-                        if nach == p.vol and stufe == "band" or ed == c.ed == "ssrq" and nach.split("/")[0] == p.vol:
+                        if nach == p.vol and stufe == "band" or nach == p.id:
                             drop["auf den eigenen Band"] += (
                                 1  # the signature of the sheet, the running head, or a number the site does not have
                             )

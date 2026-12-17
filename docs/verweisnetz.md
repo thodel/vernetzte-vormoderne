@@ -40,13 +40,13 @@ Zählungen, Verworfenes mit Grund).
 
 ### Stand 17.12.2026
 
-97 812 Verweise; davon sind 31 572 die EA-internen Verbindungen von Sachartikel und
+100 089 Verweise; davon sind 31 572 die EA-internen Verbindungen von Sachartikel und
 Abschied, die auf der Seite erst der Filter «Art» zuschaltet. Ohne sie und ohne Verweise innerhalb desselben Bandes zeigt die
-Seite 47 647.
+Seite 49 737.
 
 | von \ nach | SSRQ | EA | QW | QSG | Zeitschriften | weitere Werke |
 |---|---:|---:|---:|---:|---:|---:|
-| SSRQ | 10 147 | 5 973 | 489 | 86 | 1 487 | 6 014 |
+| SSRQ | 12 424 | 5 973 | 489 | 86 | 1 487 | 6 014 |
 | EA | 14 | 31 572 | 2 | – | 494 | 284 |
 | QW | 30 | 371 | 10 903 | 532 | 2 977 | 8 673 |
 | QSG | – | 801 | – | 1 706 | 1 679 | 2 758 |
@@ -83,6 +83,15 @@ Geprüft:
   zusammen rund 2 900 Verweise. Nach der zweiten: Nachtragsnummern («QW I, 3, N 72»), Rodelnummern, Kolumnentitel und
   «RQ Bern I» und «II»: Das sind die Seiten der Erstausgabe, die Site hat die gemeinsame 2. Auflage; ein solcher Verweis führt
   jetzt auf den Band, ausser Seite und Nummer treffen dasselbe Stück.
+- Neue Schreibweisen (18.12.2026): «RQ LU 1/3 Nr. 339» und «SSRQ LU I/3», «RQ Vogtei Willisau II» (= LU II/2.2),
+  «SSRQ TG I/2» bis «I/5», «SSRQ Aargau II/9», «SSRQ BE I/1 und 2», «RQ Bern Stadt III. 89», «IX/1.317» und «IX.1.320»
+  sowie in den Berner Stadtrechtsbänden die Kurzform ohne Ort («RQ III 183 Nr. 78», «RQ II⁴ 74 N 171», «RQ IV1 396»).
+  Das sind 2 277 Verweise mehr zwischen Bänden der SSRQ. Von TG I/1–2 und I/3–5 hat die Site nur die Teile 2 und 5;
+  Zitate der Teile 1, 3 und 4 führen auf den Band. «RQ I» und «RQ II…» sind die Berner Erstausgaben und führen ebenfalls
+  nur auf den Band. Geprüft: Bei «RQ Vogtei Willisau II» passen Seite und Nummer in 81 von 107 Zitaten zusammen
+  (die übrigen zitieren eine Bemerkung weiter hinten im Stück); eine Zufallsstichprobe von 80 neuen Verweisen
+  (Stichprobe 4 in der Tabelle) war ganz richtig, 80 von 80 (Vertrauensbereich 95 %: 95–100 %); von 20 Verweisen der
+  Form «RQ Bern Stadt» war einer falsch («IX.1» als Seite 1), er ist berichtigt.
 - Seite und Nummer zugleich: Wo ein Zitat beides nennt, passt es im Band «RQ Bern I/II» nur für diese Schreibweise
   zusammen; in den übrigen Bänden liegen die Abweichungen, soweit angesehen, meist innerhalb langer Stücke.
 
@@ -104,9 +113,11 @@ stehen in der Adresse, eine Ansicht lässt sich also verlinken (`verweise.html?p
   nur Titel, Link und die kurze Zitatform übernommen.
 - Das Solothurner Wochenblatt, das Idiotikon und andere Werke werden als Ganzes geführt, nicht stückweise.
 
-- Nicht jede Schreibweise wird gelesen. Von 5 684 Stellen mit einer Sigle der Rechtsquellen oder der QSG in den Stücken der SSRQ
-  bleiben 3 323 ohne Kante, vor allem «RQ LU 1/3 Nr. 339», «SSRQ TG I/2, Nr. 71» (Teile eines Bandes), «RQ III 183 Nr. 78»
-  (Bern, ohne Ort) und «RQ Vogtei Willisau II». Darunter sind auch Blattsignaturen und Erwähnungen ohne Stelle.
+- Nicht jede Schreibweise wird gelesen. Von 5 678 Stellen mit einer Sigle der Rechtsquellen oder der QSG in den Stücken der SSRQ
+  bleiben 533 ohne Kante (vor dem 18.12.2026: 3 341). Es sind vor allem ältere Drucke, die die Site nicht hat («RQ Argau
+  Landschaft», «RQ Gaster», «RQ Murten», «RQ Aarau», «SRQ Rheinfelden»), «SSRQ GR B III/1» (zwei Bände der Site),
+  «SSRQ LU II/2» ohne Teil, die Neue Folge und Bd. 15/2 der QSG (nicht auf der Site) und Erwähnungen ohne Stelle
+  («wird in den RQ Bern erfolgen»).
 
 ### Nächste Ausbaustufen über die vier Editionen hinaus
 

@@ -252,38 +252,96 @@ SSRQ = re.compile(
     r"\bSSRQ,? (?P<lab>(?:AG|AR/AI|BE|FR|GE|GL|GR ?[AB]?|LU|NE|SG|SH|SO|TG|VD ?[A-D]?|VS|ZG|ZH(?: [AN]F)?)[ ,]{1,2}(?:[IV]+(?:[/ ,]{1,2}\d+(?:[./]\d+)*)?|\d+(?:[./]\d+)?))(?![\d])"
 )
 RQ = re.compile(
-    r"\bRQ\.? (?:Bern Stadt (?=[IVX]))?(?P<ort>[A-ZÄÖÜ][a-zäöüA-Z]+(?: Stadt)?)(?:-Unterseen)?(?: (?P<bd>I/II|[IVX]+)(?:/(?P<teil>\d))?(?![A-Za-z]))?"
+    r"\bRQ\.? (?:Bern Stadt (?=[IVX]+\b))?(?P<ort>[A-ZÄÖÜ][a-zäöüA-Z]+(?: Stadt)?)(?:-Unterseen)?(?: (?P<bd>I/II|[IVX]+)(?:/(?P<teil>\d))?(?![A-Za-z]))?"
 )
 
 
 BERN_PART = re.compile(r" (?P<bd>\d)(?:/(?P<t>[12])|, (?P<h>[12])\. Hälfte)(?!\d)")
 
 
-def ssrq(text: str, by_label: dict[str, str]) -> Iterator[Cite]:
-    """by_label: the normalised label («lu ii/2.1») -> volume id."""
+# further forms, each checked on citations naming page and number (docs/verweisnetz.md)
+ROMAN_N = {"I": 1, "II": 2, "III": 3, "IV": 4, "V": 5, "1": 1, "2": 2, "3": 3, "4": 4, "5": 5}
+MORE_SSRQ = re.compile(
+    r"\b(?:SSRQ|RQ),? (?:LU|Luzern) (?P<lu>I{1,2}|[12])/(?P<lub>[1-5])(?![\d.])"
+    r"|\bRQ Stadt Luzern,? (?:I|1)\b"
+    r"|\bRQ (?:Vogtei Willisau|Vogtei|Willisau),? (?P<wi>I{1,3})\b"
+    r"|\bSSRQ,? TG (?:I|1)/(?P<tg>[1-5])(?!\d)"
+    r"|\b(?:SSRQ|RQ),? Aargau (?P<ag>I{1,2})/(?P<agb>\d{1,2})(?![\d.])"
+    r"|\bSSRQ,? BE (?P<be12>I/1 und 2)\b"
+    r"|\bSSRQ,? BE (?P<be8>II/8\.[12])(?!\d)"
+)
+# inside the volumes of the city of Bern «RQ III 183» is that series; «RQ II⁴ 74» a part of the first edition
+STADT_TAIL = re.compile(r"(?:/|\.(?=[12]\.\d))(?P<t>[12])\.?(?= ?\d)|\.(?P<u>[12])(?![\d.])(?! ?\d)|\.(?= ?\d)")
+BERN_SHORT = re.compile(r"\bRQ (?P<bd>I{1,3}|IV|VI{0,3}|IX|XI{0,2}|X)(?P<sup>[a-d]|[1-4¹²³⁴]|\^[1-4])?(?= \d)")
+SITE_VOL = {"I": 1, "II": 2}
+
+
+def _more_ssrq(text: str, vol: str) -> Iterator[Cite]:
+    for m in MORE_SSRQ.finditer(text):
+        page, nrs, end = _place(text, m.end(), "page")
+        if m["lu"]:
+            v = f"LU_{'I' * ROMAN_N[m['lu']]}_{m['lub']}"
+            vols = (v,) if v != "LU_II_2" else ("LU_II_2.1", "LU_II_2.2", "LU_II_2.3")
+        elif m["wi"]:
+            vols = (f"LU_II_2.{len(m['wi'])}",)
+        elif m["tg"]:
+            # the site has part 2 of TG I/1–2 and part 5 of TG I/3–5; of the others only the volume
+            part = int(m["tg"])
+            vols = ("TG_I_1-2",) if part <= 2 else ("TG_I_3-5",)
+            if part not in (2, 5):
+                page, nrs = None, ()
+        elif m["ag"]:
+            b = m["agb"]
+            vols = ("AG_I_2.1", "AG_I_2.2") if (m["ag"], b) == ("I", "2") else (f"AG_{m['ag']}_{b}",)
+        elif m["be12"]:
+            vols = ("BE_I_1_und_2",)
+        elif m["be8"]:  # a half volume of BE II/8; its pages are not those of the site
+            vols, page, nrs = ("BE_II_8",), None, ()
+        else:
+            vols = ("LU_I_1",)
+        yield Cite(m.start(), end, "ssrq", vols, page, nrs)
+    if not vol.startswith("BE_I_"):
+        return
+    for m in BERN_SHORT.finditer(text):
+        bd = m["bd"]
+        vols = tuple(SIGLA[f"bern {bd.lower()}"].split("|")) if f"bern {bd.lower()}" in SIGLA else ()
+        sup = (m["sup"] or "").strip("^").translate(str.maketrans("¹²³⁴", "1234"))
+        if not vols:
+            continue
+        if len(vols) == 2 and sup in ("1", "2"):
+            vols = (vols[int(sup) - 1],)
+        page, nrs, end = _place(text, m.end(), "page")
+        yield Cite(m.start(), end, "ssrq", vols, page, nrs, older=bd in ("I", "II"))
+
+
+def ssrq(text: str, by_label: dict[str, str], vol: str = "") -> Iterator[Cite]:
+    """by_label: the normalised label («lu ii/2.1») -> volume id; vol: the citing volume."""
+    yield from _more_ssrq(text, vol)
     for m in SSRQ.finditer(text):
         vol = by_label.get(label_key(m["lab"]))
         page, nrs, end = _place(text, m.end(), "page")
         if vol:
             yield Cite(m.start(), end, "ssrq", (vol,), page, nrs)
     for m in RQ.finditer(text):
-        name = m["ort"].replace(" Stadt", "").lower()
-        if "Bern Stadt" in m[0]:
-            name = "bern"
-        vol = SIGLA.get(f"{name} {(m['bd'] or '').lower()}".strip())
+        name, bd = m["ort"].replace(" Stadt", "").lower(), m["bd"] or ""
+        if "Bern Stadt" in m[0]:  # «RQ Bern Stadt III»: a numeral of two or more letters is read as the place
+            name, bd = "bern", bd or m["ort"]
+        vol = SIGLA.get(f"{name} {bd.lower()}".strip())
         if not vol:
             continue
-        half = BERN_PART.match(text, m.end()) if name == "bern" and m["bd"] == "I" else None
+        half = BERN_PART.match(text, m.end()) if name == "bern" and bd == "I" else None
         if half:  # «RQ Bern I 4/1, 425»: part I, volume 4/1
             page, nrs, end = _place(text, half.end(), "page")
             yield Cite(m.start(), end, "ssrq", (f"BE_I_{half['bd']}.{half['t'] or half['h']}",), page, nrs)
             continue
-        vols = vol.split("|")
-        if m["teil"] and len(vols) == 2 and m["teil"] in "12":
-            vols = [vols[int(m["teil"]) - 1]]
-        page, nrs, end = _place(text, m.end(), "page")
+        vols, teil, at = vol.split("|"), m["teil"], m.end()
+        if "Bern Stadt" in m[0] and (tail := STADT_TAIL.match(text, at)):  # «RQ Bern Stadt IX/1. 317», «III. 89»
+            teil, at = teil or tail["t"] or tail["u"], tail.end()
+        if teil and len(vols) == 2 and teil in "12":
+            vols = [vols[int(teil) - 1]]
+        page, nrs, end = _place(text, at, "page")
         # «RQ Bern I» and «II» are the first editions, the site has the joint second one, «RQ Bern I/II»
-        yield Cite(m.start(), end, "ssrq", tuple(vols), page, nrs, older=name == "bern" and m["bd"] in ("I", "II"))
+        yield Cite(m.start(), end, "ssrq", tuple(vols), page, nrs, older=name == "bern" and bd in ("I", "II"))
 
 
 def label_key(s: str) -> str:

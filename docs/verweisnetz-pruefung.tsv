@@ -890,3 +890,83 @@ stichprobe	nr	schicht	umfang	von	nach	stufe	art	zitat	seite	urteil	fehler
 3	58	ssrq>ssrq	875	BE_I_9.2/213	BE_II_6/329	stueck	druck	RQ Interlaken 580 Nr 329	580	richtig	
 3	59	ssrq>ssrq	875	BE_II_7/65	BE_II_6/185	stueck	verweis	RQ Interlaken-Unterseen 322	322	richtig	
 3	60	ssrq>ssrq	875	BE_I_7.1/47h	BE_II_1.1/67	stueck	verweis	RQ Obersimmental 169 N 67	169	richtig	
+4	1	ssrq>ssrq (neue Schreibweisen)	2199	LU_I_4/12	LU_I_2/278	stueck	verweis	RQ LU 1/2 Nr. 278		richtig	
+4	2	ssrq>ssrq (neue Schreibweisen)	2199	AG_II_10/333	AG_II_9/61	stueck	verweis	SSRQ Aargau II/9, Nr. 60 und 61		richtig	
+4	3	ssrq>ssrq (neue Schreibweisen)	2199	LU_I_3/221	LU_I_2/316	stueck	verweis	RQ LU 1/2 Nrn. 240, 316		richtig	
+4	4	ssrq>ssrq (neue Schreibweisen)	2199	LU_I_3/268	LU_I_2/339	stueck	verweis	RQ LU 1/2 Nr. 339		richtig	
+4	5	ssrq>ssrq (neue Schreibweisen)	2199	BE_I_5/1-5	BE_I_1_und_2	band	verweis	RQ I 321		richtig	
+4	6	ssrq>ssrq (neue Schreibweisen)	2199	LU_I_3/297	LU_I_1/9	stueck	verweis	RQ LU 1/1 Nr. 9		richtig	
+4	7	ssrq>ssrq (neue Schreibweisen)	2199	TG_I_1-2/2-4-9	TG_I_3-5	band	verweis	SSRQ TG I/3, Nr. 175, Nr. 282 und Nr. 327		richtig	
+4	8	ssrq>ssrq (neue Schreibweisen)	2199	TG_I_1-2/2-6-4	TG_I_3-5/5-791	stueck	verweis	SSRQ TG I/5, Nr. 791 und Nr. 808		richtig	
+4	9	ssrq>ssrq (neue Schreibweisen)	2199	LU_II_2.1/91	LU_II_2.2/3	stueck	verweis	RQ Vogtei Willisau II, S. 6–12 (Nr. 3	6	richtig	
+4	10	ssrq>ssrq (neue Schreibweisen)	2199	LU_I_3/181	LU_I_1/176	stueck	verweis	RQ LU 1/1 Nr. 176		richtig	
+4	11	ssrq>ssrq (neue Schreibweisen)	2199	LU_I_4/18f	LU_I_3/237	stueck	verweis	RQ LU 1/3 Nr. 237		richtig	
+4	12	ssrq>ssrq (neue Schreibweisen)	2199	TG_I_1-2/2-7-4	TG_I_3-5	band	verweis	SSRQ TG 1/3, Nr. 239		richtig	
+4	13	ssrq>ssrq (neue Schreibweisen)	2199	Rheintal_mit_Links/251	TG_I_3-5/5-543	stueck	verweis	SSRQ TG I/5, Nr. 536, 539, 541, 543		richtig	
+4	14	ssrq>ssrq (neue Schreibweisen)	2199	LU_I_2/32	LU_I_1/288	stueck	verweis	RQ LU 1/1 Nr. 288		richtig	
+4	15	ssrq>ssrq (neue Schreibweisen)	2199	TG_I_1-2/2-9-8	TG_I_3-5/5-722	stueck	verweis	SSRQ TG I/5, Nr. 722		richtig	
+4	16	ssrq>ssrq (neue Schreibweisen)	2199	AG_II_10/52	AG_II_8/43	stueck	verweis	SSRQ Aargau II/8, 126 ff., Nr. 43	126	richtig	
+4	17	ssrq>ssrq (neue Schreibweisen)	2199	LU_II_2.1/142	LU_II_2.2/61	stueck	verweis	RQ Vogtei Willisau II, S. 171–177 (Nr. 61	171	richtig	
+4	18	ssrq>ssrq (neue Schreibweisen)	2199	LU_I_3/288a	LU_I_2/312	stueck	verweis	RQ LU 1/2 Nrn. 234, 312		richtig	
+4	19	ssrq>ssrq (neue Schreibweisen)	2199	LU_I_3/326a	LU_I_2/136	stueck	verweis	RQ LU 1/2 Nr. 136		richtig	
+4	20	ssrq>ssrq (neue Schreibweisen)	2199	LU_I_2/199	LU_I_1/150	stueck	verweis	RQ LU 1/1 Nrn. 150, 247		richtig	
+4	21	ssrq>ssrq (neue Schreibweisen)	2199	LU_I_3/338	LU_I_1/154	stueck	verweis	RQ LU 1/1 Nrn. 118c, 154, 235c		richtig	
+4	22	ssrq>ssrq (neue Schreibweisen)	2199	LU_I_5/4	LU_I_4/18	stueck	verweis	RQ LU 1/4 Nr. 18		richtig	
+4	23	ssrq>ssrq (neue Schreibweisen)	2199	LU_I_3/202b	LU_I_2/207	stueck	verweis	RQ LU 1/2 Nrn. 207, 380		richtig	
+4	24	ssrq>ssrq (neue Schreibweisen)	2199	TG_I_1-2/2-6-4	TG_I_1-2/2-61	stueck	verweis	SSRQ TG I/2, Nr. 61b		richtig	
+4	25	ssrq>ssrq (neue Schreibweisen)	2199	LU_I_3/338	LU_I_2/90	stueck	verweis	RQ LU 1/2 Nr. 90		richtig	
+4	26	ssrq>ssrq (neue Schreibweisen)	2199	LU_I_2/45	LU_I_1/200	stueck	verweis	RQ LU 1/1 Nr. 200		richtig	
+4	27	ssrq>ssrq (neue Schreibweisen)	2199	LU_II_2.1/54c	LU_II_2.2/164	stueck	verweis	RQ Vogtei Willisau II, S. 477f. (Nr. 164	477	richtig	
+4	28	ssrq>ssrq (neue Schreibweisen)	2199	TG_I_1-2/2-9-7	TG_I_3-5	band	verweis	SSRQ TG I/3, Nr. 190		richtig	
+4	29	ssrq>ssrq (neue Schreibweisen)	2199	LU_II_2.1/76	LU_II_2.2/100	stueck	verweis	RQ Vogtei Willisau II, S. 266ff. (Nr. 100	266	richtig	
+4	30	ssrq>ssrq (neue Schreibweisen)	2199	BE_I_5/17b-alpha	BE_I_1_und_2	band	verweis	RQ II1 54 N 118		richtig	
+4	31	ssrq>ssrq (neue Schreibweisen)	2199	LU_I_5/2	LU_I_3/194	stueck	verweis	RQ LU 1/3 Nr. 194, Nr. 339		richtig	
+4	32	ssrq>ssrq (neue Schreibweisen)	2199	LU_I_5/4	LU_I_4/4	stueck	verweis	RQ LU 1/4 Nrn. 3 und 4		richtig	
+4	33	ssrq>ssrq (neue Schreibweisen)	2199	LU_I_3/81	LU_I_2/79	stueck	verweis	RQ LU 1/2 Nrn. 3, 79, 178, 342a, 356		richtig	
+4	34	ssrq>ssrq (neue Schreibweisen)	2199	LU_I_3/338	LU_I_2/329	stueck	verweis	RQ LU 1/2 Nrn. 329, 376		richtig	
+4	35	ssrq>ssrq (neue Schreibweisen)	2199	LU_I_2/335	LU_I_1/207a	stueck	verweis	RQ LU 1/1 Nr. 207a		richtig	
+4	36	ssrq>ssrq (neue Schreibweisen)	2199	LU_I_3/9	LU_I_2/11	stueck	verweis	RQ LU 1/2 Nr. 11, 78		richtig	
+4	37	ssrq>ssrq (neue Schreibweisen)	2199	BE_I_5/19a	BE_I_1_und_2	band	druck	RQ II1 68 N 156		richtig	
+4	38	ssrq>ssrq (neue Schreibweisen)	2199	LU_I_3/340	LU_I_2/376	stueck	verweis	RQ LU 1/2 Nr. 376		richtig	
+4	39	ssrq>ssrq (neue Schreibweisen)	2199	LU_II_2.1/54c	LU_II_2.2/161	stueck	verweis	RQ Vogtei Willisau II, Nr. 161 u. Nr. 194		richtig	
+4	40	ssrq>ssrq (neue Schreibweisen)	2199	TG_I_1-2/2-9-7	TG_I_3-5	band	verweis	SSRQ TG I/3, Nr. 216, Nr. 234a und Nr. 297		richtig	
+4	41	ssrq>ssrq (neue Schreibweisen)	2199	Bischofszell_Teil_3/327	TG_I_3-5	band	regest	SSRQ TG I/4, Nr. 348, S. 1357		richtig	
+4	42	ssrq>ssrq (neue Schreibweisen)	2199	AG_II_8/42a	AG_I_4	band	druck	SSRQ Aargau I/4		richtig	
+4	43	ssrq>ssrq (neue Schreibweisen)	2199	LU_II_2.1/73	LU_II_2.2	seite	verweis	RQ Vogtei Willisau II, S. 567	567	richtig	
+4	44	ssrq>ssrq (neue Schreibweisen)	2199	TG_I_1-2/2-4-7	TG_I_3-5/5-741	stueck	verweis	SSRQ TG I/5, Nr. 706, Nr. 741		richtig	
+4	45	ssrq>ssrq (neue Schreibweisen)	2199	AG_II_10/74b	AG_II_8/68	stueck	verweis	SSRQ Aargau II/8, Nr. 68		richtig	
+4	46	ssrq>ssrq (neue Schreibweisen)	2199	LU_I_3/276	LU_I_2/107b	stueck	verweis	RQ LU 1/2 Nrn. 107b		richtig	
+4	47	ssrq>ssrq (neue Schreibweisen)	2199	TG_I_1-2/2-9-11	TG_I_3-5	band	verweis	SSRQ TG I/4, Nr. 338		richtig	
+4	48	ssrq>ssrq (neue Schreibweisen)	2199	BE_I_7.1/10h	BE_I_1_und_2	band	druck	RQ I 242 N 380		richtig	
+4	49	ssrq>ssrq (neue Schreibweisen)	2199	LU_I_2/163b	LU_I_1/9	stueck	verweis	RQ LU 1/1 Nr. 9		richtig	
+4	50	ssrq>ssrq (neue Schreibweisen)	2199	LU_I_3/199b	LU_I_1/89	stueck	verweis	RQ LU 1/1 Nr. 89		richtig	
+4	51	ssrq>ssrq (neue Schreibweisen)	2199	TG_I_1-2/2-6-7	TG_I_3-5/5-612	stueck	verweis	SSRQ TG I/5, Nr. 553, Nr. 575, Nr. 612, Nr. 728 und Nr. 772		richtig	
+4	52	ssrq>ssrq (neue Schreibweisen)	2199	BE_I_5/3-5	BE_I_1_und_2	band	verweis	RQ II3 129 N 195		richtig	
+4	53	ssrq>ssrq (neue Schreibweisen)	2199	LU_I_3/16m	LU_I_1/118a	stueck	verweis	RQ LU 1/1 Nr. 118a		richtig	
+4	54	ssrq>ssrq (neue Schreibweisen)	2199	AG_II_10/271	AG_II_9/259	stueck	verweis	SSRQ Aargau II/9, Nr. 217, Nr. 238, Nr. 242, Nr. 259, Nr. 265		richtig	
+4	55	ssrq>ssrq (neue Schreibweisen)	2199	LU_II_2.1/54c	LU_II_2.2	seite	verweis	RQ Vogtei Willisau II, S. 157	157	richtig	
+4	56	ssrq>ssrq (neue Schreibweisen)	2199	LU_I_3/85	LU_I_2/295a	stueck	verweis	RQ LU 1/2 Nr. 295a		richtig	
+4	57	ssrq>ssrq (neue Schreibweisen)	2199	BE_I_5/19k	BE_I_1_und_2	band	druck	RQ II² 148 N 213		richtig	
+4	58	ssrq>ssrq (neue Schreibweisen)	2199	TG_I_1-2/2-6-4	TG_I_3-5/5-854	stueck	verweis	SSRQ TG I/5, Nr. 854		richtig	
+4	59	ssrq>ssrq (neue Schreibweisen)	2199	LU_I_3/339	LU_I_1/97	stueck	verweis	RQ LU 1/1 Nr. 97, Nr. 168		richtig	
+4	60	ssrq>ssrq (neue Schreibweisen)	2199	TG_I_1-2/2-4-9	TG_I_3-5/5-729	stueck	verweis	SSRQ TG I/5, Nr. 729a		richtig	
+4	61	ssrq>ssrq (neue Schreibweisen)	2199	LU_I_3/339	LU_I_2/71	stueck	verweis	RQ LU 1/2 Nr. 71		richtig	
+4	62	ssrq>ssrq (neue Schreibweisen)	2199	LU_I_3/169b	LU_I_2/107b	stueck	verweis	RQ LU 1/2 Nrn. 107b		richtig	
+4	63	ssrq>ssrq (neue Schreibweisen)	2199	TG_I_1-2/2-6-4	TG_I_3-5	band	verweis	SSRQ TG I/3, Nr. 239		richtig	
+4	64	ssrq>ssrq (neue Schreibweisen)	2199	AG_II_10/13	AG_II_8/67	stueck	verweis	SSRQ Aargau II/8, Nr. 67		richtig	
+4	65	ssrq>ssrq (neue Schreibweisen)	2199	TG_I_1-2/2-9-3	TG_I_3-5	band	verweis	SSRQ TG I/3, Nr. 219		richtig	
+4	66	ssrq>ssrq (neue Schreibweisen)	2199	LU_I_3/340	LU_I_1/9	stueck	verweis	RQ LU 1/1 Nr. 9		richtig	
+4	67	ssrq>ssrq (neue Schreibweisen)	2199	TG_I_1-2/2-4-7	TG_I_1-2/2-105	stueck	verweis	SSRQ TG I/2, Nr. 6, Nr. 95 und Nr. 105		richtig	
+4	68	ssrq>ssrq (neue Schreibweisen)	2199	TG_I_1-2/2-9-11	TG_I_1-2/2-67	stueck	verweis	SSRQ TG I/2, Nr. 67		richtig	
+4	69	ssrq>ssrq (neue Schreibweisen)	2199	LU_I_3/162	LU_I_2/238	stueck	verweis	RQ LU 1/2 Nrn. 61, 111c, 238, 332		richtig	
+4	70	ssrq>ssrq (neue Schreibweisen)	2199	TG_I_1-2/2-9-3	TG_I_1-2/2-52	stueck	verweis	SSRQ TG I/2, Nr. 22c, Nr. 52		richtig	
+4	71	ssrq>ssrq (neue Schreibweisen)	2199	BE_I_7.1/8a	BE_I_3/98d	stueck	verweis	RQ III 244 N 98d	244	richtig	
+4	72	ssrq>ssrq (neue Schreibweisen)	2199	BE_I_5/18c-epsilon	BE_I_1_und_2	band	verweis	RQ II2 14 N 25		richtig	
+4	73	ssrq>ssrq (neue Schreibweisen)	2199	LU_I_5/2	LU_I_4/8a	stueck	verweis	RQ LU 1/4 Nr. 8a		richtig	
+4	74	ssrq>ssrq (neue Schreibweisen)	2199	BE_I_6.1/9C	BE_I_1_und_2	band	verweis	RQ I 136 N 217		richtig	
+4	75	ssrq>ssrq (neue Schreibweisen)	2199	BE_I_5/23	BE_I_1_und_2	band	verweis	RQ II2 49 N 68		richtig	
+4	76	ssrq>ssrq (neue Schreibweisen)	2199	AG_II_10/242	AG_II_8/217	stueck	verweis	SSRQ Aargau II/8, Nr. 217		richtig	
+4	77	ssrq>ssrq (neue Schreibweisen)	2199	BE_I_5/18b-delta	BE_I_1_und_2	band	druck	RQ II¹ 41 N 87 und 88		richtig	
+4	78	ssrq>ssrq (neue Schreibweisen)	2199	LU_I_3/338	LU_I_1/302	stueck	verweis	RQ LU 1/1 Nr. 302		richtig	
+4	79	ssrq>ssrq (neue Schreibweisen)	2199	BE_I_6.2/31b	BE_I_1_und_2	band	verweis	RQ I 311 N 129		richtig	
+4	80	ssrq>ssrq (neue Schreibweisen)	2199	BE_I_5/9	BE_I_1_und_2	band	druck	RQ II 61 N 139		richtig	

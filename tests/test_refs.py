@@ -127,3 +127,41 @@ def test_bern_first_edition():
     assert not one(read.ssrq("RQ Bern III 71 Nr. 40", {})).older
     c = one(read.ssrq("Druck: RQ Bern I 4/1, 425 Nr. 167 f.", {}))
     assert (c.vols, c.page, c.nrs) == (("BE_I_4.1",), 425, ("167",))
+
+
+def test_more_ssrq_forms():
+    c = one(read.ssrq("vgl. RQ LU 1/3 Nr. 339 Art. 190", {}))
+    assert (c.vols, c.nrs) == (("LU_I_3",), ("339",))
+    assert one(read.ssrq("Druck: RQ Vogtei Willisau II, S. 26 (Nr. 11b)", {})).vols == ("LU_II_2.2",)
+    assert one(read.ssrq("SSRQ TG I/2, Nr. 56", {})).vols == ("TG_I_1-2",)
+    assert one(read.ssrq("SSRQ TG I/4, Nr. 366", {})).nrs == ()  # part 4 is not on the site
+    assert one(read.ssrq("SSRQ Aargau II/9, S. 116", {})).vols == ("AG_II_9",)
+    c = one(read.ssrq("RQ Bern Stadt III. 89 N 50", {}))
+    assert (c.vols, c.page) == (("BE_I_3",), 89)
+
+
+def test_bern_short_only_in_bern():
+    c = one(read.ssrq("(RQ III 183 Nr. 78)", {}, "BE_I_4.1"))
+    assert (c.vols, c.page, c.older) == (("BE_I_3",), 183, False)
+    assert one(read.ssrq("RQ II4 74 N 171", {}, "BE_I_5")).older
+    assert one(read.ssrq("RQ IV1 396 N 167a", {}, "BE_I_6.1")).vols == ("BE_I_4.1",)
+    assert not list(read.ssrq("(RQ III 183 Nr. 78)", {}, "LU_I_3"))
+
+
+def test_bern_stadt_single_numeral():
+    assert one(read.ssrq("RQ Bern Stadt X", {})).vols == ("BE_I_10",)
+    assert one(read.ssrq("RQ Bern Stadt XI. 315", {})).page == 315
+    c = one(read.ssrq("RQ Bern Stadt IX/1. 317 N 144", {}))
+    assert (c.vols, c.page) == (("BE_I_9.1",), 317)
+
+
+def test_ssrq_be_spelled_out():
+    c = one(read.ssrq("(SSRQ BE I/1 und 2, Nr. 239, S. 331)", {}))
+    assert (c.vols, c.page) == (("BE_I_1_und_2",), 331)
+    c = one(read.ssrq("(SSRQ BE II/8.1, S. 25, 36)", {}))
+    assert (c.vols, c.page) == (("BE_II_8",), None)
+    c = one(read.ssrq("RQ Bern Stadt IX.1 und", {}))
+    assert (c.vols, c.page) == (("BE_I_9.1",), None)
+    c = one(read.ssrq("RQ Bern Stadt IX.1.320). 26.", {}))
+    assert (c.vols, c.page) == (("BE_I_9.1",), 320)
+    assert one(read.ssrq("RQ Bern Stadt III.12 N 5", {})).page == 12
