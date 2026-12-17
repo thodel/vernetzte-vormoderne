@@ -3,8 +3,8 @@
  "editionen": {
   "ssrq": "5a22aeaf30722d9f44344d6833bf3ed701855d6b",
   "qw": "f79af0cec1b186f52c8f88d6069487e531aaaab6",
-  "ea": "80820d783179499f360f1c4cccc4320966beda80",
-  "qsg": "3905a2d3e8bf4083790ad23c8631d0dbb8b4b7d9"
+  "ea": "d246bcd455f1cbd3a16b1f08a1be7665ada42419",
+  "qsg": "402318c133d7b470f71c36a5390b976df0738774"
  },
  "auswertungen": {
   "ea_intern": {
@@ -25,7 +25,7 @@
   },
   "eperiodica": {
    "datei": "ea_print/out/verweise/eperiodica.jsonl",
-   "sha256": "0ea787a8f89ae4b7"
+   "sha256": "c685a23430070092"
   },
   "eperiodica_apparat": {
    "datei": "ea_print/out/verweise/eperiodica_apparat.jsonl",
@@ -71,9 +71,9 @@
   "zeitschrift → ea": 10820
  },
  "nach_stufe": {
-  "stueck": 62010,
+  "stueck": 62011,
   "stelle": 24200,
-  "seite": 7370,
+  "seite": 7369,
   "band": 1376
  },
  "nach_art": {

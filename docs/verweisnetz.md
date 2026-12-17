@@ -54,16 +54,16 @@ Seite 45 875.
 
 Geprüft:
 - Alle 27 733 Stücke und alle Bände haben eine Seite; in einer Stichprobe von 6 000 Verweisen fehlte kein Anker.
-- Vergleich der Jahre bei «Regest» und «Druck», wo beide Stücke datiert sind: QW → EA 88 % und 98 % gleich (± 1 Jahr),
+- Vergleich der Jahre bei «Regest» und «Druck», wo beide Stücke datiert sind: QW → EA 97 % und 98 % gleich (± 1 Jahr),
   SSRQ → QW 77 % und 43 %. Die Abweichungen sind zum Teil echt (Sammelstücke wie das Habsburger Urbar, spätere
-  Erneuerungen), zum Teil Lesefehler in Jahreszahlen der EA.
+  Erneuerungen). Vor der Berichtigung der EA-Jahre (unten) waren es bei QW → EA 88 % und 98 %.
 - Gegenprobe SSRQ → QW: Am 17.12.2026 hat `ssrq_print` seine Verweise auf das Quellenwerk selbst ausgewertet. Von 335 hier
   mit Mustern stückgenau gelesenen Verweisen bestätigt sie 327 (98 %). Wo der Druck die falsche Abteilung nennt (QW II/2 statt
   I/2), ist sie genauer; ihre Links sind jetzt übernommen.
 - Für die übrigen mit Mustern gelesenen Verweise gibt es noch keine ausgezählte Genauigkeit; gesichtet sind Stichproben.
 
-Dabei gefunden, in `ea_print` zu prüfen: vermutlich verlesene Jahre (3 als 5) im Band EA 1 (2. Aufl.): Nr. 50 (1351 statt 1331),
-Anhang 122 (1522), 124 und 125 (1525, statt 132x), 148–150 und 154–158 (135x statt 133x).
+Dabei gefunden und in `ea_print` am Scan berichtigt: 24 verlesene Jahre (3 als 5) im Band EA 1 (2. Aufl.), etwa Nr. 50 (1331) und
+Anhang 121–125 (1322/1323); hier seit dem Stand d246bcd4 übernommen.
 
 ### Die Seite
 

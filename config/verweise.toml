@@ -19,19 +19,19 @@ site = "https://thodel.github.io/qw_print_pages/"
 kurz = "EA"
 titel = "Amtliche Sammlung der älteren Eidgenössischen Abschiede"
 repo = "thodel/ea_print_pages"
-commit = "80820d783179499f360f1c4cccc4320966beda80"
+commit = "d246bcd455f1cbd3a16b1f08a1be7665ada42419"
 site = "https://thodel.github.io/ea_print_pages/"
 
 [editionen.qsg]
 kurz = "QSG"
 titel = "Quellen zur Schweizer Geschichte, Alte Folge (ohne Bd. 15/2)"
 repo = "thodel/qsg_print_pages"
-commit = "3905a2d3e8bf4083790ad23c8631d0dbb8b4b7d9"
+commit = "402318c133d7b470f71c36a5390b976df0738774"
 site = "https://thodel.github.io/qsg_print_pages/"
 
 # Verweise, die ein Projekt selbst ausgewertet und noch nicht (ganz) auf seiner Seite hat. Pfade unter ~/Repos bzw. absolut;
 # sha256 (16 Zeichen) bindet den Stand: eine andere Datei bricht `make verweise` ab. VV_AUSWERTUNGEN nennt einen anderen Ordner.
-# Am 17.12.2026 gelesen aus ~/Repos/ea_print/out am Stand c2a0b4b von ea_print.
+# Am 17.12.2026 gelesen aus ~/Repos/ea_print/out am Stand 5e046ac von ea_print.
 [auswertungen.ea_intern]
 sha256 = "6ea12ec7aecea823"
 pfad = "ea_print/out/verweise/intern.jsonl"
@@ -45,7 +45,7 @@ sha256 = "26c78cfa2c7ea75a"
 pfad = "ea_print/config/gleicher_text.tsv"
 was = "EA: derselbe Text in SSRQ oder QW"
 [auswertungen.eperiodica]
-sha256 = "0ea787a8f89ae4b7"
+sha256 = "c685a23430070092"
 pfad = "ea_print/out/verweise/eperiodica.jsonl"
 was = "Aufsätze auf e-periodica -> EA (nur die Zitatform, kein Text)"
 [auswertungen.eperiodica_apparat]
