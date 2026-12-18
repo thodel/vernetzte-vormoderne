@@ -66,6 +66,26 @@ def test_conflict_is_refused(world):
     assert edges and all(e["grade"] in ("Konflikt", "wahrscheinlich", "möglich") for e in edges)
 
 
+def test_a_refused_merge_still_gives_each_entity_its_own_jid(world):
+    """One HLS family article on two persons with different GND numbers (Bullinger's von Ulm, Bern twice): the
+    merge is refused, the one with more sources keeps hls-…, the other takes its next own id, and the
+    conflict edge between them survives."""
+    put, tmp = world
+    put("a", [person("a", "1", "Heinrich von Ulm", ids={"hls": "020327", "gnd": "1"}),
+              person("a", "2", "Gregor von Ulm", ids={"hls": "020327", "gnd": "2"}),
+              person("a", "3", "Hans Ulmer", ids={"gnd": "3"})])
+    put("b", [person("b", "1", "Ulm, Heinrich von", ids={"gnd": "1"})])
+    put("c", [person("c", "1", "Gregor Ulm", ids={"gnd": "2", "hls": "020327"})])
+    link.build("persons")
+    rows = [json.loads(x) for x in (tmp / "links" / "persons.jsonl").open()]
+    jid = {m: r["jid"] for r in rows for m in r["members"]}
+    assert len({r["jid"] for r in rows}) == len(rows) == 3
+    assert jid["a:3"] == "gnd-3", "a group whose first id is its own keeps it"
+    assert {jid["a:1"], jid["a:2"]} == {"hls-020327", "gnd-1"} or {jid["a:1"], jid["a:2"]} == {"hls-020327", "gnd-2"}
+    edges = list(csv.DictReader((tmp / "links" / "person_edges.csv").open()))
+    assert any(e["grade"] == "Konflikt" and {e["a"], e["b"]} == {jid["a:1"], jid["a:2"]} for e in edges)
+
+
 def test_candidates_are_edges_not_merges(world):
     put, tmp = world
     put("a", [person("a", "1", "Peter Schopfer", ids={"ssrq": "per027248"})])

@@ -421,6 +421,7 @@
 {"ids": {"bullinger": "P18620"}, "jid": "bullinger-P18620", "label": "Giovanni Sanfelice", "members": ["bullinger:P18620"], "sources": ["bullinger"], "years": null}
 {"ids": {"bullinger": "P18625"}, "jid": "bullinger-P18625", "label": "Hans Blarer von Wartensee", "members": ["bullinger:P18625"], "sources": ["bullinger"], "years": null}
 {"ids": {"bullinger": "P18626"}, "jid": "bullinger-P18626", "label": "Hans Jakob von Mörsberg (Morimont)", "members": ["bullinger:P18626"], "sources": ["bullinger"], "years": null}
+{"ids": {"bullinger": "P18627", "hls": "020327"}, "jid": "bullinger-P18627", "label": "Hans Jakob von Ulm (Vater von Johannes von Ulm)", "members": ["bullinger:P18627"], "sources": ["bullinger"], "years": null}
 {"ids": {"bullinger": "P18628"}, "jid": "bullinger-P18628", "label": "Hans Melchior Heggentzer zu Wasserstelzen", "members": ["bullinger:P18628"], "sources": ["bullinger"], "years": null}
 {"ids": {"bullinger": "P18629"}, "jid": "bullinger-P18629", "label": "Hans Epple", "members": ["bullinger:P18629"], "sources": ["bullinger"], "years": null}
 {"ids": {"bullinger": "P1863"}, "jid": "bullinger-P1863", "label": "Thomas Knight", "members": ["bullinger:P1863"], "sources": ["bullinger"], "years": null}
@@ -701,6 +702,7 @@
 {"ids": {"bullinger": "P20123"}, "jid": "bullinger-P20123", "label": "Erchanoldus", "members": ["bullinger:P20123"], "sources": ["bullinger"], "years": null}
 {"ids": {"bullinger": "P20124"}, "jid": "bullinger-P20124", "label": "Sulpicius Severeus", "members": ["bullinger:P20124"], "sources": ["bullinger"], "years": null}
 {"ids": {"bullinger": "P20127"}, "jid": "bullinger-P20127", "label": "Johann von Pernstein", "members": ["bullinger:P20127"], "sources": ["bullinger"], "years": null}
+{"ids": {"bullinger": "P20131", "hls": "020327"}, "jid": "bullinger-P20131", "label": "Barbara von Ulm (geb. zum Tor)", "members": ["bullinger:P20131"], "sources": ["bullinger"], "years": null}
 {"ids": {"bullinger": "P20133"}, "jid": "bullinger-P20133", "label": "Peter Pherntorfius (Segenensis)", "members": ["bullinger:P20133"], "sources": ["bullinger"], "years": null}
 {"ids": {"bullinger": "P20135"}, "jid": "bullinger-P20135", "label": "John Lassels (Lascelles)", "members": ["bullinger:P20135"], "sources": ["bullinger"], "years": null}
 {"ids": {"bullinger": "P20136"}, "jid": "bullinger-P20136", "label": "John Hemley (Hemsley)", "members": ["bullinger:P20136"], "sources": ["bullinger"], "years": null}
@@ -726,6 +728,7 @@
 {"ids": {"bullinger": "P20167"}, "jid": "bullinger-P20167", "label": "Barbara von Ulm (geb. Blarer von Giersberg)", "members": ["bullinger:P20167"], "sources": ["bullinger"], "years": null}
 {"ids": {"bullinger": "P20168"}, "jid": "bullinger-P20168", "label": "Barbara Röist (geb. von Ulm)", "members": ["bullinger:P20168"], "sources": ["bullinger"], "years": null}
 {"ids": {"bullinger": "P20171"}, "jid": "bullinger-P20171", "label": "Johann Jakob Christoph von Ulm", "members": ["bullinger:P20171"], "sources": ["bullinger"], "years": null}
+{"ids": {"bullinger": "P20172", "hls": "020327"}, "jid": "bullinger-P20172", "label": "Johannes von Ulm (1530-1580; unehelicher Sohn von Hans Jakob)", "members": ["bullinger:P20172"], "sources": ["bullinger"], "years": null}
 {"ids": {"bullinger": "P20173"}, "jid": "bullinger-P20173", "label": "Hans von Ulm (Halbbruder von Johannes von Ulm)", "members": ["bullinger:P20173"], "sources": ["bullinger"], "years": null}
 {"ids": {"bullinger": "P20178"}, "jid": "bullinger-P20178", "label": "Konrad Planta", "members": ["bullinger:P20178"], "sources": ["bullinger"], "years": null}
 {"ids": {"bullinger": "P20179"}, "jid": "bullinger-P20179", "label": "Bartolomeus Stiltz", "members": ["bullinger:P20179"], "sources": ["bullinger"], "years": null}
@@ -1165,6 +1168,7 @@
 {"ids": {"bullinger": "P21073"}, "jid": "bullinger-P21073", "label": "Praemonstratenser (Orden)", "members": ["bullinger:P21073"], "sources": ["bullinger"], "years": null}
 {"ids": {"bullinger": "P21074"}, "jid": "bullinger-P21074", "label": "Thomas Caius", "members": ["bullinger:P21074"], "sources": ["bullinger"], "years": null}
 {"ids": {"bullinger": "P21077"}, "jid": "bullinger-P21077", "label": "Josine de Flandre (geb. van Praat)", "members": ["bullinger:P21077"], "sources": ["bullinger"], "years": null}
+{"ids": {"bullinger": "P21079", "hls": "022958"}, "jid": "bullinger-P21079", "label": "(Familie) Muntprat (von Spiegelberg)", "members": ["bullinger:P21079"], "sources": ["bullinger"], "years": null}
 {"ids": {"bullinger": "P2108"}, "jid": "bullinger-P2108", "label": "Eusebius Menius", "members": ["bullinger:P2108"], "sources": ["bullinger"], "years": null}
 {"ids": {"bullinger": "P21082"}, "jid": "bullinger-P21082", "label": "Sarah Comander", "members": ["bullinger:P21082"], "sources": ["bullinger"], "years": null}
 {"ids": {"bullinger": "P21083"}, "jid": "bullinger-P21083", "label": "Josua Kessler (Sohn von Samuel, -1636)", "members": ["bullinger:P21083"], "sources": ["bullinger"], "years": null}
@@ -1351,6 +1355,7 @@
 {"ids": {"bullinger": "P21413"}, "jid": "bullinger-P21413", "label": "Hans Wirt von Stein am Rhein (Hospinian)", "members": ["bullinger:P21413"], "sources": ["bullinger"], "years": null}
 {"ids": {"bullinger": "P21415"}, "jid": "bullinger-P21415", "label": "Sebastian Summerer", "members": ["bullinger:P21415"], "sources": ["bullinger"], "years": null}
 {"ids": {"bullinger": "P21416"}, "jid": "bullinger-P21416", "label": "Ansegisus [fränkischer Hausmeier]", "members": ["bullinger:P21416"], "sources": ["bullinger"], "years": null}
+{"ids": {"bullinger": "P21417", "gnd": "118614142"}, "jid": "bullinger-P21417", "label": "Sigbert", "members": ["bullinger:P21417"], "sources": ["bullinger"], "years": null}
 {"ids": {"bullinger": "P21418"}, "jid": "bullinger-P21418", "label": "Georg Manrique", "members": ["bullinger:P21418"], "sources": ["bullinger"], "years": null}
 {"ids": {"bullinger": "P21420"}, "jid": "bullinger-P21420", "label": "Philipp Fallenberger", "members": ["bullinger:P21420"], "sources": ["bullinger"], "years": null}
 {"ids": {"bullinger": "P21421"}, "jid": "bullinger-P21421", "label": "Stefan Heim", "members": ["bullinger:P21421"], "sources": ["bullinger"], "years": null}
@@ -1385,6 +1390,7 @@
 {"ids": {"bullinger": "P2295"}, "jid": "bullinger-P2295", "label": "Rudolf Frey", "members": ["bullinger:P2295"], "sources": ["bullinger"], "years": null}
 {"ids": {"bullinger": "P2296"}, "jid": "bullinger-P2296", "label": "Reinhart von Wattenwyl", "members": ["bullinger:P2296"], "sources": ["bullinger"], "years": null}
 {"ids": {"bullinger": "P2298"}, "jid": "bullinger-P2298", "label": "Guillaume Du Bellay (Seigneur de Langey)", "members": ["bullinger:P2298"], "sources": ["bullinger"], "years": null}
+{"ids": {"bullinger": "P2300", "hls": "020327"}, "jid": "bullinger-P2300", "label": "Heinrich von Ulm d.Ä.", "members": ["bullinger:P2300"], "sources": ["bullinger"], "years": null}
 {"ids": {"bullinger": "P2304"}, "jid": "bullinger-P2304", "label": "Lorenz Neumann", "members": ["bullinger:P2304"], "sources": ["bullinger"], "years": null}
 {"ids": {"bullinger": "P2307"}, "jid": "bullinger-P2307", "label": "Christian Nägeli", "members": ["bullinger:P2307"], "sources": ["bullinger"], "years": null}
 {"ids": {"bullinger": "P2317"}, "jid": "bullinger-P2317", "label": "J.P. Naillosius", "members": ["bullinger:P2317"], "sources": ["bullinger"], "years": null}
@@ -3434,6 +3440,7 @@
 {"ids": {"bullinger": "P8195"}, "jid": "bullinger-P8195", "label": "Richard Du Bois (à Sylva)", "members": ["bullinger:P8195"], "sources": ["bullinger"], "years": null}
 {"ids": {"bullinger": "P8196"}, "jid": "bullinger-P8196", "label": "Jean Du Peril", "members": ["bullinger:P8196"], "sources": ["bullinger"], "years": null}
 {"ids": {"bullinger": "P8197"}, "jid": "bullinger-P8197", "label": "Adolf Empenius Menapius", "members": ["bullinger:P8197"], "sources": ["bullinger"], "years": null}
+{"ids": {"bullinger": "P8199", "hls": "018134"}, "jid": "bullinger-P8199", "label": "Hans Konrad Escher (vom Glas)", "members": ["bullinger:P8199"], "sources": ["bullinger"], "years": null}
 {"ids": {"bullinger": "P8201"}, "jid": "bullinger-P8201", "label": "Theophil Frey (Phrygius)", "members": ["bullinger:P8201"], "sources": ["bullinger"], "years": null}
 {"ids": {"bullinger": "P8204"}, "jid": "bullinger-P8204", "label": "Johannes Gisling(er)", "members": ["bullinger:P8204"], "sources": ["bullinger"], "years": null}
 {"ids": {"bullinger": "P8205"}, "jid": "bullinger-P8205", "label": "Ludwig Gravenbüeler (Bielerus)", "members": ["bullinger:P8205"], "sources": ["bullinger"], "years": null}
@@ -3467,6 +3474,7 @@
 {"ids": {"bullinger": "P8288"}, "jid": "bullinger-P8288", "label": "Mátyás (Matthias) Thuri (Thurius)", "members": ["bullinger:P8288"], "sources": ["bullinger"], "years": null}
 {"ids": {"bullinger": "P8289"}, "jid": "bullinger-P8289", "label": "Giovanni Andrea Ugoni", "members": ["bullinger:P8289"], "sources": ["bullinger"], "years": null}
 {"ids": {"bullinger": "P829"}, "jid": "bullinger-P829", "label": "Nikolaus Dluski-Kottwitz", "members": ["bullinger:P829"], "sources": ["bullinger"], "years": null}
+{"ids": {"bullinger": "P8290", "hls": "020327"}, "jid": "bullinger-P8290", "label": "Heinrich von Ulm d.J.", "members": ["bullinger:P8290"], "sources": ["bullinger"], "years": null}
 {"ids": {"bullinger": "P8291"}, "jid": "bullinger-P8291", "label": "Nikolaus Wüest (Turpilius)", "members": ["bullinger:P8291"], "sources": ["bullinger"], "years": null}
 {"ids": {"bullinger": "P8292"}, "jid": "bullinger-P8292", "label": "André Zébédée (Zebedäus)", "members": ["bullinger:P8292"], "sources": ["bullinger"], "years": null}
 {"ids": {"bullinger": "P8293"}, "jid": "bullinger-P8293", "label": "Laurentius Zemlin(us)", "members": ["bullinger:P8293"], "sources": ["bullinger"], "years": null}
@@ -3972,6 +3980,7 @@
 {"ids": {"bullinger": "P8068", "gnd": "1084234769"}, "jid": "gnd-1084234769", "label": "Henry Grey (Duke of Suffolk)", "members": ["bullinger:P8068"], "sources": ["bullinger"], "years": null}
 {"ids": {"gnd": "1089110189", "ssrq": "per012659"}, "jid": "gnd-1089110189", "label": "Heinrich Nehracher", "members": ["ssrq:person5012659"], "sources": ["ssrq"], "years": [1532, 1795]}
 {"ids": {"bullinger": "P18282", "gnd": "1089127391"}, "jid": "gnd-1089127391", "label": "Paulus von Aigina", "members": ["bullinger:P18282"], "sources": ["bullinger"], "years": null}
+{"ids": {"gnd": "1089168861", "histhub": "11428982", "hls": "012779", "ssrq": "per024268"}, "jid": "gnd-1089168861", "label": "Johannes Manz", "members": ["ssrq:person5024268"], "sources": ["ssrq"], "years": [1497, 1533]}
 {"ids": {"bullinger": "P5828", "gnd": "1089169817"}, "jid": "gnd-1089169817", "label": "Bartholomäus Metzler", "members": ["bullinger:P5828"], "sources": ["bullinger"], "years": null}
 {"ids": {"bullinger": "P4379", "gnd": "1089175760"}, "jid": "gnd-1089175760", "label": "Laurenz Boßhart", "members": ["bullinger:P4379"], "sources": ["bullinger"], "years": null}
 {"ids": {"bullinger": "P19175", "gnd": "1089210922"}, "jid": "gnd-1089210922", "label": "Paphnutios", "members": ["bullinger:P19175"], "sources": ["bullinger"], "years": null}
@@ -4102,6 +4111,7 @@
 {"ids": {"bullinger": "P8340", "gnd": "1090190190"}, "jid": "gnd-1090190190", "label": "Konrad d.Ä. Escher (vom Glas)", "members": ["bullinger:P8340"], "sources": ["bullinger"], "years": null}
 {"ids": {"bullinger": "P4302", "gnd": "1090229178"}, "jid": "gnd-1090229178", "label": "Guillaume Bigot", "members": ["bullinger:P4302"], "sources": ["bullinger"], "years": null}
 {"ids": {"bullinger": "P4713", "gnd": "1090295014"}, "jid": "gnd-1090295014", "label": "Antonios Eparchos", "members": ["bullinger:P4713"], "sources": ["bullinger"], "years": null}
+{"ids": {"bullinger": "P8400", "gnd": "1090348282", "hls": "026776"}, "jid": "gnd-1090348282", "label": "Peter Kolin (Cholinus)", "members": ["bullinger:P8400"], "sources": ["bullinger"], "years": [1539, 1539]}
 {"ids": {"bullinger": "P4649", "gnd": "1093882468"}, "jid": "gnd-1093882468", "label": "Giannettino Doria", "members": ["bullinger:P4649"], "sources": ["bullinger"], "years": null}
 {"ids": {"bullinger": "P18768", "gnd": "1103151339"}, "jid": "gnd-1103151339", "label": "Wilhelm von Werden (gen. Weinbrenner)", "members": ["bullinger:P18768"], "sources": ["bullinger"], "years": null}
 {"ids": {"bullinger": "P6130", "gnd": "1105504557"}, "jid": "gnd-1105504557", "label": "Johannes Pontisella d.Ä.", "members": ["bullinger:P6130"], "sources": ["bullinger"], "years": null}
@@ -4165,6 +4175,7 @@
 {"ids": {"bullinger": "P6032", "gnd": "116031670"}, "jid": "gnd-116031670", "label": "Johannes Pappus", "members": ["bullinger:P6032"], "sources": ["bullinger"], "years": null}
 {"ids": {"bullinger": "P4251", "gnd": "116067128"}, "jid": "gnd-116067128", "label": "Hieronymus Baumgartner", "members": ["bullinger:P4251"], "sources": ["bullinger"], "years": null}
 {"ids": {"bullinger": "P5234", "gnd": "1161100709"}, "jid": "gnd-1161100709", "label": "Matthäus Hiltbrand", "members": ["bullinger:P5234"], "sources": ["bullinger"], "years": null}
+{"ids": {"gnd": "1161103546", "hls": "016941", "wikidata": "Q20011039"}, "jid": "gnd-1161103546", "label": "Salis, Friedrich", "members": ["qsg:p4c5ad865"], "sources": ["qsg"], "years": [1535, 1572]}
 {"ids": {"bullinger": "P20356", "gnd": "116139374"}, "jid": "gnd-116139374", "label": "Christoph Pezel", "members": ["bullinger:P20356"], "sources": ["bullinger"], "years": null}
 {"ids": {"bullinger": "P7550", "gnd": "1161422838"}, "jid": "gnd-1161422838", "label": "Friedrich von Hewen", "members": ["bullinger:P7550"], "sources": ["bullinger"], "years": null}
 {"ids": {"bullinger": "P20807", "gnd": "1161423648"}, "jid": "gnd-1161423648", "label": "Johannes Hewer", "members": ["bullinger:P20807"], "sources": ["bullinger"], "years": null}
@@ -4522,7 +4533,6 @@
 {"ids": {"bullinger": "P6594", "gnd": "11861357X"}, "jid": "gnd-11861357X", "label": "Severus Alexander Kaiser Römisches Reich", "members": ["bullinger:P6594"], "sources": ["bullinger"], "years": null}
 {"ids": {"bullinger": "P7792", "gnd": "118613898"}, "jid": "gnd-118613898", "label": "Franz von Sickingen", "members": ["bullinger:P7792"], "sources": ["bullinger"], "years": null}
 {"ids": {"bullinger": "P18339", "gnd": "118614142"}, "jid": "gnd-118614142", "label": "Sigebert von Gembloux", "members": ["bullinger:P18339"], "sources": ["bullinger"], "years": null}
-{"ids": {"bullinger": "P21417", "gnd": "118614142"}, "jid": "gnd-118614142", "label": "Sigbert", "members": ["bullinger:P21417"], "sources": ["bullinger"], "years": null}
 {"ids": {"bullinger": "P1825", "gnd": "118614193"}, "jid": "gnd-118614193", "label": "Sigismund II. August König von Polen", "members": ["bullinger:P1825"], "sources": ["bullinger"], "years": null}
 {"ids": {"bullinger": "P21334", "gnd": "118614347"}, "jid": "gnd-118614347", "label": "Silius Italicus", "members": ["bullinger:P21334"], "sources": ["bullinger"], "years": null}
 {"ids": {"bullinger": "P18592", "gnd": "118615270"}, "jid": "gnd-118615270", "label": "Sokrates", "members": ["bullinger:P18592"], "sources": ["bullinger"], "years": null}
@@ -5668,6 +5678,7 @@
 {"ids": {"bullinger": "P3224", "gnd": "13242665X"}, "jid": "gnd-13242665X", "label": "Jakub Uchański", "members": ["bullinger:P3224"], "sources": ["bullinger"], "years": null}
 {"ids": {"bullinger": "P6771", "gnd": "132472759"}, "jid": "gnd-132472759", "label": "Ruard Tapper", "members": ["bullinger:P6771"], "sources": ["bullinger"], "years": null}
 {"ids": {"bullinger": "P18540", "gnd": "1325002232"}, "jid": "gnd-1325002232", "label": "Karl I (gen. der Kühne)", "members": ["bullinger:P18540"], "sources": ["bullinger"], "years": null}
+{"ids": {"gnd": "132500281X", "hls": "029214", "viaf": "88890786", "wikidata": "Q58514"}, "jid": "gnd-132500281X", "label": "Valois, Ludwig XII.", "members": ["sg:stadtasg-actors-1100"], "sources": ["sg"], "years": [1501, 1501]}
 {"ids": {"bullinger": "P21056", "gnd": "132515393"}, "jid": "gnd-132515393", "label": "Anna Pfalzgräfin von Pfalz-Zweibrücken (geb. von Hessen)", "members": ["bullinger:P21056"], "sources": ["bullinger"], "years": null}
 {"ids": {"bullinger": "P8090", "gnd": "1325273066"}, "jid": "gnd-1325273066", "label": "Heinrich Linggi", "members": ["bullinger:P8090"], "sources": ["bullinger"], "years": null}
 {"ids": {"bullinger": "P20240", "gnd": "132572176"}, "jid": "gnd-132572176", "label": "Piotr Myszkowski", "members": ["bullinger:P20240"], "sources": ["bullinger"], "years": null}
@@ -5845,6 +5856,7 @@
 {"ids": {"bullinger": "P18923", "gnd": "137982895"}, "jid": "gnd-137982895", "label": "Philipp d.Ä. III. von Nassau-Weilburg-Saarbrücken", "members": ["bullinger:P18923"], "sources": ["bullinger"], "years": null}
 {"ids": {"bullinger": "P7689", "gnd": "137999100"}, "jid": "gnd-137999100", "label": "Johann von Naves", "members": ["bullinger:P7689"], "sources": ["bullinger"], "years": null}
 {"ids": {"bullinger": "P6018", "gnd": "138011745"}, "jid": "gnd-138011745", "label": "Valentin Othmar", "members": ["bullinger:P6018"], "sources": ["bullinger"], "years": null}
+{"ids": {"bullinger": "P2816", "gnd": "138054088", "histhub": "11463578", "hls": "018062", "ssrq": "per012669", "viaf": "168866455"}, "jid": "gnd-138054088", "label": "Röist, Diethelm", "members": ["ssrq:person049832"], "sources": ["ssrq"], "years": [1516, 1544]}
 {"ids": {"bullinger": "P21130", "gnd": "138054231"}, "jid": "gnd-138054231", "label": "Selim II. Sultan Osmanisches Reich", "members": ["bullinger:P21130"], "sources": ["bullinger"], "years": null}
 {"ids": {"bullinger": "P7695", "gnd": "138058814"}, "jid": "gnd-138058814", "label": "Hermann d.J. von Neuenahr", "members": ["bullinger:P7695"], "sources": ["bullinger"], "years": null}
 {"ids": {"bullinger": "P18088", "gnd": "138088918"}, "jid": "gnd-138088918", "label": "Jean de Saint-Mauris", "members": ["bullinger:P18088"], "sources": ["bullinger"], "years": null}
@@ -5882,6 +5894,7 @@
 {"ids": {"bullinger": "P19599", "gnd": "138795908"}, "jid": "gnd-138795908", "label": "Ebroin Fränkischer Hausmeier", "members": ["bullinger:P19599"], "sources": ["bullinger"], "years": null}
 {"ids": {"bullinger": "P19117", "gnd": "138797706"}, "jid": "gnd-138797706", "label": "Albrecht von Braunschweig-Grubenhagen", "members": ["bullinger:P19117"], "sources": ["bullinger"], "years": null}
 {"ids": {"bullinger": "P6897", "gnd": "138807051"}, "jid": "gnd-138807051", "label": "Hans Varnier d.Ä.", "members": ["bullinger:P6897"], "sources": ["bullinger"], "years": null}
+{"ids": {"gnd": "138821267", "hls": "017013", "viaf": "95443751", "wikidata": "Q28839696"}, "jid": "gnd-138821267", "label": "Werdenberg, Georg von", "members": ["sg:stadtasg-actors-934"], "sources": ["sg"], "years": [1486, 1486]}
 {"ids": {"bullinger": "P20546", "gnd": "138827923"}, "jid": "gnd-138827923", "label": "Frédéric Perrenot", "members": ["bullinger:P20546"], "sources": ["bullinger"], "years": null}
 {"ids": {"bullinger": "P6059", "gnd": "138828563"}, "jid": "gnd-138828563", "label": "Thomas Perrenot", "members": ["bullinger:P6059"], "sources": ["bullinger"], "years": null}
 {"ids": {"bullinger": "P7521", "gnd": "138830010"}, "jid": "gnd-138830010", "label": "Balthasar von Gültlingen", "members": ["bullinger:P7521"], "sources": ["bullinger"], "years": null}
@@ -6141,7 +6154,6 @@
 {"ids": {"gnd": "119510030", "histhub": "11428667", "hls": "012738", "ssrq": "per015549", "viaf": "32808376"}, "jid": "hls-012738", "label": "Heinrich von Klingenberg", "members": ["kf:per015549", "ssrq:person073754"], "sources": ["kf", "ssrq"], "years": [1294, 1506]}
 {"ids": {"hls": "012758"}, "jid": "hls-012758", "label": "Le Franc, Martinus", "members": ["ssrq:person035873"], "sources": ["ssrq"], "years": [1450, 1455]}
 {"ids": {"hls": "012779", "ssrq": "per024601", "wikidata": "Q96360489"}, "jid": "hls-012779", "label": "Manz, Iohann", "members": ["qsg:p331afc10", "ssrq:person038572"], "sources": ["qsg", "ssrq"], "years": [1481, 1518]}
-{"ids": {"gnd": "1089168861", "histhub": "11428982", "hls": "012779", "ssrq": "per024268"}, "jid": "hls-012779", "label": "Johannes Manz", "members": ["ssrq:person5024268"], "sources": ["ssrq"], "years": [1497, 1533]}
 {"ids": {"hls": "012787", "wikidata": "Q96337521"}, "jid": "hls-012787", "label": "Löubli, Ludwig", "members": ["qsg:p89408add"], "sources": ["qsg"], "years": [1507, 1508]}
 {"ids": {"gnd": "118578286", "histhub": "11429054", "hls": "012788", "ssrq": "per012269", "viaf": "18147945"}, "jid": "hls-012788", "label": "Martin Papst", "members": ["kf:per012269", "ssrq:person5012269"], "sources": ["kf", "ssrq"], "years": [1418, 1426]}
 {"ids": {"hls": "012790", "ssrq": "per015374"}, "jid": "hls-012790", "label": "Murer, Johannes", "members": ["ssrq:person102673"], "sources": ["ssrq"], "years": [1490, 1521]}
@@ -6338,7 +6350,6 @@
 {"ids": {"hls": "015187"}, "jid": "hls-015187", "label": "Mörikofer, Hans", "members": ["ssrq:person088023"], "sources": ["ssrq"], "years": [1530, 1530]}
 {"ids": {"bullinger": "P18093", "gnd": "138396442", "histhub": "11445245", "hls": "015188", "ssrq": "per027854", "viaf": "89943377"}, "jid": "hls-015188", "label": "Mötteli, Joachim", "members": ["bullinger:P18093", "ssrq:person041911", "ssrq:person102625"], "sources": ["bullinger", "ssrq"], "years": [1518, 1535]}
 {"ids": {"bullinger": "P18093", "gnd": "138396442", "histhub": "11445245", "hls": "015189", "ssrq": "per027854", "viaf": "89943377"}, "jid": "hls-015189", "label": "Mötteli von Rappenstein, Joachim", "members": ["ssrq:person084610", "ssrq:person091306"], "sources": ["ssrq"], "years": [1504, 1543]}
-{"ids": {"hls": "015189", "ssrq": "per014663"}, "jid": "hls-015189", "label": "Mötteli von Rappenstein, Jakob", "members": ["ssrq:person089548"], "sources": ["ssrq"], "years": [1489, 1498]}
 {"ids": {"gnd": "1049763432", "hls": "015190", "wikidata": "Q94891087"}, "jid": "hls-015190", "label": "Müller, Heinrich", "members": ["qsg:p2814e0b0"], "sources": ["qsg"], "years": null}
 {"ids": {"hls": "015191"}, "jid": "hls-015191", "label": "Muralt, Franz", "members": ["ssrq:person076690"], "sources": ["ssrq"], "years": [1795, 1798]}
 {"ids": {"hls": "015192"}, "jid": "hls-015192", "label": "Nabholz, Johann Ulrich", "members": ["ssrq:person042840"], "sources": ["ssrq"], "years": [1717, 1728]}
@@ -6464,7 +6475,6 @@
 {"ids": {"gnd": "119336839", "hls": "016930", "viaf": "27134595", "wikidata": "Q701048"}, "jid": "hls-016930", "label": "Rohan, Henri II. de", "members": ["sg:stadtasg-actors-770"], "sources": ["sg"], "years": [1650, 1650]}
 {"ids": {"bullinger": "P21253", "gnd": "139620834", "hls": "016940", "wikidata": "Q94802210"}, "jid": "hls-016940", "label": "Salis, Dietegen", "members": ["bullinger:P21253", "qsg:p38d19359"], "sources": ["bullinger", "qsg"], "years": [1559, 1572]}
 {"ids": {"bullinger": "P8432", "gnd": "119041782", "hls": "016941"}, "jid": "hls-016941", "label": "Friedrich von Salis", "members": ["bullinger:P8432"], "sources": ["bullinger"], "years": null}
-{"ids": {"gnd": "1161103546", "hls": "016941", "wikidata": "Q20011039"}, "jid": "hls-016941", "label": "Salis, Friedrich", "members": ["qsg:p4c5ad865"], "sources": ["qsg"], "years": [1535, 1572]}
 {"ids": {"hls": "016944"}, "jid": "hls-016944", "label": "von Salis, Hercules", "members": ["ssrq:person065969"], "sources": ["ssrq"], "years": [1409, 1409]}
 {"ids": {"gnd": "139489584", "histhub": "11074976", "hls": "016962", "ssrq": "per000643", "viaf": "101223485"}, "jid": "hls-016962", "label": "Johann Peter von Sax-Misox", "members": ["ssrq:person5000643"], "sources": ["ssrq"], "years": [1471, 1725]}
 {"ids": {"gnd": "1018264213", "hls": "016966", "wikidata": "Q3610294"}, "jid": "hls-016966", "label": "Scappi, Alexander", "members": ["qsg:peca1d6d1"], "sources": ["qsg"], "years": [1621, 1623]}
@@ -6475,7 +6485,6 @@
 {"ids": {"hls": "016994"}, "jid": "hls-016994", "label": "Travers, Augustinus", "members": ["ssrq:person060145"], "sources": ["ssrq"], "years": [1563, 1563]}
 {"ids": {"bullinger": "P3196", "hls": "017002"}, "jid": "hls-017002", "label": "Tscharner, Hans", "members": ["bullinger:P3196", "qsg:p8f47f0a9"], "sources": ["bullinger", "qsg"], "years": [1544, 1574]}
 {"ids": {"gnd": "1075708117", "hls": "017006"}, "jid": "hls-017006", "label": "Tscharner, Johann", "members": ["sg:stadtasg-actors-809"], "sources": ["sg"], "years": [1650, 1650]}
-{"ids": {"gnd": "138821267", "hls": "017013", "viaf": "95443751", "wikidata": "Q28839696"}, "jid": "hls-017013", "label": "Werdenberg, Georg von", "members": ["sg:stadtasg-actors-934"], "sources": ["sg"], "years": [1486, 1486]}
 {"ids": {"gnd": "138821267", "hls": "017013", "wikidata": "Q96413164"}, "jid": "hls-017013", "label": "Werdenberg, Georgius", "members": ["qsg:p16050236"], "sources": ["qsg"], "years": [1448, 1498]}
 {"ids": {"hls": "017014"}, "jid": "hls-017014", "label": "Wietzel, Jöry", "members": ["ssrq:person071388"], "sources": ["ssrq"], "years": [1644, 1650]}
 {"ids": {"hls": "017034"}, "jid": "hls-017034", "label": "Diesbach, von, Niklaus (II.)", "members": ["ssrq:person013581"], "sources": ["ssrq"], "years": [1535, 1583]}
@@ -6623,7 +6632,6 @@
 {"ids": {"gnd": "136182208", "histhub": "11080508", "hls": "018059", "ssrq": "per002358", "viaf": "80570496"}, "jid": "hls-018059", "label": "Salomon Hirzel", "members": ["ssrq:person094500", "ssrq:person5002358"], "sources": ["ssrq"], "years": [1627, 1650]}
 {"ids": {"gnd": "143681346", "histhub": "11079724", "hls": "018060", "ssrq": "per002157", "viaf": "169235791"}, "jid": "hls-018060", "label": "Holzhalb, Hans Heinrich", "members": ["ssrq:person024292", "ssrq:person098565"], "sources": ["ssrq"], "years": [1427, 1649]}
 {"ids": {"gnd": "143647792", "histhub": "11080264", "hls": "018061", "ssrq": "per002294", "viaf": "169508776"}, "jid": "hls-018061", "label": "Hans Rudolf Rahn", "members": ["ssrq:person5002294"], "sources": ["ssrq"], "years": [1615, 1657]}
-{"ids": {"bullinger": "P2816", "gnd": "138054088", "histhub": "11463578", "hls": "018062", "ssrq": "per012669", "viaf": "168866455"}, "jid": "hls-018062", "label": "Röist, Diethelm", "members": ["ssrq:person049832"], "sources": ["ssrq"], "years": [1516, 1544]}
 {"ids": {"bullinger": "P2816", "gnd": "143659685", "histhub": "11463578", "hls": "018062", "ssrq": "per012669", "viaf": "168866455"}, "jid": "hls-018062", "label": "Diethelm Röist", "members": ["bullinger:P2816"], "sources": ["bullinger"], "years": null}
 {"ids": {"gnd": "119806428", "histhub": "11463587", "hls": "018063", "ssrq": "per013559", "viaf": "5633155345602006430009"}, "jid": "hls-018063", "label": "Marx Röist", "members": ["ssrq:person5013559"], "sources": ["ssrq"], "years": [1491, 1524]}
 {"ids": {"gnd": "138470103", "hls": "018064", "wikidata": "Q14244863"}, "jid": "hls-018064", "label": "Wyss, David", "members": ["qsg:p092c30c5"], "sources": ["qsg"], "years": null}
@@ -6678,7 +6686,6 @@
 {"ids": {"hls": "018126"}, "jid": "hls-018126", "label": "Bodmer, Hans Heinrich", "members": ["ssrq:person077540"], "sources": ["ssrq"], "years": [1712, 1712]}
 {"ids": {"gnd": "1072490153", "histhub": "11079788", "hls": "018127", "ssrq": "per002174", "viaf": "316496858"}, "jid": "hls-018127", "label": "Jost von Bonstetten", "members": ["ssrq:person031641"], "sources": ["ssrq"], "years": [1462, 1599]}
 {"ids": {"bullinger": "P21004", "gnd": "1074070615", "histhub": "11079324", "hls": "018134", "ssrq": "per002057", "viaf": "316768193"}, "jid": "hls-018134", "label": "Konrad Escher", "members": ["bullinger:P21004", "kf:per002057", "ssrq:person5002057"], "sources": ["bullinger", "kf", "ssrq"], "years": [1553, 1574]}
-{"ids": {"bullinger": "P8199", "hls": "018134"}, "jid": "hls-018134", "label": "Hans Konrad Escher (vom Glas)", "members": ["bullinger:P8199"], "sources": ["bullinger"], "years": null}
 {"ids": {"gnd": "1074070593", "histhub": "11079560", "hls": "018137", "ssrq": "per002116", "viaf": "316768191"}, "jid": "hls-018137", "label": "Escher, Hans", "members": ["ssrq:person069101", "ssrq:person076682"], "sources": ["ssrq"], "years": [1532, 1630]}
 {"ids": {"bullinger": "P8339", "gnd": "1089308221", "hls": "018139", "wikidata": "Q110576889"}, "jid": "hls-018139", "label": "Escher, Johann", "members": ["bullinger:P8339", "qsg:p4053e30d"], "sources": ["bullinger", "qsg"], "years": [1557, 1564]}
 {"ids": {"hls": "018141"}, "jid": "hls-018141", "label": "Escher, Konrad", "members": ["ssrq:person091285", "ssrq:person091286"], "sources": ["ssrq"], "years": [1525, 1577]}
@@ -6865,16 +6872,10 @@
 {"ids": {"bullinger": "P21414", "hls": "020058"}, "jid": "hls-020058", "label": "(familie) Zehender", "members": ["bullinger:P21414"], "sources": ["bullinger"], "years": null}
 {"ids": {"histhub": "11074044", "hls": "020097", "ssrq": "per000357"}, "jid": "hls-020097", "label": "Heinrich Gessler", "members": ["kf:per000357", "ssrq:person020233", "ssrq:person088342", "ssrq:person102056"], "sources": ["kf", "ssrq"], "years": [1372, 1406]}
 {"ids": {"histhub": "11091728", "hls": "020165", "ssrq": "per005267", "wikidata": "Q99363966"}, "jid": "hls-020165", "label": "Tumb (von Neuburg), Hans (II)", "members": ["sg:stadtasg-actors-43", "ssrq:person5005267"], "sources": ["sg", "ssrq"], "years": [1436, 1454]}
-{"ids": {"histhub": "11595963", "hls": "020165", "ssrq": "per010557", "wikidata": "Q99363966"}, "jid": "hls-020165", "label": "Tumb (von Neuburg), Hans (I)", "members": ["sg:stadtasg-actors-42"], "sources": ["sg"], "years": [1436, 1436]}
 {"ids": {"bullinger": "P21302", "hls": "020168"}, "jid": "hls-020168", "label": "(Familie) Mötteli vom Rappenstein", "members": ["bullinger:P21302"], "sources": ["bullinger"], "years": null}
 {"ids": {"histhub": "11091948", "hls": "020192", "ssrq": "per005324", "wikidata": "Q99368628"}, "jid": "hls-020192", "label": "Altstätten, Kunigunde von", "members": ["sg:stadtasg-actors-328", "ssrq:person5005324"], "sources": ["sg", "ssrq"], "years": [1442, 1454]}
 {"ids": {"bullinger": "P21371", "hls": "020287"}, "jid": "hls-020287", "label": "(Familie) Meyer von Knonau", "members": ["bullinger:P21371"], "sources": ["bullinger"], "years": null}
-{"ids": {"bullinger": "P2300", "hls": "020327"}, "jid": "hls-020327", "label": "Heinrich von Ulm d.Ä.", "members": ["bullinger:P2300"], "sources": ["bullinger"], "years": null}
-{"ids": {"bullinger": "P8290", "hls": "020327"}, "jid": "hls-020327", "label": "Heinrich von Ulm d.J.", "members": ["bullinger:P8290"], "sources": ["bullinger"], "years": null}
 {"ids": {"bullinger": "P17966", "hls": "020327"}, "jid": "hls-020327", "label": "Gregor von Ulm", "members": ["bullinger:P17966"], "sources": ["bullinger"], "years": null}
-{"ids": {"bullinger": "P18627", "hls": "020327"}, "jid": "hls-020327", "label": "Hans Jakob von Ulm (Vater von Johannes von Ulm)", "members": ["bullinger:P18627"], "sources": ["bullinger"], "years": null}
-{"ids": {"bullinger": "P20131", "hls": "020327"}, "jid": "hls-020327", "label": "Barbara von Ulm (geb. zum Tor)", "members": ["bullinger:P20131"], "sources": ["bullinger"], "years": null}
-{"ids": {"bullinger": "P20172", "hls": "020327"}, "jid": "hls-020327", "label": "Johannes von Ulm (1530-1580; unehelicher Sohn von Hans Jakob)", "members": ["bullinger:P20172"], "sources": ["bullinger"], "years": null}
 {"ids": {"bullinger": "P3924", "hls": "020329"}, "jid": "hls-020329", "label": "Hans Wellenberg", "members": ["bullinger:P3924"], "sources": ["bullinger"], "years": null}
 {"ids": {"gnd": "135935288", "hls": "020330", "wikidata": "Q139267452"}, "jid": "hls-020330", "label": "Escher, Hans Konrad", "members": ["qsg:pda181426"], "sources": ["qsg"], "years": null}
 {"ids": {"bullinger": "P7276", "hls": "020498"}, "jid": "hls-020498", "label": "Philibert de Compois", "members": ["bullinger:P7276"], "sources": ["bullinger"], "years": null}
@@ -6988,7 +6989,6 @@
 {"ids": {"bullinger": "P20461", "hls": "022819"}, "jid": "hls-022819", "label": "Gallus Schlumpf", "members": ["bullinger:P20461"], "sources": ["bullinger"], "years": null}
 {"ids": {"bullinger": "P21089", "hls": "022826"}, "jid": "hls-022826", "label": "(Familie) von Watt", "members": ["bullinger:P21089"], "sources": ["bullinger"], "years": null}
 {"ids": {"bullinger": "P18320", "hls": "022958"}, "jid": "hls-022958", "label": "Rudolf (Hans) Muntprat von Spiegelberg (d.Ä)", "members": ["bullinger:P18320"], "sources": ["bullinger"], "years": null}
-{"ids": {"bullinger": "P21079", "hls": "022958"}, "jid": "hls-022958", "label": "(Familie) Muntprat (von Spiegelberg)", "members": ["bullinger:P21079"], "sources": ["bullinger"], "years": null}
 {"ids": {"bullinger": "P6338", "hls": "022964"}, "jid": "hls-022964", "label": "Sigmund Joner (gen. Rüplin)", "members": ["bullinger:P6338"], "sources": ["bullinger"], "years": null}
 {"ids": {"hls": "023006"}, "jid": "hls-023006", "label": "Jung, Herman", "members": ["ssrq:person088866"], "sources": ["ssrq"], "years": null}
 {"ids": {"hls": "023019"}, "jid": "hls-023019", "label": "Lorenz, Jacob", "members": ["ssrq:person099660", "ssrq:person099661", "ssrq:person099662"], "sources": ["ssrq"], "years": null}
@@ -7142,7 +7142,6 @@
 {"ids": {"hls": "026746"}, "jid": "hls-026746", "label": "Euster, Johann Kaspar", "members": ["ssrq:person016285"], "sources": ["ssrq"], "years": [1681, 1681]}
 {"ids": {"hls": "026751"}, "jid": "hls-026751", "label": "Hegglin, Ulrich", "members": ["ssrq:person025317"], "sources": ["ssrq"], "years": [1624, 1624]}
 {"ids": {"hls": "026766", "ssrq": "per002239"}, "jid": "hls-026766", "label": "Iten, Andreas", "members": ["ssrq:person031851"], "sources": ["ssrq"], "years": [1611, 1611]}
-{"ids": {"bullinger": "P8400", "gnd": "1090348282", "hls": "026776"}, "jid": "hls-026776", "label": "Peter Kolin (Cholinus)", "members": ["bullinger:P8400"], "sources": ["bullinger"], "years": [1539, 1539]}
 {"ids": {"bullinger": "P20749", "hls": "026776"}, "jid": "hls-026776", "label": "Heinrich Kolin", "members": ["bullinger:P20749"], "sources": ["bullinger"], "years": null}
 {"ids": {"hls": "026777"}, "jid": "hls-026777", "label": "Kreuel, Franz", "members": ["ssrq:person034510"], "sources": ["ssrq"], "years": [1675, 1675]}
 {"ids": {"hls": "026778", "ssrq": "per002743"}, "jid": "hls-026778", "label": "Landtwing, Johann Franz", "members": ["ssrq:person030430", "ssrq:person074430"], "sources": ["ssrq"], "years": [1748, 1748]}
@@ -7214,7 +7213,6 @@
 {"ids": {"gnd": "118574930", "histhub": "11528936", "hls": "029212", "ssrq": "per011695", "viaf": "262252890"}, "jid": "hls-029212", "label": "Valois, Ludwig XI.", "members": ["sg:stadtasg-actors-319"], "sources": ["sg"], "years": [1444, 1444]}
 {"ids": {"bullinger": "P18539", "gnd": "118776762", "hls": "029213", "viaf": "472159474047927660277", "wikidata": "Q134452"}, "jid": "hls-029213", "label": "Valois, Karl VIII.", "members": ["bullinger:P18539", "sg:stadtasg-actors-972"], "sources": ["bullinger", "sg"], "years": [1489, 1489]}
 {"ids": {"bullinger": "P18550", "gnd": "118780735", "histhub": "11087396", "hls": "029214", "ssrq": "per004125", "viaf": "88890786", "wikidata": "Q58514"}, "jid": "hls-029214", "label": "Ludwig (XII., König von Frankreich)", "members": ["bullinger:P18550", "qsg:p40668153", "ssrq:person099683"], "sources": ["bullinger", "qsg", "ssrq"], "years": [1483, 1529]}
-{"ids": {"gnd": "132500281X", "hls": "029214", "viaf": "88890786", "wikidata": "Q58514"}, "jid": "hls-029214", "label": "Valois, Ludwig XII.", "members": ["sg:stadtasg-actors-1100"], "sources": ["sg"], "years": [1501, 1501]}
 {"ids": {"bullinger": "P20225", "gnd": "118534947", "histhub": "11528963", "hls": "029215", "ssrq": "per010964", "viaf": "88805531", "wikidata": "Q129857"}, "jid": "hls-029215", "label": "Frankreich, Franz I", "members": ["bullinger:P20225", "qsg:pc3fc97b5", "sg:stadtasg-actors-490"], "sources": ["bullinger", "qsg", "sg"], "years": [1515, 1543]}
 {"ids": {"gnd": "132963892", "histhub": "11073988", "hls": "029217", "ssrq": "per000342", "viaf": "15946533"}, "jid": "hls-029217", "label": "Leopold von Habsburg-Österreich", "members": ["kf:per000342", "ssrq:person5000342"], "sources": ["kf", "ssrq"], "years": [1309, 1557]}
 {"ids": {"gnd": "118848399", "histhub": "11074008", "hls": "029218", "ssrq": "per000347", "viaf": "67262940", "wikidata": "Q158434"}, "jid": "hls-029218", "label": "Albrecht von Habsburg-Österreich", "members": ["kf:per000347", "qsg:p666087c7", "ssrq:person023231", "ssrq:person5000347"], "sources": ["kf", "qsg", "ssrq"], "years": [1258, 1557]}
@@ -20937,6 +20935,7 @@
 {"ids": {"ssrq": "per014659"}, "jid": "ssrq-per014659", "label": "Ueli Enderli", "members": ["ssrq:person5014659"], "sources": ["ssrq"], "years": [1489, 1489]}
 {"ids": {"ssrq": "per014660"}, "jid": "ssrq-per014660", "label": "Ulrich Forster", "members": ["ssrq:person5014660"], "sources": ["ssrq"], "years": [1489, 1489]}
 {"ids": {"ssrq": "per014662"}, "jid": "ssrq-per014662", "label": "Andreas Kornfail", "members": ["ssrq:person5014662"], "sources": ["ssrq"], "years": [1489, 1489]}
+{"ids": {"hls": "015189", "ssrq": "per014663"}, "jid": "ssrq-per014663", "label": "Mötteli von Rappenstein, Jakob", "members": ["ssrq:person089548"], "sources": ["ssrq"], "years": [1489, 1498]}
 {"ids": {"ssrq": "per014664"}, "jid": "ssrq-per014664", "label": "Bertschi Seiler", "members": ["ssrq:person5014664"], "sources": ["ssrq"], "years": [1489, 1489]}
 {"ids": {"ssrq": "per014665"}, "jid": "ssrq-per014665", "label": "Alwig von Sulz", "members": ["ssrq:person5014665"], "sources": ["ssrq"], "years": [1489, 1489]}
 {"ids": {"ssrq": "per014666"}, "jid": "ssrq-per014666", "label": "Wirz, Heinrich", "members": ["ssrq:person083081"], "sources": ["ssrq"], "years": [1489, 1490]}
@@ -128068,3 +128067,4 @@
 {"ids": {"wikidata": "Q68904652"}, "jid": "wikidata-Q68904652", "label": "Filonardi, Antonio", "members": ["qsg:p1ef3598a"], "sources": ["qsg"], "years": [1534, 1534]}
 {"ids": {"viaf": "89114300", "wikidata": "Q958378"}, "jid": "wikidata-Q958378", "label": "Valois, Charles", "members": ["sg:stadtasg-actors-1268"], "sources": ["sg"], "years": [1544, 1544]}
 {"ids": {"wikidata": "Q96745561"}, "jid": "wikidata-Q96745561", "label": "Werdenberg, Ulrich von", "members": ["sg:stadtasg-actors-933"], "sources": ["sg"], "years": [1486, 1486]}
+{"ids": {"histhub": "11595963", "hls": "020165", "ssrq": "per010557", "wikidata": "Q99363966"}, "jid": "wikidata-Q99363966", "label": "Tumb (von Neuburg), Hans (I)", "members": ["sg:stadtasg-actors-42"], "sources": ["sg"], "years": [1436, 1436]}

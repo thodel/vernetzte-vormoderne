@@ -374,7 +374,7 @@ async function docPage() {
     nennt = new Uint8Array(N); for (const i of nr) nennt[i] = 1;
     genannt = [jid, name, art]; wer.value = name;
     $("#dwer").hidden = false;
-    $("#dwername").innerHTML = `${art === "p" ? "Person" : "Ort"}: <a href="${art === "p" ? `person.html#${encodeURIComponent(jid.split("~")[0])}` : "karte.html"}">${esc(name)}</a>, in ${num(nr.length)} Dokumenten genannt`;
+    $("#dwername").innerHTML = `${art === "p" ? "Person" : "Ort"}: <a href="${art === "p" ? `person.html#${encodeURIComponent(jid)}` : "karte.html"}">${esc(name)}</a>, in ${num(nr.length)} Dokumenten genannt`;
     filtere(); setzeHash();
   }
   function setzeHash() { if (gewaehlt < 0) history.replaceState(null, "", genannt ? `#e=${encodeURIComponent(genannt[0])}` : location.pathname + location.search); }

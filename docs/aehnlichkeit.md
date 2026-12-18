@@ -96,8 +96,8 @@ deren Text das erste Wort des Registereintrags enthält. Ohne diese Probe nannte
 (in drei der 20 weggefallenen nachgesehen: er steht nicht darin). Die Probe braucht die Texte in `data/raw/texts/`, die nicht veröffentlicht
 werden. In den nicht edierten St. Galler Missiven hat ein Modell die Namen ausgezeichnet. EA und QW haben kein Register.
 
-`links/persons.jsonl` und `links/places.jsonl` geben 25 jids zweimal (eine HLS-Id, zwei Einträge, etwa zweimal Bern oder
-Glattfelden und Rheinsfelden). Die Karte hält sie auseinander (`jid~2`); behoben werden muss es im Index.
+Bis 18.12.2026 gab der gemeinsame Index 25 jids zweimal; seither hat jede Person und jeder Ort eine eigene
+(siehe `docs/verknuepfung.md`, «Gemeinsame Ids»).
 
 ### Bedienung
 
@@ -122,5 +122,4 @@ python -m vv.docmap site                    # -> site/data/dok/ (auch `make docm
 - Ob sich Latein, Deutsch, Französisch und Italienisch gleich gut finden, ist nicht je Sprache gemessen.
 - Zoomen mit zwei Fingern ist nicht auf einem Telefon geprüft.
 - «Gleicher Text» trennt Abschrift, Fassung, Erneuerung und Formular nicht.
-- Die doppelten jids im gemeinsamen Index.
 - Die ähnlichsten Dokumente im Seitenfeld sind maschinelle Vorschläge, kein Mensch hat sie geprüft.

@@ -3,8 +3,9 @@
  "joint": 128070,
  "joint_several_sources": 575,
  "edges": {
-  "möglich": 13223,
-  "wahrscheinlich": 645
+  "möglich": 13226,
+  "Konflikt": 13,
+  "wahrscheinlich": 646
  },
  "steps": {
   "sicher": 1159,
