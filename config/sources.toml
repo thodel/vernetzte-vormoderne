@@ -76,10 +76,10 @@ files = ["register/personen_register.json"]
 paths = ["entries/entries.jsonl", "readings/transkribus-bestand.jsonl", "readings/joint.jsonl", "readings/beste.jsonl"]
 
 [qsg]
-title = "Quellen zur Schweizer Geschichte, Alte Folge 1877–1906 ohne Bd. 11, 12, 15/2 und 19, Neue Folge I/1–2, II/1–2, III/5–6 (neu gelesen)"
+title = "Quellen zur Schweizer Geschichte, Alte Folge 1877–1906 ohne Bd. 11, 12 und 19, Neue Folge I/1–2, II/1–2, III/5–6 (neu gelesen)"
 short = "QSG"
 repo = "thodel/qsg_print_pages"
-commit = "eeab38ed97c8e5e801587b9cbeb73ba29f40874d"
+commit = "2320738034e14ccaedb051338200a112714dce96"
 site = "https://thodel.github.io/qsg_print_pages/"
 license = "Register gemeinfreier Bände; Verknüpfungen automatisch erzeugt (qsg_print)"
 files = ["g/register.json"]

@@ -1,9 +1,9 @@
 {
- "records": 132915,
- "joint": 131593,
+ "records": 133631,
+ "joint": 132309,
  "joint_several_sources": 599,
  "edges": {
-  "möglich": 15195,
+  "möglich": 15437,
   "Konflikt": 14,
   "wahrscheinlich": 884
  },
@@ -13,7 +13,7 @@
   "sicher (Konkordanz)": 110,
   "kandidat möglich": 172,
   "kandidat wahrscheinlich": 161,
-  "möglich": 16054,
+  "möglich": 16307,
   "wahrscheinlich": 778,
   "Block zu gross (übersprungen)": 1
  }

@@ -82,7 +82,8 @@ def load():
     return persons, places
 
 
-QSG_KIND = {"Prozessakte": "Akte", "Aufzeichnung": "Akte", "Traktat": "Darstellung", "Liste": "Akte"}
+QSG_KIND = {"Prozessakte": "Akte", "Aufzeichnung": "Akte", "Traktat": "Darstellung", "Liste": "Akte",
+            "Register": "Andere"}
 
 
 #: letters to and from Bullinger, and the files of the Swabian War: many are summed up in German, with quotations
