@@ -125,6 +125,33 @@ def blocked(records: dict, path=ROOT / "config" / "id_sperren.tsv") -> dict:
     return out
 
 
+def joint_ids(groups, records: dict) -> dict[tuple, str]:
+    """One distinct joint id per group. A group takes its id from the first scheme of JID_ORDER it has, else
+    from its first record. Two groups can hold the same value when a merge was refused (one HLS article, two
+    GND numbers): the group with the most sources and records keeps it, the others take their next own id
+    that no group has as its first choice, else their first record."""
+    cands = {}
+    for members in groups:
+        members = tuple(members)        # record order: the fallback id stays what it was
+        ids = {}
+        for m in members:
+            for s, v in records[m]["ids"].items():
+                ids.setdefault(s, v)
+        cands[members] = [f"{s}-{ids[s]}" for s in JID_ORDER if s in ids] + [members[0].replace(":", "-")]
+    first = Counter(c[0] for c in cands.values())
+    taken, out = set(), {}
+
+    def rank(members):
+        return (-len({records[m]["source"] for m in members}), -len(members), sorted(members))
+    for members in sorted(cands, key=rank):
+        c = cands[members]
+        jid = c[0] if c[0] not in taken else next(
+            (x for x in c[1:] if x not in taken and x not in first), c[-1])
+        taken.add(jid)
+        out[members] = jid
+    return out
+
+
 def build(kind: str = "persons") -> dict:
     records = {}
     for s in SOURCES:
@@ -203,13 +230,12 @@ def build(kind: str = "persons") -> dict:
     for rid in records:
         groups[joint.find(rid)].append(rid)
     out, jid_of = [], {}
-    for members in groups.values():
+    for members, jid in joint_ids(groups.values(), records).items():
         recs = [records[m] for m in members]
         ids = {}
         for r in recs:
             for s, v in r["ids"].items():
                 ids.setdefault(s, v)
-        jid = next((f"{s}-{ids[s]}" for s in JID_ORDER if s in ids), members[0].replace(":", "-"))
         for m in members:
             jid_of[m] = jid
         best = max(recs, key=lambda r: ("hls" in r["ids"], r["docs"], -len(r["name"])))

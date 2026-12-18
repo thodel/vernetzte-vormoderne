@@ -98,7 +98,9 @@ def test_list_keeps_the_contract(source):
 
 def test_nothing_protected_is_listed():
     q = {json.loads(x)["extra"]["volume"] for x in (NORM / "qsg" / "documents.jsonl").open()}
-    assert all(v.startswith("QSG_AF_") for v in q), "no volume of the Neue Folge"
+    free = {"QSG_NF_I_1", "QSG_NF_I_2", "QSG_NF_II_1", "QSG_NF_II_2", "QSG_NF_III_5", "QSG_NF_III_6"}   # qsg_print#4
+    assert all(v.startswith("QSG_AF_") or v in free for v in q), "no protected volume of the Neue Folge"
+    assert free <= q
     assert not q & {"QSG_AF_15_2", "QSG_AF_11", "QSG_AF_12", "QSG_AF_19"}
     for x in (NORM / "bullinger" / "documents.jsonl").open():
         assert json.loads(x)["regest"] is None, "Bullinger Digital: no regest and no text"

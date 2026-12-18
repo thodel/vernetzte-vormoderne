@@ -43,6 +43,14 @@ Umgekehrt geht das nicht, ohne dass jemand eine Zusammenführung zurücknimmt.
 - **Joint-Id:** Die gemeinsame Person trägt die Id des am breitesten geteilten Normdatums:
   HLS vor GND, Wikidata, SSRQ, Bullinger, GeoNames. Sonst gilt die Id ihres ersten Datensatzes. Damit
   bleibt die Joint-Id stabil, solange sich die Normdaten nicht ändern.
+- **Eindeutig auch bei einem Konflikt:** Wird eine Zusammenführung abgelehnt, tragen zwei Personen oder
+  Orte dieselbe HLS-Id, etwa ein Familienartikel, den Bullinger mehreren Familienmitgliedern gibt, oder
+  Bern als Stadt und als Ort des St. Galler Registers mit zwei SSRQ-Ids. Bis 18.12.2026 bekamen dann
+  beide dieselbe Joint-Id: 12 Personen und 13 Orte, ihre Seiten überschrieben sich und die
+  Konflikt-Kante zwischen ihnen fiel weg. Jetzt behält die Id, wer mehr Quellen und Datensätze hat; die
+  anderen nehmen ihre nächste eigene Id (GND, Wikidata, SSRQ, Bullinger), die keine andere Person als
+  erste hat, sonst die Id ihres ersten Datensatzes. Dabei bekamen 16 Personen und 13 Orte eine neue Id
+  (z. B. Bern des St. Galler Registers `ssrq-loc008425`, Heinrich von Ulm d.Ä. `bullinger-P2300`).
 
 ## Ausgaben
 

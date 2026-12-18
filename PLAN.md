@@ -52,9 +52,10 @@ veröffentlichten Biografien sind entfernt. Ursachen behoben, zweites Modell als
 - Dodis (aus dem Bestandsgraphen);
 - weitere Missiven-Bestände.
 
-Eingebaut: Berner Turmbücher; am 17.12.2026 die **QSG, Alte Folge** (7 021 Personen, 2 640 Orte; Register am Abend zweimal erneuert: gleichnamige Orte wie Bremen oder Matt/Zermatt getrennt, Orte, die mit ihrer Region verknüpft waren, wie Antwerpen → Belgien, berichtigt). Damit stehen
-576 Personen (vorher 492) und 398 Orte (vorher 185) in mehreren Quellen. Alle Zusammenführungen von Personen
-mit der QSG wurden durchgelesen; vier beruhten auf falschen HLS-Nummern der anderen Quellen und sind in
+Eingebaut: Berner Turmbücher; am 17.12.2026 die **QSG, Alte Folge** (7 021 Personen, 2 640 Orte; Register am Abend zweimal erneuert: gleichnamige Orte wie Bremen oder Matt/Zermatt getrennt, Orte, die mit ihrer Region verknüpft waren, wie Antwerpen → Belgien, berichtigt); am 18.12.2026 die ersten sechs gemeinfreien Bände der **Neuen Folge** (NF I/1–2 Brennwald,
+II/1–2 Waldmann, III/5–6 Schiner; QSG nun 10 599 Personen, 3 784 Orte, 7 578 Dokumente). Damit stehen
+599 Personen (vorher 492) und 538 Orte (vorher 185) in mehreren Quellen. Alle Zusammenführungen von Personen
+mit der QSG wurden durchgelesen (mit der Neuen Folge drei in qsg_print gesperrt: jüngere Namensvettern in NF II/2); vier beruhten auf falschen HLS-Nummern der anderen Quellen und sind in
 `config/id_sperren.tsv` gesperrt. Von den Kanten wurde nur eine Stichprobe gelesen.
 
 Dazu eine Konkordanz der Dokumente (thodel/ssrq_print#11) und Missiven ↔ Stücke (#12).

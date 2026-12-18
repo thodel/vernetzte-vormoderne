@@ -180,10 +180,9 @@ def entities(no: dict[str, int]) -> dict:
             got = sorted({no[d] for m in j["members"] for d in named.get(m, ()) if d in no})
             if not got:
                 continue
-            key, n = j["jid"], 1
-            while key in seen:              # links/*.jsonl give 25 jids twice (one HLS id, two entries): keep both
-                n += 1
-                key = f"{j['jid']}~{n}"
+            key = j["jid"]
+            if key in seen:
+                raise ValueError(f"{kind}: jid {key} twice in links/{kind}.jsonl (vv.link gives each entity its own)")
             seen.add(key)
             chunks[hashlib.sha1(key.encode()).hexdigest()[:2]][key] = [j["label"], short, got]
             letter = fold(j["label"])[:1]
