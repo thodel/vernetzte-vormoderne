@@ -38,6 +38,13 @@ Textstelle (9 beides), die übrigen 379 hat bisher nichts verbunden.
 | EA – QSG | 5 | 9 | 33 |
 | übrige | 30 | 4 | 55 |
 
+## Auf der Karte
+
+`vv.docmap site` liest die Liste und schreibt die Stufe in jede Linie der Dokumentkarte (`dokumente.html`). Die Auswahl
+«Linien: dasselbe Dokument, nach Stufe» färbt die 3 237 Paare nach Stufe; das Blatt eines Dokuments nennt bei jedem
+Gegenstück die Stufe. Die 379 Paare, die nichts sonst verbindet, bekommen eine eigene Art: «gleicher Tag (Vorschlag)»,
+mit der inhaltlichen Nähe. Die Tabelle unter der Karte zählt die Stufen je Quellenpaar.
+
 ## Warum diese Schwellen
 
 **Gleiches Datum mit gemeinsamen Personen oder Orten trägt nicht.** Von den 712 Paaren mit gleichem Tagesdatum, die
@@ -75,4 +82,5 @@ Königsfelden und in der SSRQ Aargau.
 
 ```bash
 python -m vv.samedoc        # -> links/same_documents.csv (auch `make samedoc`); braucht vv.embed inhalt und vv.docmap layout/place
+python -m vv.docmap site    # danach: Stufen und neue Linien auf die Karte
 ```

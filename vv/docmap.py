@@ -9,8 +9,9 @@ site/data/dok/ (numbers little-endian, documents always in the order of vv.neigh
   stand.json    sources, kinds, languages, names of the groups, matrix of the links, figures of the check
   punkte.bin    6 bytes per document: source, kind, language, 0 (uint8 each), year (int16, 0 = none)
   <set>.bin     12 bytes per document: x, y (map), x, y, z (space), group (uint16 each; x = 65535: not on this map)
-  linien.bin    12 bytes per link: a, b (uint32), kind (uint8, KINDS), share of the shorter text in % (uint8),
-                1 = the editors refer to it as well (uint8), 0
+  linien.bin    12 bytes per link: a, b (uint32), kind (uint8, KINDS), share of the shorter text in % (uint8; for
+                «gleicher Tag» the cosine in %), 1 = the editors refer to it as well (uint8),
+                the same document by vv.samedoc (uint8, 1 + index in GRADES, 0 = not listed)
   n/<letter>.json  persons and places of the joint index that documents name:
                 [jid, label, years, "p"/"o", number of documents, sources]
   e/<xx>.json   {jid: [label, "p"/"o", [numbers of the documents]]}, xx = the first two hex digits of sha1(jid), as
@@ -48,8 +49,11 @@ REGIONS = 80        # the flat map is cut into so many regions, each named by it
 CORE, PULL = .95, .6
 LIFT = 1.9          # a word names a group only if it is this much more frequent there
 #: kinds of lines, in the order of the site (docs/aehnlichkeit.md, «Arten der Linien»)
-KINDS = ("dasselbe Stück", "gleicher Text", "gleiche Textstelle", "Verweis der Herausgeber", "gleiche Sache?")
-SAME_PIECE, SAME_TEXT, PASSAGE, REFERENCE, MATTER = range(5)
+KINDS = ("dasselbe Stück", "gleicher Text", "gleiche Textstelle", "Verweis der Herausgeber", "gleiche Sache?",
+         "gleicher Tag")
+SAME_PIECE, SAME_TEXT, PASSAGE, REFERENCE, MATTER, SAME_DAY = range(6)
+SAME = LINKS / "same_documents.csv"   # vv.samedoc: the same document in two sources, by grade
+GRADES = ("sicher", "wahrscheinlich", "möglich")
 SIMILAR = .75       # gleiche Sache?: each the other's nearest from another source, cosine at least this,
 NEAR_YEARS = 1      # and dated no more than this many years apart
 NEAR_SAME, NEAR_OTHER = 5, 5
@@ -238,6 +242,25 @@ def entities(no: dict[str, int]) -> dict:
 
 # ------------------------------------------------------------------ site data
 
+def same_documents(no: dict[str, int], said: set, lines: dict) -> dict[tuple[int, int], int]:
+    """Grades of vv.samedoc for the pairs (1 + index in GRADES). A pair without a line yet gets one of its own
+    kind: the same day and content alike (the other evidence already draws a line)."""
+    if not SAME.exists():
+        print("no links/same_documents.csv: run python -m vv.samedoc")
+        return {}
+    out = {}
+    for r in csv.DictReader(SAME.open()):
+        if r["a"] not in no or r["b"] not in no:
+            continue
+        a, b = sorted((no[r["a"]], no[r["b"]]))
+        out[a, b] = GRADES.index(r["stufe"]) + 1
+        if (a, b) not in lines:
+            if "tag" not in r["belege"].split():
+                raise ValueError(f"{r['a']} {r['b']}: listed as {r['belege']} but without a line on the map")
+            lines[a, b] = (SAME_DAY, round(float(r["cos"]) * 100), int(tuple(sorted((r["a"], r["b"]))) in said))
+    return out
+
+
 def prefix(urls: list[str]) -> str:
     a, b = min(urls), max(urls)
     n = next((i for i, (p, q) in enumerate(zip(a, b, strict=False)) if p != q), len(a))
@@ -289,13 +312,18 @@ def site() -> None:
         a, b = sorted((no[p[0]], no[p[1]]))
         if docs[a]["source"] != docs[b]["source"]:
             lines.setdefault((a, b), (REFERENCE, 0, 1))
-    matrix = defaultdict(lambda: [0] * (len(KINDS) + 1))     # last: found in the text, and no editor refers to it
+    same = same_documents(no, said, lines)
+    # per pair of sources: the kinds, then the grades of vv.samedoc, last: found in the text and no editor refers to it
+    matrix = defaultdict(lambda: [0] * (len(KINDS) + len(GRADES) + 1))
     out = np.zeros(len(lines), [("a", "<u4"), ("b", "<u4"), ("k", "u1"), ("p", "u1"), ("e", "u1"), ("o", "u1")])
     for i, ((a, b), (k, p, e)) in enumerate(sorted(lines.items())):
-        out[i] = (a, b, k, p, e, 0)
+        g = same.get((a, b), 0)
+        out[i] = (a, b, k, p, e, g)
         m = matrix["|".join(sorted((docs[a]["source"], docs[b]["source"]), key=src.index))]
         m[k] += 1
-        m[-1] += int(k not in (REFERENCE, MATTER) and not e)
+        if g:
+            m[len(KINDS) + g - 1] += 1
+        m[-1] += int(k not in (REFERENCE, MATTER, SAME_DAY) and not e)
     (DEST / "linien.bin").write_bytes(out.tobytes())
 
     near = {}
@@ -324,7 +352,7 @@ def site() -> None:
         "stand": stamp.hexdigest()[:10], "n": n, "chunk": CHUNK, "lines": len(out),
         "sources": [{"id": s, "short": cfg[s].get("short", s), "title": cfg[s]["title"], "url": start[s],
                      "n": sum(d["source"] == s for d in docs)} for s in src],
-        "kinds": kinds, "langs": langs, "sets": sets, "matrix": matrix, "lineKinds": KINDS,
+        "kinds": kinds, "langs": langs, "sets": sets, "matrix": matrix, "lineKinds": KINDS, "grades": GRADES,
         "named": named}, ensure_ascii=False, separators=(",", ":")))
     size = sum(p.stat().st_size for p in Path(DEST).rglob("*") if p.is_file())
     print(f"site/data/dok: {n} documents, {len(out)} lines, {size / 1e6:.1f} MB")

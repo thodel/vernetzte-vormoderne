@@ -25,7 +25,6 @@ from vv.docmap import NEAR_YEARS, matter
 from vv.neighbours import documents, explicit, whole
 
 SAME_DAY_COS = .75      # same day: 24 of 29 sampled pairs above it were the same document (docs/dasselbe.md)
-GRADES = ("sicher", "wahrscheinlich", "möglich")
 FIELDS = ["a", "b", "stufe", "belege", "tage", "cos"]
 
 

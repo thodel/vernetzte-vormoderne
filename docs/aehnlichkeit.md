@@ -67,20 +67,24 @@ Gleicher Wortlaut (`docs/textstellen.md`) ist nicht immer dasselbe Stück. Geles
 | gleicher Wortlaut, eine Quelle, gleiches Jahr | 20 | 6 dasselbe, 7 Parallelurkunde oder Formular, 4 übernommene Stelle, 3 Formel |
 | gleicher Wortlaut, eine Quelle, verschiedene Jahre | 25 | gemischt: Fassungen eines Rechtsbuchs, etwa 6 Formularbriefe, Erneuerungen, Bestätigungen mit Insert |
 
-Daraus die fünf Arten der Linien (`KINDS` in `vv/docmap.py`):
+Daraus die sechs Arten der Linien (`KINDS` in `vv/docmap.py`; Zahlen vom 18.12.2026):
 
 | Art | Regel | Linien |
 |---|---|---|
-| dasselbe Stück | gleicher Wortlaut, zwei Quellen, höchstens ein Jahr auseinander | 1 459 |
-| gleicher Text | gleicher Wortlaut sonst: Abschrift, Fassung, Erneuerung oder Formular, maschinell nicht zu trennen | 2 481 |
-| gleiche Textstelle | ein gemeinsamer Abschnitt | 12 161 |
-| Verweis der Herausgeber | nur die Edition verbindet die beiden | 3 845 |
-| gleiche Sache? (Vorschlag) | zwei Quellen, gegenseitig der nächste Nachbar nach Inhalt, Kosinus ≥ 0,75, höchstens ein Jahr auseinander, noch nicht anders verbunden | 732 |
+| dasselbe Stück | gleicher Wortlaut, zwei Quellen, höchstens ein Jahr auseinander | 1 472 |
+| gleicher Text | gleicher Wortlaut sonst: Abschrift, Fassung, Erneuerung oder Formular, maschinell nicht zu trennen | 2 505 |
+| gleiche Textstelle | ein gemeinsamer Abschnitt | 12 270 |
+| Verweis der Herausgeber | nur die Edition verbindet die beiden | 3 846 |
+| gleiche Sache? (Vorschlag) | zwei Quellen, gegenseitig der nächste Nachbar nach Inhalt, Kosinus ≥ 0,75, höchstens ein Jahr auseinander, noch nicht anders verbunden | 758 |
+| gleicher Tag (Vorschlag) | zwei Quellen, gleiches Tagesdatum, Kosinus nach Inhalt ≥ 0,75, noch nicht anders verbunden ([dasselbe.md](dasselbe.md)) | 379 |
 
 Für die Vorschläge wurden 30 gegenseitig nächste Paare mit Kosinus ≥ 0,75 ohne Rücksicht auf das Jahr gelesen: 11 dasselbe
 Stück, 1 gleiche Angelegenheit, 6 nur gleiches Thema, 12 nichts. Mit der Jahresbedingung (30 gelesen): etwa 18 dasselbe
 Stück, 9 dieselbe Angelegenheit, 3 schwach oder nichts. Deshalb die Jahresbedingung, und deshalb bleibt die Linie ein
 Vorschlag, der erst angezeigt wird, wenn man ihn wählt. Die Zahlen sind Lesungen von Claude, nicht von Fachleuten.
+
+Unabhängig von der Art trägt jede Linie die Stufe aus [dasselbe.md](dasselbe.md), wenn das Paar dort steht (sicher,
+wahrscheinlich, möglich). Die Auswahl «dasselbe Dokument» zeigt die Linien nach dieser Stufe statt nach der Art.
 
 ### Person oder Ort
 

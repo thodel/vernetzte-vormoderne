@@ -2,6 +2,7 @@
 import json
 
 import numpy as np
+import pytest
 
 from vv import docmap, embed, neighbours
 
@@ -90,9 +91,10 @@ def test_named_persons_and_places_point_to_existing_documents():
         return
     s = json.loads((docmap.DEST / "stand.json").read_text())
     assert len(s["lineKinds"]) == len(docmap.KINDS)
-    assert all(len(m) == len(docmap.KINDS) + 1 for m in s["matrix"].values())
-    kinds = np.frombuffer((docmap.DEST / "linien.bin").read_bytes(), np.uint8).reshape(-1, 12)[:, 8]
-    assert kinds.max() < len(docmap.KINDS)
+    assert all(len(m) == len(docmap.KINDS) + len(docmap.GRADES) + 1 for m in s["matrix"].values())
+    lines = np.frombuffer((docmap.DEST / "linien.bin").read_bytes(), np.uint8).reshape(-1, 12)
+    assert lines[:, 8].max() < len(docmap.KINDS) and lines[:, 11].max() <= len(docmap.GRADES)
+    assert (lines[lines[:, 8] == docmap.SAME_DAY, 11] > 0).all()        # a line of its own only for a listed pair
     listed = {r[0]: r for f in (docmap.DEST / "n").glob("*.json") for r in json.loads(f.read_text())}
     chunks = {j: e for f in (docmap.DEST / "e").glob("*.json") for j, e in json.loads(f.read_text()).items()}
     assert listed.keys() == chunks.keys() and len(listed) == s["named"]["persons"] + s["named"]["places"]
@@ -118,3 +120,22 @@ def test_new_documents_are_set_into_the_layout_and_the_names_stay(tmp_path, monk
     assert z["group"][3] == 1 and z["flat"][3].tolist() == [10., 0.]
     assert z["flat"][:3].tolist() == old["flat"].tolist()
     assert json.loads(names.read_text())["inhalt"]["stand"] == docmap.cut(z["group"])
+
+
+def test_same_documents_get_their_grade_and_a_line_only_if_they_had_none(tmp_path, monkeypatch):
+    same = tmp_path / "same.csv"
+    same.write_text("a,b,stufe,belege,tage,cos\n"
+                    "ea:1,ssrq:1,sicher,herausgeber,0,0.9\n"
+                    "ea:2,ssrq:2,wahrscheinlich,tag,0,0.81\n"
+                    "ea:3,qw:3,wahrscheinlich,tag inhalt,0,0.8\n"
+                    "ea:9,qw:9,möglich,inhalt,,0.8\n")             # not among the documents: left out
+    monkeypatch.setattr(docmap, "SAME", same)
+    no = {"ea:1": 0, "ssrq:1": 1, "ea:2": 2, "ssrq:2": 3, "ea:3": 4, "qw:3": 5}
+    lines = {(0, 1): (docmap.REFERENCE, 0, 1), (4, 5): (docmap.MATTER, 0, 0)}
+    got = docmap.same_documents(no, {("ea:2", "ssrq:2")}, lines)
+    assert got == {(0, 1): 1, (2, 3): 2, (4, 5): 2}
+    assert lines[0, 1] == (docmap.REFERENCE, 0, 1) and lines[4, 5] == (docmap.MATTER, 0, 0)
+    assert lines[2, 3] == (docmap.SAME_DAY, 81, 1)
+    same.write_text("a,b,stufe,belege,tage,cos\nea:1,qw:3,möglich,inhalt,,0.8\n")
+    with pytest.raises(ValueError):                                     # only «tag» may come without a line
+        docmap.same_documents(no, set(), {})
