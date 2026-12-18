@@ -38,19 +38,24 @@ Zählungen, Verworfenes mit Grund).
 4. Dazu kommen Auswertungen von `ea_print`: Sachartikel und Abschied, SSRQ → EA, gleicher Text, e-periodica ↔ EA.
 5. `vv/refs/site.py` schreibt die Daten der Seite `verweise.html`.
 
-### Stand 17.12.2026
+### Stand 18.12.2026
 
-100 088 Verweise; davon sind 31 572 die EA-internen Verbindungen von Sachartikel und
+100 983 Verweise; davon sind 31 572 die EA-internen Verbindungen von Sachartikel und
 Abschied, die auf der Seite erst der Filter «Art» zuschaltet. Ohne sie und ohne Verweise innerhalb desselben Bandes zeigt die
-Seite 49 736.
+Seite 50 631.
 
 | von \ nach | SSRQ | EA | QW | QSG | Zeitschriften | weitere Werke |
 |---|---:|---:|---:|---:|---:|---:|
-| SSRQ | 12 424 | 5 973 | 489 | 86 | 1 486 | 6 014 |
+| SSRQ | 12 424 | 5 973 | 489 | 86 | 1 486 | 6 503 |
 | EA | 14 | 31 572 | 2 | – | 494 | 284 |
-| QW | 30 | 371 | 10 903 | 532 | 2 977 | 8 673 |
-| QSG | – | 801 | – | 1 706 | 1 679 | 2 758 |
+| QW | 30 | 371 | 10 903 | 532 | 2 977 | 8 678 |
+| QSG | – | 801 | – | 1 706 | 1 679 | 3 159 |
 | Zeitschriften | – | 10 820 | – | – | – | – |
+
+Neu am 18.12.2026: 895 Verweise auf Werke aus der Siglen-Zuweisung (Topographischer Atlas 389, Feller 186, Dierauer 160,
+Thurgauisches Urkundenbuch 125 mit Link auf den Band, URZH 35); sonst unverändert. Die SSRQ-Seiten enthalten Stücke, deren
+Namen sich nur in der Gross-/Kleinschreibung unterscheiden (BE I/6.1 9A/9a usw.): auf einem Mac den Checkout auf einem
+Volume mit Unterscheidung von Gross-/Kleinschreibung anlegen, sonst fehlen Stücke.
 
 Geprüft:
 - Alle 27 811 Stücke und alle Bände haben eine Seite; in einer Stichprobe von 6 000 Verweisen fehlte kein Anker.

@@ -252,7 +252,16 @@ def collect() -> dict:
                 if "cite" in r:
                     c = r["cite"]
                     if c.ed == "werk":
-                        add(p.id, c.key, "stelle", r["art"], "muster", r["raw"])
+                        add(
+                            p.id,
+                            c.key,
+                            "stelle",
+                            r["art"],
+                            "muster",
+                            r["raw"],
+                            None,
+                            band_url(werke.get(c.key), c.place),
+                        )
                         continue
                     anker = ""
                     if c.part and c.page and (i := EDS["qsg"].page_index(c.vols[0], c.part).get(c.page)) is not None:
@@ -305,6 +314,18 @@ def collect() -> dict:
         uniq.append(x)
     write(uniq, vols, stand)
     return stand
+
+
+VOLUME = re.compile(r"(?:Bd\.? ?|Band )?([IVX]+)\b")
+
+
+def band_url(work: dict | None, place: str) -> str:
+    """The digital copy of the volume cited («UB TG VI, Nr. 2606» → volume VI), from the column baende of werke.tsv."""
+    m = VOLUME.match(place or "")
+    if not work or not m:
+        return ""
+    urls = dict(x.split("=", 1) for x in (work.get("baende") or "").split("|") if "=" in x)
+    return urls.get(m[1], "")
 
 
 def ssrq_id(page: str) -> str:

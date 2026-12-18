@@ -199,7 +199,9 @@ bmb-002,zeitschrift,Bündner Monatsblatt,Bündner Monatsblatt,zeitschrift,https:
 boehmer,werk,"Böhmer, Fontes","J. F. Böhmer, Fontes rerum Germanicarum",edition,
 bub,werk,Bündner UB,Bündner Urkundenbuch,edition,
 csg,werk,Chart. Sangall.,Chartularium Sangallense,edition,
+dierauer,werk,Dierauer,"Johannes Dierauer, Geschichte der schweizerischen Eidgenossenschaft, 5 Bde., Gotha 1887–1917 (Auflagen bis 1924, Seitenzahlen verschieden)",literatur,https://archive.org/search?query=creator%3ADierauer+title%3A%28Geschichte+der+schweizerischen+Eidgenossenschaft%29
 egli,werk,"Egli, Actens.","E. Egli, Actensammlung zur Geschichte der Zürcher Reformation",edition,
+feller,werk,Feller,"Richard Feller, Geschichte Berns, 4 Bde., Bern 1946–1960 (Archiv des Historischen Vereins des Kantons Bern)",literatur,https://doi.org/10.5169/seals-370975
 frb,werk,FRB,Fontes rerum Bernensium. Berns Geschichtsquellen,edition,https://www.digibern.ch/katalog/fontes-rerum-bernensium
 genhdb,werk,Gen. Hdb.,Genealogisches Handbuch zur Schweizer Geschichte,literatur,
 gfr,zeitschrift,Gfr.,Der Geschichtsfreund. Mitteilungen des Historischen Vereins der fünf Orte,zeitschrift,https://www.e-periodica.ch/digbib/volumes?UID=gfr-001
@@ -238,10 +240,11 @@ szg-003,zeitschrift,Anzeiger (1860–1868),Anzeiger für schweizerische Geschich
 szg-005,zeitschrift,ZSG,Zeitschrift für schweizerische Geschichte,zeitschrift,https://www.e-periodica.ch/digbib/volumes?UID=szg-005
 szg-006,zeitschrift,SZG,Schweizerische Zeitschrift für Geschichte,zeitschrift,https://www.e-periodica.ch/digbib/volumes?UID=szg-006
 thommen,werk,Thommen,"R. Thommen, Urkunden zur Schweizer Geschichte aus österreichischen Archiven",edition,
+topatlas,werk,Top. Atlas,"Topographischer Atlas der Schweiz (Siegfriedkarte), 1870–1949",karte,https://www.swisstopo.admin.ch/de/digitale-siegfriedkarte
 tra-001,zeitschrift,traverse,traverse,zeitschrift,https://www.e-periodica.ch/digbib/volumes?UID=tra-001
 trouillat,werk,Trouillat,"J. Trouillat, Monuments de l'histoire de l'ancien évêché de Bâle",edition,
 tschudi,werk,Tschudi,"Aegidius Tschudi, Chronicon Helveticum",chronik,
-tub,werk,Thurg. UB,Thurgauisches Urkundenbuch,edition,
+tub,werk,Thurg. UB,Thurgauisches Urkundenbuch,edition,https://hvtg.ch/
 ubaub,werk,App. UB,Appenzeller Urkundenbuch,edition,
 ubberom,werk,UB Beromünster,Urkundenbuch des Stiftes Beromünster,edition,
 ubbs,werk,UB Basel,Urkundenbuch der Stadt Basel,edition,
@@ -250,6 +253,7 @@ ubsg,werk,UB St. Gallen,Urkundenbuch der Abtei Sanct Gallen (Wartmann u. a.),edi
 ubso,werk,UB Solothurn,Solothurner Urkundenbuch,edition,
 ubzg,werk,UB Zug,Urkundenbuch von Stadt und Amt Zug,edition,
 ubzh,werk,UB Zürich,Urkundenbuch der Stadt und Landschaft Zürich,edition,
+urzh,werk,URZH,"Urkundenregesten des Staatsarchivs des Kantons Zürich 1336–1460, 7 Bde., Zürich 1987–2007",regesten,https://www.archives-quickaccess.ch/search/stazh/urkunden
 wegelin,werk,Wegelin,"K. Wegelin, Die Regesten der Benediktiner-Abtei Pfävers und der Landschaft Sargans",regesten,
 wirt,werk,Wirt. UB,Wirtembergisches Urkundenbuch,edition,
 x-urkunden-der-historischen-abteilung-des,werk,Urkunden der historischen Abteilung des ,"Urkunden der historischen Abteilung des Stadtarchivs Thun (e-rara), S. 171",literatur,https://www.e-rara.ch/bes_1/content/pageview/15651751

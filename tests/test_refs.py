@@ -171,3 +171,16 @@ def test_abbreviation_list_is_no_reference():
     t = "*JbSG – Jahrbuch für schweizerische Geschichte. 45 Bde. 1876–1920.* Zürich."
     assert not list(read.works(t))
     assert list(read.works("vgl. Jahrbuch für schweizerische Geschichte 45, S. 12"))
+
+
+def test_volume_links_of_works():
+    from vv.refs.collect import band_url
+
+    tub = next(w for w in read.work_list() if w["key"] == "tub")
+    c = one(read.works("Druck: UB TG VI Nr. 2606 S. 177."))
+    assert c.key == "tub"
+    assert band_url(tub, c.place).endswith("Urkundenbuch_Bd_6.pdf")
+    assert band_url(tub, "S. 12") == ""
+    assert [x.key for x in read.works("DIERAUER II 298f. FELLER I 419.")] == ["dierauer", "feller"]
+    assert one(read.works("westlich von Zell (Top. Atlas, Blatt 68)")).place == "68"
+    assert one(read.works("URZH VI, 7316; 7318")).key == "urzh"

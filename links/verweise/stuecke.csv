@@ -4128,6 +4128,7 @@ BE_I_11/192,192,"Verkommnis der zwölf Orte gegen Pensionen, Reislaufen, Werben 
 BE_I_11/193,193,Reislaufen und Pensionen verboten (Könizer Auflauf).,1513,v/BE_I_11/d/193.html
 BE_I_11/195,195,Ordnung und satzung der pensionen und reyßgeloͤufen.,1529,v/BE_I_11/d/195.html
 BE_I_11/196,196,Instruction der recruecammer.,1689,v/BE_I_11/d/196.html
+BE_I_11/197,197,Werbungen in fremde Dienste verboten.,1695,v/BE_I_11/d/197.html
 BE_I_11/199,199,Werbungen.,1701,v/BE_I_11/d/199.html
 BE_I_11/206,206,"Gesaz, wie in fällen, da um neüe volks-aufbrüch und capitulationen, oder um ertheilung von recrues für unadvouirte regimenter und compagnies",1766,v/BE_I_11/d/206.html
 BE_I_11/23,23,Kriegsordnung.,1487,v/BE_I_11/d/23.html
@@ -4148,6 +4149,7 @@ BE_I_11/66,66,Defensionale von Wyl.,1647,v/BE_I_11/d/66.html
 BE_I_11/67,67,Waffenausbildung - Exercitium.,1650,v/BE_I_11/d/67.html
 BE_I_11/7,7,Militärjustiz (Gwaltpatent herrn venner Frischings).,1653,v/BE_I_11/d/7.html
 BE_I_11/74,74,Reiterei gemäß Eidgenössischem Defensionale.,1668,v/BE_I_11/d/74.html
+BE_I_11/8,8,Der herren veldt-kriegsrähten patent.,1655,v/BE_I_11/d/8.html
 BE_I_11/81,81,Beschaffung von Geschützen.,1698,v/BE_I_11/d/81.html
 BE_I_11/83,83,Neüwer artikelsbrief.,1711,v/BE_I_11/d/83.html
 BE_I_11/89,89,Wie mrgh underthanen zuͦ bewehren sein wollen - Uniform.,1712,v/BE_I_11/d/89.html
@@ -5110,6 +5112,7 @@ BE_I_4.2/192a,192a,Fortbestand des Bundes der Städte Bern und Fryburg mit Savoy
 BE_I_4.2/192aa,192aa,Landmarchen zwischen Albligen und Überstorf.,1538,v/BE_I_4.2/d/192aa.html
 BE_I_4.2/192b,192b,Erster Frieden von St. Julien und Schiedsspruch von Payerne.,1530,v/BE_I_4.2/d/192b.html
 BE_I_4.2/192bb,192bb,Bern und Fryburg verständigen sich wegen Übernahme der auf dem eingenommenen Land haftenden Schulden.,1538,v/BE_I_4.2/d/192bb.html
+BE_I_4.2/192c,192c,Ordnung des neugewonnenen Landes.,1536,v/BE_I_4.2/d/192c.html
 BE_I_4.2/192d,192d,Vertrag mit Frankreich wegen der Kirchengüter in der Waadt.,1539,v/BE_I_4.2/d/192d.html
 BE_I_4.2/192dd,192dd,"Consensus über kirchliche Verhältnisse in den gemeinen Herrschaften Murten, Grandson und Echallens (Tscherlitz).",1554,v/BE_I_4.2/d/192dd.html
 BE_I_4.2/192f,192f,«Lausanner Vertrag» zwischen Bern und Savoyen.,1564,v/BE_I_4.2/d/192f.html
@@ -5176,6 +5179,7 @@ BE_I_4.2/196,196,Bern und das Fürstbistum Basel.,1532,v/BE_I_4.2/d/196.html
 BE_I_4.2/196b,196b,Marchen zwischen Tessenberg und Lignières; Pfändungsordnung.,1535,v/BE_I_4.2/d/196b.html
 BE_I_4.2/196c,196c,Hohe Gerichtsbarkeit auf dem Tessenberg; Gefängnis.,1560,v/BE_I_4.2/d/196c.html
 BE_I_4.2/196e,196e,Burgrecht mit Neuenstadt erneuert.,1633,v/BE_I_4.2/d/196e.html
+BE_I_4.2/196g,196g,Nidauer Vertrag betr. das Münstertal.,1706,v/BE_I_4.2/d/196g.html
 BE_I_4.2/196h,196h,Arberger Vertrag betr. das Münstertal.,1711,v/BE_I_4.2/d/196h.html
 BE_I_4.2/196i,196i,Neuenstadter Vertrag betr. Marchen des Tessenbergs.,1711,v/BE_I_4.2/d/196i.html
 BE_I_4.2/196k,196k,Verträge von Büren und Reiben betr. Biel und Erguel.,1731,v/BE_I_4.2/d/196k.html
@@ -5204,11 +5208,13 @@ BE_I_4.2/199f,199f,Bekämpfung des Räubergesindels und der Bettler.,1753,v/BE_I
 BE_I_4.2/199h,199h,Zugrecht.,1779,v/BE_I_4.2/d/199h.html
 BE_I_4.2/2,2,Lehenbrief über die Reichslehen des Hauses Köniz.,1558,v/BE_I_4.2/d/2.html
 BE_I_4.2/2-11,2,Burgrechtbrief.,1577,v/BE_I_4.2/d/2-11.html
+BE_I_4.2/2-14,2,1589 und 1602.,1589,v/BE_I_4.2/d/2-14.html
 BE_I_4.2/2-15,2,Kapitulation.,1714,v/BE_I_4.2/d/2-15.html
 BE_I_4.2/2-2,2,"Bern kauft die Rechte, die St. Peter zustanden.",1557,v/BE_I_4.2/d/2-2.html
 BE_I_4.2/2-4,2,Münzwürdigung.,1579,v/BE_I_4.2/d/2-4.html
 BE_I_4.2/2-5,2,Verwaltung der gemeinen Vogteien.,1653,v/BE_I_4.2/d/2-5.html
 BE_I_4.2/2-6,2,Eidgenössisches Defensional.,1668,v/BE_I_4.2/d/2-6.html
+BE_I_4.2/2-7,2,1613.,1613,v/BE_I_4.2/d/2-7.html
 BE_I_4.2/200a,200a,Marchen zwischen Herrschaft Erlach und gemeiner Herrschaft Murten.,1575,v/BE_I_4.2/d/200a.html
 BE_I_4.2/200b,200b,Abzug.,1601,v/BE_I_4.2/d/200b.html
 BE_I_4.2/200c,200c,Marchen zu Albligen.,1645,v/BE_I_4.2/d/200c.html
@@ -5239,6 +5245,7 @@ BE_I_4.2/204a,204a,"Die evangelischen Orte werden in den Frieden zu Westminster,
 BE_I_4.2/204b,204b,Zollvertrag der Eidgenossenschaft mit Österreich.,1654,v/BE_I_4.2/d/204b.html
 BE_I_4.2/204c,204c,Allianzvertrag zwischen dem König von Frankreich und dem Fürsten von Neuenburg anerkennt die Burgrechte Neuenburgs.,1657,v/BE_I_4.2/d/204c.html
 BE_I_4.2/204d,204d,Bund der Eidgenössischen Orte mit Frankreich.,1663,v/BE_I_4.2/d/204d.html
+BE_I_4.2/204e,204e,Kapitulation des Erlachschen Regiments.,1671,v/BE_I_4.2/d/204e.html
 BE_I_4.2/204f,204f,Friedensverträge von Nimwegen beziehen sich auch auf die Eidgenossen.,1678,v/BE_I_4.2/d/204f.html
 BE_I_4.2/204g,204g,Vergleich mit Österreich über die Gerichtsbarkeit auf dem Bodensee.,1685,v/BE_I_4.2/d/204g.html
 BE_I_4.2/204h,204h,Kapitulation und Vereinigung evangelischer Stände mit dem König von England.,1690,v/BE_I_4.2/d/204h.html
@@ -5253,6 +5260,7 @@ BE_I_4.2/204q,204q,Erklärung Ludwigs XV. betr. die Kopfsteuer der Schweizerisch
 BE_I_4.2/204r,204r,Bündnis der Eidgenossenschaft mit Ludwig XVI. von Frankreich.,1777,v/BE_I_4.2/d/204r.html
 BE_I_4.2/205,205,"Abdikationsurkunde von Schultheiß, kleinem und großem Rat und Abgeordneten der Städte des Standes Bern.",1798,v/BE_I_4.2/d/205.html
 BE_I_4.2/3,3,Kaufbrief um das Haus Sumiswald.,1698,v/BE_I_4.2/d/3.html
+BE_I_4.2/3-10,3,Aufhebung der Abzugsrechte.,1775,v/BE_I_4.2/d/3-10.html
 BE_I_4.2/3-3,3,Eidgenössisches Schirmwerk.,1702,v/BE_I_4.2/d/3-3.html
 BE_I_4.2/3-6,3,Kirchendisziplin im Bucheggberg.,1651,v/BE_I_4.2/d/3-6.html
 BE_I_4.2/3-7,3,in der Are bei Flumental.,1583,v/BE_I_4.2/d/3-7.html
@@ -5464,12 +5472,14 @@ BE_I_5/x-5,ϑ,Amtseid.,1464,v/BE_I_5/d/x-5.html
 BE_I_5/x-7,Β,Verrechnungspflicht nur für Bußen über 3 Pfund.,1534,v/BE_I_5/d/x-7.html
 BE_I_6.1/10b,10b,"Papst Felix erlaubt den Bernern und Solothurnern, an Fasttagen Butter zu genießen.",1449,v/BE_I_6.1/d/10b.html
 BE_I_6.1/11a,11a,Bittschrift Berns an Papst Martin V. um Ablaßbewilligung.,1418,v/BE_I_6.1/d/11a.html
+BE_I_6.1/11d,11d,Ablaß zu Gunsten des St. Antonien-Hauses.,1471,v/BE_I_6.1/d/11d.html
 BE_I_6.1/11e,11e,Ablaßbullen des Papstes Sixtus IV.,1472,v/BE_I_6.1/d/11e.html
 BE_I_6.1/11f,11f,"Vorrechte der Klein- und Großratsmitglieder betr. Beichte, Ablaß und tragbare Altäre.",1509,v/BE_I_6.1/d/11f.html
 BE_I_6.1/11g,11g,Papst Julius II. dehnt den Ablaß aus.,1510,v/BE_I_6.1/d/11g.html
 BE_I_6.1/12a,12a,Papst Sixtus IV. bekräftigt die Rechte Berns über das Kloster Interlaken.,1474,v/BE_I_6.1/d/12a.html
 BE_I_6.1/12b,12b,"Papst Sixtus IV. erlaubt der Stadt Bern, Goldgulden zu prägen und bestätigt ihre Privilegien.",1479,v/BE_I_6.1/d/12b.html
 BE_I_6.1/13c,13c,Appellation des Deutschen Ordens.,1484,v/BE_I_6.1/d/13c.html
+BE_I_6.1/14a,14a,Innozenz VIII. teilt Bern seine Wahl zum Papst mit.,1484,v/BE_I_6.1/d/14a.html
 BE_I_6.1/14b,14b,"Papst Innozenz VIII. beauftragt den Bischof von Lausanne, das von Bern gewünschte Chorherrenstift zu errichten.",1484,v/BE_I_6.1/d/14b.html
 BE_I_6.1/14d,14d,"Innozenz VIII. gestattet, dem Stift St. Vinzenzen das Stift Amsoldingen, das Frauenkloster Interlaken und die Priorate Münchenwiler und der ",1484,v/BE_I_6.1/d/14d.html
 BE_I_6.1/14f,14f,"«Die stifftlich uffrichtung der nüwen pfarrkilchen: der pfaffen fryheit, ordnung (der lenge nach)».",1485,v/BE_I_6.1/d/14f.html
@@ -5556,16 +5566,20 @@ BE_I_6.1/22g,22g,"Eide der Geistlichen und der Chorgerichte, um 1540 (Eide der D
 BE_I_6.1/23a,23a,"«Ordnung und satzung beträffend schweren, zuͦtrincken, spilen und zerhouwnen kleyder etc.».",1529,v/BE_I_6.1/d/23a.html
 BE_I_6.1/23c,23c,"«Bestättigung aller des gloubens und christenlicher erberkeyt halben vorußgangnen reformationen und mandaten, mit ettwas anhang und luttrung",1530,v/BE_I_6.1/d/23c.html
 BE_I_6.1/24a,24a,Strafen der Täufer.,1531,v/BE_I_6.1/d/24a.html
+BE_I_6.1/24b,24b,«Statt und land widertöuffer».,1533,v/BE_I_6.1/d/24b.html
 BE_I_6.1/24e,24e,"«Widertöuffer», besonders ihre Vorsteher und Lehrer.",1538,v/BE_I_6.1/d/24e.html
+BE_I_6.1/24f,24f,Täufer sollen das Land verlassen.,1566,v/BE_I_6.1/d/24f.html
 BE_I_6.1/24i,24i,Neues Täufermandat.,1585,v/BE_I_6.1/d/24i.html
 BE_I_6.1/24k,24k,Täufermandat.,1644,v/BE_I_6.1/d/24k.html
 BE_I_6.1/24l,24l,Erneuerung und Erläuterung der Täufermandate.,1693,v/BE_I_6.1/d/24l.html
 BE_I_6.1/24m,24m,Täuferordnung.,1695,v/BE_I_6.1/d/24m.html
+BE_I_6.1/24n,24n,Täufermandat (Auswanderung nach Holland).,1711,v/BE_I_6.1/d/24n.html
 BE_I_6.1/24p,24p,Täufermandat (Plakat).,1718,v/BE_I_6.1/d/24p.html
 BE_I_6.1/25a,25a,«Synodus» (Auszug).,1532,v/BE_I_6.1/d/25a.html
 BE_I_6.1/25b,25b,Wichtigste fünf Vorschriften des äußern Gottesdienstes; «Straff der töufferen und bäpstlern».,1534,v/BE_I_6.1/d/25b.html
 BE_I_6.1/25c,25c,«Fidei confessio ecclesiarum Helveticarum».,1536,v/BE_I_6.1/d/25c.html
 BE_I_6.1/25d-alpha,25dα,1542.,1542,v/BE_I_6.1/d/25d-alpha.html
+BE_I_6.1/25e,25e,"«1° Keine sachen, die orthodoxiam berührend, vorß capitul bringen zuͦ laßen; 2° contra moralitatem sabbathi nicht zuͦ disputieren».",1680,v/BE_I_6.1/d/25e.html
 BE_I_6.1/25f,25f,«Einsehen wider den so genanten pietismum».,1699,v/BE_I_6.1/d/25f.html
 BE_I_6.1/26d,26d,Eheabschluß Fremder.,1599,v/BE_I_6.1/d/26d.html
 BE_I_6.1/26e,26e,Eheabschluß Fremder; Vorsorge gegen Bigamie.,1614,v/BE_I_6.1/d/26e.html
@@ -5573,15 +5587,19 @@ BE_I_6.1/26f,26f,Bet- und Fasttag.,1628,v/BE_I_6.1/d/26f.html
 BE_I_6.1/26l-2,26l,Kinderlehre.,1664,v/BE_I_6.1/d/26l-2.html
 BE_I_6.1/26n,26n,«Wider den gebrauch papistischer gevätterten; die verheüratung mit papisten abzumeiden».,1670,v/BE_I_6.1/d/26n.html
 BE_I_6.1/26q,26q,Proselyten.,1681,v/BE_I_6.1/d/26q.html
+BE_I_6.1/26y,26y,«Predig stund an den sontagen in hiesigem großen münster und übrigen kirchen» zu Bern.,1766,v/BE_I_6.1/d/26y.html
 BE_I_6.1/27c-delta,27cδ,Verleihung der Pfarrei Ueberstorf.,1578,v/BE_I_6.1/d/27c-delta.html
 BE_I_6.1/27g,27g,Aufsicht über die Geistlichkeit.,1646,v/BE_I_6.1/d/27g.html
 BE_I_6.1/27h,27h,«Rang under denen herren geistlichen».,1691,v/BE_I_6.1/d/27h.html
 BE_I_6.1/28,28,Lebensunterhalt der Geistlichen.,1609,v/BE_I_6.1/d/28.html
 BE_I_6.1/29,29,Hexerei.,1600,v/BE_I_6.1/d/29.html
+BE_I_6.1/29a,29a,Festnahme und Folterung Verdächtiger.,1600,v/BE_I_6.1/d/29a.html
+BE_I_6.1/29c,29c,Einschränkungen der Hexenprozesse.,1651,v/BE_I_6.1/d/29c.html
 BE_I_6.1/2d,2d,Bürgerliches Spital mit eigenem Gottesdienst («niderer spital»).,1335,v/BE_I_6.1/d/2d.html
 BE_I_6.1/2f,2f,Weitere Gotteshäuser in Bern. Übersicht.,1284,v/BE_I_6.1/d/2f.html
 BE_I_6.1/4c,4c,«Der stat brief von der bischof wegen».,1408,v/BE_I_6.1/d/4c.html
 BE_I_6.1/4f,4f,Quittung des Bischofs Joh. Münch von Landskron.,1408,v/BE_I_6.1/d/4f.html
+BE_I_6.1/5-2,5,«Besatzung der pfründen».,1766,v/BE_I_6.1/d/5-2.html
 BE_I_6.1/6,6,Weltliches Recht wird auf Gotteshäuser und Geistliche angewandt.,1413,v/BE_I_6.1/d/6.html
 BE_I_6.1/6_2,6.2,"Beispiele für den Schutz, den Bern der Geistlichkeit bot.",1491,v/BE_I_6.1/d/6_2.html
 BE_I_6.1/6b,6b,"Bern hat den Wochenangster von den Geistlichen im Frickgau und Buchsgau gefordert, wird jedoch durch eidgenössischen Schiedsspruch abgewiese",1452,v/BE_I_6.1/d/6b.html
@@ -5594,6 +5612,7 @@ BE_I_6.1/6i,6i,Das Verbot der Überzinse für Seelgeräte usw. wird auch zu Guns
 BE_I_6.1/6k,6k,Zuständigkeit in Frevelsachen Weltlicher gegen Geistliche.,1503,v/BE_I_6.1/d/6k.html
 BE_I_6.1/6l,6l,Gerichtsbarkeit in Sachen wegen Geldschulden und Frevel Geistlicher.,1511,v/BE_I_6.1/d/6l.html
 BE_I_6.1/6m,6m,Appellation gegen Urteile des Kirchengerichts von Münsingen an die weltliche Obrigkeit.,1518,v/BE_I_6.1/d/6m.html
+BE_I_6.1/6n,6n,Verfahren mit Geistlichen im Oberhasle.,1520,v/BE_I_6.1/d/6n.html
 BE_I_6.1/7a,7a,"Papst Martin V. beauftragt den Abt von Frienisberg, nach Prüfung der Sache die Kirchen Grenchen und Aeschi (Kt. Solothurn) dem Bau (fabrica)",1418,v/BE_I_6.1/d/7a.html
 BE_I_6.1/7b,7b,"Papst Martin V. erlaubt, daß die Kirchen von Arberg und Ferenbalm der «Fabrik» der begonnenen St. Vinzenzenkirche inkorporiert werden.",1418,v/BE_I_6.1/d/7b.html
 BE_I_6.1/7c,7c,"Papst Martin V. erlaubt der Gemeinde Bern, die alte Leutkirche abzubrechen und eine neue zu errichten und darin Kapellen zu stiften.",1418,v/BE_I_6.1/d/7c.html
@@ -5632,6 +5651,7 @@ BE_I_6.2/31a,31a,«Das groß mandat» (Maimandat).,1548,v/BE_I_6.2/d/31a.html
 BE_I_6.2/31b,31b,«Christenlich mandat» usw.,1587,v/BE_I_6.2/d/31b.html
 BE_I_6.2/31dd,31dd,Reformationskammer; Verfahren; Organisation.,1747,v/BE_I_6.2/d/31dd.html
 BE_I_6.2/31f,31f,Sittenmandate eingeschärft; Kinderlehren.,1601,v/BE_I_6.2/d/31f.html
+BE_I_6.2/31ff,31ff,«Großes oder Mayenmandat».,1763,v/BE_I_6.2/d/31ff.html
 BE_I_6.2/31k,31k,«Christenliche mandaten».,1628,v/BE_I_6.2/d/31k.html
 BE_I_6.2/31s,31s,«Große mandat der statt Bern wider allerhand im schwang gehende laster».,1661,v/BE_I_6.2/d/31s.html
 BE_I_7.1/1-2,1,Loskauf der Eigenleute von Arwangen.,1439,v/BE_I_7.1/d/1-2.html
@@ -6111,15 +6131,18 @@ Bischofszell_Teil_1/2-10,2,8.2 Heidelberg und Vogtei Hohenannen,,v/Bischofszell_
 Bischofszell_Teil_1/2-11,2,8.3 Ötlishausen,,v/Bischofszell_Teil_1/d/2-11.html
 Bischofszell_Teil_1/2-12,2,8.4 Zihlschlacht und Blidegg,,v/Bischofszell_Teil_1/d/2-12.html
 Bischofszell_Teil_1/2-13,2,8.5 Hauptwil,,v/Bischofszell_Teil_1/d/2-13.html
+Bischofszell_Teil_1/2-14,2,8.6 St. Pelagii Gottshaus,,v/Bischofszell_Teil_1/d/2-14.html
 Bischofszell_Teil_1/2-17,2,9.1 Vögte und Obervögte in Bischofszell und Schönenberg,,v/Bischofszell_Teil_1/d/2-17.html
 Bischofszell_Teil_1/2-18,2,9.2 Stadtschreiber,,v/Bischofszell_Teil_1/d/2-18.html
 Bischofszell_Teil_1/2-3,2,3 Reformation: die Zeit religiöser und politischer Neuerungen,,v/Bischofszell_Teil_1/d/2-3.html
 Bischofszell_Teil_1/2-4,2,4 Unruhen in Bischofszell und «Zwinger Handel»,,v/Bischofszell_Teil_1/d/2-4.html
 Bischofszell_Teil_1/2-7,2,7 Aufbruch im 18. Jahrhundert,,v/Bischofszell_Teil_1/d/2-7.html
+Bischofszell_Teil_1/2-9,2,8.1 Amt und Vogtei Schönenberg,,v/Bischofszell_Teil_1/d/2-9.html
 Bischofszell_Teil_1/3-4,3,3 Karten und Grafiken,,v/Bischofszell_Teil_1/d/3-4.html
 Bischofszell_Teil_2/1,1,Bischof Rudolf von Konstanz gewährt mit Zustimmung des Domkapitels Ritter Burkard von Ötlishausen und seiner Gattin Anna das Nutzungsrecht d,1288,v/Bischofszell_Teil_2/d/1.html
 Bischofszell_Teil_2/10,10,Lehenaufgabe von Höfen zu Zihlschlacht und deren Verkauf,1353,v/Bischofszell_Teil_2/d/10.html
 Bischofszell_Teil_2/105,105,"Kaiserliche Belehnung mit dem Blutbann zu Bischofszell an den Konstanzer Bischof, der das Lehen unterverleiht an seinen Vogt",1485,v/Bischofszell_Teil_2/d/105.html
+Bischofszell_Teil_2/11,11,"Ladislaus, Herzog zu Teschen, anstatt König Karls [IV.] und das Hofgericht zu Zürich urteilen auf die Klage von Berchtold von Königsegg, der",1353,v/Bischofszell_Teil_2/d/11.html
 Bischofszell_Teil_2/110,110,"Zahlreiche Mitglieder der Familie Böttschi von Schönenberg entschliessen sich nur zögerlich, den Eid dem Bischof von Konstanz zu leisten",1486,v/Bischofszell_Teil_2/d/110.html
 Bischofszell_Teil_2/12,12,Ritter Johann von Heidelberg und seine Frau Ida stellen Revers aus gegenüber Bischof Johann von Konstanz für den Empfang von 120 Mark Silber,1354,v/Bischofszell_Teil_2/d/12.html
 Bischofszell_Teil_2/120,120,Königliche und kaiserliche Privilegien für Bischofszell 1498 März 7 – 1559 Juli 22 a) König Maximilian bestätigt der Stadt Bischofszell ihre,1498,v/Bischofszell_Teil_2/d/120.html
@@ -6153,6 +6176,7 @@ Bischofszell_Teil_2/2,2,Bischof Rudolf von Konstanz tauscht mit Zustimmung des D
 Bischofszell_Teil_2/2-2,2,1360 Oktober 13 (an dem nåhsten zinstag vor sant Gallen tag). Konstanz: Vor dem Stadtammann Rudolf von Roggwil zu Konstanz verzichtet Ursula,1360,v/Bischofszell_Teil_2/d/2-2.html
 Bischofszell_Teil_2/20,20,"Bischof Heinrich von Konstanz tut kund, er habe seinem Bruder Wolfram von Brandis die Feste Bischofszell mit Leuten, Gütern und Zubehör gemä",1366,v/Bischofszell_Teil_2/d/20.html
 Bischofszell_Teil_2/204,204,Detaillierte Bestimmungen von zwei Lehensverträgen über die verliehene Sittermühle zu Bischofszell,1549,v/Bischofszell_Teil_2/d/204.html
+Bischofszell_Teil_2/21,21,"Bischof Heinrich von Konstanz erlaubt Anna von Krädorf von Bischofszell, an Elisabeth, Frau des Heinrich des Winklers zu Bischofszell, bisch",1368,v/Bischofszell_Teil_2/d/21.html
 Bischofszell_Teil_2/219,219,"Die in Baden versammelten Tagsatzungsgesandten der sieben Orte erkennen, dass die Leute der Höfe Hackborn, Schirmershalde, Gloggershaus, Gwa",1550,v/Bischofszell_Teil_2/d/219.html
 Bischofszell_Teil_2/22,22,Gründung eines Armenspitals in Bischofszell und spätere Translation in ein geeignetes Gebäude,1369,v/Bischofszell_Teil_2/d/22.html
 Bischofszell_Teil_2/220,220,"Die zu Baden versammelten Gesandten der sieben Orte urteilen gütlich zwischen Anwälten des Bischofs Christoph von Konstanz gegen Rat, Burger",1550,v/Bischofszell_Teil_2/d/220.html
@@ -6163,6 +6187,7 @@ Bischofszell_Teil_2/245,245,Die für Bischofszell drohende Pfandlösung von Heid
 Bischofszell_Teil_2/249,249,Bericht zuhanden der sieben Orte über Unruhen zu Bischofszell,1572,v/Bischofszell_Teil_2/d/249.html
 Bischofszell_Teil_2/25,25,Bischof Heinrich von Konstanz sowie dessen Pfleger und Vikare Friedrich von Tengen und Heinrich Goldast erklären mit Einverständnis des Domk,1373,v/Bischofszell_Teil_2/d/25.html
 Bischofszell_Teil_2/251,251,"Beglaubigte Abschriften von Privilegien und Rechten der Stadt Bischofszell, angefertigt zuhanden der Tagsatzung zu Baden für den Prozess zwi",1572,v/Bischofszell_Teil_2/d/251.html
+Bischofszell_Teil_2/255,255,"Anton Kaiser, Bürger zu Bischofszell, stellt Revers aus gegen Bischof Mark Sittich von Konstanz für die Bestellung zum Stadtknecht und Zolle",1574,v/Bischofszell_Teil_2/d/255.html
 Bischofszell_Teil_2/26,26,Vor Abt Georg von St. Gallen verschreiben die Brüder Hermann und Ritter Eglolf von Landenberg für sich und ihren Bruder Ritter Albrecht von ,1374,v/Bischofszell_Teil_2/d/26.html
 Bischofszell_Teil_2/260,260,"Die zu Baden versammelten Gesandten der sieben eidgenössischen Orte gebieten allen Amtleuten, Vögten, Gerichtsverwesern, Weibern, Dorfgeschw",1575,v/Bischofszell_Teil_2/d/260.html
 Bischofszell_Teil_2/264,264,"Die genannten Gesandten der sieben eidgenössischen Orte, die sich daran gestossen hatten, dass ein Ausländischer und kein Eidgenössischer al",1579,v/Bischofszell_Teil_2/d/264.html
@@ -6174,12 +6199,17 @@ Bischofszell_Teil_2/275,275,"Die Tagsatzung entscheidet auf Klage der drei Amtle
 Bischofszell_Teil_2/276,276,Die eidgenössischen Tagsatzungsgesandten der sieben Orte bestätigen Bischof Mark Sittich von Konstanz auf Ersuchen von dessen Gesandten Wolf,,v/Bischofszell_Teil_2/d/276.html
 Bischofszell_Teil_2/278,278,Die Gesandten der sieben eidgenössischen Orte im Thurgau entscheiden in Anwesenheit von Gesandten des Bischofs gütlich auf erneute Klage der,1585,v/Bischofszell_Teil_2/d/278.html
 Bischofszell_Teil_2/28,28,Handänderungen des Hofes Langentannen bei Bischofszell,1377,v/Bischofszell_Teil_2/d/28.html
+Bischofszell_Teil_2/29,29,"König Wenzel verleiht der Stadt Bischofszell das Privileg, dass ihre Bürger nicht vor fremde Gerichte geladen werden und dass sie Ächter auf",1380,v/Bischofszell_Teil_2/d/29.html
 Bischofszell_Teil_2/3,3,Bischof Rudolf von Konstanz tauscht mit Zustimmung des Domkapitels Güter zu Bischofszell mit dem Ministerialen Ritter Konrad von Heidelberg,1326,v/Bischofszell_Teil_2/d/3.html
 Bischofszell_Teil_2/3-2,3,"1585 Februar 23. Bischofszell: Wolf von Bernhausen, Vogt zu Bischofszell, berichtet nach Meersburg über Gegensätzlichkeiten in der Bürgersch",1585,v/Bischofszell_Teil_2/d/3-2.html
 Bischofszell_Teil_2/30,30,"Der Konstanzer Bürger Heinrich von Roggwil genannt Luchs, Sohn des Peter (†), verzichtet auf seine Rechte am bischöflichen Lehenhof zu Krado",1380,v/Bischofszell_Teil_2/d/30.html
+Bischofszell_Teil_2/31,31,Der Konstanzer Bürger Heinrich in dem Turm verkauft um 12 Pfund Pfennig Konstanzer Währung an Ulrich Wüest und Ulrich Bleicher von Bischofsz,1381,v/Bischofszell_Teil_2/d/31.html
 Bischofszell_Teil_2/32,32,"Bischof Heinrich von Konstanz schlichtet Streitigkeiten zwischen Propst, Kuster, Chorherren und Kapitel zu Bischofszell gegen Vogt, Rat und ",1383,v/Bischofszell_Teil_2/d/32.html
+Bischofszell_Teil_2/33,33,Papst Urban bestätigt Meister und Brüder des Armenspitals der hl. Dreieinigkeit zu Bischofszell dessen gesamten Besitz und nimmt alles unter,1386,v/Bischofszell_Teil_2/d/33.html
 Bischofszell_Teil_2/34,34,"Die beiden Brüder Johann und Albrecht von Heidelberg bestätigen Abt Kuno von St. Gallen und willigen ein, dass er jederzeit eine Lösung von ",1386,v/Bischofszell_Teil_2/d/34.html
+Bischofszell_Teil_2/35,35,"Propst Johannes von Steinegg, Thesaurar Ulrich Gramlich, die Chorherren Heinrich Bitterli, Sigbold Münser und Ulrich Bülle, das ganze Kapite",1388,v/Bischofszell_Teil_2/d/35.html
 Bischofszell_Teil_2/36,36,"Johann von Heidelberg und seine Frau Ursula Kessler, Tochter des Rudolf Kessler (†), stellen Revers aus gegenüber Bischof Burkhard von Konst",1396,v/Bischofszell_Teil_2/d/36.html
+Bischofszell_Teil_2/37,37,Vermächtnis des Haingarters Gut in Zihlschlacht unter Geschwistern,1397,v/Bischofszell_Teil_2/d/37.html
 Bischofszell_Teil_2/38,38,Streit um Vogtrechte zu Hohenannen sowie Belehnung mit diesem und weiteren Lehen,1398,v/Bischofszell_Teil_2/d/38.html
 Bischofszell_Teil_2/39,39,"Bischof Marquard von Konstanz setzt für die Stadt Bischofszell eine Ordnung fest über die Eidesleistung der in der Stadt Sesshaften, über Zu",1399,v/Bischofszell_Teil_2/d/39.html
 Bischofszell_Teil_2/4,4,"Vor dem Gericht zu Bischofszell sendet Marschalk Herdegen von Blidegg mit Zustimmung seines Vogtes Ulrich des Hofackers, Bürger von Bischofs",1338,v/Bischofszell_Teil_2/d/4.html
@@ -6191,6 +6221,7 @@ Bischofszell_Teil_2/46,46,Bischof Albrecht von Konstanz schenkt der Stadt Bischo
 Bischofszell_Teil_2/47,47,"Rat und Bürger von Bischofszell erklären, dass Bischof Otto von Konstanz auf Begehren des Domkapitels seinen Vogt Mang (Magnin) in Bischofsz",1413,v/Bischofszell_Teil_2/d/47.html
 Bischofszell_Teil_2/48,48,Intal Winterberg und seine Frau Elisabeth Niderwiler verkaufen an Pfleger und Meister des Heilig-Geist-Spitals zu Bischofszell um 65 Pfund P,1415,v/Bischofszell_Teil_2/d/48.html
 Bischofszell_Teil_2/49,49,Königliche und kaiserliche Privilegien für Bischofszell,1415,v/Bischofszell_Teil_2/d/49.html
+Bischofszell_Teil_2/5,5,"Der Bischofszeller Bürger Johann von Hausen verkauft Heinrich von Kradolf, ebenfalls Bürger von Bischofszell, den Zehnten von Liegenschaften",1349,v/Bischofszell_Teil_2/d/5.html
 Bischofszell_Teil_2/50,50,"Johann Truchsess zu Waldburg, Reichsvogt in Schwaben, urteilt gütlich zu Ravensburg zwischen Bischof Otto von Konstanz gegen die Brüder Konr",1417,v/Bischofszell_Teil_2/d/50.html
 Bischofszell_Teil_2/51,51,"Bischof Otto von Konstanz erklärt, dass leider das bischöfliche Schloss in Bischofszell [und damit mindestens auch Teile der Stadt] vollkomm",1419,v/Bischofszell_Teil_2/d/51.html
 Bischofszell_Teil_2/54,54,Vogt und Rat zu Bischofszell beklagen sich bei Bürgermeister und Rat von St. Gallen über die Bedrohung durch Landleute von Gossau,1427,v/Bischofszell_Teil_2/d/54.html
@@ -6238,6 +6269,7 @@ Bischofszell_Teil_3/369,369,Bischof Marquard Rudolf von Konstanz erläutert auf 
 Bischofszell_Teil_3/373,373,"Die Familie Gonzenbach im neuen Schloss Hauptwil erlangt Privatrechte zur Abhaltung von Gottesdiensten, Kinderlehre und Taufen so- wie ein e",1693,v/Bischofszell_Teil_3/d/373.html
 Bischofszell_Teil_3/387,387,"Die sieben den Thurgau regierenden Orte bestätigen Joseph Franz Schorno, Kustor des St. Pelagiusstifts zu Bischofszell, den Beschluss der Ta",1707,v/Bischofszell_Teil_3/d/387.html
 Bischofszell_Teil_3/409,409,Vertragswerk zwischen Bischof und Domkapitel von Konstanz und den eigenössischen Ständen Zürich und Bern für Bischofszell,1728,v/Bischofszell_Teil_3/d/409.html
+Bischofszell_Teil_3/475,475,Bischof Franz Konrad von Konstanz entscheidet gütlich einen Streit zwischen dem Kollegiatstift St. Pelagius und der Stadt Bischofszell wegen,1754,v/Bischofszell_Teil_3/d/475.html
 Bischofszell_Teil_3/486,486,"Fidel Anton Ott, Bürger zu Bischofszell, stellt Revers aus gegen Bischof Franz Konrad von Konstanz für die Belehnung mit dem Stadtknechtamt ",1764,v/Bischofszell_Teil_3/d/486.html
 Bischofszell_Teil_3/491,491,"Blutgerichtsbarkeit – Hochgericht: ein dokumentierter Fall über Verhaftung eines Tuchdiebes, Prozess und Hinrichtung",1766,v/Bischofszell_Teil_3/d/491.html
 Bischofszell_Teil_3/565,565,"Zweiter kurzfristiger Versuch, einen Zoll für die beiden Brücken an der Sitter und an der Thur einzuführen 1796 August 13 – 1804 Mai 30 a) A",1796,v/Bischofszell_Teil_3/d/565.html
@@ -16998,6 +17030,7 @@ QSG_AF_15_1/2.16.2,2.16.2,Das Amt Richensee,,v/QSG_AF_15_1/d/2.16.2.html
 QSG_AF_15_1/2.16.4,2.16.4,Das Amt Meienberg,,v/QSG_AF_15_1/d/2.16.4.html
 QSG_AF_15_1/2.17.2,2.17.2,Einkünfte in Veringen,,v/QSG_AF_15_1/d/2.17.2.html
 QSG_AF_15_1/2.2.2,2.2.2,Das Amt Kiburg,,v/QSG_AF_15_1/d/2.2.2.html
+QSG_AF_15_1/2.2.3,2.2.3,Das Amt Embrach,,v/QSG_AF_15_1/d/2.2.3.html
 QSG_AF_15_1/2.2.4,2.2.4,Das Amt Schwamendingen,,v/QSG_AF_15_1/d/2.2.4.html
 QSG_AF_15_1/2.2.5,2.2.5,Das Amt Kloten,,v/QSG_AF_15_1/d/2.2.5.html
 QSG_AF_15_1/2.3,2.3,"Bruchstück eines Einkünfterodels (betr. Windegg, Schännis und Benken)",,v/QSG_AF_15_1/d/2.3.html
@@ -17048,6 +17081,7 @@ QSG_AF_15_1/3.B.2.b.1,3.B.2.b.1,Das Amt Richensee,,v/QSG_AF_15_1/d/3.B.2.b.1.htm
 QSG_AF_15_1/3.B.2.b.10,3.B.2.b.10,Das Amt Diessenhofen,,v/QSG_AF_15_1/d/3.B.2.b.10.html
 QSG_AF_15_1/3.B.2.b.11,3.B.2.b.11,Das Amt Tengen,,v/QSG_AF_15_1/d/3.B.2.b.11.html
 QSG_AF_15_1/3.B.2.b.12,3.B.2.b.12,Das Amt Interlaken,,v/QSG_AF_15_1/d/3.B.2.b.12.html
+QSG_AF_15_1/3.B.2.b.2,3.B.2.b.2,Das Amt Arburg,,v/QSG_AF_15_1/d/3.B.2.b.2.html
 QSG_AF_15_1/3.B.2.b.3,3.B.2.b.3,Das Amt Willisau,,v/QSG_AF_15_1/d/3.B.2.b.3.html
 QSG_AF_15_1/3.B.2.b.4,3.B.2.b.4,Das Amt Rotenburg,,v/QSG_AF_15_1/d/3.B.2.b.4.html
 QSG_AF_15_1/3.B.2.b.5,3.B.2.b.5,Das Amt Regensberg,,v/QSG_AF_15_1/d/3.B.2.b.5.html
@@ -17075,7 +17109,9 @@ QSG_AF_15_1/4.8,4.8,"Verzeichnis der den Städten, Kirchen und Ämtern, besonder
 QSG_AF_15_1/4.9.1,4.9.1,Das Amt Mellingen,,v/QSG_AF_15_1/d/4.9.1.html
 QSG_AF_15_1/4.9.2,4.9.2,Die Stadt Lenzburg,,v/QSG_AF_15_1/d/4.9.2.html
 QSG_AF_15_1/4.9.3,4.9.3,Das Amt Aarau,,v/QSG_AF_15_1/d/4.9.3.html
+QSG_AF_15_1/4.9.4,4.9.4,Das Amt Schönenwerd,,v/QSG_AF_15_1/d/4.9.4.html
 QSG_AF_15_1/4.9.5,4.9.5,Das Amt Zofingen,,v/QSG_AF_15_1/d/4.9.5.html
+QSG_AF_15_1/4.9.6,4.9.6,Das Amt Arburg,,v/QSG_AF_15_1/d/4.9.6.html
 QSG_AF_15_1/4.9.7,4.9.7,Das Amt Olten,,v/QSG_AF_15_1/d/4.9.7.html
 QSG_AF_15_1/5.1,5.1,Lehenverzeichnis der Grafen von Habsburg-Laufenburg um 1318,,v/QSG_AF_15_1/d/5.1.html
 QSG_AF_15_1/5.2,5.2,Lehenverzeichnis der Grafen von Habsburg-Laufenburg um 1408,,v/QSG_AF_15_1/d/5.2.html
@@ -24197,6 +24233,7 @@ SG_II_2_1/100a,100a,Protokoll der Schiedsgerichtsverhandlung der vier Schirmorte
 SG_II_2_1/100b,100b,"Die von den vier Schirmorten abgeordneten Schiedsrichter stellen den Frieden zwischen dem Schultheissen, dem Kleinen und Grossen Rat und den",1490,v/SG_II_2_1/d/100b.html
 SG_II_2_1/101,101,"Papst Innozenz VIII. verordnet aufgrund eines Bittgesuchs von Schultheiss und Rat der Stadt Rapperswil, dass in der Pfarrkirche von Rappersw",1491,v/SG_II_2_1/d/101.html
 SG_II_2_1/104,104,Fischereinungen für den Obersee.,1493,v/SG_II_2_1/d/104.html
+SG_II_2_1/104c,104c,Fischereinung für den Obersee.,1568,v/SG_II_2_1/d/104c.html
 SG_II_2_1/107,107,"Delinquenz, Bussen für Fluchen und Schwören der Geistlichen.",1500,v/SG_II_2_1/d/107.html
 SG_II_2_1/109,109,"Eid des Hauptmanns, der Soldaten und des Fähnrichs.",1500,v/SG_II_2_1/d/109.html
 SG_II_2_1/11,11,"Die Grafen Johann II., Rudolf IV. und Gottfried II. von Habsburg-Laufenburg, der Vogt, der Rat und die Bürger von Rapperswil mit all ihren L",1343,v/SG_II_2_1/d/11.html
@@ -24214,6 +24251,7 @@ SG_II_2_1/122a,122a,Eid des Burgvogts.,1532,v/SG_II_2_1/d/122a.html
 SG_II_2_1/122b,122b,Eid des Schlossknechts.,1532,v/SG_II_2_1/d/122b.html
 SG_II_2_1/123,123,"Abschied einer Konferenz der Schiffmeistergesellschaft über den Lohn der Schiffleute auf dem Zürich- und Walensee, den Gütertransport nach G",1535,v/SG_II_2_1/d/123.html
 SG_II_2_1/124,124,"Schultheiss und Rat der Stadt Rapperswil beurkunden, dass die Verpfründung des Hofmanns Jakob Grütter mit all seinem fahrenden Gut gegenüber",1535,v/SG_II_2_1/d/124.html
+SG_II_2_1/125,125,Austausch des Kirchensatzes und der Kollatur zu Elgg gegen den Kirchensatz zu Eschenbach und Bollingen.,1537,v/SG_II_2_1/d/125.html
 SG_II_2_1/126,126,Holzverordnungen.,1538,v/SG_II_2_1/d/126.html
 SG_II_2_1/126b,126b,1544 Juni 10. und Juli 1.,1544,v/SG_II_2_1/d/126b.html
 SG_II_2_1/127,127,Ehevertrag zwischen Thüring Göldlin und Margaretha Mundtprath.,1538,v/SG_II_2_1/d/127.html
@@ -24338,6 +24376,7 @@ SG_II_2_1/269,269,Schirmbrief der Stände Zürich und Bern nach der Kapitulation
 SG_II_2_1/27,27,Vogt und Rat von Rapperswil entscheiden als Schiedsrichter einen Streit um Zehnten von verschiedenen Gütern in Busskirch und Jona zwischen d,1376,v/SG_II_2_1/d/27.html
 SG_II_2_1/270,270,Widemsverleihungen mit Sigristenordnung.,1716,v/SG_II_2_1/d/270.html
 SG_II_2_1/270a,270a,Verleihung des Widems der Kirche Busskirch für 33 Jahre an Joseph Guggenbühl zum Zins von 16 fl. 30 ß.,1716,v/SG_II_2_1/d/270a.html
+SG_II_2_1/270b,270b,Verleihung des Widems der Kirche Jona für 6 Jahre an Baptist Helbling.,1784,v/SG_II_2_1/d/270b.html
 SG_II_2_1/271,271,Spitalmeisterverordnung.,1716,v/SG_II_2_1/d/271.html
 SG_II_2_1/273b,273b,"Hauswäsche, Kaminfegen, Asche.",1786,v/SG_II_2_1/d/273b.html
 SG_II_2_1/275,275,Gewerbeordnung.,1722,v/SG_II_2_1/d/275.html
@@ -24389,6 +24428,7 @@ SG_II_2_1/4,4,"Graf Rudolf von Rapperswil bekennt, dass die Lehen über Einsiedl
 SG_II_2_1/40,40,Herzog Leopold IV. von Habsburg-Österreich erteilt der Stadt Rapperswil das Zollrecht bis auf Widerruf.,1403,v/SG_II_2_1/d/40.html
 SG_II_2_1/41,41,Mühlelehen.,1405,v/SG_II_2_1/d/41.html
 SG_II_2_1/41a,41a,Herzog Friedrich IV. von Habsburg-Österreich verleiht Heinrich dem Müller für 120 Mütt Kernenzins die Stadtmühle in Rapperswil zu Erblehen.,1405,v/SG_II_2_1/d/41a.html
+SG_II_2_1/41b,41b,Herzog Friedrich IV. von Habsburg-Österreich bestätigt Heinrich dem Müller seine Rechte an der Stadtmühle.,1405,v/SG_II_2_1/d/41b.html
 SG_II_2_1/42,42,Urfehden.,1406,v/SG_II_2_1/d/42.html
 SG_II_2_1/42a,42a,"Urfehdeschwur, nicht unerlaubt in die Eidgenossenschaft zu ziehen.",1406,v/SG_II_2_1/d/42a.html
 SG_II_2_1/42d,42d,"Urfehde wegen Ratskritik, blasphemischen Verbalinjurien und Bruch der Urfehde, Fürbitte, Gerichtskosten, Bürgen.",1483,v/SG_II_2_1/d/42d.html
@@ -24399,9 +24439,12 @@ SG_II_2_1/46,46,"Herzog Friedrich IV. von Habsburg-Österreich verspricht Peter 
 SG_II_2_1/48,48,"Herzog Friedrich IV. von Habsburg-Österreich beurkundet, dass die Hofleute von Wald in der Zürcher Herrschaft Grüningen unter die Herrschaft",1411,v/SG_II_2_1/d/48.html
 SG_II_2_1/49,49,Verleihung und Nutzungsvorschriften der Rapperswiler Fischfache.,1411,v/SG_II_2_1/d/49.html
 SG_II_2_1/49a,49a,"Schiedsgericht, Augenschein, Fang- und Nutzungsvorschriften für das Fronvach, Strafbestimmungen.",1411,v/SG_II_2_1/d/49a.html
+SG_II_2_1/49b,49b,"Verleihung des Oberen Fröschen- oder Hemerlisfachs zu Erblehen, Unterhaltspflicht, Zins, Sicherheit (Zubund/Inbund).",1436,v/SG_II_2_1/d/49b.html
+SG_II_2_1/49c,49c,"Schiedsgericht, Verleihung von Teilrechten, Verbot weiterer Teilungen, Unterhaltspflicht.",1438,v/SG_II_2_1/d/49c.html
 SG_II_2_1/49f,49f,"Zeitlehen des Fron-, Streit-, Stock-, Steuris-, Horn- und Fröschenfachs, Zins, Verleihung von Teilrechten, Bürgschaft, Heimfall.",1493,v/SG_II_2_1/d/49f.html
 SG_II_2_1/51,51,Reichsfreiheit Rapperswils.,1415,v/SG_II_2_1/d/51.html
 SG_II_2_1/52,52,Eidgenössisches Schiedsgericht zwischen Rapperswil und Zug wegen Beschlagnahmung von Salz und gegenseitiger Gefangennahme.,1415,v/SG_II_2_1/d/52.html
+SG_II_2_1/53,53,Patronatsrecht der Pfarrei Wildberg.,1415,v/SG_II_2_1/d/53.html
 SG_II_2_1/54,54,Burgrecht des Klosters Wurmsbach mit Zürich.,1416,v/SG_II_2_1/d/54.html
 SG_II_2_1/55,55,"Verbot für Angehörige der Herrschaft Grüningen, an den Rapperswiler Markt zu fahren.",1416,v/SG_II_2_1/d/55.html
 SG_II_2_1/56a,56a,1417 März 26.,1417,v/SG_II_2_1/d/56a.html
@@ -24432,6 +24475,7 @@ SG_II_2_1/66,66,Kaiser Sigmund bestätigt der Stadt Rapperswil ihre Freiheiten u
 SG_II_2_1/69,69,Bürgermeister und Rat von Zürich urteilen gütlich zwischen der Stadt Rapperswil und dem Schuhmacher Hans Boller im Streit um das Vermögen de,1441,v/SG_II_2_1/d/69.html
 SG_II_2_1/7,7,Bestätigung des Burgrechts des Johanniterhauses Bubikon.,1303,v/SG_II_2_1/d/7.html
 SG_II_2_1/71,71,"König Friedrich III. verleiht dem Schultheissen und Rat von Rapperswil das Recht, über Frevel zu richten und überträgt dem Schultheissen den",1442,v/SG_II_2_1/d/71.html
+SG_II_2_1/73,73,König Friedrich III. bittet Zürich im Kriegsfall Rapperswil gegen Glarus zu helfen.,1442,v/SG_II_2_1/d/73.html
 SG_II_2_1/74,74,"König Friedrich III. verleiht der Bürgerschaft der Stadt Rapperswil das Recht, die Burg nach ihrem Belieben mit ihren Bürgern zu besetzen.",1442,v/SG_II_2_1/d/74.html
 SG_II_2_1/75a,75a,1442 September 28.,1442,v/SG_II_2_1/d/75a.html
 SG_II_2_1/76,76,"König Friedrich III. ermahnt Schultheiss und Rat der Stadt Luzern und deren Eidgenossen, nichts Feindseliges gegen Zürich und Rapperswil zu ",1442,v/SG_II_2_1/d/76.html
@@ -24835,6 +24879,7 @@ SH_I_1/134_b,134 b,"Vogt Heinrich von Randegg, Rat und Bürger erklären, daß s
 SH_I_1/135,135,"Die Herzoge Albrecht, Wilhelm, Leopold, Ernst und Friedrich von Österreich schließen mit der Stadt Zürich ein Bündnis bis zum 23. April 1414",1393,v/SH_I_1/d/135.html
 SH_I_1/137,137,Ungebührliches Verhalten vor Gericht.,1376,v/SH_I_1/d/137.html
 SH_I_1/138,138,"Im Bündnis der österreichischen Herzoge für die Vorlande mit der Stadt Konstanz wird Schaffhausen neben Winterthur als Ort festgelegt, an we",1393,v/SH_I_1/d/138.html
+SH_I_1/139,139,Revers des Heinrich Lucher für die Verleihung des Marktschiffes von Schaffhausen nach Dießenhofen und nach Stein durch Johann Wiechser.,1394,v/SH_I_1/d/139.html
 SH_I_1/141,141,"Herzog Leopold von Österreich nimmt die Städte Überlingen, Lindau und St. Gallen in den Bund auf, der die vorderösterreichischen Lande im Th",1395,v/SH_I_1/d/141.html
 SH_I_1/146,146,Konstanz und Schaffhausen schließen einen Münzvertrag.,1400,v/SH_I_1/d/146.html
 SH_I_1/147,147,"Konstanz beschließt, daß Schaffhauser und Rottweiler Grautuch in Konstanz anders als das Konstanzer Tuch verkauft werden soll.",1400,v/SH_I_1/d/147.html
@@ -24901,6 +24946,7 @@ SH_I_1/60_b,60 b,Kaiser Ludwig widerruft wegen Einsprachen dieses Privileg.,1335
 SH_I_1/61,61,"Die österreichischen Landvögte im Aargau, Thurgau, Sundgau, Elsaß und Breisgau, Johann Truchseß von Dießenhofen, Johann von Hallwil, Hermann",1333,v/SH_I_1/d/61.html
 SH_I_1/62,62,"Abt Jakob von Allerheiligen erläßt der Stadt Schaffhausen 150 Pfund, die sie ihm von der Münze schuldet.",1333,v/SH_I_1/d/62.html
 SH_I_1/63,63,"Schiedbrief zwischen den beiden Teilen, dem obern und dem niedern.",1335,v/SH_I_1/d/63.html
+SH_I_1/64,64,Schlichtung von Parteiungen unter den Bürgern von Schaffhausen und Einsetzung der «Sieben» als Schlichtungsinstanz.,1337,v/SH_I_1/d/64.html
 SH_I_1/65,65,Der österreichische Landvogt Burkhard von Ellerbach quittiert der Stadt Schaffhausen für 60 Mark für Steuern.,1340,v/SH_I_1/d/65.html
 SH_I_1/66,66,"Schaffhausen erklärt, mit Zürich seien die Streitigkeiten geschlichtet worden, und verpflichtet sich gemäß dem Schiedsspruch, Recht zu nehme",1342,v/SH_I_1/d/66.html
 SH_I_1/67,67,"Ein Schiedsgericht unter Peter von Stoffeln, Komtur zu Hitzkirch, schlichtet den Streit zwischen den Städten Zürich und Schaffhausen.",1342,v/SH_I_1/d/67.html
@@ -24925,10 +24971,13 @@ SH_I_1/82,82,"Die Städte Konstanz, St. Gallen, Lindau und Schaffhausen schließ
 SH_I_1/83,83,"Die österreichischen Amtleute schließen ein Bündnis mit der Stadt Solothurn für zehn Jahre, in dessen Schutzkreis Schaffhausen liegt.",1359,v/SH_I_1/d/83.html
 SH_I_1/84,84,"Bündnis der Stadt Schaffhausen mit Konstanz, St. Gallen, Ravensburg, Wangen, Pfullendorf, Überlingen und Buchhorn auf zwei Jahre.",1361,v/SH_I_1/d/84.html
 SH_I_1/85,85,"Herzog Rudolf IV. von Österreich fordert Schaffhausen auf, Johann von Büttikon, seinem Landvogt im Aargau, Thurgau und auf dem Schwarzwald, ",1361,v/SH_I_1/d/85.html
+SH_I_1/86_b,86 b,Bestimmungen zur Aufnahme von Bürgern.,1361,v/SH_I_1/d/86_b.html
+SH_I_1/87,87,"Schultheiß und Rat gestatten dem Kloster Paradies, gegen Frau Guta Meier von Lohn und ihre Kinder, Bürger von Schaffhausen, vor fremden Geri",1361,v/SH_I_1/d/87.html
 SH_I_1/88,88,Peter Underschopf von Konstanz stellt die Geltung der Gerichtsprivilegien für Schaffhausen und andere Orte in Frage.,1361,v/SH_I_1/d/88.html
 SH_I_1/90,90,Zoll zu Schaffhausen.,1363,v/SH_I_1/d/90.html
 SH_I_1/91,91,"Herzog Rudolf von Österreich befiehlt seinem Landvogt, die Stadt Schaffhausen gegenüber dem Bischof von Konstanz zu schirmen.",1364,v/SH_I_1/d/91.html
 SH_I_1/93,93,"Ordnung über Stadtfrieden, Behörden, Gerichtsbarkeit, Steuern und Bürgerschaft.",1367,v/SH_I_1/d/93.html
+SH_I_1/94_a,94 a,Erläuterung betreffend die Gerichtsbarkeit des Rates und die Steuer.,1367,v/SH_I_1/d/94_a.html
 SH_I_1/95,95,Vor Schultheiß und Rat stellt Martin von Stigen einen Revers aus gegenüber den Besitzern des Salzhofes für die Belehnung mit einem Garten vo,1369,v/SH_I_1/d/95.html
 SH_I_1/96,96,"Kaiser Karl IV. bestätigt der Stadt Schaffhausen die Gerichtshoheit und erlaubt ihr, Ächter aufzunehmen.",1371,v/SH_I_1/d/96.html
 SH_I_1/97,97,"Kaiser Karl IV. erneuert das Privileg vom 7. Oktober 1371, das offensichtlich beim Stadtbrand vom 5. Mai 1372 vernichtet wurde.",1372,v/SH_I_1/d/97.html

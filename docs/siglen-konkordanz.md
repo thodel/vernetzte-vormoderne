@@ -66,6 +66,14 @@ eine Adresse, 73 eine mit Sicherheit «hoch»; 22 sind als «kein Siglum» erkan
 direkt; die übrigen liegen meist hinter Bot-Schutz (neue digitale Lesesäle der Staatsarchive LU, BE, SG, TG, ZG,
 Porta Cultura GR) und sind in der Notiz so markiert. Die Vorschläge sind ungeprüft zu übernehmen.
 
+## Zuweisungen (Stand 18.12.2026)
+
+Die im Artefakt eingetragenen Zuweisungen stehen in [`siglen-zuweisung.tsv`](siglen-zuweisung.tsv) (32 Siglen, davon 31
+erledigt, zusammen 40 666 Stellen). Wo eine Zuweisung ein Werk mit Digitalisat ergibt, ist es in `config/werke.tsv`
+eingetragen und wird damit zum Verweis: Thurgauisches Urkundenbuch (neu auch «UB TG», Band → PDF des Historischen
+Vereins), Feller, Geschichte Berns (Band → e-periodica), Dierauer, Topographischer Atlas (Blatt) und URZH. Die Spalte
+`baende` von `werke.tsv` verlinkt einen Band direkt («UB TG VI, Nr. 2606» → Bd. 6); sonst führt der Link auf das Werk.
+
 ## Staatsarchiv Thurgau (18.12.2026)
 
 Für StATG liegt ein Ausschnitt des Archivplans vor ([`config/archivplaene/statg.tsv`](../config/archivplaene/statg.tsv),
