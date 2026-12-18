@@ -1,4 +1,4 @@
-"""Quellen zur Schweizer Geschichte, Alte Folge (qsg_print): the joint register of the printed volumes.
+"""Quellen zur Schweizer Geschichte, Alte Folge and the free volumes of the Neue Folge (qsg_print): the joint register of the printed volumes.
 
 Input: data/raw/qsg/g/register.json of the published site, so only volumes that are out of copyright. The
 entries are the printed registers' own; their links (HLS, Wikidata, GND, Königsfelden) were matched
@@ -81,7 +81,7 @@ def load():
     return persons, places
 
 
-QSG_KIND = {"Prozessakte": "Akte", "Aufzeichnung": "Akte", "Traktat": "Darstellung"}
+QSG_KIND = {"Prozessakte": "Akte", "Aufzeichnung": "Akte", "Traktat": "Darstellung", "Liste": "Akte"}
 
 
 #: letters to and from Bullinger, and the files of the Swabian War: many are summed up in German, with quotations
