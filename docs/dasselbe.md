@@ -6,7 +6,7 @@ Stand 18.12.2026. Code: `vv/samedoc.py`, Ausgabe: `links/same_documents.csv`, Is
 Dieselbe Urkunde steht oft in einer Edition im Wortlaut und in einer anderen nur als Regest, als Referat oder in einer
 neuen Lesung. Die Liste bringt alle Belege dafür zusammen, je Paar aus zwei verschiedenen Quellen, und stuft sie wie
 die Personen ein. Dokumente werden nie zusammengeführt. Die Paare sind **maschinell zusammengestellt**; gelesen wurden
-nur Stichproben, und auch diese nur nach Titel, Datum und Regest.
+nur Stichproben.
 
 ## Belege und Stufen
 
@@ -57,12 +57,26 @@ liegt die inhaltliche Nähe der Paare, die die Herausgeber als dasselbe Stück n
 übrigen bei 0,45. Ab 0,75 bleiben 215 der 303 genannten Paare und 611 bisher unverbundene (gemessen vor dem Einbau der Stufen; gezählt
 wurden nur Paare mit Vektoren für beide Dokumente).
 
-**Stichproben** (nach Titel, Datum und Regest beurteilt, nicht gelesen):
+**Stichproben**, gelesen am 18.12.2026: Titel, Regest und die ersten rund 1 800 Zeichen des Texts beider Dokumente.
+Gelesen hat Claude, nicht Fachleute. Die Paare sind zufällig gezogen (`random.seed` 4 aus den 611 bisher unverbundenen
+Paaren mit gleichem Tagesdatum und Kosinus ≥ 0,75, `random.seed` 7 aus den möglichen Paaren); alle 30 der ersten Probe
+stehen heute als «wahrscheinlich» in der Liste.
 
-| Stufe | Paare | dasselbe Dokument | unsicher | verwandt, aber anders |
-|---|---|---|---|---|
-| wahrscheinlich, bisher unverbunden | 29 | 24 | 3 | 2 (Nebenurkunde vom selben Tag, eigener Vertrag einer Landschaft) |
-| möglich | 20 | 7 | – | 13 (Vollmacht und Vermittlung, Konferenz und Abmachung, Briefe derselben Korrespondenz) |
+| Stufe | Paare | dasselbe Dokument | unsicher | verwandt, aber anders | nichts |
+|---|---|---|---|---|---|
+| wahrscheinlich, bisher unverbunden | 30 | 24 | 2 | 4 | – |
+| möglich | 20 | 7 | 1 | 10 | 2 |
+
+- **Wahrscheinlich, verwandt:** eine Nebenurkunde vom selben Tag (der Revers der Glarner zum Glarnerbund 1352), ein
+  eigener Vertrag einer Landschaft (Saanen mit Mailand neben dem Bündnis der Orte, 1498), eine Parallelurkunde
+  (Österreichs Aussöhnung mit Schwyz neben der mit Luzern, 1352) und ein Chronikbericht über den Waffenstillstand von
+  1386 neben der Urkunde. **Unsicher:** ein EA-Regest fasst zwei Urkunden König Sigmunds zusammen, von denen die SSRQ
+  eine bringt (1415); bei der Landgrafschaft Buchsgau (1426) hat die SSRQ-Seite nur einen Titel.
+- **Möglich, verwandt:** Briefe derselben Korrespondenz an verschiedenen Tagen (vier Paare), Vollmacht und Vermittlung,
+  Konferenz und spätere Abmachung, zwei Kapitulationen desselben Feldzugs, zwei Pfandbriefe an denselben Ritter.
+  **Unsicher:** ein Spruch der Rapperswiler 1511 in den EA, den die SSRQ Thurgau mit dem ganzen Verfahren unter 1512
+  bringt. **Nichts:** zwei Paare, die nur der Aussteller oder die Partei verbindet.
+- Bei 9 der 30 und 4 der 20 Paare hatte eine Seite nur Titel und Regest, keinen Text.
 
 Beispiele für «wahrscheinlich»: die Ewige Richtung 1474 in den EA und in der SSRQ Zug, Berns Schutzvertrag mit
 Savoyen 1268 im Quellenwerk und in der SSRQ Bern, die Bestätigung der Freiheiten Königsfeldens 1441 im Urkundenbuch
