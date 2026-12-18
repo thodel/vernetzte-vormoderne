@@ -195,7 +195,13 @@ async function docPage() {
     if (p) h += `<svg style="position:absolute;left:${p[0] - 12}px;top:${p[1] - 12}px" width="24" height="24"><circle cx="12" cy="12" r="9" fill="none" stroke="#000" stroke-width="2.5"/></svg>`;
     box.innerHTML = h;
   }
-  $("#namen").addEventListener("click", (ev) => { const b = ev.target.closest("[data-g]"); if (b) { ev.stopPropagation(); schalte("gruppe", +b.dataset.g); } });
+  $("#namen").addEventListener("click", (ev) => {
+    const b = ev.target.closest("[data-g]");
+    if (!b) return;
+    ev.stopPropagation();
+    if (performance.now() - fingerZuletzt < 800) return;   // mit dem Finger entscheidet los(), ob es ein Antippen war
+    schalte("gruppe", +b.dataset.g);
+  });
 
   // ── Filter ──
   function filtere() {
@@ -282,14 +288,25 @@ async function docPage() {
   $("#blatt").addEventListener("click", (ev) => { const b = ev.target.closest("[data-i]"); if (b) waehle(+b.dataset.i, true); });
 
   // ── Maus, Finger, Tasten ──
-  const finger = new Map(); let weg = 0, spreiz = 0;
+  // Ein Finger auf einer Beschriftung gehört zur Geste auf der Karte (zwei Finger zoomen auch dort);
+  // nur ein einzelnes Antippen wählt die Gruppe.
+  const finger = new Map(); let weg = 0, spreiz = 0, aufName = -1, fingerZuletzt = -1e9;
   const zoome = (f, x = W / 2, y = H / 2) => {
     if (!flach()) { blick.d = Math.max(0.6, Math.min(8, blick.d / f)); return neu(); }
     const s = skala(), k = Math.max(0.7, Math.min(120, blick.k * f)), r = k / blick.k, dx = (x - W / 2) / s, dy = -(y - H / 2) / s;
     blick.x += dx * (1 - 1 / r); blick.y += dy * (1 - 1 / r); blick.k = k; neu();
   };
   const ort = (ev) => { const r = buehne.getBoundingClientRect(); return [ev.clientX - r.left - buehne.clientLeft, ev.clientY - r.top - buehne.clientTop]; };
-  cv.addEventListener("pointerdown", (ev) => { cv.setPointerCapture(ev.pointerId); finger.set(ev.pointerId, ort(ev)); weg = 0; spreiz = 0; tip.hidden = true; });
+  const drauf = (ev, name = -1) => {
+    cv.setPointerCapture(ev.pointerId);
+    aufName = finger.size ? -1 : name;
+    finger.set(ev.pointerId, ort(ev)); weg = 0; spreiz = 0; tip.hidden = true;
+  };
+  cv.addEventListener("pointerdown", (ev) => drauf(ev));
+  $("#namen").addEventListener("pointerdown", (ev) => {
+    const b = ev.target.closest("[data-g]");
+    if (b && ev.pointerType === "touch") { ev.preventDefault(); drauf(ev, +b.dataset.g); }
+  });
   let schwebe = -1;
   cv.addEventListener("pointermove", (ev) => {
     const p = ort(ev), v = finger.get(ev.pointerId);
@@ -310,7 +327,13 @@ async function docPage() {
     if (flach()) { blick.x -= dx / skala(); blick.y += dy / skala(); } else { blick.a -= dx * 0.006; blick.n = Math.max(-1.5, Math.min(1.5, blick.n + dy * 0.006)); }
     neu();
   });
-  const los = (ev) => { const war = finger.delete(ev.pointerId); spreiz = 0; if (war && ev.type === "pointerup" && weg < 6 && !finger.size) waehle(finde(...ort(ev))); };
+  const los = (ev) => {
+    const war = finger.delete(ev.pointerId), tipp = war && ev.type === "pointerup" && weg < 6 && !finger.size;
+    spreiz = 0;
+    if (ev.pointerType === "touch") fingerZuletzt = performance.now();
+    if (tipp && aufName >= 0) schalte("gruppe", aufName); else if (tipp) waehle(finde(...ort(ev)));
+    if (!finger.size) aufName = -1;
+  };
   cv.addEventListener("pointerup", los); cv.addEventListener("pointercancel", los);
   cv.addEventListener("pointerleave", () => { schwebe = -1; tip.hidden = true; });
   cv.addEventListener("wheel", (ev) => { ev.preventDefault(); zoome(Math.exp(-ev.deltaY * (ev.ctrlKey ? 0.01 : 0.0016)), ...ort(ev)); }, { passive: false });

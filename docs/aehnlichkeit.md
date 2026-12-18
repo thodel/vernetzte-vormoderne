@@ -102,8 +102,12 @@ Bis 18.12.2026 gab der gemeinsame Index 25 jids zweimal; seither hat jede Person
 ### Bedienung
 
 In 3D wird die Wolke zwischen dem 1. und 99. Perzentil je Achse in die Mitte gerückt und so gross gemacht, dass 98 % der
-Dokumente in der Einheitskugel liegen. Zoomen mit zwei Fingern wurde mit nachgestellten Zeigerereignissen im Browser geprüft
-(es zoomt, wählt nichts, lässt keinen Hinweis stehen), noch nicht auf einem Telefon.
+Dokumente in der Einheitskugel liegen. Zoomen mit zwei Fingern ist am 18.12.2026 in Safari im iOS-Simulator geprüft
+(iPhone 17, iOS 27.3), nicht auf einem echten Gerät: Die Karte zoomt, auch wenn ein Finger auf einer Themenbeschriftung
+beginnt; ein einzelnes Antippen wählt ein Dokument oder ein Thema. Vorher fing eine Beschriftung den Finger ab, die Geste
+zoomte nicht und konnte das Thema filtern. Seither gehören Finger auf Beschriftungen zur Geste der Karte, und der
+Rahmen beim Überfahren erscheint nur noch bei einer Maus. Im Simulator zeichnet die Karte ein neues Bild erst nach
+ein bis zwei Sekunden; auf einem Gerät ist das nicht gemessen.
 
 ## Betrieb
 
@@ -120,6 +124,6 @@ python -m vv.docmap site                    # -> site/data/dok/ (auch `make docm
 ## Offen
 
 - Ob sich Latein, Deutsch, Französisch und Italienisch gleich gut finden, ist nicht je Sprache gemessen.
-- Zoomen mit zwei Fingern ist nicht auf einem Telefon geprüft.
+- Zoomen mit zwei Fingern ist nur im iOS-Simulator geprüft, nicht auf einem echten Telefon und nicht unter Android.
 - «Gleicher Text» trennt Abschrift, Fassung, Erneuerung und Formular nicht.
 - Die ähnlichsten Dokumente im Seitenfeld sind maschinelle Vorschläge, kein Mensch hat sie geprüft.
