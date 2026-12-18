@@ -100,6 +100,7 @@ async function personPage() {
   } else if (p.steckbrief) {
     h += `<div class="card"><p>${esc(p.steckbrief)}</p><p class="small">Steckbrief, automatisch aus den Belegen zusammengestellt.</p></div>`;
   }
+  h += `<p class="small sans" id="aufkarte" hidden></p>`;
   h += `<h3>Belege in den Quellen</h3><table><thead><tr><th>Quelle</th><th>Name</th><th>Jahre</th><th>Angaben</th></tr></thead><tbody>`;
   for (const m of p.members) {
     const extra = [m.occupation, m.birth && `* ${m.birth}`, m.death && `† ${m.death}`, (m.roles || []).join(", "),
@@ -118,6 +119,13 @@ async function personPage() {
     h += "</ul>";
   }
   $("#person").innerHTML = h;
+  // Nennen Register Dokumente der Dokumentkarte? (site/data/dok/e, vv/docmap.py entities)
+  json(`data/dok/e/${await sha1hex2(jid)}.json`).then((e) => {
+    if (!e[jid]) return;
+    const n = e[jid][2].length, el = $("#aufkarte");
+    el.innerHTML = `<a href="dokumente.html#e=${encodeURIComponent(jid)}">${n === 1 ? "Das Dokument" : `Die ${n.toLocaleString("de-CH")} Dokumente`}, ${n === 1 ? "das" : "die"} diese Person ${n === 1 ? "nennt" : "nennen"}, auf der Karte aller Dokumente</a>`;
+    el.hidden = false;
+  }).catch(() => {});
 }
 
 // ------------------------------------------------------------------ map

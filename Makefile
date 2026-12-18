@@ -1,6 +1,6 @@
 PY ?= .venv/bin/python
 
-.PHONY: venv fetch norm docs textlinks docmap metagrid qlever link bio checkids site verweise serve test all
+.PHONY: venv fetch norm docs textlinks mentions docmap metagrid qlever link bio checkids site verweise serve test all
 venv:
 	python3 -m venv .venv && .venv/bin/pip install -q -r requirements.txt
 fetch:
@@ -11,7 +11,9 @@ docs:
 	$(PY) -m vv.adapters --docs
 textlinks:
 	$(PY) -m vv.textlinks
-docmap:
+mentions:
+	$(PY) -m vv.mentions
+docmap: mentions
 	$(PY) -m vv.docmap site
 metagrid:
 	$(PY) -m vv.metagrid --limit 3000

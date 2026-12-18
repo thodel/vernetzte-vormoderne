@@ -43,3 +43,15 @@ button:focus-visible, .dctl :focus-visible, #buehne:focus-visible { outline: 2px
 main section { margin-top: 34px; } .erkl p, .erkl li { max-width: 46em; }
 @media (max-width: 900px) { .dflaeche { grid-template-columns: minmax(0, 1fr); } #buehne { height: 66vh; } #blatt { max-height: none; } }
 body[data-page=docs] main { padding: 28px 0 48px; }
+.dctl .wer { position: relative; display: flex; flex-direction: column; gap: 3px; }
+.dctl .wer > label { font-weight: 600; font-size: .85rem; color: var(--muted); }
+.dctl .wer input { width: 15em; }
+#wervorschlag { position: absolute; top: 100%; left: 0; z-index: 5; list-style: none; margin: 2px 0 0; padding: 0; min-width: 100%; width: max-content; max-width: min(30em, 90vw);
+  background: #fff; border: 1px solid var(--ink); max-height: 60vh; overflow-y: auto; }
+#wervorschlag li { border-top: 1px solid var(--border); } #wervorschlag li:first-child { border-top: 0; }
+#wervorschlag li.small { padding: 6px 9px; }
+#wervorschlag button { display: block; width: 100%; text-align: left; border: 0; padding: 6px 9px; font-weight: 400; }
+#wervorschlag button:hover, #wervorschlag button:focus-visible { background: var(--panel); }
+#wervorschlag small { color: var(--muted); }
+#dwer { font: 1.02rem var(--font-nav); margin: 0 0 8px; padding: 6px 10px; border-left: 4px solid var(--cat-pers); background: var(--panel); }
+#dwer button { padding: 1px 8px; font-size: .88rem; }

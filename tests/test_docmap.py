@@ -74,3 +74,27 @@ def test_published_files_fit_together_and_hold_no_protected_volume():
     assert len(rows) == s["n"] == sum(x["n"] for x in s["sources"])
     assert max(len(r[0]) for r in rows) <= docmap.TITLE + 2
     assert not any("QSG_NF" in r[3] or "QSG_AF_15_2" in r[3] for r in rows)
+
+
+def test_same_wording_is_the_same_piece_only_across_sources_and_dated_alike():
+    a = {"source": "qsg", "year": 1499}
+    assert docmap.kind_of("wortlaut", a, {"source": "bullinger", "year": 1500}) == docmap.SAME_PIECE
+    assert docmap.kind_of("wortlaut", a, {"source": "bullinger", "year": 1502}) == docmap.SAME_TEXT
+    assert docmap.kind_of("wortlaut", a, {"source": "qsg", "year": 1499}) == docmap.SAME_TEXT     # formulary, copy
+    assert docmap.kind_of("wortlaut", a, {"source": "ea", "year": None}) == docmap.SAME_TEXT
+    assert docmap.kind_of("stelle", a, {"source": "ea", "year": 1499}) == docmap.PASSAGE
+
+
+def test_named_persons_and_places_point_to_existing_documents():
+    if not (docmap.DEST / "stand.json").exists():
+        return
+    s = json.loads((docmap.DEST / "stand.json").read_text())
+    assert len(s["lineKinds"]) == len(docmap.KINDS)
+    assert all(len(m) == len(docmap.KINDS) + 1 for m in s["matrix"].values())
+    kinds = np.frombuffer((docmap.DEST / "linien.bin").read_bytes(), np.uint8).reshape(-1, 12)[:, 8]
+    assert kinds.max() < len(docmap.KINDS)
+    listed = {r[0]: r for f in (docmap.DEST / "n").glob("*.json") for r in json.loads(f.read_text())}
+    chunks = {j: e for f in (docmap.DEST / "e").glob("*.json") for j, e in json.loads(f.read_text()).items()}
+    assert listed.keys() == chunks.keys() and len(listed) == s["named"]["persons"] + s["named"]["places"]
+    assert all(len(chunks[j][2]) == r[4] and min(chunks[j][2]) >= 0 and max(chunks[j][2]) < s["n"]
+               for j, r in listed.items())

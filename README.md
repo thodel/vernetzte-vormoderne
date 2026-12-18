@@ -61,6 +61,7 @@ make fetch      # Quellen am gepinnten Stand -> data/raw/
 make norm       # Adapter -> data/norm/<quelle>/{persons,places}.jsonl
 make docs       # alle Dokumente -> data/norm/<quelle>/documents.jsonl; Texte nur nach data/raw/texts/
 make textlinks  # gleicher Wortlaut -> links/document_edges.csv (docs/textstellen.md; braucht 8 GB Arbeitsspeicher)
+make mentions   # wer in welchem Dokument genannt ist -> data/cache/mentions.json
 make docmap     # Karte der Dokumente -> site/data/dok/ (Einbettungen und Nachbarn zuerst: docs/aehnlichkeit.md)
 make metagrid   # Konkordanzen (gedrosselt, kumulativ) -> links/metagrid.jsonl
 make qlever     # owl:sameAs und Verwandtschaft aus dem Bestandsgraphen -> links/qlever*.jsonl
