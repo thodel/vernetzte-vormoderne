@@ -1,5 +1,5 @@
 {
- "erzeugt": "2026-12-17",
+ "erzeugt": "2026-12-18",
  "editionen": {
   "ssrq": "5a22aeaf30722d9f44344d6833bf3ed701855d6b",
   "qw": "f79af0cec1b186f52c8f88d6069487e531aaaab6",
@@ -46,7 +46,7 @@
   "ssrq: Link des Projekts ohne Ziel": 17,
   "ssrq → qw: Ziel nicht gefunden": 2
  },
- "verweise": 100089,
+ "verweise": 100088,
  "nach_paar": {
   "ea → ea": 31572,
   "ea → qw": 2,
@@ -68,17 +68,17 @@
   "ssrq → qw": 489,
   "ssrq → ssrq": 12424,
   "ssrq → werk": 6014,
-  "ssrq → zeitschrift": 1487,
+  "ssrq → zeitschrift": 1486,
   "zeitschrift → ea": 10820
  },
  "nach_stufe": {
   "stueck": 66374,
-  "stelle": 24182,
+  "stelle": 24181,
   "seite": 7432,
   "band": 2101
  },
  "nach_art": {
-  "verweis": 54295,
+  "verweis": 54294,
   "druck": 8528,
   "regest": 5588,
   "literatur": 90,
@@ -88,6 +88,6 @@
  },
  "nach_herkunft": {
   "projekt": 60720,
-  "muster": 39369
+  "muster": 39368
  }
 }

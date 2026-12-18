@@ -400,6 +400,10 @@ def _meant(key: str, text: str, m: re.Match, vol: str) -> str:
     return key
 
 
+SERIES_ENTRY = re.compile(r"\.? ?(?:Bisher )?\d+ Bde\b")
+SIGLUM_DASH = re.compile(r"(?:^|[\s*¶])[A-Z][A-Za-z]{1,7}\d* – $")
+
+
 def works(text: str, vol: str = "") -> Iterator[Cite]:
     for m in _works()[1].finditer(text):
         p = PLACE.match(text, m.end())
@@ -407,6 +411,8 @@ def works(text: str, vol: str = "") -> Iterator[Cite]:
         if place.count(")") > place.count("("):  # «(Herrgott III, 748), 1393 (…»: the bracket closes the reference
             place = place[: place.index(")")] if "(" not in place else place.rstrip(")")
         place = place.rstrip(". ,;")
+        if SERIES_ENTRY.match(text, m.end()) or SIGLUM_DASH.search(text, 0, m.start()):
+            continue  # «JbSG – Jahrbuch … 45 Bde.»: a list of abbreviations describes the series, it cites nothing
         if re.search(r"\d|^[IVX]+$", place):  # a name without a place is a mention, not a reference
             end = m.end() + p[0].find(place) + len(place)
             yield Cite(m.start(), end, "werk", key=_meant(m.lastgroup[2:], text, m, vol), place=place)

@@ -165,3 +165,9 @@ def test_ssrq_be_spelled_out():
     c = one(read.ssrq("RQ Bern Stadt IX.1.320). 26.", {}))
     assert (c.vols, c.page) == (("BE_I_9.1",), 320)
     assert one(read.ssrq("RQ Bern Stadt III.12 N 5", {})).page == 12
+
+
+def test_abbreviation_list_is_no_reference():
+    t = "*JbSG – Jahrbuch für schweizerische Geschichte. 45 Bde. 1876–1920.* Zürich."
+    assert not list(read.works(t))
+    assert list(read.works("vgl. Jahrbuch für schweizerische Geschichte 45, S. 12"))

@@ -40,13 +40,13 @@ Zählungen, Verworfenes mit Grund).
 
 ### Stand 17.12.2026
 
-100 089 Verweise; davon sind 31 572 die EA-internen Verbindungen von Sachartikel und
+100 088 Verweise; davon sind 31 572 die EA-internen Verbindungen von Sachartikel und
 Abschied, die auf der Seite erst der Filter «Art» zuschaltet. Ohne sie und ohne Verweise innerhalb desselben Bandes zeigt die
-Seite 49 737.
+Seite 49 736.
 
 | von \ nach | SSRQ | EA | QW | QSG | Zeitschriften | weitere Werke |
 |---|---:|---:|---:|---:|---:|---:|
-| SSRQ | 12 424 | 5 973 | 489 | 86 | 1 487 | 6 014 |
+| SSRQ | 12 424 | 5 973 | 489 | 86 | 1 486 | 6 014 |
 | EA | 14 | 31 572 | 2 | – | 494 | 284 |
 | QW | 30 | 371 | 10 903 | 532 | 2 977 | 8 673 |
 | QSG | – | 801 | – | 1 706 | 1 679 | 2 758 |
@@ -82,7 +82,8 @@ Geprüft:
   Fontes rerum Bernensium). Neu gelesen werden Aufzählungen («Nr. 335. 391») und «QW I/2 Nr. …» innerhalb des Quellenwerks,
   zusammen rund 2 900 Verweise. Nach der zweiten: Nachtragsnummern («QW I, 3, N 72»), Rodelnummern, Kolumnentitel und
   «RQ Bern I» und «II»: Das sind die Seiten der Erstausgabe, die Site hat die gemeinsame 2. Auflage; ein solcher Verweis führt
-  jetzt auf den Band, ausser Seite und Nummer treffen dasselbe Stück.
+  jetzt auf den Band, ausser Seite und Nummer treffen dasselbe Stück. Am 18.12.2026 auch der letzte falsche Fall der
+  2. Stichprobe (Nr. 271): Ein Abkürzungsverzeichnis («JbSG – Jahrbuch … 45 Bde.») beschreibt eine Reihe und zitiert sie nicht.
 - Neue Schreibweisen (18.12.2026): «RQ LU 1/3 Nr. 339» und «SSRQ LU I/3», «RQ Vogtei Willisau II» (= LU II/2.2),
   «SSRQ TG I/2» bis «I/5», «SSRQ Aargau II/9», «SSRQ BE I/1 und 2», «RQ Bern Stadt III. 89», «IX/1.317» und «IX.1.320»
   sowie in den Berner Stadtrechtsbänden die Kurzform ohne Ort («RQ III 183 Nr. 78», «RQ II⁴ 74 N 171», «RQ IV1 396»).
