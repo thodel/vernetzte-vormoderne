@@ -66,6 +66,15 @@ eine Adresse, 73 eine mit Sicherheit «hoch»; 22 sind als «kein Siglum» erkan
 direkt; die übrigen liegen meist hinter Bot-Schutz (neue digitale Lesesäle der Staatsarchive LU, BE, SG, TG, ZG,
 Porta Cultura GR) und sind in der Notiz so markiert. Die Vorschläge sind ungeprüft zu übernehmen.
 
+## Staatsarchiv Thurgau (18.12.2026)
+
+Für StATG liegt ein Ausschnitt des Archivplans vor ([`config/archivplaene/statg.tsv`](../config/archivplaene/statg.tsv),
+438 Einträge). Von 4 189 StATG-Zitaten (fast alle SSRQ TG und Bischofszell) betreffen 2 087 die Landvogtei (Abteilung 0);
+2 056 davon lassen sich mindestens bis zur Serie auflösen, 696 bis zum Band und 256 bis zum einzelnen Mandat
+([`statg-aufloesung.tsv`](statg-aufloesung.tsv)). Offen: die «Fremden älteren Archive» (7', 1 733 Zitate, nur die
+Abteilung bekannt), die Sammlungen (Slg. 15, 316 Zitate), die nicht aufgeklappten Serien 0'03 Hoheitliche Akten und
+0'08 Handbücher sowie die Mandate 0'01'0 XXII–XXXII und 0'01'1 10–12a.
+
 ## Neu erzeugen
 
 `tools/siglen/README.md`. Die Arbeitsmappe wird dabei überschrieben: eine ausgefüllte Fassung vorher sichern bzw. die
