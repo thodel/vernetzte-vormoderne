@@ -85,7 +85,7 @@ license = "Register gemeinfreier Bände; Verknüpfungen automatisch erzeugt (qsg
 files = ["g/register.json"]
 
 [qsg.documents]
-paths = ["s/stuecke.json", "s/stuecke.html", "v/*/d/*.html"]
+paths = ["s/stuecke.json", "s/stuecke.html", "v/*/d/*.html", "v/*/pages.json", "g/data/*.json"]
 
 # EA und Quellenwerk liefern vorerst nur ihre Dokumente, keine Register (entschieden am 17.12.2026).
 [ea]

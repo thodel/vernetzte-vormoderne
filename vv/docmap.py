@@ -8,9 +8,12 @@ site/data/dok/ (numbers little-endian, documents always in the order of vv.neigh
   stand.json    sources, kinds, languages, names of the groups, matrix of the links, figures of the check
   punkte.bin    6 bytes per document: source, kind, language, 0 (uint8 each), year (int16, 0 = none)
   <set>.bin     12 bytes per document: x, y (map), x, y, z (space), group (uint16 each; x = 65535: not on this map)
-  linien.bin    12 bytes per link: a, b (uint32), kind (0 same wording, 1 same passage, 2 only a reference of
-                the editors),
-                share in % (uint8), 1 = the editors refer to it as well (uint8), 0
+  linien.bin    12 bytes per link: a, b (uint32), kind (uint8, KINDS), share of the shorter text in % (uint8),
+                1 = the editors refer to it as well (uint8), 0
+  n/<letter>.json  persons and places of the joint index that documents name:
+                [jid, label, years, "p"/"o", number of documents, sources]
+  e/<xx>.json   {jid: [label, "p"/"o", [numbers of the documents]]}, xx = the first two hex digits of sha1(jid), as
+                on the person pages
   t/<n>.json    CHUNK documents each: [title, place, date, url without the common beginning, basis, [near …]]"""
 from __future__ import annotations
 
@@ -28,19 +31,24 @@ from pathlib import Path
 
 import numpy as np
 
-from vv.common import CONFIG, LINKS, SITE, UA, fold, sources
+from vv.common import CACHE, CONFIG, LINKS, SITE, UA, fold, read_jsonl, sources
 from vv.embed import OUT, items
 from vv.neighbours import centred, documents, explicit, whole
 
 DEST = SITE / "data" / "dok"
 NAMES = CONFIG.parent / "kartengebiete.json"
+MENTIONS = CACHE / "mentions.json"
 SETS = ("inhalt", "text")
 CHUNK = 1000
 TITLE = 140
 REGIONS = 80        # the flat map is cut into so many regions, each named by its typical words
 CORE, PULL = .95, .6
 LIFT = 1.9          # a word names a group only if it is this much more frequent there
-LINE = {"wortlaut": 0, "stelle": 1}
+#: kinds of lines, in the order of the site (docs/aehnlichkeit.md, «Arten der Linien»)
+KINDS = ("dasselbe Stück", "gleicher Text", "gleiche Textstelle", "Verweis der Herausgeber", "gleiche Sache?")
+SAME_PIECE, SAME_TEXT, PASSAGE, REFERENCE, MATTER = range(5)
+SIMILAR = .75       # gleiche Sache?: each the other's nearest from another source, cosine at least this,
+NEAR_YEARS = 1      # and dated no more than this many years apart
 NEAR_SAME, NEAR_OTHER = 5, 5
 
 
@@ -140,6 +148,56 @@ def ask(prompt: str) -> str:
         return json.load(r)["choices"][0]["message"]["content"] or ""
 
 
+def kind_of(grade: str, a: dict, b: dict) -> int:
+    """Same wording in two sources, dated alike: the same piece (10 of 10 in the sample). Elsewhere the same wording is
+    as often a copy, a version, a renewal or a common formulary as the same piece, so it stays «gleicher Text»."""
+    if grade != "wortlaut":
+        return PASSAGE
+    alike = a["year"] and b["year"] and abs(a["year"] - b["year"]) <= NEAR_YEARS
+    return SAME_PIECE if alike and a["source"] != b["source"] else SAME_TEXT
+
+
+def matter(no: dict[str, int], docs: list[dict]) -> list[tuple[int, int]]:
+    """Pairs from two sources that are each other's nearest by content and dated alike: a proposal, not a find."""
+    z = np.load(OUT / "near_inhalt.npz")
+    ids, first, cos = [no[i] for i in z["ids"]], z["other"][:, 0], z["other_cos"][:, 0]
+    out = []
+    for k, (j, c) in enumerate(zip(first, cos, strict=True)):
+        a, b = docs[ids[k]], docs[ids[j]]
+        if first[j] == k and k < j and c >= SIMILAR and a["year"] and b["year"] \
+                and abs(a["year"] - b["year"]) <= NEAR_YEARS:
+            out.append(tuple(sorted((ids[k], ids[j]))))
+    return out
+
+
+def entities(no: dict[str, int]) -> dict:
+    """Persons and places of the joint index with the documents that name them (vv.mentions) -> n/, e/."""
+    named = json.loads(MENTIONS.read_text())
+    lists, chunks = defaultdict(list), defaultdict(dict)
+    count, seen = Counter(), set()
+    for kind, short in (("persons", "p"), ("places", "o")):
+        for j in read_jsonl(LINKS / f"{kind}.jsonl"):
+            got = sorted({no[d] for m in j["members"] for d in named.get(m, ()) if d in no})
+            if not got:
+                continue
+            key, n = j["jid"], 1
+            while key in seen:              # links/*.jsonl give 25 jids twice (one HLS id, two entries): keep both
+                n += 1
+                key = f"{j['jid']}~{n}"
+            seen.add(key)
+            chunks[hashlib.sha1(key.encode()).hexdigest()[:2]][key] = [j["label"], short, got]
+            letter = fold(j["label"])[:1]
+            lists[letter if letter.isalpha() else "_"].append([key, j["label"], j.get("years"), short, len(got),
+                                                                j["sources"]])
+            count[short] += 1
+    for letter, rows in lists.items():
+        rows.sort(key=lambda r: (fold(r[1]), -r[4]))
+        (DEST / "n" / f"{letter}.json").write_text(json.dumps(rows, ensure_ascii=False, separators=(",", ":")))
+    for c, got in chunks.items():
+        (DEST / "e" / f"{c}.json").write_text(json.dumps(got, separators=(",", ":")))
+    return {"persons": count["p"], "places": count["o"]}
+
+
 # ------------------------------------------------------------------ site data
 
 def prefix(urls: list[str]) -> str:
@@ -156,7 +214,8 @@ def site() -> None:
     kinds = [k for k, _ in Counter(d["kind"] for d in docs).most_common()]
     langs = [k for k, _ in Counter(d.get("lang") or "" for d in docs).most_common()]
     shutil.rmtree(DEST, ignore_errors=True)
-    (DEST / "t").mkdir(parents=True)
+    for d in ("t", "n", "e"):
+        (DEST / d).mkdir(parents=True)
 
     points = np.zeros(n, [("s", "u1"), ("k", "u1"), ("l", "u1"), ("o", "u1"), ("y", "<i2")])
     for i, d in enumerate(docs):
@@ -181,21 +240,24 @@ def site() -> None:
         sets[kind] = {"n": len(rows), "groups": typical}
 
     said = explicit(set(no))
-    lines, matrix = {}, defaultdict(lambda: [0, 0, 0, 0])
+    lines = {}
     for r in csv.DictReader((LINKS / "document_edges.csv").open()):
         a, b = sorted((no[r["a"]], no[r["b"]]))
-        pair = tuple(sorted((r["a"], r["b"])))
-        lines[a, b] = (LINE[r["grade"]], round(float(r["share"]) * 100), int(pair in said))
+        lines[a, b] = (kind_of(r["grade"], docs[a], docs[b]), round(float(r["share"]) * 100),
+                       int(tuple(sorted((r["a"], r["b"]))) in said))
+    for a, b in matter(no, docs):
+        lines.setdefault((a, b), (MATTER, 0, int(tuple(sorted((docs[a]["id"], docs[b]["id"]))) in said)))
     for p in said:
         a, b = sorted((no[p[0]], no[p[1]]))
         if docs[a]["source"] != docs[b]["source"]:
-            lines.setdefault((a, b), (2, 0, 1))
+            lines.setdefault((a, b), (REFERENCE, 0, 1))
+    matrix = defaultdict(lambda: [0] * (len(KINDS) + 1))     # last: found in the text, and no editor refers to it
     out = np.zeros(len(lines), [("a", "<u4"), ("b", "<u4"), ("k", "u1"), ("p", "u1"), ("e", "u1"), ("o", "u1")])
     for i, ((a, b), (k, p, e)) in enumerate(sorted(lines.items())):
         out[i] = (a, b, k, p, e, 0)
         m = matrix["|".join(sorted((docs[a]["source"], docs[b]["source"]), key=src.index))]
         m[k] += 1
-        m[3] += int(k < 2 and e)
+        m[-1] += int(k not in (REFERENCE, MATTER) and not e)
     (DEST / "linien.bin").write_bytes(out.tobytes())
 
     near = {}
@@ -215,6 +277,7 @@ def site() -> None:
                          (d["date_text"] or "")[:60] if "date" not in d["machine"] else "",
                          d["url"][len(start[d["source"]]):], short.get(basis.get(d["id"]), ""), near.get(i, [])])
         (DEST / "t" / f"{c // CHUNK}.json").write_text(json.dumps(rows, ensure_ascii=False, separators=(",", ":")))
+    named = entities(no)
     stamp = hashlib.sha1()
     for p in sorted(DEST.rglob("*.*")):
         stamp.update(p.read_bytes())
@@ -223,7 +286,8 @@ def site() -> None:
         "stand": stamp.hexdigest()[:10], "n": n, "chunk": CHUNK, "lines": len(out),
         "sources": [{"id": s, "short": cfg[s].get("short", s), "title": cfg[s]["title"], "url": start[s],
                      "n": sum(d["source"] == s for d in docs)} for s in src],
-        "kinds": kinds, "langs": langs, "sets": sets, "matrix": matrix}, ensure_ascii=False, separators=(",", ":")))
+        "kinds": kinds, "langs": langs, "sets": sets, "matrix": matrix, "lineKinds": KINDS,
+        "named": named}, ensure_ascii=False, separators=(",", ":")))
     size = sum(p.stat().st_size for p in Path(DEST).rglob("*") if p.is_file())
     print(f"site/data/dok: {n} documents, {len(out)} lines, {size / 1e6:.1f} MB")
 

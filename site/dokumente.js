@@ -6,7 +6,9 @@ const FORM = { ssrq: 0, ea: 0, qw: 0, qsg: 0, kf: 2, sg: 3, thun: 3, bullinger: 
 const REIHE = ["#d21938", "#2f6ea5", "#0f9a78", "#c98a00", "#520a6a", "#e282e2", "#0a0a0a", "#9ae20a"], REST = "#9a9a9a";
 const JH = ["#c6dbe9", "#9fc3dc", "#74a7cd", "#4c88b8", "#2f6ea5", "#1c4f80", "#0c2f55", "#04162b"];   // ein Ton, hell bis dunkel
 const SPRACHE = { de: "Deutsch", la: "Latein", fr: "Französisch", it: "Italienisch", el: "Griechisch", "": "nicht bestimmt" };
-const LINIE = [["gleicher Wortlaut", [0.05, 0.05, 0.05]], ["gleiche Textstelle", [0.3, 0.3, 0.45]], ["nur Verweis der Herausgeber", [0.65, 0.32, 0.02]]];
+// Arten der Linien wie vv/docmap.py KINDS: dasselbe Stück, gleicher Text, gleiche Textstelle, Verweis der Herausgeber, gleiche Sache?
+const LINIE = [[0.05, 0.05, 0.05], [0.25, 0.25, 0.4], [0.45, 0.45, 0.6], [0.65, 0.32, 0.02], [0.05, 0.5, 0.42]];
+const BELEGT = [0, 1, 2, 3], VORSCHLAG = 4;
 const BASIS = { r: "Regest", t: "Titel", ta: "Titel und Textanfang", a: "Textanfang" };
 const rgb = (h) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16));
 const form = (f, c) => `<svg viewBox="-6 -6 12 12" aria-hidden="true">${[`<circle r="5"`, `<rect x="-4.5" y="-4.5" width="9" height="9"`, `<path d="M0 -5.5L5.5 5H-5.5Z"`, `<path d="M0 -6L6 0L0 6L-6 0Z"`][f]} fill="${c}"/></svg>`;
@@ -24,6 +26,8 @@ async function docPage() {
   const marke = (i) => { const s = src[quelle(i)]; return `<span class="qm">${form(FORM[s.id], farbe(s.id))}${esc(s.short)}</span>`; };
 
   const st = { satz: "inhalt", sicht: "2d", farbe: "quelle", linien: "0", zwischen: true, neu: false, von: null, bis: null, q: "" };
+  const ARTEN = S.lineKinds;
+  let nennt = null, genannt = null;          // Person oder Ort: Uint8Array der Dokumente, [jid, Name, Art]
   const wahl = { quelle: new Set(), jh: new Set(), art: new Set(), sprache: new Set(), gruppe: new Set() };
   const lage = {};                           // geladene Karten: Satz -> Uint16Array (6 je Dokument)
   let D = null, sichtbar = new Uint8Array(N), treffer = null, gewaehlt = -1, anzahl = 0, bezug = [];
@@ -85,8 +89,16 @@ async function docPage() {
       else if (st.sicht === "zeit") { const y = jahr(i); pos[o] = kl(D[k]); pos[o + 1] = y ? Math.max(-1, (y - y0) / (y1 - y0) * 2 - 1) : -1.15; pos[o + 2] = kl(D[k + 1]); }
       else { pos[o] = kl(D[k]); pos[o + 1] = kl(D[k + 1]); pos[o + 2] = 0; }
     }
+    if (st.sicht !== "2d") mitte(st.sicht === "zeit" ? [0, 2] : [0, 1, 2]);
     fuelle(buf.p, pos);
     $("#achse").textContent = st.sicht === "zeit" ? `Höhe = Zeit: unten ${y0}, oben ${y1}; ganz unten ohne Jahr` : "";
+  }
+  // Im Raum: die Wolke in die Mitte rücken (Mitte zwischen 1. und 99. Perzentil je Achse) und so gross machen, dass 98 % der Dokumente in der Kugel mit Radius 1 liegen.
+  function mitte(achsen) {
+    const da = []; for (let i = 0; i < N; i++) if (auf(i)) da.push(i);
+    const med = achsen.map((c) => { const v = Float32Array.from(da, (i) => pos[i * 3 + c]).sort(); return (v[Math.floor(v.length * 0.01)] + v[Math.floor(v.length * 0.99)]) / 2; });
+    const r = Float32Array.from(da, (i) => Math.hypot(...achsen.map((c, n) => pos[i * 3 + c] - med[n]))).sort()[Math.floor(da.length * 0.98)] || 1;
+    for (let i = 0; i < N; i++) achsen.forEach((c, n) => { pos[i * 3 + c] = (pos[i * 3 + c] - med[n]) / r; });
   }
   function faerbe() {
     const m = MASS[st.farbe], cols = Array.from({ length: m.n }, (_, k) => rgb(m.col(k)));
@@ -99,20 +111,21 @@ async function docPage() {
     fuelle(buf.c, c); fuelle(buf.f, f);
   }
   function ziehe() {
-    const art3 = [[], [], []], max = st.linien === "aus" ? -1 : 2;
+    const art3 = ARTEN.map(() => []);
+    const will = st.linien === "aus" ? [] : st.linien === "belegt" ? BELEGT : st.linien === "alle" ? [...BELEGT, VORSCHLAG] : [+st.linien];
     for (let i = 0; i < LN; i++) {
       const a = L32[i * 3], b = L32[i * 3 + 1], k = L8[i * 12 + 8], e = L8[i * 12 + 10];
-      if (k > max || (st.linien !== "alle" && String(k) !== st.linien) || !sichtbar[a] || !sichtbar[b]) continue;
+      if (!will.includes(k) || !sichtbar[a] || !sichtbar[b]) continue;
       if ((st.zwischen && quelle(a) === quelle(b)) || (st.neu && e)) continue;
       art3[k].push(a, b);
     }
     lz = art3.map((l) => l.length);
-    const v = new Float32Array((lz[0] + lz[1] + lz[2]) * 3);
+    const alle = lz.reduce((x, y) => x + y, 0), v = new Float32Array(alle * 3);
     art3.flat().forEach((i, n) => v.set(pos.subarray(i * 3, i * 3 + 3), n * 3));
     fuelle(buf.l, v);
     const w = bezug.filter((j) => auf(j)).flatMap((j) => [...pos.subarray(gewaehlt * 3, gewaehlt * 3 + 3), ...pos.subarray(j * 3, j * 3 + 3)]);
     wz = gewaehlt >= 0 && auf(gewaehlt) ? w.length / 3 : 0; fuelle(buf.w, new Float32Array(w));
-    $("#dlinien").textContent = st.linien === "aus" ? "" : ` · ${num((lz[0] + lz[1] + lz[2]) / 2)} Linien`;
+    $("#dlinien").textContent = st.linien === "aus" ? "" : ` · ${num(alle / 2)} Linien`;
   }
 
   // ── Blick: 2D verschieben und zoomen, 3D drehen ──
@@ -148,8 +161,8 @@ async function docPage() {
     gl.disableVertexAttribArray(ac); gl.disableVertexAttribArray(af);
     gl.useProgram(striche); gl.uniformMatrix4fv(U(striche, "m"), false, M);
     attr(striche, "p", buf.l, 3, gl.FLOAT, false);
-    const dicht = Math.max(0.12, Math.min(0.8, 9 / Math.sqrt(1 + lz[0] + lz[1] + lz[2])));      // viele Linien blasser
-    lz.reduce((ab, n, k) => { if (n) { gl.uniform4fv(U(striche, "c"), [...LINIE[k][1], dicht]); gl.drawArrays(gl.LINES, ab, n); } return ab + n; }, 0);
+    const dicht = Math.max(0.12, Math.min(0.8, 9 / Math.sqrt(1 + lz.reduce((x, y) => x + y, 0))));      // viele Linien blasser
+    lz.reduce((ab, n, k) => { if (n) { gl.uniform4fv(U(striche, "c"), [...LINIE[k], dicht]); gl.drawArrays(gl.LINES, ab, n); } return ab + n; }, 0);
     if (wz) { attr(striche, "p", buf.w, 3, gl.FLOAT, false); gl.uniform4fv(U(striche, "c"), [0, 0, 0, 0.9]); gl.drawArrays(gl.LINES, 0, wz); }
     beschrifte();
   }
@@ -192,11 +205,12 @@ async function docPage() {
       let ok = auf(i); da += ok;
       if (ok && (st.von || st.bis)) { const y = jahr(i); ok = y !== 0 && y >= (st.von || -9999) && y <= (st.bis || 9999); }
       if (ok && treffer) ok = treffer[i] === 1;
+      if (ok && nennt) ok = nennt[i] === 1;
       for (const [m, s] of aktiv) if (ok) ok = s.has(m === "gruppe" ? D[i * 6 + 5] : MASS[m].key(i));
       sichtbar[i] = ok ? 1 : 0; anzahl += ok;
     }
     $("#dpunkte").textContent = `${num(anzahl)} von ${num(da)} Dokumenten`;
-    $("#dzurueck").hidden = !(aktiv.length || st.von || st.bis || treffer);
+    $("#dzurueck").hidden = !(aktiv.length || st.von || st.bis || treffer || nennt);
     const m = MASS[st.farbe], n = new Array(m.n).fill(0);
     for (let i = 0; i < N; i++) if (auf(i)) n[m.key(i)]++;
     $("#dlegende").innerHTML = n.map((c, k) => (c ? `<button type="button" data-k="${k}" aria-pressed="${wahl[st.farbe].has(k)}">${form(m.form(k), m.col(k))}${esc(m.name(k))} <small>${num(c)}</small></button>` : "")).join("");
@@ -241,7 +255,7 @@ async function docPage() {
   async function waehle(i, hin = false) {
     gewaehlt = i; bezug = [];
     const blatt = $("#blatt");
-    if (i < 0) { blatt.innerHTML = LEER; history.replaceState(null, "", location.pathname + location.search); ziehe(); neu(); return; }
+    if (i < 0) { blatt.innerHTML = LEER; history.replaceState(null, "", location.pathname + location.search); setzeHash(); ziehe(); neu(); return; }
     const d = await dok(i), fest = [];
     if (gewaehlt !== i) return;
     for (let n = 0; n < LN; n++) { const a = L32[n * 3], b = L32[n * 3 + 1]; if (a === i || b === i) fest.push([a === i ? b : a, L8[n * 12 + 8], L8[n * 12 + 9], L8[n * 12 + 10]]); }
@@ -250,7 +264,12 @@ async function docPage() {
     const F = await Promise.all(fest.slice(0, 30).map((f) => dok(f[0]))), A = await Promise.all(nah.map(dok));
     if (gewaehlt !== i) return;
     bezug = [...schon, ...nah];
-    const beleg = (f) => (f[1] === 2 ? "Verweis der Herausgeber" : `${LINIE[f[1]][0]}, ${f[2] < 1 ? "unter 1" : f[2]} % des kürzeren Texts${f[3] ? "; auch von den Herausgebern verwiesen" : ""}`);
+    const beleg = (f) => {
+      const auch = f[3] ? "; auch von den Herausgebern verwiesen" : "";
+      if (f[1] === 3) return ARTEN[3];
+      if (f[1] === VORSCHLAG) return `${ARTEN[4]} Vorschlag: gegenseitig am ähnlichsten und gleich datiert, nicht geprüft${auch}`;
+      return `${ARTEN[f[1]]}, ${f[2] < 1 ? "unter 1" : f[2]} % des kürzeren Texts gleich${auch}`;
+    };
     blatt.innerHTML = `${marke(i)}<h2>${esc(d.titel || d.rest)}</h2><p class="small">${[d.datum || jahr(i) || "ohne Jahr", d.ort, S.kinds[art(i)], SPRACHE[S.langs[sprache(i)]] && S.langs[sprache(i)] ? SPRACHE[S.langs[sprache(i)]] : ""].filter(Boolean).map(esc).join(" · ")}</p>
       <p><a href="${esc(d.url)}">In der Edition öffnen</a></p>${auf(i) ? "" : "<p class=small>Auf dieser Karte ohne Platz: Dafür fehlt der Text.</p>"}
       ${fest.length ? `<h3>Gegenstücke</h3><ul>${F.map((x, n) => zeile(fest[n][0], x, "<br>" + esc(beleg(fest[n])))).join("")}</ul>${fest.length > 30 ? `<p class="small">und ${fest.length - 30} weitere</p>` : ""}` : ""}
@@ -275,6 +294,7 @@ async function docPage() {
   cv.addEventListener("pointermove", (ev) => {
     const p = ort(ev), v = finger.get(ev.pointerId);
     if (!v) {
+      if (ev.pointerType === "touch") return;      // kein Schweben mit dem Finger: der Hinweis bliebe nach dem Zoomen stehen
       const i = D ? finde(...p) : -1; schwebe = i;
       if (i < 0) { tip.hidden = true; return; }
       tip.style.left = `${Math.min(p[0] + 14, W - 300 > 0 ? W - 300 : 0)}px`; tip.style.top = `${p[1] + 14}px`;
@@ -304,7 +324,7 @@ async function docPage() {
     const spanne = (c) => { const v = Float32Array.from({ length: N }, (_, i) => (auf(i) ? pos[i * 3 + c] : NaN)).filter((x) => x === x).sort(); return [v[Math.floor(v.length * 0.005)], v[Math.floor(v.length * 0.995)]]; };
     const [x0, x1] = spanne(0), [y0, y1] = spanne(1), gut = flach() && x1 > x0 && y1 > y0;
     const k = gut ? Math.max(1, Math.min(2.5, Math.min(W / (x1 - x0), H / (y1 - y0)) * 2 / Math.min(W, H) * 0.96)) : 1;
-    Object.assign(blick, { x: gut ? (x0 + x1) / 2 : 0, y: gut ? (y0 + y1) / 2 : 0, k, a: 0.7, n: 0.45, d: 3.4 }); neu();
+    Object.assign(blick, { x: gut ? (x0 + x1) / 2 : 0, y: gut ? (y0 + y1) / 2 : 0, k, a: 0.7, n: 0.45, d: st.sicht === "zeit" ? 2.8 : 2.2 }); neu();
   };
   $("#zoom").addEventListener("click", (ev) => { const z = ev.target.dataset.z; if (z === "0") ganz(); else if (z) zoome(+z); });
 
@@ -320,16 +340,53 @@ async function docPage() {
   ctl.addEventListener("input", (ev) => {
     const e = ev.target, n = e.name;
     if (n === "namen") return neu();
+    if (n === "wer") return;
     if (n === "q") { st.q = e.value; clearTimeout(warte); warte = setTimeout(suche, 300); return; }
     if (n === "von" || n === "bis") { st[n] = e.value ? +e.value : null; clearTimeout(warteJahr); warteJahr = setTimeout(filtere, 250); return; }
     st[n] = e.type === "checkbox" ? e.checked : e.value;
     if (n === "satz") { wahl.gruppe.clear(); lade(); } else if (n === "sicht") { orte(); ganz(); ziehe(); } else if (n === "farbe") filtere(); else { ziehe(); neu(); }
   });
-  $("#dzurueck").addEventListener("click", () => { Object.values(wahl).forEach((s) => s.clear()); lauf++; treffer = null; st.von = st.bis = null; st.q = ""; for (const n of ["von", "bis", "q"]) ctl.elements[n].value = ""; filtere(); });
+  $("#dzurueck").addEventListener("click", () => { Object.values(wahl).forEach((s) => s.clear()); lauf++; treffer = null; st.von = st.bis = null; st.q = ""; for (const n of ["von", "bis", "q"]) ctl.elements[n].value = ""; waehleWer(null); });
+
+  // ── Person oder Ort aus dem gemeinsamen Index ──
+  const namen = {}, wer = ctl.elements.wer, liste = $("#wervorschlag");
+  let werLauf = 0, vorschlag = [];
+  async function schlage() {
+    const q = fold(wer.value), mein = ++werLauf;
+    if (q.length < 2) { liste.hidden = true; return; }
+    const b = /[a-z]/.test(q[0]) ? q[0] : "_";
+    namen[b] ??= hole(`${DOK}n/${b}.json${V}`).catch(() => []);
+    const rows = await namen[b];
+    if (mein !== werLauf) return;
+    const worte = q.split(" ");
+    vorschlag = rows.filter((r) => { const f = fold(r[1]); return worte.every((w) => f.includes(w)); })
+      .sort((x, y) => (fold(x[1]).startsWith(q) ? 0 : 1) - (fold(y[1]).startsWith(q) ? 0 : 1) || y[4] - x[4]).slice(0, 12);
+    liste.innerHTML = vorschlag.length ? vorschlag.map((r, k) => `<li><button type="button" data-w="${k}">${esc(r[1])} <small>${r[3] === "p" ? "Person" : "Ort"}${r[2] ? ", " + esc(years(r[2])) : ""} · ${esc(r[5].map((q) => src.find((x) => x.id === q)?.short || q).join(", "))} · ${num(r[4])} Dok.</small></button></li>`).join("")
+      : `<li class="small">Keine Person und kein Ort dieses Namens in den Registern.</li>`;
+    liste.hidden = false; wer.setAttribute("aria-expanded", "true");
+  }
+  async function waehleWer(jid) {
+    liste.hidden = true; wer.setAttribute("aria-expanded", "false");
+    if (!jid) { nennt = genannt = null; wer.value = ""; $("#dwer").hidden = true; filtere(); setzeHash(); return; }
+    const teil = await hole(`${DOK}e/${await sha1hex2(jid)}.json${V}`), e = teil[jid];
+    if (!e) { $("#dwer").hidden = false; $("#dwername").textContent = "Für diesen Eintrag des Index nennt kein Register ein Dokument der Karte."; return; }
+    const [name, art, nr] = e;
+    nennt = new Uint8Array(N); for (const i of nr) nennt[i] = 1;
+    genannt = [jid, name, art]; wer.value = name;
+    $("#dwer").hidden = false;
+    $("#dwername").innerHTML = `${art === "p" ? "Person" : "Ort"}: <a href="${art === "p" ? `person.html#${encodeURIComponent(jid.split("~")[0])}` : "karte.html"}">${esc(name)}</a>, in ${num(nr.length)} Dokumenten genannt`;
+    filtere(); setzeHash();
+  }
+  function setzeHash() { if (gewaehlt < 0) history.replaceState(null, "", genannt ? `#e=${encodeURIComponent(genannt[0])}` : location.pathname + location.search); }
+  let warteWer;
+  wer.addEventListener("input", () => { clearTimeout(warteWer); warteWer = setTimeout(schlage, 250); });
+  wer.addEventListener("keydown", (ev) => { if (ev.key === "Enter" && vorschlag.length) { ev.preventDefault(); waehleWer(vorschlag[0][0]); } else if (ev.key === "Escape") liste.hidden = true; });
+  liste.addEventListener("click", (ev) => { const b = ev.target.closest("[data-w]"); if (b) waehleWer(vorschlag[+b.dataset.w][0]); });
+  $("#dwerweg").addEventListener("click", () => waehleWer(null));
 
   function matrix() {
     const z = (a, b) => S.matrix[[a, b].sort((p, q) => src.findIndex((s) => s.id === p) - src.findIndex((s) => s.id === q)).join("|")] || [0, 0, 0, 0];
-    const w = $("#dmart").value, wert = (m) => (w === "neu" ? m[0] + m[1] - m[3] : w === "alle" ? m[0] + m[1] + m[2] : m[+w]);
+    const w = $("#dmart").value, wert = (m) => (w === "neu" ? m[m.length - 1] : w === "belegt" ? m[0] + m[1] + m[2] + m[3] : m[+w]);
     const gr = Math.max(1, ...src.flatMap((a) => src.filter((b) => b !== a).map((b) => wert(z(a.id, b.id)))));
     $("#dmatrix").innerHTML = `<thead><tr><th></th>${src.map((s) => `<th>${esc(s.short)}</th>`).join("")}</tr></thead><tbody>${src.map((a) => `<tr><th>${esc(a.short)}</th>${src.map((b) => {
       const v = wert(z(a.id, b.id));
@@ -343,6 +400,7 @@ async function docPage() {
   for (const e of ctl.elements) if (e.name in st && st[e.name] !== null) { if (e.type === "checkbox") e.checked = st[e.name]; else e.value = st[e.name]; }
   new ResizeObserver(masse).observe(buehne); masse();
   await lade();
+  if (location.hash.startsWith("#e=")) await waehleWer(decodeURIComponent(location.hash.slice(3)));
   const h = location.hash.slice(1).split("/"), s = src.findIndex((x) => x.id === h[0]);
   if (s >= 0) {
     const rest = decodeURIComponent(h.slice(1).join("/"));

@@ -48,6 +48,63 @@ UMAP ordnet die Dokumente in der Fläche und im Raum an, k-means teilt die Fläc
 Die Namen der Gebiete schlägt ein Sprachmodell aus einer Stichprobe vor; sie sind von Claude durchgesehen und stehen in
 `config/kartengebiete.json`. Ein Name sagt, worum es in vielen Dokumenten des Gebiets geht, nicht in allen.
 
+### Arten der Linien
+
+Gleicher Wortlaut (`docs/textstellen.md`) ist nicht immer dasselbe Stück. Gelesen wurden Paare mit ihren Texten:
+
+| Stichprobe | gelesen | Ergebnis |
+|---|---|---|
+| gleicher Wortlaut, zwei Quellen, gleiches Jahr | 10 | 10 dasselbe Stück |
+| gleicher Wortlaut, zwei Quellen, verschiedene Jahre | 25 | 17 dasselbe Stück (Abschrift, Vidimus, Insert), 2 Erneuerung, 5 übernommene Stelle, 1 Formel |
+| gleicher Wortlaut, eine Quelle, gleiches Jahr | 20 | 6 dasselbe, 7 Parallelurkunde oder Formular, 4 übernommene Stelle, 3 Formel |
+| gleicher Wortlaut, eine Quelle, verschiedene Jahre | 25 | gemischt: Fassungen eines Rechtsbuchs, etwa 6 Formularbriefe, Erneuerungen, Bestätigungen mit Insert |
+
+Daraus die fünf Arten der Linien (`KINDS` in `vv/docmap.py`):
+
+| Art | Regel | Linien |
+|---|---|---|
+| dasselbe Stück | gleicher Wortlaut, zwei Quellen, höchstens ein Jahr auseinander | 1 459 |
+| gleicher Text | gleicher Wortlaut sonst: Abschrift, Fassung, Erneuerung oder Formular, maschinell nicht zu trennen | 2 481 |
+| gleiche Textstelle | ein gemeinsamer Abschnitt | 12 161 |
+| Verweis der Herausgeber | nur die Edition verbindet die beiden | 3 845 |
+| gleiche Sache? (Vorschlag) | zwei Quellen, gegenseitig der nächste Nachbar nach Inhalt, Kosinus ≥ 0,75, höchstens ein Jahr auseinander, noch nicht anders verbunden | 732 |
+
+Für die Vorschläge wurden 30 gegenseitig nächste Paare mit Kosinus ≥ 0,75 ohne Rücksicht auf das Jahr gelesen: 11 dasselbe
+Stück, 1 gleiche Angelegenheit, 6 nur gleiches Thema, 12 nichts. Mit der Jahresbedingung (30 gelesen): etwa 18 dasselbe
+Stück, 9 dieselbe Angelegenheit, 3 schwach oder nichts. Deshalb die Jahresbedingung, und deshalb bleibt die Linie ein
+Vorschlag, der erst angezeigt wird, wenn man ihn wählt. Die Zahlen sind Lesungen von Claude, nicht von Fachleuten.
+
+### Person oder Ort
+
+`python -m vv.mentions` liest, welche Dokumente nach dem Register der Quelle eine Person oder einen Ort nennen, und schreibt
+`data/cache/mentions.json`. Nur was die Quelle selbst zuweist, zählt; nach Namen wird nichts gesucht. `vv.docmap site` führt
+das über die Mitglieder des gemeinsamen Index zusammen (`site/data/dok/n/`, `site/data/dok/e/`): 113 872 Personen und 34 364
+Orte nennen mindestens ein Dokument der Karte.
+
+| Quelle | Nennungen | ohne Eintrag oder Dokument | Grund |
+|---|---|---|---|
+| SSRQ | 253 252 | 1 337 | |
+| Königsfelden | 14 238 | 19 | |
+| Thun | 8 920 | 0 | |
+| Turmbücher | 13 167 | 450 | |
+| QSG | 22 262 | 24 707 | Verweisungen und nicht als Person oder Ort bestimmte Einträge; Bände 11, 12 und 19 ohne Stücke auf der Karte |
+| St. Gallen | 10 058 | 9 332 | Körperschaften («Bürgermeister und Rat zu St. Gallen»); der Index hat nur Personen und Orte |
+| Bullinger | 153 630 | 3 038 | |
+
+Die QSG-Register geben Seiten. Eine Seite zählt für das Stück, das darauf läuft; beginnen mehrere Stücke darauf, nur für die,
+deren Text das erste Wort des Registereintrags enthält. Ohne diese Probe nannte Adrian von Bubenberg 22 Dokumente, mit ihr 2
+(in drei der 20 weggefallenen nachgesehen: er steht nicht darin). Die Probe braucht die Texte in `data/raw/texts/`, die nicht veröffentlicht
+werden. In den nicht edierten St. Galler Missiven hat ein Modell die Namen ausgezeichnet. EA und QW haben kein Register.
+
+`links/persons.jsonl` und `links/places.jsonl` geben 25 jids zweimal (eine HLS-Id, zwei Einträge, etwa zweimal Bern oder
+Glattfelden und Rheinsfelden). Die Karte hält sie auseinander (`jid~2`); behoben werden muss es im Index.
+
+### Bedienung
+
+In 3D wird die Wolke zwischen dem 1. und 99. Perzentil je Achse in die Mitte gerückt und so gross gemacht, dass 98 % der
+Dokumente in der Einheitskugel liegen. Zoomen mit zwei Fingern wurde mit nachgestellten Zeigerereignissen im Browser geprüft
+(es zoomt, wählt nichts, lässt keinen Hinweis stehen), noch nicht auf einem Telefon.
+
 ## Betrieb
 
 ```bash
@@ -56,11 +113,14 @@ python -m vv.neighbours check               # die Tabelle oben
 python -m vv.neighbours near                # nächste Nachbarn (rund 100 000 × 100 000, auf einem Server)
 python -m vv.docmap layout                  # braucht umap-learn und scikit-learn
 python -m vv.docmap names                   # Vorschläge für die Gebietsnamen, danach durchsehen
+python -m vv.mentions                       # wer in welchem Dokument genannt ist (auch `make mentions`)
 python -m vv.docmap site                    # -> site/data/dok/ (auch `make docmap`)
 ```
 
 ## Offen
 
 - Ob sich Latein, Deutsch, Französisch und Italienisch gleich gut finden, ist nicht je Sprache gemessen.
-- Die Karte lässt sich noch nicht nach Personen und Orten des gemeinsamen Index filtern.
+- Zoomen mit zwei Fingern ist nicht auf einem Telefon geprüft.
+- «Gleicher Text» trennt Abschrift, Fassung, Erneuerung und Formular nicht.
+- Die doppelten jids im gemeinsamen Index.
 - Die ähnlichsten Dokumente im Seitenfeld sind maschinelle Vorschläge, kein Mensch hat sie geprüft.
