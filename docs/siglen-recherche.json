@@ -1,0 +1,4289 @@
+[
+ {
+  "id": "ea-intern-absch",
+  "aufloesung": "Interner Verweis der EA: «Absch. 508. c.» = Abschied Nr. 508, Buchstabe c, im selben EA-Band (Sachregister/Artikelteil von Bd. 4.2 bis 8)",
+  "art": "intern",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "EA-Site, Stücke desselben Bandes",
+    "url": "https://thodel.github.io/ea_print_pages/",
+    "plattform": "EA (eigene Site)",
+    "sicherheit": "hoch",
+    "notiz": "Zielschema: Band des zitierenden Stücks + Abschied-Nr. → v/<Band>/d/<Nr. vierstellig>.html; durch einen EA-internen Leser lösbar, keine Konkordanz nötig"
+   }
+  ],
+  "notiz": "20 376 Stellen; gehört in den Leser, nicht in die Konkordanz"
+ },
+ {
+  "id": "f",
+  "aufloesung": "Fontes rerum Bernensium. Bern's Geschichtsquellen, 10 Bde. + Registerband, Bern 1883–1956 (Bd. X 1956)",
+  "art": "Edition",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Fontes rerum Bernensium (alle Bände inkl. chronol. Verzeichnis)",
+    "url": "https://www.e-rara.ch/bes_1/doi/10.3931/e-rara-51305",
+    "plattform": "e-rara",
+    "sicherheit": "hoch",
+    "notiz": "Mehrbandaufnahme UB Bern, Bände einzeln als PDF; Seitenzählung = Druck"
+   }
+  ],
+  "notiz": "Zitierform «F. X. 273 Nr. 551» = Bd./Seite/Nummer."
+ },
+ {
+  "id": "ea",
+  "aufloesung": "Amtliche Sammlung der älteren Eidgenössischen Abschiede (EA), 8 Bde. in 21 Teilen, Luzern/Bern u. a. 1839–1886",
+  "art": "Edition",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Amtliche Sammlung der ältern Eidgenössischen Abschiede (BSB-/Google-Scans, mehrere Bände)",
+    "url": "https://archive.org/search?query=title%3A%28Amtliche+Sammlung+der+%C3%A4ltern+Eidgen%C3%B6ssischen+Abschiede%29",
+    "plattform": "archive.org",
+    "sicherheit": "mittel",
+    "notiz": "Suchliste; Einzelbände z. B. Bd. 1 (1839), 2.1, 4.1a, 4.1c, 4.2, 8; nicht sicher vollständig"
+   },
+   {
+    "titel": "EA Bd. 1 (1839), Google Books",
+    "url": "https://books.google.com/books?id=aSURCAgEiFkC",
+    "plattform": "Google Books",
+    "sicherheit": "mittel",
+    "notiz": "über swisscovery-Link (UB Bern) aufgelöst"
+   },
+   {
+    "titel": "EA Bd. 4.1c (1878), archive.org",
+    "url": "https://archive.org/details/11365668bsb",
+    "plattform": "archive.org",
+    "sicherheit": "hoch",
+    "notiz": "Einzelband"
+   }
+  ],
+  "notiz": "Werk des Projekts selbst; Vollständigkeit der Online-Bände nicht geprüft."
+ },
+ {
+  "id": "sdsbe",
+  "aufloesung": "Sammlung Schweizerischer Rechtsquellen, Abt. II: Die Rechtsquellen des Kantons Bern (SSRQ BE; frz. SDS BE), Teil I Stadtrechte, hier v. a. Bde. V und VI/1",
+  "art": "Edition",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "SSRQ online (alle gedruckten Bände als PDF/Viewer)",
+    "url": "https://www.ssrq-sds-fds.ch/online/cantons.html",
+    "plattform": "SSRQ online",
+    "sicherheit": "hoch",
+    "notiz": "Bandübersicht; Druckseitenzählung"
+   },
+   {
+    "titel": "SSRQ BE I/6.1 (Staat Bern)",
+    "url": "https://www.ssrq-sds-fds.ch/online/BE_I_6.1/index.html",
+    "plattform": "SSRQ online",
+    "sicherheit": "mittel",
+    "notiz": "Beispiel «SDS BE VI, 1, p. 681»; «SDS BE V» = BE I/5 vermutlich"
+   }
+  ],
+  "notiz": "Zitiert in VD_C_1/2 nach frz. Sigle; römische Zahl = Bandnummer in Teil I (Stadtrechte)."
+ },
+ {
+  "id": "ldr",
+  "aufloesung": "Landratsprotokolle Appenzell (Innerrhoden), Landesarchiv AI, «LAA Bücher» Nr. 137ff. (Ldr 1589–1594; WoR+LdR = Wochen- und Landratsprotokolle)",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [],
+  "notiz": "Aufgelöst aus dem Quellenverzeichnis von SSRQ AR/AI 1; ungedruckt, kein Digitalisat bekannt."
+ },
+ {
+  "id": "eidgabsch",
+  "aufloesung": "Amtliche Sammlung der älteren Eidgenössischen Abschiede (= EA)",
+  "art": "Edition",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Amtliche Sammlung der ältern Eidgenössischen Abschiede (BSB-/Google-Scans, mehrere Bände)",
+    "url": "https://archive.org/search?query=title%3A%28Amtliche+Sammlung+der+%C3%A4ltern+Eidgen%C3%B6ssischen+Abschiede%29",
+    "plattform": "archive.org",
+    "sicherheit": "mittel",
+    "notiz": "Suchliste; Einzelbände z. B. Bd. 1 (1839), 2.1, 4.1a, 4.1c, 4.2, 8; nicht sicher vollständig"
+   },
+   {
+    "titel": "EA Bd. 1 (1839), Google Books",
+    "url": "https://books.google.com/books?id=aSURCAgEiFkC",
+    "plattform": "Google Books",
+    "sicherheit": "mittel",
+    "notiz": "über swisscovery-Link (UB Bern) aufgelöst"
+   },
+   {
+    "titel": "EA Bd. 4.1c (1878), archive.org",
+    "url": "https://archive.org/details/11365668bsb",
+    "plattform": "archive.org",
+    "sicherheit": "hoch",
+    "notiz": "Einzelband"
+   }
+  ],
+  "notiz": "Gleiches Werk wie Sigle «EA»."
+ },
+ {
+  "id": "dierauer",
+  "aufloesung": "Johannes Dierauer, Geschichte der schweizerischen Eidgenossenschaft, 5 Bde. (+ Register), Gotha: Perthes 1887–1917 (Allgemeine Staatengeschichte); 2.–4. Aufl. 1912–1924",
+  "art": "Literatur",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Dierauer, Geschichte der schweizerischen Eidgenossenschaft (diverse Bände/Auflagen)",
+    "url": "https://archive.org/search?query=creator%3ADierauer+title%3A%28Geschichte+der+schweizerischen+Eidgenossenschaft%29",
+    "plattform": "archive.org",
+    "sicherheit": "mittel",
+    "notiz": "Suchliste; enthält Google-Scans 1887ff. und Ausgabe 1924; auf Auflage achten (Seitenzahlen differieren)"
+   },
+   {
+    "titel": "Dierauer Bd. 1 (1887)",
+    "url": "https://archive.org/details/geschichtedersc00diergoog",
+    "plattform": "archive.org",
+    "sicherheit": "mittel",
+    "notiz": "Bandzuordnung nicht geprüft"
+   }
+  ],
+  "notiz": "In BE I/4 (1950er) vermutlich nach 3./4. Auflage zitiert."
+ },
+ {
+  "id": "gesch",
+  "aufloesung": "Kein eigenes Werk: «Gesch.» ist Teil längerer Titel (z. B. «Archiv f. schweiz. Gesch.», «Zeitschr. f. schweiz. Gesch.», «Kopp, Gesch.», «Lichnowsky Gesch. d. H. Habsburg»)",
+  "art": "kein Siglum",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [],
+  "notiz": "Abkürzung für «Geschichte»; Zuordnung hängt vom vorangehenden Wort ab."
+ },
+ {
+  "id": "nb",
+  "aufloesung": "Niklausbuch (Fassung des Zürcher Richtebriefs, 1304), StAZH B III 1",
+  "art": "Handschrift",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [],
+  "notiz": "Sigle aus SSRQ ZH NF I/1/1; ältere Edition: Der Richtebrief der Burger von Zürich, hg. F. Ott, Archiv f. schweiz. Gesch. 5 (1847). Kein Digitalisat der Hs. geprüft."
+ },
+ {
+  "id": "ubtg",
+  "aufloesung": "Thurgauisches Urkundenbuch, hg. vom Historischen Verein des Kantons Thurgau, red. J. Meyer, F. Schaltegger, E. Leisi, 8 Bde., Frauenfeld 1882–1967",
+  "art": "Edition",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [],
+  "notiz": "Kein Digitalisat gefunden (swisscovery ohne Online-Link, archive.org ohne Treffer); evtl. Google Books für Bd. 1–2, nicht geprüft."
+ },
+ {
+  "id": "ab",
+  "aufloesung": "Staatsarchiv Graubünden, Bestand AB IV (Landesprotokolle/Bundstagsprotokolle der Drei Bünde, z. B. AB IV 2/1; AB IV 6 = Dokumentensammlung)",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "mittel",
+  "kandidaten": [],
+  "notiz": "StAGR-Signaturengruppe, nicht Druckwerk."
+ },
+ {
+  "id": "st",
+  "aufloesung": "Stumpfsche Abschrift des Zürcher Richtebriefs, ZBZ Ms. A 38, fol. 45r–60r (ST; STa = ZBZ Ms. A 1)",
+  "art": "Handschrift",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "e-manuscripta (Suche ZBZ Ms. A 38)",
+    "url": "https://www.e-manuscripta.ch/search/quick?query=Ms.+A+38",
+    "plattform": "e-manuscripta",
+    "sicherheit": "niedrig",
+    "notiz": "nicht geprüft, ob digitalisiert"
+   }
+  ],
+  "notiz": "Aus Einleitung SSRQ ZH NF I/1/1. In BE-Bänden bedeutet ST vermutlich etwas anderes (z. B. Staatsarchiv)."
+ },
+ {
+  "id": "gumy",
+  "aufloesung": "Justin Gumy, Regeste de l'Abbaye de Hauterive de l'Ordre de Cîteaux depuis sa fondation en 1138 jusqu'à la fin du règne de l'abbé d'Affry 1449, Fribourg 1923",
+  "art": "Regesten",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [],
+  "notiz": "Kein Digitalisat gefunden."
+ },
+ {
+  "id": "vatt",
+  "aufloesung": "Archivio Apostolico Vaticano, Registra Vaticana (Reg. Vat. Tomus …)",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [],
+  "notiz": "«Reg. Vat. T. 454» = Registerband; in QSG 21 (C. Wirz, Bullen und Breven aus italienischen Archiven) zitiert. Keine Online-Digitalisate."
+ },
+ {
+  "id": "kdgr",
+  "aufloesung": "Erwin Poeschel, Die Kunstdenkmäler des Kantons Graubünden, 7 Bde., Basel: Birkhäuser 1937–1948 (Die Kunstdenkmäler der Schweiz)",
+  "art": "Literatur",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "KdS-online (GSK)",
+    "url": "https://ekds.ch/",
+    "plattform": "ekds",
+    "sicherheit": "niedrig",
+    "notiz": "Datenbank der GSK; nicht geprüft, ob GR-Bände (Poeschel) digital enthalten"
+   }
+  ],
+  "notiz": "Auflösung aus Abkürzungsverzeichnis GR B III/1."
+ },
+ {
+  "id": "elgp",
+  "aufloesung": "Evangelisches Landsgemeindeprotokoll (Glarus), Landesarchiv Glarus",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [],
+  "notiz": "Aus Abkürzungsverzeichnis SSRQ GL 1."
+ },
+ {
+  "id": "intdokb",
+  "aufloesung": "Interlaken-Dokumentenbücher (Dokumentenbücher Interlaken, angelegt 1641–1667, 9 Bde.), Staatsarchiv Bern",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [],
+  "notiz": "Aus Einleitung SSRQ BE II/6."
+ },
+ {
+  "id": "z-rcher",
+  "aufloesung": "Hanspeter Zürcher, Das Sachenrecht der Landbücher des ungeteilten Landes Appenzell, Diss. Zürich: Juris 1971",
+  "art": "Literatur",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [],
+  "notiz": "Aus Literaturverzeichnis SSRQ AR/AI 1; kein Digitalisat."
+ },
+ {
+  "id": "hls",
+  "aufloesung": "Historisches Lexikon der Schweiz (HLS), 13 Bde., Basel 2002–2014; online e-HLS",
+  "art": "Lexikon/Atlas",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Historisches Lexikon der Schweiz online",
+    "url": "https://hls-dhs-dss.ch/",
+    "plattform": "HLS online",
+    "sicherheit": "hoch",
+    "notiz": "Online-Artikel ohne Druckseiten; Zitate «HLS 8, S. 664» beziehen sich auf die Druckausgabe"
+   }
+  ],
+  "notiz": ""
+ },
+ {
+  "id": "lterenlb",
+  "aufloesung": "Älteres Landbuch von Appenzell (ältestes Landbuch, Hs. im Landesarchiv Appenzell Innerrhoden), ediert in SSRQ AR/AI 1, Nr. 1",
+  "art": "Handschrift",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "SSRQ AR/AI 1 (Edition des Älteren Landbuchs)",
+    "url": "https://www.ssrq-sds-fds.ch/online/AR_AI_1/index.html",
+    "plattform": "SSRQ online",
+    "sicherheit": "hoch",
+    "notiz": "Edition im selben Band"
+   }
+  ],
+  "notiz": "Rückverweis innerhalb des Bandes."
+ },
+ {
+  "id": "urkzofingen",
+  "aufloesung": "Walther Merz (Hg.), Die Urkunden des Stadtarchivs Zofingen. Mit dem Jahrzeitbuch des Stifts Zofingen, Aarau: Sauerländer 1915 (Aargauer Urkunden 10)",
+  "art": "Edition",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [],
+  "notiz": "Kein Digitalisat gefunden."
+ },
+ {
+  "id": "erp",
+  "aufloesung": "Evangelisches Ratsprotokoll (Glarus), Landesarchiv Glarus",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [],
+  "notiz": "Aus Abkürzungsverzeichnis SSRQ GL 1."
+ },
+ {
+  "id": "gehr",
+  "aufloesung": "Geheimratsprotokolle Appenzell Innerrhoden (Landesarchiv AI, LAA Bücher Nr. 132–136, 1611–1716)",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [],
+  "notiz": "Aus Quellenverzeichnis SSRQ AR/AI 1."
+ },
+ {
+  "id": "obspruchb",
+  "aufloesung": "Teutsch Spruchbuch des oberen Gewölbes, Staatsarchiv Bern (Bände mit Buchstaben bezeichnet)",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [],
+  "notiz": ""
+ },
+ {
+  "id": "h",
+  "aufloesung": "Textzeugen-/Fassungssigle: «H» = handschriftliche Fassung (Vorlage) der Berner Gerichtssatzung von 1761 in SSRQ BE I/7.2",
+  "art": "Handschrift",
+  "sicherheit_aufloesung": "mittel",
+  "kandidaten": [],
+  "notiz": "In anderen Bänden (QSG, EA) bedeutet «H.» anderes; kein Werk."
+ },
+ {
+  "id": "mdgt",
+  "aufloesung": "Mémoires et documents publiés par la Société d'histoire et d'archéologie de Genève (M. D. G.), Genève 1841ff.",
+  "art": "Zeitschrift",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Mémoires et documents … de Genève (div. Bände)",
+    "url": "https://archive.org/search?query=title%3A%28M%C3%A9moires+et+documents%29+AND+title%3A%28Gen%C3%A8ve%29",
+    "plattform": "archive.org",
+    "sicherheit": "mittel",
+    "notiz": "Suchliste; viele Bände (z. B. 5, 31–36) vorhanden, Vollständigkeit nicht geprüft"
+   }
+  ],
+  "notiz": ""
+ },
+ {
+  "id": "abickelwillisau",
+  "aufloesung": "August Bickel, Willisau. Geschichte von Stadt und Umland bis 1500, 2 Bde., Luzern/Stuttgart: Rex 1982 (Luzerner Historische Veröffentlichungen 15)",
+  "art": "Literatur",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [],
+  "notiz": "Kein Digitalisat."
+ },
+ {
+  "id": "mollatjean",
+  "aufloesung": "G. Mollat (Hg.), Jean XXII (1316–1334). Lettres communes analysées d'après les registres dits d'Avignon et du Vatican, 16 Bde., Paris 1904–1947 (BEFAR, 3e sér.)",
+  "art": "Regesten",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Lettres communes … (Bde. 1–12 u. Introduction)",
+    "url": "https://archive.org/search?query=title%3A%28lettres+communes+analys%C3%A9es%29",
+    "plattform": "archive.org",
+    "sicherheit": "hoch",
+    "notiz": "Bde. 1–12 als archive.org-Scans (Toronto), Bde. 13–16 nicht; Treffer enthalten auch Benoît XII"
+   },
+   {
+    "titel": "Bd. 1",
+    "url": "https://archive.org/details/lettrescommunesa01oha",
+    "plattform": "archive.org",
+    "sicherheit": "hoch",
+    "notiz": ""
+   }
+  ],
+  "notiz": ""
+ },
+ {
+  "id": "rigendingersarganserland",
+  "aufloesung": "Fritz Rigendinger, Das Sarganserland im Spätmittelalter. Lokale Herrschaften, die Grafschaft Sargans und die Grafen von Werdenberg-Sargans, Zürich: Chronos 2007",
+  "art": "Literatur",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [],
+  "notiz": "Kein Digitalisat bekannt."
+ },
+ {
+  "id": "mohr",
+  "aufloesung": "Theodor von Mohr (Hg.), Codex diplomaticus. Sammlung der Urkunden zur Geschichte Cur-Rätiens und der Republik Graubünden, 4 Bde., Chur 1848–1865",
+  "art": "Edition",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Codex diplomaticus (Google-Scans, mehrere Bände)",
+    "url": "https://archive.org/search?query=title%3A%28codex+diplomaticus%29+AND+creator%3A%28mohr%29",
+    "plattform": "archive.org",
+    "sicherheit": "mittel",
+    "notiz": "Suchliste; Bandzuordnung prüfen"
+   },
+   {
+    "titel": "Codex diplomaticus, Google Books (ZB Zürich)",
+    "url": "https://books.google.com/books?id=uOE00ZW8DQgC",
+    "plattform": "Google Books",
+    "sicherheit": "mittel",
+    "notiz": "ein Band; Bandnummer nicht geprüft"
+   }
+  ],
+  "notiz": ""
+ },
+ {
+  "id": "g-ldibernang",
+  "aufloesung": "Johannes Göldi, Der Hof Bernang, St. Gallen: Fehr 1897 (St. Gallische Gemeinde-Archive)",
+  "art": "Edition",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [],
+  "notiz": "Kein Digitalisat gefunden."
+ },
+ {
+  "id": "cist",
+  "aufloesung": "Cista (Archivkiste) – alte Signaturen des Stiftsarchivs St. Gallen (z. B. «Cist. I», «Cista Wylensis»)",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [],
+  "notiz": "Aus Abkürzungsverzeichnis SSRQ SG I/2/3."
+ },
+ {
+  "id": "guggisberg",
+  "aufloesung": "Kurt Guggisberg, Bernische Kirchengeschichte, Bern: Haupt 1958",
+  "art": "Literatur",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [],
+  "notiz": "Aus Abkürzungsverzeichnis SSRQ BE I/6.1; kein Digitalisat."
+ },
+ {
+  "id": "ashf",
+  "aufloesung": "Archives de la Société d'histoire du canton de Fribourg, Fribourg 1845ff.",
+  "art": "Zeitschrift",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Einzelbände in den Digitalen Sammlungen der BSB",
+    "url": "https://www.digitale-sammlungen.de/de/search?query=Archives+de+la+Soci%C3%A9t%C3%A9+d%27histoire+du+canton+de+Fribourg",
+    "plattform": "BSB/MDZ",
+    "sicherheit": "niedrig",
+    "notiz": "Suchliste; laut DDB mind. Bd. 3 digitalisiert, nicht geprüft"
+   }
+  ],
+  "notiz": "Auflösung aus Bibliographie SSRQ FR I/1/3."
+ },
+ {
+  "id": "monnardt",
+  "aufloesung": "Histoire de la Confédération suisse par Jean de Muller, Robert Gloutz-Blozheim et J.-J. Hottinger, trad. et continuée par Ch. Monnard et L. Vulliemin, 18 Bde., Paris/Genève 1837–1851; t. XVI–XVII von Ch. Monnard",
+  "art": "Literatur",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Histoire de la Confédération suisse (div. Bände, Google Books BCU Lausanne)",
+    "url": "https://books.google.ch/books?vid=BCUL1092306084",
+    "plattform": "Google Books",
+    "sicherheit": "niedrig",
+    "notiz": "Link aus swisscovery; welcher Band nicht geprüft"
+   }
+  ],
+  "notiz": ""
+ },
+ {
+  "id": "ukg",
+  "aufloesung": "Urkundensammlung der (ehemaligen) Geschichtsforschenden Gesellschaft Graubünden (UKG), 7 Foliobände, StAGR B 1510",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [],
+  "notiz": "Aus Einleitung SSRQ GR B III/1."
+ },
+ {
+  "id": "kron",
+  "aufloesung": "Kein Siglum: «Kron.» = Kronen (Münze) in Rechnungsangaben",
+  "art": "kein Siglum",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [],
+  "notiz": ""
+ },
+ {
+  "id": "vorbemerkung",
+  "aufloesung": "Kein Siglum: Überschrift «Vorbemerkung» in Stückkommentaren",
+  "art": "kein Siglum",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [],
+  "notiz": ""
+ },
+ {
+  "id": "baslchron",
+  "aufloesung": "Basler Chroniken, hg. von der Historischen und Antiquarischen Gesellschaft zu Basel, Leipzig/Basel 1872ff.",
+  "art": "Chronik",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Basler Chroniken (Bde. 1ff.)",
+    "url": "https://archive.org/search?query=title%3A%28basler+chroniken%29",
+    "plattform": "archive.org",
+    "sicherheit": "hoch",
+    "notiz": "Suchliste; u. a. Bde. 1, 2, 4, 6, 7, 10 einzeln"
+   },
+   {
+    "titel": "Basler Chroniken Bd. 4",
+    "url": "https://archive.org/details/baslerchroniken04unse",
+    "plattform": "archive.org",
+    "sicherheit": "hoch",
+    "notiz": ""
+   }
+  ],
+  "notiz": ""
+ },
+ {
+  "id": "egger",
+  "aufloesung": "Flavian Egger, Urkunden- und Akten-Sammlung der Gemeinde Ragaz, Ragaz 1872",
+  "art": "Edition",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Urkunden- und Akten-Sammlung der Gemeinde Ragaz",
+    "url": "https://archive.org/details/urkundenundakten00egge",
+    "plattform": "archive.org",
+    "sicherheit": "hoch",
+    "notiz": ""
+   }
+  ],
+  "notiz": "Aus Literaturverzeichnis SSRQ SG Sargans."
+ },
+ {
+  "id": "gruberrebstein",
+  "aufloesung": "Eugen Gruber, Geschichte von Rebstein, Rebstein 1956",
+  "art": "Literatur",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [],
+  "notiz": "Kein Digitalisat."
+ },
+ {
+  "id": "h-usleremmental",
+  "aufloesung": "Fritz Häusler, Das Emmental im Staate Bern bis 1798. Die altbernische Landesverwaltung in den Ämtern Burgdorf, Trachselwald, Signau, Brandis und Sumiswald, 2 Bde., Bern 1958/1968",
+  "art": "Literatur",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [],
+  "notiz": "Kein Digitalisat gefunden."
+ },
+ {
+  "id": "jhgg",
+  "aufloesung": "Jahresbericht der Historisch-Antiquarischen Gesellschaft von Graubünden (JHGG), Chur 1872–1984 (dann Jahrbuch)",
+  "art": "Zeitschrift",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "JHGG 1871–1984",
+    "url": "https://www.e-periodica.ch/digbib/volumes?UID=jgr-001",
+    "plattform": "e-periodica",
+    "sicherheit": "hoch",
+    "notiz": "Fortsetzung jgr-002 (1985–1993), jgr-003 (ab 1994)"
+   }
+  ],
+  "notiz": ""
+ },
+ {
+  "id": "tallone",
+  "aufloesung": "Armando Tallone (Hg.), Parlamento sabaudo, 13 Bde., Bologna: Zanichelli 1928–1946 (Atti delle assemblee costituzionali italiane); Parte II: Patria oltramontana",
+  "art": "Edition",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [],
+  "notiz": "Zitierform II/IV = Parte/Band; kein Digitalisat gefunden."
+ },
+ {
+  "id": "iiu",
+  "aufloesung": "Kein Siglum: Rest aus «R II u. III» (Handschriftensiglen R I–III)",
+  "art": "kein Siglum",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [],
+  "notiz": ""
+ },
+ {
+  "id": "rickenmanngeschichte",
+  "aufloesung": "Xaver Rickenmann, Geschichte der Stadt Rapperswil von ihrer Gründung bis zu ihrer Einverleibung in den Kanton St. Gallen, St. Gallen 1855; 2. Aufl. Rapperswil 1878–1882",
+  "art": "Literatur",
+  "sicherheit_aufloesung": "mittel",
+  "kandidaten": [
+   {
+    "titel": "Ausgabe 1855 (BSB-Scan)",
+    "url": "https://archive.org/details/10454103bsb",
+    "plattform": "archive.org",
+    "sicherheit": "mittel",
+    "notiz": "Auflage der Zitate nicht geprüft"
+   },
+   {
+    "titel": "Ausgabe 1855 (Google-Scan)",
+    "url": "https://archive.org/details/bub_gb_tiZCAAAAcAAJ",
+    "plattform": "archive.org",
+    "sicherheit": "mittel",
+    "notiz": ""
+   }
+  ],
+  "notiz": "Welche Auflage SSRQ SG II/2/1 zitiert, ungeprüft."
+ },
+ {
+  "id": "klgpi",
+  "aufloesung": "Katholisches Landsgemeindeprotokoll (Glarus), Bd. I, Landesarchiv Glarus",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [],
+  "notiz": "KLGP + Bandnummer I/III."
+ },
+ {
+  "id": "boyveremarques",
+  "aufloesung": "Jacques-François Boyve, Remarques sur les loix et statuts du Pays de Vaud, Neuchâtel 1756 (2. Ausg. 1776)",
+  "art": "Literatur",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Remarques … (1756), Google Books BCU Lausanne",
+    "url": "https://books.google.com/books?vid=BCUL1092191044",
+    "plattform": "Google Books",
+    "sicherheit": "mittel",
+    "notiz": "Link aus swisscovery; Ausgabe 1776: https://books.google.ch/books?vid=BCUL1094220503"
+   }
+  ],
+  "notiz": ""
+ },
+ {
+  "id": "stgallermitteilungen",
+  "aufloesung": "Mitteilungen zur vaterländischen Geschichte, hg. vom Historischen Verein in St. Gallen, St. Gallen 1862ff.",
+  "art": "Zeitschrift",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Mitteilungen zur vaterländischen Geschichte (einzelne Bände)",
+    "url": "https://archive.org/search?query=title%3A%28mitteilungen+zur+vaterl%C3%A4ndischen+geschichte%29",
+    "plattform": "archive.org",
+    "sicherheit": "mittel",
+    "notiz": "nur einzelne Bände (z. B. 3, 4, 17)"
+   }
+  ],
+  "notiz": ""
+ },
+ {
+  "id": "chartsang",
+  "aufloesung": "Chartularium Sangallense, Bde. 1, 3–13, St. Gallen 1983–2013 (bearb. O. P. Clavadetscher, S. Sonderegger u. a.)",
+  "art": "Edition",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [],
+  "notiz": "Kein Online-Digitalisat gefunden."
+ },
+ {
+  "id": "kr-gerreg",
+  "aufloesung": "Emil Krüger, Die Grafen von Werdenberg-Heiligenberg und von Werdenberg-Sargans, in: Mitteilungen zur vaterländischen Geschichte 22 (1887), S. 109–398 und I–CLIII (Regesten)",
+  "art": "Regesten",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "MVG 22 (1887) über swisscovery/Google",
+    "url": "https://books.google.com/books?id=KxjvmJWoW7MC",
+    "plattform": "Google Books",
+    "sicherheit": "mittel",
+    "notiz": "über swisscovery (ZB Zürich) aufgelöst; Separatum/MVG 22, Inhalt nicht geprüft"
+   }
+  ],
+  "notiz": ""
+ },
+ {
+  "id": "untmandb",
+  "aufloesung": "Unterseen-Mandatenbuch (Mandatenbücher Unterseen, 4 Bde.), Staatsarchiv Bern",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [],
+  "notiz": "Aus Einleitung SSRQ BE II/6."
+ },
+ {
+  "id": "ac",
+  "aufloesung": "Handschriftensigle Ac der Lex Romana Curiensis: UB Leipzig, Hs. 3493/3494 (ehem. Cod. Haenel 8/9)",
+  "art": "Handschrift",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [],
+  "notiz": "Aus Einleitung SSRQ GR A 1; Digitalisat nicht geprüft."
+ },
+ {
+  "id": "pupikoferna",
+  "aufloesung": "J. A. Pupikofer, Geschichte des Thurgaus, 2. vollst. umgearb. Aufl. (neue Ausgabe), 2 Bde., Frauenfeld: Huber 1886–1889",
+  "art": "Literatur",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Geschichte des Thurgaus, 2. Aufl. (Google via swisscovery)",
+    "url": "https://books.google.com/books?id=FNS5W_otK24C",
+    "plattform": "Google Books",
+    "sicherheit": "mittel",
+    "notiz": "über swisscovery (ZB Zürich) aufgelöst; Band (1 oder 2) nicht geprüft; 1. Aufl. 1828–30 auf e-rara: https://doi.org/10.3931/e-rara-136083"
+   }
+  ],
+  "notiz": ""
+ },
+ {
+  "id": "ubaden",
+  "aufloesung": "Friedrich Emil Welti (Hg.), Die Urkunden des Stadtarchivs zu Baden im Aargau, 2 Bde., Bern 1896/1899",
+  "art": "Edition",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [],
+  "notiz": "Aus Einleitung SSRQ AG I/2.1; kein Digitalisat gefunden."
+ },
+ {
+  "id": "sdsfr",
+  "aufloesung": "Sammlung Schweizerischer Rechtsquellen, Kanton Freiburg (SSRQ FR), hier I/2/6",
+  "art": "Edition",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "SSRQ FR I/2/6",
+    "url": "https://www.ssrq-sds-fds.ch/online/FR_I_2_6/index.html",
+    "plattform": "SSRQ online",
+    "sicherheit": "hoch",
+    "notiz": ""
+   }
+  ],
+  "notiz": ""
+ },
+ {
+  "id": "lbdavos",
+  "aufloesung": "Landbuch der Landschaft Davos, ed. M. Valèr, Davos 1912 («LB Davos II» = Fassung II)",
+  "art": "Edition",
+  "sicherheit_aufloesung": "mittel",
+  "kandidaten": [
+   {
+    "titel": "Landbuch … Davos, Ausgabe Chur 1831 (Google)",
+    "url": "https://books.google.com/books?id=W9xJ9BlhYYUC",
+    "plattform": "Google Books",
+    "sicherheit": "mittel",
+    "notiz": "ältere Ausgabe Chur 1831; nicht identisch mit Valèr 1912"
+   }
+  ],
+  "notiz": "Bandbezug II unsicher."
+ },
+ {
+  "id": "ubsgst",
+  "aufloesung": "Urkundenbuch der südlichen Teile des Kantons St. Gallen (Gaster, Sargans, Werdenberg), hg. vom Staats- und Stiftsarchiv St. Gallen, bearb. F. Perret, 2 Bde., Rorschach 1951/1961–1982",
+  "art": "Edition",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [],
+  "notiz": "Kein Digitalisat."
+ },
+ {
+  "id": "tschudi",
+  "aufloesung": "Aegidius Tschudi, Chronicon Helveticum, hg. von Johann Rudolf Iselin, 2 Bde., Basel 1734–1736 (Zitate 'Tschudi I/II, S.' nach Iselin; neue Ed. QSG NF I/VII, Stettler 1968–2001)",
+  "art": "Chronik",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Chronicon Helveticum, Bd. 1 (1734)",
+    "url": "https://archive.org/details/bub_gb_MyVPAAAAcAAJ",
+    "plattform": "archive.org (Google Books)",
+    "sicherheit": "hoch",
+    "notiz": "Bd. 1, Jahre 1000–1415"
+   },
+   {
+    "titel": "Chronicon Helveticum, Bd. 2 (1736)",
+    "url": "https://archive.org/details/bub_gb_kSBPAAAAcAAJ",
+    "plattform": "archive.org (Google Books)",
+    "sicherheit": "mittel",
+    "notiz": "als Bd. 2 katalogisiert; Seitenzählung = Druck Iselin"
+   },
+   {
+    "titel": "Chronicon Helveticum (BSB-Exemplar)",
+    "url": "https://archive.org/details/10720716bsb",
+    "plattform": "archive.org (BSB)",
+    "sicherheit": "mittel",
+    "notiz": "BSB-Digitalisat, Band nicht geprüft"
+   }
+  ],
+  "notiz": "Zitierte Bandzahl I/II mit Seiten passt zur Iselin-Ausgabe."
+ },
+ {
+  "id": "scarcia",
+  "aufloesung": "Giulia Scarcia, Lombardi oltralpe nel Trecento. Il «Registrum» 9, I dell'Archivio di Stato di Friburgo, Pisa: GISEM/ETS 2001 (Piccola biblioteca Gisem 19)",
+  "art": "Edition",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [],
+  "notiz": "Werk von 2001, kein freies Digitalisat gefunden."
+ },
+ {
+  "id": "wyssmannrechtsgeschichte",
+  "aufloesung": "Werner Wyssmann, Rechtsgeschichte des st. gallischen Rheintals bis zum Jahre 1798, Diss., Cöthen (Anhalt) 1922 (204 S.)",
+  "art": "Literatur",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "swisscovery-Katalogeintrag (kein Digitalisat)",
+    "url": "https://swisscovery.slsp.ch/permalink/41SLSP_NETWORK/1ufb5t2/alma991150933749705501",
+    "plattform": "swisscovery",
+    "sicherheit": "hoch",
+    "notiz": "nur Katalog"
+   }
+  ],
+  "notiz": "Titel über swisscovery bestätigt; Digitalisat nicht gefunden."
+ },
+ {
+  "id": "chronikvonaltst-tten",
+  "aufloesung": "Chronik von Altstätten und Umgebung (853–1803). Auszüge aus verschiedenen Quellen, Altstätten: A. Vetter (Buchdruckerei des «Rheinthaler»), [1904–1910], 34 Hefte, 528 S.",
+  "art": "Chronik",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "swisscovery-Katalogeintrag (kein Digitalisat)",
+    "url": "https://swisscovery.slsp.ch/permalink/41SLSP_NETWORK/1ufb5t2/alma991033108169705501",
+    "plattform": "swisscovery",
+    "sicherheit": "hoch",
+    "notiz": "nur Katalog; Seitenzahlen bis ~500 passen zu 528 S."
+   }
+  ],
+  "notiz": "Kein Digitalisat gefunden."
+ },
+ {
+  "id": "f-sslergemeinmerker",
+  "aufloesung": "Daniel Fässler, «Den Armen zu Trost, Nutz und Gut». Eine rechtshistorische Darstellung der Gemeinmerker (Allmenden) von Appenzell Innerrhoden, unter besonderer Berücksichtigung der Mendle, Appenzell 1998 (562 S.)",
+  "art": "Literatur",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "swisscovery-Katalogeintrag",
+    "url": "https://swisscovery.slsp.ch/permalink/41SLSP_NETWORK/1ufb5t2/alma991035419599705501",
+    "plattform": "swisscovery",
+    "sicherheit": "hoch",
+    "notiz": "nur Katalog"
+   }
+  ],
+  "notiz": "Werk von 1998, kein freies Digitalisat."
+ },
+ {
+  "id": "mottaundtagliabue",
+  "aufloesung": "Emilio Motta / Emilio Tagliabue, Pel quarto centenario della battaglia di Calven e Mals 22 maggio 1499. La battaglia di Calven e Mals secondo le relazioni degli ambasciatori milanesi, Roveredo 1899 (180 S.)",
+  "art": "Edition",
+  "sicherheit_aufloesung": "mittel",
+  "kandidaten": [
+   {
+    "titel": "La battaglia di Calven e Mals (1899)",
+    "url": "https://archive.org/details/bub_gb_AiMuAAAAYAAJ",
+    "plattform": "archive.org (Google Books)",
+    "sicherheit": "mittel",
+    "notiz": "Autoren laut Metadaten Motta und Tagliabue; Inhalt (Nr./S.) nicht geprüft"
+   }
+  ],
+  "notiz": "Zitiert in QSG 20 (Schwabenkrieg); Doppelautorschaft Motta/Tagliabue bestätigt, Übereinstimmung der Nummern nicht geprüft."
+ },
+ {
+  "id": "roder",
+  "aufloesung": "Christian Roder, Regesten und Akten zur Geschichte des Schweizerkriegs 1499, in: Schriften des Vereins für Geschichte des Bodensees und seiner Umgebung 29 (1900), S. 71ff. (auch Sonderdruck Lindau 1900)",
+  "art": "Regesten",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Schriften des Vereins für Geschichte des Bodensees, Jg. 1900 (PDF)",
+    "url": "https://regionalia.blb-karlsruhe.de/files/19753/BLB_Schriften_Bodensee_1900.pdf",
+    "plattform": "BLB Karlsruhe regionalia",
+    "sicherheit": "hoch",
+    "notiz": "Gesamtband; Beitrag ab S. 71, mit Personen- und Ortsverzeichnis"
+   }
+  ],
+  "notiz": "QSG 20 = Büchi, Aktenstücke zum Schwabenkrieg; Nr.-Zitate passen zu Regestenwerk."
+ },
+ {
+  "id": "wartmannkriessern",
+  "aufloesung": "Joseph Hardegger / Hermann Wartmann, Der Hof Kriessern. Geschichte und Urkunden (St. Gallische Gemeinde-Archive), St. Gallen 1878",
+  "art": "Edition",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Der Hof Kriessern (1878)",
+    "url": "https://archive.org/details/derhkriessern00wartgoog",
+    "plattform": "archive.org (Google Books)",
+    "sicherheit": "hoch",
+    "notiz": ""
+   },
+   {
+    "titel": "Der Hof Kriessern (anderes Exemplar)",
+    "url": "https://archive.org/details/bub_gb_OUEOAAAAQAAJ",
+    "plattform": "archive.org (Google Books)",
+    "sicherheit": "hoch",
+    "notiz": ""
+   }
+  ],
+  "notiz": ""
+ },
+ {
+  "id": "mohrregschanfigg",
+  "aufloesung": "Conradin von Mohr, Die Regesten der Landschaft Schanfigg im Canton Graubünden (Die Regesten der Archive in der Schweizerischen Eidgenossenschaft, hg. Th. von Mohr, Bd. 1), Chur 1850",
+  "art": "Regesten",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Die Regesten der Landschaft Schanfigg (1850)",
+    "url": "https://archive.org/details/bub_gb_a1hBAAAAcAAJ",
+    "plattform": "archive.org (Google Books)",
+    "sicherheit": "hoch",
+    "notiz": ""
+   }
+  ],
+  "notiz": "Maschineller Vorschlag 'Mohr, CD' falsch: gemeint sind die Regesten, nicht der Codex diplomaticus."
+ },
+ {
+  "id": "cd",
+  "aufloesung": "Codex diplomaticus. Sammlung der Urkunden zur Geschichte Cur-Rätiens und der Republik Graubünden, hg. von Theodor und Conradin von Mohr, 4 Bde., Chur 1848–1865",
+  "art": "Edition",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Codex diplomaticus, Bd. 1 (1848ff.)",
+    "url": "https://archive.org/details/codexdiplomatic00mohrgoog",
+    "plattform": "archive.org (Google Books)",
+    "sicherheit": "hoch",
+    "notiz": "Bd. 1"
+   },
+   {
+    "titel": "Codex diplomaticus (weiteres Exemplar 1852)",
+    "url": "https://archive.org/details/bub_gb_scxYAAAAcAAJ",
+    "plattform": "archive.org (Google Books)",
+    "sicherheit": "mittel",
+    "notiz": "Band nicht geprüft"
+   },
+   {
+    "titel": "Codex diplomaticus (1861)",
+    "url": "https://archive.org/details/bub_gb_g0pCAAAAcAAJ",
+    "plattform": "archive.org (Google Books)",
+    "sicherheit": "mittel",
+    "notiz": "vermutl. Bd. 3; Bd. IV (1865) nicht gefunden"
+   }
+  ],
+  "notiz": "In Graubündner SSRQ-Bänden Standard-Sigle 'CD' für Mohr."
+ },
+ {
+  "id": "riederr-mquellen",
+  "aufloesung": "Karl Rieder, Römische Quellen zur Konstanzer Bistumsgeschichte zur Zeit der Päpste in Avignon 1305–1378, Innsbruck 1908",
+  "art": "Regesten",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Römische Quellen zur Konstanzer Bistumsgeschichte (1908)",
+    "url": "https://archive.org/details/rmischequellenz00riedgoog",
+    "plattform": "archive.org (Google Books)",
+    "sicherheit": "hoch",
+    "notiz": ""
+   }
+  ],
+  "notiz": ""
+ },
+ {
+  "id": "jdierauergeschichtederschweizerischeneidgenossenschaft",
+  "aufloesung": "Johannes Dierauer, Geschichte der Schweizerischen Eidgenossenschaft, 5 Bde. (Allgemeine Staatengeschichte), Gotha 1887–1917 (spätere Auflagen bis 1919–1924)",
+  "art": "Literatur",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Geschichte der Schweizerischen Eidgenossenschaft, Bd. 1 (1887)",
+    "url": "https://archive.org/details/geschichtedersc00diergoog",
+    "plattform": "archive.org (Google Books)",
+    "sicherheit": "hoch",
+    "notiz": "Bd. 1; weitere Bände/Auflagen auf archive.org unter 'Dierauer Geschichte'"
+   },
+   {
+    "titel": "Suche nach allen Bänden",
+    "url": "https://archive.org/search?query=creator%3A%28Dierauer%29+AND+title%3A%28Geschichte+der+Schweizerischen+Eidgenossenschaft%29",
+    "plattform": "archive.org",
+    "sicherheit": "mittel",
+    "notiz": "Auflage beachten: Seitenzählung je Auflage verschieden"
+   }
+  ],
+  "notiz": ""
+ },
+ {
+  "id": "weech",
+  "aufloesung": "Friedrich von Weech (Hg.), Codex diplomaticus Salemitanus. Urkundenbuch der Cisterzienserabtei Salem, 3 Bde., Karlsruhe 1883–1895",
+  "art": "Edition",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Codex diplomaticus Salemitanus Bd. 1 (BSB)",
+    "url": "https://archive.org/details/11620187bsb",
+    "plattform": "archive.org (BSB)",
+    "sicherheit": "hoch",
+    "notiz": "Bd. 1"
+   },
+   {
+    "titel": "Codex diplomaticus Salemitanus Vol. 2",
+    "url": "https://archive.org/details/CodexDiplomaticusSalemitanusVol.2",
+    "plattform": "archive.org",
+    "sicherheit": "mittel",
+    "notiz": "Bd. 2"
+   },
+   {
+    "titel": "Codex diplomaticus Salemitanus (Google-Exemplar)",
+    "url": "https://archive.org/details/codexdiplomatic02abbegoog",
+    "plattform": "archive.org (Google Books)",
+    "sicherheit": "mittel",
+    "notiz": "Band nicht geprüft"
+   }
+  ],
+  "notiz": "In QSG 15/1 (Habsburgisches Urbar) Standardzitat 'Weech I–III, S.'."
+ },
+ {
+  "id": "topatlasblatt",
+  "aufloesung": "Topographischer Atlas der Schweiz im Massstab der Original-Aufnahmen (Siegfriedkarte, 1:25 000/1:50 000), Eidg. Stabsbureau/Landestopographie 1870–1926; zitiert nach Blattnummer",
+  "art": "Lexikon/Atlas",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Siegfriedkarte im Geoportal des Bundes (Zeitreise, alle Ausgaben)",
+    "url": "https://map.geo.admin.ch/?layers=ch.swisstopo.hiks-siegfried",
+    "plattform": "map.geo.admin.ch (swisstopo)",
+    "sicherheit": "hoch",
+    "notiz": "Blattnummern über Layer 'Blatteinteilung Siegfriedkarte' auffindbar; Ausgabe um 1890–1900 für QSG 14/15 relevant"
+   },
+   {
+    "titel": "swisstopo: Siegfriedkarte",
+    "url": "https://www.swisstopo.admin.ch/en/siegfried-map",
+    "plattform": "swisstopo",
+    "sicherheit": "hoch",
+    "notiz": "Informationsseite"
+   }
+  ],
+  "notiz": "QSG 14/15 = Habsburgisches Urbar (Maag), Ortsidentifikation nach Siegfried-Blatt."
+ },
+ {
+  "id": "mdr",
+  "aufloesung": "Mémoires et documents publiés par la Société d'histoire de la Suisse romande (MDR), Lausanne 1838ff. (1re série t. I–XXXIX; 2e série 1887–1937; 3e série 1941ff.)",
+  "art": "Edition",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "MDR, Bände auf archive.org (Suche)",
+    "url": "https://archive.org/search?query=title%3A%28M%C3%A9moires+et+documents+Suisse+romande%29",
+    "plattform": "archive.org",
+    "sicherheit": "mittel",
+    "notiz": "Liste der vorhandenen Bände, unvollständig; Bandzuordnung je Item prüfen"
+   },
+   {
+    "titel": "MDR t. I (1838)",
+    "url": "https://archive.org/details/bub_gb_MI0BAAAAYAAJ",
+    "plattform": "archive.org (Google Books)",
+    "sicherheit": "mittel",
+    "notiz": "Bd. 1 1re série"
+   },
+   {
+    "titel": "MDR, Tables 1837–1890",
+    "url": "https://archive.org/details/mmoiresetdocume05romagoog",
+    "plattform": "archive.org (Google Books)",
+    "sicherheit": "mittel",
+    "notiz": "Register"
+   }
+  ],
+  "notiz": "Zitate 'MDR 1e série XXIII', 'MDR XXVII' etc.; Reihe ist zu beachten."
+ },
+ {
+  "id": "mdrviipp",
+  "aufloesung": "Mémoires et documents publiés par la Société d'histoire de la Suisse romande, 1re série, t. VII (Lausanne 1846/49), zitiert 'MDR VII, pp.'",
+  "art": "Edition",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "MDR, Bände auf archive.org (Suche)",
+    "url": "https://archive.org/search?query=title%3A%28M%C3%A9moires+et+documents+Suisse+romande%29",
+    "plattform": "archive.org",
+    "sicherheit": "niedrig",
+    "notiz": "t. VII nicht einzeln identifiziert"
+   }
+  ],
+  "notiz": "Teilmenge von 'MDR'; Siglum-Abspaltung durch 'VII pp.'"
+ },
+ {
+  "id": "kb",
+  "aufloesung": "Zürcher Richtebrief, Handschrift (laut Abkürzungsverzeichnis SSRQ ZH NF I/1/1: 'Konradbuch', ZBZ Ms. J 80); zitiert nach Buch (I–V) und Artikel; Druck: F. Ott, Der Richtebrief der Burger von Zürich, Archiv für Schweiz. Geschichte 5 (1847)",
+  "art": "Handschrift",
+  "sicherheit_aufloesung": "mittel",
+  "kandidaten": [
+   {
+    "titel": "Richtebrief der Burger von Zürich, Handschrift ZBZ (e-manuscripta)",
+    "url": "https://doi.org/10.7891/e-manuscripta-49604",
+    "plattform": "e-manuscripta",
+    "sicherheit": "niedrig",
+    "notiz": "ZBZ-Handschrift des Richtebriefs um 1301/04; ob identisch mit Ms. J 80 ('KB') nicht geprüft"
+   }
+  ],
+  "notiz": "Auflösung aus dem Abkürzungsverzeichnis des Bandes übernommen; Signatur/Digitalisat nicht abgeglichen."
+ },
+ {
+  "id": "meyer",
+  "aufloesung": "Johannes Meyer (Hg.), Der Schaffhauser Richtebrief. Die ältesten Satzungen der Stadt aus dem Jahre 1291, Schaffhausen 1857",
+  "art": "Edition",
+  "sicherheit_aufloesung": "mittel",
+  "kandidaten": [
+   {
+    "titel": "Der Schaffhauser Richtebrief (1857), BSB",
+    "url": "https://www.digitale-sammlungen.de/de/view/bsb10564530",
+    "plattform": "BSB/MDZ",
+    "sicherheit": "mittel",
+    "notiz": "URN urn:nbn:de:bvb:12-bsb10564530-4 laut DDB"
+   }
+  ],
+  "notiz": "In ZH NF I/1/1 neben 'SH 77' (Schaffhauser Hs.) zitiert, daher Schaffhauser Richtebrief-Edition; die Einzelbelege in LU/QW/QSG (je 1) meinen andere Meyer."
+ },
+ {
+  "id": "feller",
+  "aufloesung": "Richard Feller, Geschichte Berns, 4 Bde., Bern 1946–1960 (Archiv des Historischen Vereins des Kantons Bern 38/2 ff.; Nachdruck 1974)",
+  "art": "Literatur",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Feller, Geschichte Berns (DigiBern)",
+    "url": "https://www.digibern.ch/katalog/geschichte-berns",
+    "plattform": "DigiBern",
+    "sicherheit": "hoch",
+    "notiz": "alle 4 Bände; Link aus swisscovery-Katalogeintrag"
+   }
+  ],
+  "notiz": ""
+ },
+ {
+  "id": "arm",
+  "aufloesung": "Archivio Segreto (Apostolico) Vaticano, Armaria (z. B. Arm. 39 = Brevenregister, Arm. 44/45 = Brevia ad principes), zitiert 'Arm. 44 T. 46 Nr. 114'",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [],
+  "notiz": "QSG 21 = Wirz, Bullen und Breven aus italienischen Archiven; kein Digitalisat."
+ },
+ {
+  "id": "romaearm",
+  "aufloesung": "Rom, Archivio Segreto Vaticano, Armaria (Arm. 39 Brevia etc.), Ortsangabe 'Romae' + Bestand",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [],
+  "notiz": "Wie 'Arm.'; Siglum-Rest mit Ortsangabe."
+ },
+ {
+  "id": "romaeregvatt",
+  "aufloesung": "Rom, Archivio Segreto Vaticano, Registra Vaticana (Reg. Vat. T. = Tomus)",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [],
+  "notiz": "Päpstliche Registerbände; kein Digitalisat."
+ },
+ {
+  "id": "vat",
+  "aufloesung": "Archivio Segreto Vaticano, Registra Vaticana (Reg. Vat. Bandnummer)",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [],
+  "notiz": "Neben 'Aven.' (Registra Avenionensia) zitiert."
+ },
+ {
+  "id": "datavin",
+  "aufloesung": "'Dat(um) Avin(ione)' – Datierungsformel päpstlicher Urkunden (Avignon)",
+  "art": "kein Siglum",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [],
+  "notiz": "Datierungszeile, kein Werk."
+ },
+ {
+  "id": "iila",
+  "aufloesung": "Staatsarchiv Graubünden, A II, LA (Landesakten) 1, zitiert 'StAGR A II, LA 1/Nr.'",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [],
+  "notiz": "Siglum-Fragment aus 'A II, LA 1'."
+ },
+ {
+  "id": "intmandb",
+  "aufloesung": "Staatsarchiv Bern, Interne (Innere) Mandatenbücher (A I ...), zitiert nach Band (röm.) und Seite",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [],
+  "notiz": ""
+ },
+ {
+  "id": "uspruchb",
+  "aufloesung": "Staatsarchiv Bern, Spruchbücher des Unteren Gewölbes (Bände nach Buchstaben, z. B. LL, LLL)",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [],
+  "notiz": "Aus Abkürzungsverzeichnis BE I/4.2 und I/8.2."
+ },
+ {
+  "id": "teutschemissj",
+  "aufloesung": "Staatsarchiv Bern, Teutsch Missivenbuch J (Deutsche Missivenbücher, A III)",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [],
+  "notiz": ""
+ },
+ {
+  "id": "vrtl",
+  "aufloesung": "'Vrtl.' = Viertel (Hohlmass)",
+  "art": "kein Siglum",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [],
+  "notiz": "Masseinheit in Rechnungsangaben."
+ },
+ {
+  "id": "rqubern",
+  "aufloesung": "Die Rechtsquellen des Kantons Bern, I. Teil: Stadtrechte, 3. Bd.: Das Stadtrecht von Bern III, bearb. von Hermann Rennefahrt, Aarau 1945 (SSRQ BE I/3); andere Bände ggf.",
+  "art": "Edition",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "SSRQ BE I/3, Stadtrecht von Bern III",
+    "url": "https://www.ssrq-sds-fds.ch/online/BE_I_3/index.html",
+    "plattform": "SSRQ online",
+    "sicherheit": "hoch",
+    "notiz": "PDF unter /online/BE_I_3/BE_I_3.pdf; meist zitierter Band III"
+   },
+   {
+    "titel": "Katalog aller retrodigitalisierten SSRQ-Bände",
+    "url": "https://www.ssrq-sds-fds.ch/online/cantons.html",
+    "plattform": "SSRQ online",
+    "sicherheit": "hoch",
+    "notiz": "für andere Bandzahlen"
+   }
+  ],
+  "notiz": ""
+ },
+ {
+  "id": "iia",
+  "aufloesung": "Staatsarchiv Zürich, Bestand F IIa (Urbare und Rödel), zitiert 'StAZH F IIa 185'",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [],
+  "notiz": ""
+ },
+ {
+  "id": "staza",
+  "aufloesung": "Staatsarchiv Zürich, Abteilung A (Akten), zitiert 'St. A. Z., A. 131. 8'",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [],
+  "notiz": ""
+ },
+ {
+  "id": "copfol",
+  "aufloesung": "'Cop(ien) Fol.' – Abschriften (Kopien) des Habsburgischen Urbars, zitiert nach Folio; Handschriften-Überlieferung in QSG 15/1",
+  "art": "Handschrift",
+  "sicherheit_aufloesung": "niedrig",
+  "kandidaten": [],
+  "notiz": "Textzeugen-Sigle der Maag-Edition; konkrete Hs. nicht geprüft."
+ },
+ {
+  "id": "appgesch",
+  "aufloesung": "Appenzeller Geschichte, 3 Bde.: Bd. 1 R. Fischer/W. Schläpfer/F. Stark, Das ganze Land bis 1597 (1964); Bd. 2 W. Schläpfer, Appenzell Ausserrhoden (1972); Bd. 3 H. Grosser/N. Hangartner, Appenzell Innerrhoden (1993)",
+  "art": "Literatur",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "swisscovery: Bd. 2",
+    "url": "https://swisscovery.slsp.ch/permalink/41SLSP_NETWORK/1ufb5t2/alma991078530709705501",
+    "plattform": "swisscovery",
+    "sicherheit": "hoch",
+    "notiz": "nur Katalog"
+   }
+  ],
+  "notiz": "Kein freies Digitalisat."
+ },
+ {
+  "id": "acthelv",
+  "aufloesung": "Amtliche Sammlung der Acten aus der Zeit der Helvetischen Republik (1798–1803), hg. von Johannes Strickler (Bd. 1–11) und Alfred Rufer (Bd. 12–16), Bern 1886–1966",
+  "art": "Edition",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Actensammlung aus der Zeit der Helvetischen Republik, Bd. 1 (1886)",
+    "url": "https://archive.org/details/actensammlungau00strigoog",
+    "plattform": "archive.org (Google Books)",
+    "sicherheit": "hoch",
+    "notiz": "Bd. 1"
+   },
+   {
+    "titel": "Bd. 1 (BSB) in der DDB",
+    "url": "https://www.deutsche-digitale-bibliothek.de/item/V7JRVT5GDNOQ5YLCY7ESWTSJBMJGTSKC",
+    "plattform": "Deutsche Digitale Bibliothek (BSB)",
+    "sicherheit": "mittel",
+    "notiz": "BSB hat mehrere Bände digitalisiert; Bandliste nicht geprüft"
+   }
+  ],
+  "notiz": ""
+ },
+ {
+  "id": "acthelvt",
+  "aufloesung": "Strickler, Amtliche Sammlung der Acten aus der Zeit der Helvetischen Republik (zitiert 'Act. Helv. t. VII, p.')",
+  "art": "Edition",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Actensammlung, Bd. 1 (1886)",
+    "url": "https://archive.org/details/actensammlungau00strigoog",
+    "plattform": "archive.org (Google Books)",
+    "sicherheit": "hoch",
+    "notiz": "Bd. 1; weitere Bände über BSB/DDB"
+   }
+  ],
+  "notiz": "Variante von 'Act. Helv.'."
+ },
+ {
+  "id": "sieg",
+  "aufloesung": "Siegelabbildungen zum Urkundenbuch der Stadt und Landschaft Zürich, hg. P. Schweizer/F. Hegi u. a., 11 Lieferungen, Zürich 1891–1925 (zitiert 'Zürich. Sieg. I, 30' = Lieferung/Tafel)",
+  "art": "Edition",
+  "sicherheit_aufloesung": "mittel",
+  "kandidaten": [],
+  "notiz": "Kein Digitalisat gefunden; Urkundenbuch selbst bei BSB/archive.org vorhanden."
+ },
+ {
+  "id": "dhv",
+  "aufloesung": "Dictionnaire historique, géographique et statistique du Canton de Vaud, hg. Eugène Mottaz, 2 Bde., Lausanne 1914–1921",
+  "art": "Lexikon/Atlas",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Patrinum (BCU Lausanne) – Eintrag",
+    "url": "https://patrinum.ch/record/44619",
+    "plattform": "Patrinum",
+    "sicherheit": "niedrig",
+    "notiz": "Seite nicht abrufbar; möglicherweise Digitalisat"
+   }
+  ],
+  "notiz": "Ältere Ausgabe Martignier/Crousaz 1867 nicht gemeint (Zitate vol. I/II)."
+ },
+ {
+  "id": "landvogteiwillisausch",
+  "aufloesung": "Staatsarchiv Luzern, Akten A1 F1, Landvogtei Willisau, Schachtel (Sch.) Nr.",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [],
+  "notiz": ""
+ },
+ {
+  "id": "laglag",
+  "aufloesung": "Landesarchiv Glarus, Bestand AG (Akten Gemeine Herrschaften?), zitiert 'LAGL, AG III.20, Sargans Kiste'",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "mittel",
+  "kandidaten": [],
+  "notiz": "Bestandsbezeichnung AG nicht geprüft."
+ },
+ {
+  "id": "museumsaaltst-ttenxaurkunden",
+  "aufloesung": "Museumsarchiv Altstätten, XA-Urkunden (Nr.)",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [],
+  "notiz": ""
+ },
+ {
+  "id": "hohenzollerschemitteilungen",
+  "aufloesung": "Mittheilungen des Vereins für Geschichte und Alterthumskunde in Hohenzollern, Sigmaringen 1867/68ff.",
+  "art": "Zeitschrift",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Mitteilungen ... Hohenzollern (1887)",
+    "url": "https://archive.org/details/bub_gb_CIgAAAAAcAAJ",
+    "plattform": "archive.org (Google Books)",
+    "sicherheit": "mittel",
+    "notiz": "Einzeljahrgang"
+   },
+   {
+    "titel": "Mitteilungen Hohenzollern 1887–1891",
+    "url": "https://archive.org/details/MitteilungenHohenzollern18871891",
+    "plattform": "archive.org",
+    "sicherheit": "mittel",
+    "notiz": "Jahrgänge 1887–1891"
+   }
+  ],
+  "notiz": "Weitere Jahrgänge nicht systematisch gesucht."
+ },
+ {
+  "id": "ubegger",
+  "aufloesung": "'UB Egger' – handschriftliches Urkundenbuch (Abschriftensammlung) Egger im Ortsgemeindearchiv Bad Ragaz (B 04.07.21), Bde. I–II",
+  "art": "Handschrift",
+  "sicherheit_aufloesung": "mittel",
+  "kandidaten": [],
+  "notiz": "Archivalische Abschriftensammlung, kein Druck."
+ },
+ {
+  "id": "ub",
+  "aufloesung": "Mehrdeutig: in Sargans meist handschriftliche 'Urkundenbücher' der Ortsgemeindearchive (z. B. OGA Mels A. I. 8, UB I/II); in Bischofszell/QSG ggf. Thurgauer Urkundenbuch",
+  "art": "unklar",
+  "sicherheit_aufloesung": "niedrig",
+  "kandidaten": [],
+  "notiz": "Siglum generisch; Auflösung bandabhängig."
+ },
+ {
+  "id": "rqgrlangwies",
+  "aufloesung": "Die Rechtsquellen des Kantons Graubünden, B: Die Statuten der Gerichtsgemeinden, II. Der Zehngerichtenbund, 1: Gericht Langwies, bearb. von Elisabeth Meyer-Marthaler, Aarau 1985 (SSRQ GR B II/1)",
+  "art": "Edition",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "SSRQ GR B II/1, Gericht Langwies",
+    "url": "https://www.ssrq-sds-fds.ch/online/GR_B_II_1/index.html",
+    "plattform": "SSRQ online",
+    "sicherheit": "hoch",
+    "notiz": "PDF unter /online/GR_B_II_1/GR_B_II_1.pdf"
+   }
+  ],
+  "notiz": ""
+ },
+ {
+  "id": "hbl",
+  "aufloesung": "Historisch-Biographisches Lexikon der Schweiz (HBLS), 7 Bde. + Supplement, Neuenburg 1921–1934",
+  "art": "Lexikon/Atlas",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "HBLS auf DigiBern",
+    "url": "https://www.digibern.ch/katalog/historisch-biographisches-lexikon-der-schweiz",
+    "plattform": "DigiBern",
+    "sicherheit": "hoch",
+    "notiz": "alle Bände"
+   }
+  ],
+  "notiz": ""
+ },
+ {
+  "id": "krp",
+  "aufloesung": "Landesarchiv Glarus, Protokolle – vermutlich Katholische Ratsprotokolle (KRP) bzw. Kriegsratsprotokolle; zitiert nach Band (röm.) und Seite/Datum",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "niedrig",
+  "kandidaten": [],
+  "notiz": "Kontext (Pensionen, Friedensgeld an Oberjährige) spricht eher für katholische Ratsprotokolle; nicht geprüft."
+ },
+ {
+  "id": "ratsmanual",
+  "aufloesung": "Stadtarchiv Baden, Ratsmanuale (Ratsprotokolle), Bd. (röm.) und Seite",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [],
+  "notiz": ""
+ },
+ {
+  "id": "waldkirch",
+  "aufloesung": "Johann Rudolf von Waldkirch, Gründliche Einleitung zu der Eydgnossischen Bunds- und Staats-Historie, 2 Teile, Basel 1721 (2. Aufl. 1757)",
+  "art": "Literatur",
+  "sicherheit_aufloesung": "mittel",
+  "kandidaten": [
+   {
+    "titel": "Gründliche Einleitung ..., Teil 1 (1721)",
+    "url": "https://archive.org/details/grndlicheeinlei00waldgoog",
+    "plattform": "archive.org (Google Books)",
+    "sicherheit": "mittel",
+    "notiz": "Ausg. 1721"
+   },
+   {
+    "titel": "Gründliche Einleitung ..., T. 1 (1757)",
+    "url": "https://archive.org/details/grndlicheeinle01wald",
+    "plattform": "archive.org",
+    "sicherheit": "mittel",
+    "notiz": "Ausg. 1757"
+   },
+   {
+    "titel": "Gründliche Einleitung ..., T. 2 (1757)",
+    "url": "https://archive.org/details/grndlicheeinle02wald",
+    "plattform": "archive.org",
+    "sicherheit": "mittel",
+    "notiz": "Ausg. 1757"
+   }
+  ],
+  "notiz": "Seitenzahlen bis ~870 passen zu dem zweiteiligen Werk; Ausgabe (1721/1757) nicht geprüft."
+ },
+ {
+  "id": "kommentardesherausgebersvorbemerkung",
+  "aufloesung": "Rubrik 'Vorbemerkung / Kommentar des Herausgebers' in SSRQ-Online-Texten, gefolgt von einer Jahreszahl",
+  "art": "kein Siglum",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [],
+  "notiz": "Strukturelement, kein Werk."
+ },
+ {
+  "id": "kirchgangwi",
+  "aufloesung": "Registereintrag 'im Kirchgang Willisau (WI)' mit Band-/Seitenverweis",
+  "art": "kein Siglum",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [],
+  "notiz": "Aus dem Register von SSRQ LU II/2.3."
+ },
+ {
+  "id": "merzburganlagen",
+  "aufloesung": "Walther Merz, Die mittelalterlichen Burganlagen und Wehrbauten des Kantons Argau, 3 Bde., Aarau 1905–1929",
+  "art": "Literatur",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "swisscollections-Eintrag",
+    "url": "https://swisscollections.ch/Record/991171256591505501",
+    "plattform": "swisscollections",
+    "sicherheit": "hoch",
+    "notiz": "nur Katalog"
+   }
+  ],
+  "notiz": "Maschineller Vorschlag (Wappenbuch von Aarau) falsch. Kein Digitalisat gefunden."
+ },
+ {
+  "id": "eidgabschiede",
+  "aufloesung": "Amtliche Sammlung der älteren Eidgenössischen Abschiede (1245–1798), 8 Bde. in 22 Teilen, Luzern/Bern u. a. 1839–1886",
+  "art": "Edition",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "EA-Bände auf archive.org (BSB-Digitalisate, Suche)",
+    "url": "https://archive.org/search?query=title%3A%28Amtliche+Sammlung+der+%C3%A4ltern+Eidgen%C3%B6ssischen+Abschiede%29",
+    "plattform": "archive.org (BSB)",
+    "sicherheit": "mittel",
+    "notiz": "mehrere Bände; Vollständigkeit nicht geprüft"
+   },
+   {
+    "titel": "EA Bd. 1 (1839)",
+    "url": "https://archive.org/details/amtlichesammlun00kaisgoog",
+    "plattform": "archive.org (Google Books)",
+    "sicherheit": "mittel",
+    "notiz": "Bd. 1"
+   }
+  ],
+  "notiz": ""
+ },
+ {
+  "id": "heer",
+  "aufloesung": "Vermutlich Gottfried Heer, Das altglarnerische Recht (Geschichte des altglarnerischen Rechtes), 5 Hefte, Glarus 1903–[1920], u. a. mit dem Landsbuch von 1448 (Nr.-Zählung)",
+  "art": "Edition",
+  "sicherheit_aufloesung": "niedrig",
+  "kandidaten": [
+   {
+    "titel": "Das altglarnerische Recht (swisscovery)",
+    "url": "https://swisscovery.slsp.ch/permalink/41SLSP_NETWORK/1ufb5t2/alma991108773509705501",
+    "plattform": "swisscovery",
+    "sicherheit": "niedrig",
+    "notiz": "nur Katalog; Zuordnung der Nr.-Zitate nicht geprüft"
+   }
+  ],
+  "notiz": "In SSRQ GL 1.2 neben Landsbuch-Blattangaben zitiert; Identität mit diesem Werk vermutet."
+ },
+ {
+  "id": "urzh",
+  "aufloesung": "Urkundenregesten des Staatsarchivs des Kantons Zürich 1336–1460, 7 Bde., Zürich 1987–2007 (zitiert nach Band und Regestnummer)",
+  "art": "Regesten",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Archivkatalog Staatsarchiv Zürich (Urkundenregesten in Verzeichnungseinheiten)",
+    "url": "https://suche.staatsarchiv.djiktzh.ch/",
+    "plattform": "StAZH Archivkatalog",
+    "sicherheit": "niedrig",
+    "notiz": "Druckwerk selbst nicht online gefunden"
+   }
+  ],
+  "notiz": ""
+ },
+ {
+  "id": "asr",
+  "aufloesung": "Annalas da la Societad Retorumantscha, Chur 1886ff. (zitiert nach Jahrgang/Bd.)",
+  "art": "Zeitschrift",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Annalas da la Societad Retorumantscha",
+    "url": "https://www.e-periodica.ch/digbib/volumes?UID=ann-001",
+    "plattform": "e-periodica",
+    "sicherheit": "hoch",
+    "notiz": "alle Jahrgänge"
+   }
+  ],
+  "notiz": ""
+ },
+ {
+  "id": "agakl",
+  "aufloesung": "Landesarchiv Glarus, AGA (Altes Gemeines Archiv) Klasse (Kl.) Nr.",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "mittel",
+  "kandidaten": [],
+  "notiz": "Auflösung von 'AGA' nicht geprüft."
+ },
+ {
+  "id": "absch",
+  "aufloesung": "Amtliche Sammlung der älteren Eidgenössischen Abschiede (EA), 1245–1798, 8 Bde. in 22 Teilen, Luzern/Zürich/Bern u. a. 1839–1886 (bearb. Segesser, Strickler, Deschwanden, Krütli, Kaiser u. a.)",
+  "art": "Edition",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Amtliche Sammlung der älteren Eidgenössischen Abschiede – Liste aller Bände mit Google-Books-Links",
+    "url": "https://de.wikisource.org/wiki/Schweiz#Eidgen%C3%B6ssische_Abschiede",
+    "plattform": "Wikisource (Liste) / Google Books",
+    "sicherheit": "hoch",
+    "notiz": "Liste aller Bände 1–8 mit Digitalisaten"
+   },
+   {
+    "titel": "Amtliche Sammlung der ältern Eidg. Abschiede (Bd. 1, 1839)",
+    "url": "https://archive.org/details/amtlichesammlun00kaisgoog",
+    "plattform": "archive.org",
+    "sicherheit": "mittel",
+    "notiz": "einzelner Band; weitere Bände als ...bsb-Scans auf archive.org"
+   }
+  ],
+  "notiz": "Zitierform Absch. <Bd> <Teil> S./Nr."
+ },
+ {
+  "id": "lb",
+  "aufloesung": "Mehrdeutig: in ZH_NF_I_1_1 LB = Leonhardbuch (Zürcher Richtebrief-Handschrift, ZB Zürich Ms. C 179); in GR_B_II_1 (309 Stellen) vermutlich das Landbuch der betreffenden Gerichtsgemeinde (Zitierform LB I, 7; III, 164 = Teil/Artikel)",
+  "art": "Handschrift",
+  "sicherheit_aufloesung": "niedrig",
+  "kandidaten": [],
+  "notiz": "Sigle in den Bänden unterschiedlich belegt; GR-Bedeutung nicht geprüft"
+ },
+ {
+  "id": "jm",
+  "aufloesung": "Fritz Jecklin, Materialien zur Standes- und Landesgeschichte Gem. III Bünde (Graubünden) 1464–1803, Teil I: Regesten, Teil II: Texte, Basel 1907–1909",
+  "art": "Regesten",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [],
+  "notiz": "kein freies Digitalisat gefunden (archive.org, Websuche)"
+ },
+ {
+  "id": "hb",
+  "aufloesung": "Mehrdeutig: ZH_NF_I_1_1 'Druck: HB, S. 38' = Helvetische Bibliothek (Bodmer/Breitinger), Zürich 1735–1741 (Richtebrief-Druck); Registrum_Lombardorum: AEF, Fonds de l'Hôpital (Archivbestand Freiburg)",
+  "art": "Literatur",
+  "sicherheit_aufloesung": "mittel",
+  "kandidaten": [
+   {
+    "titel": "Helvetische Bibliothek, Zürich 1735",
+    "url": "https://archive.org/details/bub_gb__s9TblQpPMwC",
+    "plattform": "archive.org (Google-Scan)",
+    "sicherheit": "mittel",
+    "notiz": "Welches Stück den Richtebrief enthält, nicht geprüft; weiteres Exemplar bub_gb_FdIUAAAAQAAJ"
+   }
+  ],
+  "notiz": "Freiburger Bedeutung (Fonds de l'Hôpital) ist Archivbestand ohne Digitalisat"
+ },
+ {
+  "id": "z-rchsieg",
+  "aufloesung": "Sigelabbildungen zum Urkundenbuch der Stadt und Landschaft Zürich, hg. P. Schweizer, H. Zeller-Werdmüller, F. Hegi, 11 Lieferungen, Zürich 1891–1925 (Zitat: Lieferung röm., Tafel/Nr.)",
+  "art": "Lexikon/Atlas",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [],
+  "notiz": "in swisscovery bestätigt; kein Digitalisat gefunden (e-rara blockte Abruf)"
+ },
+ {
+  "id": "ott",
+  "aufloesung": "Friedrich Ott (Hg.), Der Richtebrief der Burger von Zürich, in: Archiv für schweizerische Geschichte 5 (1847), S. 149–291 (Zitat: Ott, Buch, Artikel)",
+  "art": "Edition",
+  "sicherheit_aufloesung": "mittel",
+  "kandidaten": [
+   {
+    "titel": "Archiv für schweizerische Geschichte, Bd. 5",
+    "url": "https://archive.org/details/archivfrschweize05zric",
+    "plattform": "archive.org",
+    "sicherheit": "mittel",
+    "notiz": "IA-Metadaten nennen Jahr 1843 (Reihenbeginn); Bandzahl 5 passt"
+   }
+  ],
+  "notiz": "Zuordnung aus Kontext Richtebrief ZH; Seitenbereich nicht geprüft"
+ },
+ {
+  "id": "wartmannurkundenbuchvonstgallen",
+  "aufloesung": "Hermann Wartmann (Bearb.), Urkundenbuch der Abtei Sanct Gallen, Teile I–IV, Zürich/St. Gallen 1863–1899 (Teile V–VI bearb. Bütler/Schiess u. a., 1904–1955)",
+  "art": "Edition",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Urkundenbuch der Abtei Sanct Gallen – Liste aller Teile mit Digitalisaten",
+    "url": "https://de.wikisource.org/wiki/St._Gallen",
+    "plattform": "Wikisource (Liste)",
+    "sicherheit": "hoch",
+    "notiz": "Teile I–VI mit Links zu archive.org/MDZ/Google"
+   },
+   {
+    "titel": "Urkundenbuch der Abtei Sanct Gallen, Teil III",
+    "url": "https://archive.org/details/bub_gb_qmUVAAAAYAAJ",
+    "plattform": "archive.org",
+    "sicherheit": "hoch",
+    "notiz": "Teil III (920–1360)"
+   }
+  ],
+  "notiz": ""
+ },
+ {
+  "id": "lrc",
+  "aufloesung": "Lex Romana Curiensis (Churrätische Bearbeitung der Lex Romana Visigothorum); ed. Elisabeth Meyer-Marthaler, SSRQ GR A I, Aarau 1959 (2. Aufl. 1966); ältere Ausgabe K. Zeumer in MGH LL V (1889) als Lex Romana Raetica Curiensis",
+  "art": "Edition",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "MGH Leges V (enthält Lex Romana Raetica Curiensis, ed. Zeumer)",
+    "url": "https://www.dmgh.de/mgh_ll_5/index.htm",
+    "plattform": "dMGH",
+    "sicherheit": "hoch",
+    "notiz": "Band geprüft; Zählung nach Buch/Titel der LRV"
+   }
+  ],
+  "notiz": "GR_A_1 ist selbst die SSRQ-Ausgabe; Selbstverweis innerhalb des Bandes"
+ },
+ {
+  "id": "kopzurlaubenmht",
+  "aufloesung": "Beat Fidel Zurlauben, Monumenta Helvetico-Tugiensia (Abschriftensammlung, 18. Jh.), Aargauer Kantonsbibliothek, MsZF (zitiert 'Kop. Zurlauben, MHT <Bd>, <S.>')",
+  "art": "Handschrift",
+  "sicherheit_aufloesung": "mittel",
+  "kandidaten": [],
+  "notiz": "Mikrofilme (KGS) belegt; kein Online-Digitalisat gefunden"
+ },
+ {
+  "id": "f-rstenbergischesurkundenbuch",
+  "aufloesung": "Fürstenbergisches Urkundenbuch. Sammlung der Quellen zur Geschichte des Hauses Fürstenberg und seiner Lande in Schwaben, hg. Fürstl. Hauptarchiv Donaueschingen (S. Riezler, F. L. Baumann, G. Tumbült), 7 Bde., Tübingen 1877–1891",
+  "art": "Edition",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Fürstenbergisches Urkundenbuch, Bd. 2",
+    "url": "https://archive.org/details/11351517bsb",
+    "plattform": "archive.org (BSB-Scan)",
+    "sicherheit": "hoch",
+    "notiz": "nur Bd. 2; Bd. 4: 11382429bsb; übrige Bände nicht gesucht"
+   }
+  ],
+  "notiz": ""
+ },
+ {
+  "id": "stettlersreg",
+  "aufloesung": "Friedrich Stettler, Die Regesten der vor der Reformation im Gebiet des alten Kantonstheils von Bern bestandenen Klöster und kirchlichen Stifte (u. a. Interlaken), in: Die Regesten der Archive in der schweizerischen Eidgenossenschaft, hg. Th. v. Mohr, Bd. 1, H. 2, Chur 1849",
+  "art": "Regesten",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Regesten der Archive in der schweiz. Eidgenossenschaft, Bd. 1 (enthält Stettler, Bern)",
+    "url": "https://archive.org/details/bub_gb_Q5s0AQAAMAAJ",
+    "plattform": "archive.org",
+    "sicherheit": "hoch",
+    "notiz": "Sammelband; Stettler = 1. Bd., 2. T."
+   },
+   {
+    "titel": "Stettler, Regesten ... Kantonstheils von Bern (Einzelheft)",
+    "url": "https://archive.org/details/10361999bsb",
+    "plattform": "archive.org (BSB-Scan)",
+    "sicherheit": "hoch",
+    "notiz": ""
+   }
+  ],
+  "notiz": ""
+ },
+ {
+  "id": "hbg",
+  "aufloesung": "Handbuch der Bündner Geschichte, 4 Bde., Chur: Verlag Bündner Monatsblatt 2000 (Bd. 4: Quellen und Materialien, mit Amtsträgerlisten); in ZG_1.2 'Hbg.' dagegen = Hünenberg (Ortsname)",
+  "art": "Literatur",
+  "sicherheit_aufloesung": "mittel",
+  "kandidaten": [],
+  "notiz": "kein Digitalisat; ZG-Belege (3) sind kein Siglum"
+ },
+ {
+  "id": "amb",
+  "aufloesung": "Wahrscheinlich 'Altes/Älteres Mandatenbuch' 1547–1567, Landesarchiv Appenzell Innerrhoden, Bücher Nr. 100 (vgl. 'MB' = Mandatenbuch, Nr. 120/121)",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "niedrig",
+  "kandidaten": [],
+  "notiz": "Auflösung der Abkürzung nicht belegt, Bestand (LAA Bücher Nr. 100) aber eindeutig"
+ },
+ {
+  "id": "collgirard",
+  "aufloesung": "Collection Girard, Bibliothèque cantonale et universitaire Fribourg, Hs. L 383 (Abschriften-/Briefsammlung, u. a. Briefe Peter Falcks); zitiert mit Seiten-/Stücknummer",
+  "art": "Handschrift",
+  "sicherheit_aufloesung": "mittel",
+  "kandidaten": [],
+  "notiz": "kein Digitalisat gefunden; Inventar Bde. 8–15 von V. Tremp (BCU 2012)"
+ },
+ {
+  "id": "rqgr",
+  "aufloesung": "R. Wagner / L. R. von Salis (Hg.), Rechtsquellen des Cantons Graubünden, in: Zeitschrift für schweizerisches Recht NF 3–?, Basel 1886–1892 (Separatausgabe, 'W/S, RQGR')",
+  "art": "Edition",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [],
+  "notiz": "kein Digitalisat der ZSR-Jahrgänge gefunden"
+ },
+ {
+  "id": "rub",
+  "aufloesung": "Buch im Landesarchiv Appenzell Innerrhoden, Bücher Nr. 107 (1579–1588), vermutlich 'Rats- und Urteilbuch'; in EA/BE/SG-Bänden (10 Stellen) vermutlich andere Bedeutung",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "niedrig",
+  "kandidaten": [],
+  "notiz": "Abkürzung nicht belegt"
+ },
+ {
+  "id": "dsm",
+  "aufloesung": "Dokumentensammlung Theodor von Mohr (Abschriften/Regesten, Hs.), Staatsarchiv Graubünden, zitiert DSM Bd., Nr.",
+  "art": "Handschrift",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [],
+  "notiz": "kein Digitalisat bekannt"
+ },
+ {
+  "id": "rn",
+  "aufloesung": "Rätisches Namenbuch, Bd. I: Materialien (R. v. Planta, A. Schorta), 1939; Bd. II: Etymologien (A. Schorta), 1964; Bd. III: Die Personennamen Graubündens (K. Huber), 1986",
+  "art": "Lexikon/Atlas",
+  "sicherheit_aufloesung": "mittel",
+  "kandidaten": [],
+  "notiz": "kein Digitalisat gesucht/gefunden"
+ },
+ {
+  "id": "cfrlecc",
+  "aufloesung": "'Cfr. le cc.' = 'vgl. die Blätter (carte)' – Rückverweis auf Folien der Handschrift",
+  "art": "kein Siglum",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [],
+  "notiz": ""
+ },
+ {
+  "id": "urkundenbuch",
+  "aufloesung": "Generischer Wortgebrauch ('Transkr.: Urkundenbuch' = lokales Abschriftenbuch bzw. jeweils kontextabhängiges Urkundenbuch)",
+  "art": "kein Siglum",
+  "sicherheit_aufloesung": "mittel",
+  "kandidaten": [],
+  "notiz": "kein einheitliches Werk"
+ },
+ {
+  "id": "b",
+  "aufloesung": "'B.' = Band/Buch (z. B. 'B. XV. fol. 176' im Staatsarchiv Luzern) bzw. Teil von 'z. B.'",
+  "art": "kein Siglum",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [],
+  "notiz": ""
+ },
+ {
+  "id": "dubach",
+  "aufloesung": "Philipp Dubach, Gesetz und Verfassung. Die Anfänge der territorialen Gesetzgebung im Allgäu und im Appenzell im 15. und 16. Jahrhundert (Oberschwaben – Geschichte und Kultur 6), Tübingen 2001",
+  "art": "Literatur",
+  "sicherheit_aufloesung": "mittel",
+  "kandidaten": [],
+  "notiz": "kein Digitalisat"
+ },
+ {
+  "id": "grimmweist-mer",
+  "aufloesung": "Jacob Grimm (Hg.), Weisthümer, 6 Bde. + Registerbd., Göttingen 1840–1878",
+  "art": "Edition",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Jacob Grimm: Weisthümer – Bandliste mit Digitalisaten",
+    "url": "https://de.wikisource.org/wiki/Jacob_Grimm",
+    "plattform": "Wikisource (Liste)",
+    "sicherheit": "hoch",
+    "notiz": "Liste aller 7 Bände"
+   },
+   {
+    "titel": "Weisthümer, Bd. 3 (1842)",
+    "url": "https://archive.org/details/weisthmergesam03grim",
+    "plattform": "archive.org",
+    "sicherheit": "hoch",
+    "notiz": "einzelner Band"
+   }
+  ],
+  "notiz": ""
+ },
+ {
+  "id": "chron",
+  "aufloesung": "Fragment längerer Siglen, v. a. 'An. Bern. Chron.' (QW_III_3: Anonyme Stadtchronik, gedruckt in G. Studer, Die Berner-Chronik des Conrad Justinger, Bern 1871)",
+  "art": "Chronik",
+  "sicherheit_aufloesung": "niedrig",
+  "kandidaten": [
+   {
+    "titel": "Die Berner-Chronik des Conrad Justinger, ed. G. Studer 1871 (mit Anonymer Stadtchronik)",
+    "url": "https://archive.org/details/diebernerchronik00just",
+    "plattform": "archive.org",
+    "sicherheit": "mittel",
+    "notiz": "Seiten 365/427 dort nicht geprüft"
+   }
+  ],
+  "notiz": "'Chron.' allein ist kein Werk; andere Bände andere Chroniken"
+ },
+ {
+  "id": "urkbasel",
+  "aufloesung": "Urkundenbuch der Stadt Basel, hg. Historische und Antiquarische Gesellschaft Basel (R. Wackernagel, R. Thommen u. a.), 11 Bde., Basel 1890–1910",
+  "art": "Edition",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Urkundenbuch der Stadt Basel – Liste aller Bände mit Digitalisaten",
+    "url": "https://de.wikisource.org/wiki/Basel",
+    "plattform": "Wikisource (Liste)",
+    "sicherheit": "hoch",
+    "notiz": "Bde. 1–10 verlinkt"
+   },
+   {
+    "titel": "Urkundenbuch der Stadt Basel, Bd. 1",
+    "url": "https://archive.org/details/bub_gb_tWZKAAAAYAAJ",
+    "plattform": "archive.org",
+    "sicherheit": "hoch",
+    "notiz": "Bd. 1"
+   }
+  ],
+  "notiz": ""
+ },
+ {
+  "id": "lrvpaulisent",
+  "aufloesung": "Lex Romana Visigothorum (Breviarium Alarici), Abschnitt Pauli Sententiae; Ausgabe G. Hänel, Lex Romana Visigothorum, Leipzig 1849",
+  "art": "Edition",
+  "sicherheit_aufloesung": "mittel",
+  "kandidaten": [
+   {
+    "titel": "Hänel, Lex Romana Visigothorum 1849 (BSB-Digitalisat, DDB-Eintrag)",
+    "url": "https://www.deutsche-digitale-bibliothek.de/item/MIG7Y6YB62G3MCK4BTZTZGOLVXGELYTK",
+    "plattform": "DDB/BSB",
+    "sicherheit": "mittel",
+    "notiz": "Eintrag nicht geöffnet"
+   }
+  ],
+  "notiz": "welche Ausgabe GR_A_1 zugrunde legt, nicht geprüft"
+ },
+ {
+  "id": "kdm",
+  "aufloesung": "Die Kunstdenkmäler des Kantons St. Gallen, Bd. IV: Der Seebezirk (Bernhard Anderes), Basel 1966 (Kunstdenkmäler der Schweiz 53)",
+  "art": "Literatur",
+  "sicherheit_aufloesung": "mittel",
+  "kandidaten": [],
+  "notiz": "Bandzuordnung aus Kontext Rapperswil; kein Digitalisat"
+ },
+ {
+  "id": "meilehuberrapperswil",
+  "aufloesung": "Brigitte Meile-Huber, Rapperswil im 14. und 15. Jahrhundert. Aspekte aus der Geschichte einer habsburgischen Landstadt im Spiegel ihrer Privilegien von 1354 bis 1458, Diss. Zürich 1979",
+  "art": "Literatur",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [],
+  "notiz": "swisscovery bestätigt; kein Digitalisat"
+ },
+ {
+  "id": "stoffel",
+  "aufloesung": "Georges (Georg) Stoffel, Topographisches Wörterbuch des Ober-Elsasses, 2. Aufl., Mülhausen 1876 (1. Aufl. frz. Dictionnaire topographique du Haut-Rhin, Paris 1868)",
+  "art": "Lexikon/Atlas",
+  "sicherheit_aufloesung": "mittel",
+  "kandidaten": [
+   {
+    "titel": "Stoffel, Topographisches Wörterbuch des Ober-Elsasses 1876",
+    "url": "https://bibliotheques-numeriques.defense.gouv.fr/impression/document/39851896-5e16-4450-b8c3-b33ab283d57d",
+    "plattform": "Bibliothèques numériques Défense",
+    "sicherheit": "niedrig",
+    "notiz": "nicht geöffnet; Zuordnung zur 2. Aufl. aus Suchergebnis · Adresse am 18.12.2026 nicht erreichbar"
+   }
+  ],
+  "notiz": ""
+ },
+ {
+  "id": "bb",
+  "aufloesung": "'Bb.' = Band (Staatsarchiv-Signaturen 'Bb. XXII') bzw. Handschriftensigle Bb in GR_A_1",
+  "art": "kein Siglum",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [],
+  "notiz": ""
+ },
+ {
+  "id": "miss",
+  "aufloesung": "Missivenbücher (Briefkopialbücher) der Staatsarchive Bern bzw. Freiburg, Bände mit Buchstaben/röm. Zahlen",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [],
+  "notiz": "Archiv je nach Kontext (St.-A. Freiburg / Bern)"
+ },
+ {
+  "id": "jahn",
+  "aufloesung": "Albert Jahn, Der Kanton Bern, deutschen Theils, antiquarisch-topographisch beschrieben, Bern/Zürich 1850",
+  "art": "Lexikon/Atlas",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Jahn, Der Kanton Bern deutschen Theils (1850)",
+    "url": "https://archive.org/details/derkantonberndeu00jahn",
+    "plattform": "archive.org",
+    "sicherheit": "hoch",
+    "notiz": ""
+   }
+  ],
+  "notiz": ""
+ },
+ {
+  "id": "mgnecr",
+  "aufloesung": "Monumenta Germaniae Historica, Necrologia Germaniae, Bd. I: Dioeceses Augustensis, Constantiensis, Curiensis, ed. F. L. Baumann, Berlin 1888",
+  "art": "Edition",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "MGH Necrologia Germaniae I (dMGH)",
+    "url": "https://www.dmgh.de/mgh_necr_1/index.htm",
+    "plattform": "dMGH",
+    "sicherheit": "hoch",
+    "notiz": "Band geprüft"
+   },
+   {
+    "titel": "MGH Necrologia Germaniae 1",
+    "url": "https://archive.org/details/monumentage01gese",
+    "plattform": "archive.org",
+    "sicherheit": "hoch",
+    "notiz": ""
+   }
+  ],
+  "notiz": ""
+ },
+ {
+  "id": "usg",
+  "aufloesung": "Urkundenbuch der südlichen Teile des Kantons St. Gallen (Gaster, Sargans, Werdenberg), bearb. F. Perret, 2 Bde., Rorschach 1951–1982",
+  "art": "Edition",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [],
+  "notiz": "kein Digitalisat gefunden"
+ },
+ {
+  "id": "rickenmannregesten",
+  "aufloesung": "Xaver Rickenmann, Die Regesten des Archivs der Stadt Raperswyl im Canton St. Gallen, in: Die Regesten der Archive in der schweizerischen Eidgenossenschaft, Bd. 1, H. 4, Chur 1850",
+  "art": "Regesten",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Regesten der Archive in der schweiz. Eidgenossenschaft, Bd. 1 (enthält Rickenmann, Rapperswil)",
+    "url": "https://archive.org/details/bub_gb_Q5s0AQAAMAAJ",
+    "plattform": "archive.org",
+    "sicherheit": "hoch",
+    "notiz": "1. Bd., 4. T."
+   }
+  ],
+  "notiz": ""
+ },
+ {
+  "id": "siegwartm-ller",
+  "aufloesung": "Constantin Siegwart-Müller, Das Strafrecht der Kantone Uri, Schwyz, Unterwalden, Glarus, Zug und Appenzell, St. Gallen 1833",
+  "art": "Literatur",
+  "sicherheit_aufloesung": "mittel",
+  "kandidaten": [
+   {
+    "titel": "Siegwart-Müller, Das Strafrecht der Kantone ... Appenzell (1833)",
+    "url": "https://archive.org/details/10395477bsb",
+    "plattform": "archive.org (BSB-Scan)",
+    "sicherheit": "mittel",
+    "notiz": ""
+   }
+  ],
+  "notiz": "einziges passendes Werk mit Appenzell-Bezug; Seitenzahlen (bis S. 93) passen zu 150 S."
+ },
+ {
+  "id": "wartmannwidnauhaslach",
+  "aufloesung": "Hermann Wartmann, Der Hof Widnau-Haslach (St. Gallische Gemeinde-Archive), St. Gallen 1887",
+  "art": "Edition",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Wartmann, Der Hof Widnau-Haslach (1887)",
+    "url": "https://archive.org/details/bub_gb_MmIXAAAAYAAJ",
+    "plattform": "archive.org",
+    "sicherheit": "hoch",
+    "notiz": "weiterer Scan: 11836361bsb"
+   }
+  ],
+  "notiz": ""
+ },
+ {
+  "id": "asea",
+  "aufloesung": "Amtliche Sammlung der älteren Eidgenössischen Abschiede (= EA), zitiert ASEA IV/1a, IV/1b usw.",
+  "art": "Edition",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Amtliche Sammlung der älteren Eidgenössischen Abschiede – Liste aller Bände mit Google-Books-Links",
+    "url": "https://de.wikisource.org/wiki/Schweiz#Eidgen%C3%B6ssische_Abschiede",
+    "plattform": "Wikisource (Liste) / Google Books",
+    "sicherheit": "hoch",
+    "notiz": "Liste aller Bände 1–8 mit Digitalisaten"
+   },
+   {
+    "titel": "Amtliche Sammlung der ältern Eidg. Abschiede (Bd. 1, 1839)",
+    "url": "https://archive.org/details/amtlichesammlun00kaisgoog",
+    "plattform": "archive.org",
+    "sicherheit": "mittel",
+    "notiz": "einzelner Band; weitere Bände als ...bsb-Scans auf archive.org"
+   }
+  ],
+  "notiz": ""
+ },
+ {
+  "id": "helv",
+  "aufloesung": "Teil von 'Acta pontif. Helv.' = Acta pontificum Helvetica. Quellen schweizerischer Geschichte aus dem päpstlichen Archiv in Rom, Bd. 1: 1198–1268, hg. J. Bernoulli, Basel 1891",
+  "art": "Edition",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Acta pontificum Helvetica (1891)",
+    "url": "https://archive.org/details/actapontificumh00basegoog",
+    "plattform": "archive.org",
+    "sicherheit": "hoch",
+    "notiz": ""
+   }
+  ],
+  "notiz": "4 Stellen in anderen Bänden evtl. andere 'Helv.'-Titel"
+ },
+ {
+  "id": "michelsleutenimamtwi",
+  "aufloesung": "Registereintrag ('unter den Michelsleuten im Amt Willisau'), kein Werk",
+  "art": "kein Siglum",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [],
+  "notiz": ""
+ },
+ {
+  "id": "stgallen",
+  "aufloesung": "Ortsname 'St. Gallen' in Registern (Ziffern = Seiten/Nummern)",
+  "art": "kein Siglum",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [],
+  "notiz": ""
+ },
+ {
+  "id": "jenny",
+  "aufloesung": "Rudolf Jenny, Urkunden-Sammlungen im Staatsarchiv Graubünden (Regesten), 2 Bde., Chur 1975–1977",
+  "art": "Regesten",
+  "sicherheit_aufloesung": "mittel",
+  "kandidaten": [],
+  "notiz": "wahrscheinlich; Abgrenzung zu 'Jenny LA' (Landesakten); kein Digitalisat"
+ },
+ {
+  "id": "kmeyergeschdktsluzern",
+  "aufloesung": "Geschichte des Kantons Luzern von der Urzeit bis zum Jahre 1500, Luzern 1932 (Hauptteil von Karl Meyer)",
+  "art": "Literatur",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [],
+  "notiz": "kein Digitalisat"
+ },
+ {
+  "id": "dhs",
+  "aufloesung": "Dictionnaire historique de la Suisse (DHS), dir. Marco Jorio, 13 vol., Hauterive 2002–2014; online",
+  "art": "Lexikon/Atlas",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "HLS/DHS online",
+    "url": "https://hls-dhs-dss.ch/fr/",
+    "plattform": "HLS online",
+    "sicherheit": "hoch",
+    "notiz": "Online-Ausgabe; Bandseiten nicht abgebildet"
+   }
+  ],
+  "notiz": ""
+ },
+ {
+  "id": "jennyla",
+  "aufloesung": "Rudolf Jenny, Landesakten der Drei Bünde. Erste Regestenfolge zu den Landesakten 843–1584, Chur 1974",
+  "art": "Regesten",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [],
+  "notiz": "kein Digitalisat"
+ },
+ {
+  "id": "distrsinginefr",
+  "aufloesung": "Ortsangabe 'district de la Singine, FR' (Sense), kein Werk",
+  "art": "kein Siglum",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [],
+  "notiz": ""
+ },
+ {
+  "id": "alb",
+  "aufloesung": "Altes Landsbuch von Glarus; ed. J. J. Blumer, Zeitschrift für schweizerisches Recht 5–6 (1856/57); Teilausgabe Gottfried Heer, Jahrbuch des Historischen Vereins des Kantons Glarus 36 (1910) – nach dieser zitiert 'ALB Nr.'",
+  "art": "Edition",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Jahrbuch des Historischen Vereins des Kantons Glarus (e-periodica)",
+    "url": "https://www.e-periodica.ch/",
+    "plattform": "e-periodica",
+    "sicherheit": "niedrig",
+    "notiz": "Jahrbuch laut Katalogen auf e-periodica 1865–1938; konkreter Link zu Bd. 36 nicht ermittelt"
+   }
+  ],
+  "notiz": ""
+ },
+ {
+  "id": "rc",
+  "aufloesung": "Caspar Decurtins (Hg.), Rätoromanische Chrestomathie, 13 Bde. + Registerbd., Erlangen 1896–1919",
+  "art": "Edition",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Rätoromanische Chrestomathie, Bd. 1",
+    "url": "https://archive.org/details/rtoroman1",
+    "plattform": "archive.org",
+    "sicherheit": "hoch",
+    "notiz": "Bd. 1; weitere Bände auf archive.org (z. B. RtoromanischeChrestomathie2, ...8, romanischef12)"
+   }
+  ],
+  "notiz": ""
+ },
+ {
+  "id": "msshisthelv",
+  "aufloesung": "Burgerbibliothek Bern, Handschriftensammlung Mss. Hist. Helv. (Signaturgruppe)",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Online-Archivkatalog Burgerbibliothek Bern",
+    "url": "https://katalog.burgerbib.ch/",
+    "plattform": "Burgerbibliothek",
+    "sicherheit": "mittel",
+    "notiz": "Katalog, kein Digitalisat"
+   }
+  ],
+  "notiz": ""
+ },
+ {
+  "id": "matthvindtob",
+  "aufloesung": "Matthaeus von Vendôme, Tobias (Verszählung), ed. F. Munari, Mathei Vindocinensis Opera, Bd. II, Rom 1982; ältere Ausgabe Mueldener, Göttingen 1855",
+  "art": "Edition",
+  "sicherheit_aufloesung": "mittel",
+  "kandidaten": [
+   {
+    "titel": "Matthaei Vindocinensis Tobias, ed. Mueldener 1855",
+    "url": "https://archive.org/details/matthaeivindoci00mlgoog",
+    "plattform": "archive.org",
+    "sicherheit": "mittel",
+    "notiz": "ältere Ausgabe; Verszählung kann abweichen"
+   }
+  ],
+  "notiz": "welche Ausgabe QW_III_4 benutzt, nicht geprüft"
+ },
+ {
+  "id": "rb",
+  "aufloesung": "Mehrdeutig: in AG_I_2.2 (53 Stellen) 'StABr: RB I/III' = Rotes Buch des Stadtarchivs Brugg (Stadtbuch); in BE-Bänden vermutlich Ratsbücher",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "niedrig",
+  "kandidaten": [],
+  "notiz": "Auflösung nicht belegt"
+ },
+ {
+  "id": "few",
+  "aufloesung": "Walther von Wartburg, Französisches Etymologisches Wörterbuch, 25 Bde., Bonn/Leipzig/Basel 1922–2002",
+  "art": "Lexikon/Atlas",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "FEW online (Lecteur FEW, ATILF)",
+    "url": "https://lecteur-few.atilf.fr/",
+    "plattform": "ATILF",
+    "sicherheit": "hoch",
+    "notiz": "Online-Ausgabe"
+   }
+  ],
+  "notiz": ""
+ },
+ {
+  "id": "gerberthistnigraesilvae",
+  "aufloesung": "Martin Gerbert, Historia Nigrae Silvae ordinis S. Benedicti coloniae, 3 Bde., St. Blasien 1783–1788 (Bd. 3 = Codex diplomaticus)",
+  "art": "Edition",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Gerbert, Historia Nigrae Silvae, Bd. 1 (1783)",
+    "url": "https://archive.org/details/bub_gb_GsQWAAAAQAAJ",
+    "plattform": "archive.org",
+    "sicherheit": "hoch",
+    "notiz": "Bd. 2: bub_gb_Rz4_AAAAcAAJ"
+   },
+   {
+    "titel": "Gerbert, Historia Nigrae Silvae, Bd. 3 (Codex diplomaticus)",
+    "url": "https://www.digitale-sammlungen.de/view/bsb10006477",
+    "plattform": "MDZ",
+    "sicherheit": "hoch",
+    "notiz": "Bd. 3 laut IIIF-Manifest"
+   }
+  ],
+  "notiz": ""
+ },
+ {
+  "id": "segesserrglu",
+  "aufloesung": "Anton Philipp von Segesser, Rechtsgeschichte der Stadt und Republik Lucern, 4 Bde., Luzern 1850–1858",
+  "art": "Literatur",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Segesser, Rechtsgeschichte ... Lucern",
+    "url": "https://archive.org/details/bub_gb_bx0sAAAAYAAJ",
+    "plattform": "archive.org",
+    "sicherheit": "mittel",
+    "notiz": "nur ein Band (1851); Bandnummer nicht geprüft"
+   }
+  ],
+  "notiz": ""
+ },
+ {
+  "id": "kernaltst-tten",
+  "aufloesung": "Werner Kuster / Eberle / Kern, Aus der Geschichte von Stadt und Gemeinde Altstätten, Altstätten 1998",
+  "art": "Literatur",
+  "sicherheit_aufloesung": "mittel",
+  "kandidaten": [],
+  "notiz": "Zitierform 'Kuster/Eberle/Kern, Altstätten'; kein Digitalisat"
+ },
+ {
+  "id": "cfracbarchnotcart",
+  "aufloesung": "Archivbestand: ACB = vermutlich Archivio cantonale (di Stato) Bellinzona, fondo notarile, cartella …",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "niedrig",
+  "kandidaten": [],
+  "notiz": "Auflösung ACB nicht geprüft"
+ },
+ {
+  "id": "urkstgallen",
+  "aufloesung": "Hermann Wartmann (Bearb.), Urkundenbuch der Abtei Sanct Gallen, Teile I–IV, 1863–1899 (V–VI 1904–1955)",
+  "art": "Edition",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Urkundenbuch der Abtei Sanct Gallen – Liste aller Teile mit Digitalisaten",
+    "url": "https://de.wikisource.org/wiki/St._Gallen",
+    "plattform": "Wikisource (Liste)",
+    "sicherheit": "hoch",
+    "notiz": "Teile I–VI mit Links zu archive.org/MDZ/Google"
+   },
+   {
+    "titel": "Urkundenbuch der Abtei Sanct Gallen, Teil III",
+    "url": "https://archive.org/details/bub_gb_qmUVAAAAYAAJ",
+    "plattform": "archive.org",
+    "sicherheit": "hoch",
+    "notiz": "Teil III (920–1360)"
+   }
+  ],
+  "notiz": ""
+ },
+ {
+  "id": "statg",
+  "aufloesung": "Staatsarchiv des Kantons Thurgau (StATG), Frauenfeld; Signaturen im Format 0'08'54 (Altes Archiv, Landvogtei: Thurgauische Abschiede/Sachen), 7'.., C .., Slg. ..",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Archivportal Thurgau (Staatsarchiv TG, Query)",
+    "url": "https://query-staatsarchiv.tg.ch/",
+    "plattform": "Query/Archivportal StATG",
+    "sicherheit": "hoch",
+    "notiz": "Leitet auf archivportal.tg.ch weiter; Detailseiten detail.aspx?ID=…; Signatursuche z. B. «0'08'54» (Reihe 0'08 Thurg. Abschiede/Sachen); Katalog, kaum Digitalisate · automatisch nicht prüfbar (HTTP 403, vermutlich Bot-Schutz)"
+   }
+  ],
+  "notiz": "Sigle steht für das ganze Archiv; Folgezahl ist die Signatur (mit Apostrophen)."
+ },
+ {
+  "id": "cod",
+  "aufloesung": "Staatsarchiv Luzern, Codices (Signatur COD <Nr>, z. B. COD 1080 «Silbernes Buch», COD 1250/1255/1260 Stadtrechtsbücher)",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Digitaler Lesesaal Staatsarchiv Luzern (Archivkatalog, Nachfolger von query-staatsarchiv.lu.ch)",
+    "url": "https://dls.staatsarchiv.lu.ch/",
+    "plattform": "DLS StALU",
+    "sicherheit": "mittel",
+    "notiz": "Suche nach Signatur (z. B. «RP 3», «URK 226»); Seite hat Bot-Schutz, Treffer nicht automatisch prüfbar; alter Query-Host query-staatsarchiv.lu.ch löst nicht mehr auf · automatisch nicht prüfbar (HTTP 403, vermutlich Bot-Schutz)"
+   },
+   {
+    "titel": "e-codices: Staatsarchiv Luzern (Auswahl COD, z. B. COD 1075, 1080, 3655, 3665)",
+    "url": "https://www.e-codices.ch/de/list/stalu",
+    "plattform": "e-codices",
+    "sicherheit": "hoch",
+    "notiz": "Schema https://www.e-codices.ch/de/list/one/stalu/COD-<Nr> ; nur ca. 17 Stücke digitalisiert"
+   }
+  ],
+  "notiz": "Nur einzelne COD auf e-codices; übrige nur Katalog."
+ },
+ {
+  "id": "grp",
+  "aufloesung": "Landesarchiv des Kantons Glarus, Gemeine Ratsprotokolle (Protokolle des Gemeinen/Gesamten Rats des Landes Glarus), Band-Nr. + Seite",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "mittel",
+  "kandidaten": [
+   {
+    "titel": "Landesarchiv Glarus (ISIL-Eintrag mit Links)",
+    "url": "https://www.isil.nb.admin.ch/en/institutions/landesarchiv-des-kantons-glarus-ch-000088-7/",
+    "plattform": "ISIL-Verzeichnis",
+    "sicherheit": "niedrig",
+    "notiz": "Online-Katalog des LAGL nicht gefunden; Digitalisierung der Ratsprotokolle nicht belegt"
+   }
+  ],
+  "notiz": "Auflösung aus Kontext (GL-Bände, «GRP 13 S. 378»); im Abkürzungsverzeichnis GL prüfen."
+ },
+ {
+  "id": "staluurk",
+  "aufloesung": "Staatsarchiv Luzern, Urkunden (URK <Nr>/<Stück>)",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Digitaler Lesesaal Staatsarchiv Luzern (Archivkatalog, Nachfolger von query-staatsarchiv.lu.ch)",
+    "url": "https://dls.staatsarchiv.lu.ch/",
+    "plattform": "DLS StALU",
+    "sicherheit": "mittel",
+    "notiz": "Suche nach Signatur (z. B. «RP 3», «URK 226»); Seite hat Bot-Schutz, Treffer nicht automatisch prüfbar; alter Query-Host query-staatsarchiv.lu.ch löst nicht mehr auf · automatisch nicht prüfbar (HTTP 403, vermutlich Bot-Schutz)"
+   }
+  ],
+  "notiz": "Katalog; Digitalisate nicht belegt."
+ },
+ {
+  "id": "stag",
+  "aufloesung": "Staatsarchiv Aargau, Altes Archiv (AA/<Nr>), hier v. a. Freie Ämter AA/4116–4457a",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Staatsarchiv Aargau, Online-Archivkatalog",
+    "url": "https://www.ag.ch/staatsarchiv/suche/",
+    "plattform": "Query StAAG",
+    "sicherheit": "hoch",
+    "notiz": "Signatursuche «AA/<Nr>»; Freie Ämter = AA/4116–AA/4457a, Serie https://www.ag.ch/staatsarchiv/suche/detail.aspx?ID=456665"
+   }
+  ],
+  "notiz": "«StAG 4244» = AA/4244 (im Bereich Freie Ämter)."
+ },
+ {
+  "id": "archivesdesae",
+  "aufloesung": "Archives du Ministère des Affaires étrangères (Paris/La Courneuve), vermutlich Correspondance politique, Suisse, vol. <Nr>",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "mittel",
+  "kandidaten": [
+   {
+    "titel": "Archives diplomatiques",
+    "url": "https://www.diplomatie.gouv.fr/fr/archives-diplomatiques/",
+    "plattform": "Archives diplomatiques (MAE)",
+    "sicherheit": "niedrig",
+    "notiz": "Inventare der Correspondance politique Suisse; Digitalisate einzelner Bände unklar"
+   }
+  ],
+  "notiz": "QSG AF 04: französische Gesandtschaftsberichte 17. Jh.; «Nr.» wohl Bandnummer."
+ },
+ {
+  "id": "laab-cher",
+  "aufloesung": "Landesarchiv Appenzell Innerrhoden (LAA/LAAI), Bücher Nr. <Nr> (z. B. Nr. 100 = AMB 1547–1567, Nr. 107 = RUB 1579–1588)",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "mittel",
+  "kandidaten": [
+   {
+    "titel": "Landesarchiv Appenzell Innerrhoden, scopeQuery",
+    "url": "https://landesarchiv.ai.ch/scopeQuery/archivplansuche.aspx?ID=150711",
+    "plattform": "Query LAAI",
+    "sicherheit": "mittel",
+    "notiz": "Archivplan; alte Zählung «Bücher Nr.» ggf. nur über Konkordanz"
+   },
+   {
+    "titel": "e-codices: Landesarchiv Appenzell Innerrhoden (36 Bände)",
+    "url": "https://www.e-codices.ch/de/list/laai",
+    "plattform": "e-codices",
+    "sicherheit": "mittel",
+    "notiz": "Schema https://www.e-codices.ch/de/list/one/laai/C-02-0006 (Signatur C.II.06); Zuordnung zu «Bücher Nr.» ungeprüft"
+   }
+  ],
+  "notiz": "Ein Teil der Amtsbücher ist auf e-codices (Signaturen C.II.x); Konkordanz zu «Bücher Nr.» fehlt."
+ },
+ {
+  "id": "stiapf",
+  "aufloesung": "Stiftsarchiv Pfäfers (im Stiftsarchiv St. Gallen), Archivsignaturen V.43.a, Nr. … bzw. Urkunden",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Stiftsarchiv St. Gallen, Bestände",
+    "url": "https://www.sg.ch/kultur/stiftsarchiv/bestaende.html",
+    "plattform": "Website Stiftsarchiv",
+    "sicherheit": "mittel",
+    "notiz": "Kein öffentlicher Online-Katalog gefunden; Grossdigitalisierung läuft (Pfäfers-Pilot 2026 abgeschlossen, Rest bis 2028)"
+   },
+   {
+    "titel": "e-codices: Stiftsarchiv St. Gallen (inkl. Codices Fabarienses)",
+    "url": "https://www.e-codices.ch/de/list/ssg",
+    "plattform": "e-codices",
+    "sicherheit": "mittel",
+    "notiz": "Pfäfers-Codices z. B. https://e-codices.ch/de/ssg/fab0002/3r ; Schema vermutlich ssg/fab<4-stellige Nr>"
+   }
+  ],
+  "notiz": "Pfäfers-Bestand 2026 vollständig digitalisiert, öffentliche Bereitstellung noch nicht gefunden."
+ },
+ {
+  "id": "koawillisaustadt",
+  "aufloesung": "Korporationsarchiv (oder Kommunalarchiv) Willisau-Stadt, Urkunden/Protokolle mit Nr.",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "niedrig",
+  "kandidaten": [],
+  "notiz": "Kein Online-Katalog gefunden; Bedeutung von «KoA» im LU-II-2-Abkürzungsverzeichnis prüfen."
+ },
+ {
+  "id": "glakarlsruhe",
+  "aufloesung": "Generallandesarchiv Karlsruhe (Landesarchiv Baden-Württemberg), Bestand/Nr. (z. B. 65 Handschriften, 67 Kopialbücher, 82 Konstanz Generalia, 96)",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Archivportal-D (Generallandesarchiv Karlsruhe, Landesarchiv BW)",
+    "url": "https://www.archivportal-d.de/",
+    "plattform": "Archivportal-D / LABW OLF",
+    "sicherheit": "mittel",
+    "notiz": "Suche «Generallandesarchiv Karlsruhe <Bestand> Nr. <Nr>»; GLA 65 (Handschriften) z. T. digitalisiert bei UB Heidelberg, Schema https://digi.ub.uni-heidelberg.de/diglit/gla_bestand_65_nr_<Nr> (Seiten antworten mit 200, Inhalt hinter Bot-Schutz)"
+   },
+   {
+    "titel": "UB Heidelberg: GLA Bestand 65 digital",
+    "url": "https://digi.ub.uni-heidelberg.de/diglit/gla_bestand_65_nr_11255",
+    "plattform": "Heidelberger historische Bestände digital",
+    "sicherheit": "mittel",
+    "notiz": "Schema gla_bestand_65_nr_<Nr>; nur für Bestand 65 (Handschriften), Existenz je Nr. nicht geprüft"
+   }
+  ],
+  "notiz": "Online-Findbücher des LABW vollständig; viele 67er-Kopialbücher digitalisiert."
+ },
+ {
+  "id": "stagrab",
+  "aufloesung": "Staatsarchiv Graubünden, AB IV (Abschriften-/Dokumentensammlungen), z. B. AB IV 6 = Dokumentensammlung Mohr (DSM)",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Staatsarchiv Graubünden in portacultura.gr.ch",
+    "url": "https://portacultura.gr.ch/home-en/institutions/staatsarchiv-graubunden/",
+    "plattform": "portacultura GR",
+    "sicherheit": "mittel",
+    "notiz": "Archivdatenbank StAGR; Signatursuche z. B. «AB IV 06/…»; Bot-Schutz, nicht automatisch geprüft · automatisch nicht prüfbar (HTTP 403, vermutlich Bot-Schutz)"
+   }
+  ],
+  "notiz": "Signatur «AB IV 6/11»."
+ },
+ {
+  "id": "stalucb",
+  "aufloesung": "Staatsarchiv Luzern, Bestand CB (Bände, u. a. Amtsrechnungsbücher; genaue Bezeichnung nicht verifiziert), Signatur CB <Nr>/<Nr>",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "niedrig",
+  "kandidaten": [
+   {
+    "titel": "Digitaler Lesesaal Staatsarchiv Luzern (Archivkatalog, Nachfolger von query-staatsarchiv.lu.ch)",
+    "url": "https://dls.staatsarchiv.lu.ch/",
+    "plattform": "DLS StALU",
+    "sicherheit": "mittel",
+    "notiz": "Suche nach Signatur (z. B. «RP 3», «URK 226»); Seite hat Bot-Schutz, Treffer nicht automatisch prüfbar; alter Query-Host query-staatsarchiv.lu.ch löst nicht mehr auf · automatisch nicht prüfbar (HTTP 403, vermutlich Bot-Schutz)"
+   }
+  ],
+  "notiz": "Bedeutung von «CB» nicht bestätigt; Katalogsuche «CB 7/1»."
+ },
+ {
+  "id": "staatsarchivlucern-allgabschbd",
+  "aufloesung": "Staatsarchiv Luzern, Allgemeine Abschiede (Tagsatzungsabschiede, Signatur TA), alte Bandzählung römisch (Bd. LXXII)",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "mittel",
+  "kandidaten": [
+   {
+    "titel": "Digitaler Lesesaal Staatsarchiv Luzern (Archivkatalog, Nachfolger von query-staatsarchiv.lu.ch)",
+    "url": "https://dls.staatsarchiv.lu.ch/",
+    "plattform": "DLS StALU",
+    "sicherheit": "mittel",
+    "notiz": "Suche nach Signatur (z. B. «RP 3», «URK 226»); Seite hat Bot-Schutz, Treffer nicht automatisch prüfbar; alter Query-Host query-staatsarchiv.lu.ch löst nicht mehr auf · automatisch nicht prüfbar (HTTP 403, vermutlich Bot-Schutz)"
+   }
+  ],
+  "notiz": "Konkordanz römischer Bandzahl → TA-Nr. offen."
+ },
+ {
+  "id": "staatsarchivz-rich-allgabsch",
+  "aufloesung": "Staatsarchiv Zürich, B VIII 81–223 Allgemeine Abschiede (Sammelbände/Einzelhefte)",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "mittel",
+  "kandidaten": [
+   {
+    "titel": "StAZH B VIII 81–171 Allgemeine Abschiede in Sammelbänden 1463–1711",
+    "url": "https://archivkatalog.ji.zh.ch/detail.aspx?ID=262361",
+    "plattform": "Archivkatalog StAZH",
+    "sicherheit": "hoch",
+    "notiz": "Bandnummer EA → B VIII <Nr> prüfen (z. B. B VIII 130 = Abschiede 1650–1652, ID 262206); ab 1712 B VIII 172–223 Einzelhefte (ID 262362); ohne Digitalisate"
+   }
+  ],
+  "notiz": "EA-Bandzählung (Bd. 63, 157) entspricht wohl alter Zählung; Abgleich über Datum."
+ },
+ {
+  "id": "b-rgerabischofszellurk",
+  "aufloesung": "Bürgerarchiv Bischofszell, Urkunden Nr.",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "mittel",
+  "kandidaten": [
+   {
+    "titel": "Archivportal Thurgau (Staatsarchiv TG, Query)",
+    "url": "https://query-staatsarchiv.tg.ch/",
+    "plattform": "Query/Archivportal StATG",
+    "sicherheit": "hoch",
+    "notiz": "Leitet auf archivportal.tg.ch weiter; Detailseiten detail.aspx?ID=…; Signatursuche z. B. «0'08'54» (Reihe 0'08 Thurg. Abschiede/Sachen); Katalog, kaum Digitalisate · automatisch nicht prüfbar (HTTP 403, vermutlich Bot-Schutz)"
+   }
+  ],
+  "notiz": "Archivportal Thurgau enthält auch Gemeindearchive; ob Bürgerarchiv Bischofszell verzeichnet ist, nicht geprüft."
+ },
+ {
+  "id": "bat",
+  "aufloesung": "Burgerarchiv Thun (BAT), Akten/Urkunden Nr.",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Burgerarchiv Thun (ISIL)",
+    "url": "https://www.isil.nb.admin.ch/en/institutions/burgerarchiv-thun-ch-000118-8",
+    "plattform": "ISIL-Verzeichnis",
+    "sicherheit": "mittel",
+    "notiz": "Kein Online-Katalog gefunden; Urkunden bis 1378 in Huber 1931 (e-rara); Zugang auf Voranmeldung"
+   }
+  ],
+  "notiz": "SSRQ BE II/11 = Stadt Thun (Dubler 2004)."
+ },
+ {
+  "id": "staluakten",
+  "aufloesung": "Staatsarchiv Luzern, Akten (Altes Archiv, A1 F…, Schachteln)",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Digitaler Lesesaal Staatsarchiv Luzern (Archivkatalog, Nachfolger von query-staatsarchiv.lu.ch)",
+    "url": "https://dls.staatsarchiv.lu.ch/",
+    "plattform": "DLS StALU",
+    "sicherheit": "mittel",
+    "notiz": "Suche nach Signatur (z. B. «RP 3», «URK 226»); Seite hat Bot-Schutz, Treffer nicht automatisch prüfbar; alter Query-Host query-staatsarchiv.lu.ch löst nicht mehr auf · automatisch nicht prüfbar (HTTP 403, vermutlich Bot-Schutz)"
+   }
+  ],
+  "notiz": "Zitierform «StALU Akten 12/…»."
+ },
+ {
+  "id": "kbarms",
+  "aufloesung": "Kantonsbibliothek Appenzell Ausserrhoden (Trogen), Handschrift Ms. 47 (Landbuch 1655)",
+  "art": "Handschrift",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "e-codices: Kantonsbibliothek AR",
+    "url": "https://www.e-codices.ch/de/list/cea",
+    "plattform": "e-codices",
+    "sicherheit": "niedrig",
+    "notiz": "Nur einzelne KBAR-Handschriften (z. B. Ms. 1) digitalisiert; Ms. 47 nicht gefunden"
+   }
+  ],
+  "notiz": ""
+ },
+ {
+  "id": "staatsarchivz-rich-allgemeineabschiede",
+  "aufloesung": "Staatsarchiv Zürich, Allgemeine Abschiede (B VIII 81 ff.), Bandzählung römisch (I, II, III)",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "mittel",
+  "kandidaten": [
+   {
+    "titel": "StAZH B VIII 81–171 Allgemeine Abschiede in Sammelbänden 1463–1711",
+    "url": "https://archivkatalog.ji.zh.ch/detail.aspx?ID=262361",
+    "plattform": "Archivkatalog StAZH",
+    "sicherheit": "hoch",
+    "notiz": "Bandnummer EA → B VIII <Nr> prüfen (z. B. B VIII 130 = Abschiede 1650–1652, ID 262206); ab 1712 B VIII 172–223 Einzelhefte (ID 262362); ohne Digitalisate"
+   }
+  ],
+  "notiz": "EA 3.1 (1500–1520): Bd. I.. entspricht frühen B-VIII-Bänden."
+ },
+ {
+  "id": "stiasg",
+  "aufloesung": "Stiftsarchiv St. Gallen, Bände (Bd. <Nr>)",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Stiftsarchiv St. Gallen, Bestände",
+    "url": "https://www.sg.ch/kultur/stiftsarchiv/bestaende.html",
+    "plattform": "Website Stiftsarchiv",
+    "sicherheit": "mittel",
+    "notiz": "Kein öffentlicher Online-Katalog gefunden; Grossdigitalisierung läuft (Pfäfers-Pilot 2026 abgeschlossen, Rest bis 2028)"
+   }
+  ],
+  "notiz": "Kein Online-Katalog; Digitalisierung bis 2028 geplant."
+ },
+ {
+  "id": "ruschlandbuch",
+  "aufloesung": "J. B. E. Rusch (Hg.), Das Landbuch von Appenzell (Abschrift um 1540 des Landbuchs von 1409), gedruckt 1869",
+  "art": "Edition",
+  "sicherheit_aufloesung": "mittel",
+  "kandidaten": [
+   {
+    "titel": "HLS: Johann Baptist Emil Rusch",
+    "url": "https://hls-dhs-dss.ch/de/articles/004675/",
+    "plattform": "HLS",
+    "sicherheit": "mittel",
+    "notiz": "Bibliographische Angabe; Digitalisat des Drucks nicht gefunden · automatisch nicht prüfbar (HTTP 403, vermutlich Bot-Schutz)"
+   }
+  ],
+  "notiz": ""
+ },
+ {
+  "id": "stiastgallenrubr",
+  "aufloesung": "Stiftsarchiv St. Gallen, Rubriken (Rubr. <Nr>, Fasz.)",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Stiftsarchiv St. Gallen, Bestände",
+    "url": "https://www.sg.ch/kultur/stiftsarchiv/bestaende.html",
+    "plattform": "Website Stiftsarchiv",
+    "sicherheit": "mittel",
+    "notiz": "Kein öffentlicher Online-Katalog gefunden; Grossdigitalisierung läuft (Pfäfers-Pilot 2026 abgeschlossen, Rest bis 2028)"
+   }
+  ],
+  "notiz": ""
+ },
+ {
+  "id": "ogabadragazua",
+  "aufloesung": "Ortsgemeindearchiv Bad Ragaz, Urkundenarchiv (UA) Nr.",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "mittel",
+  "kandidaten": [],
+  "notiz": "Kein Online-Katalog gefunden."
+ },
+ {
+  "id": "gla",
+  "aufloesung": "Generallandesarchiv Karlsruhe (GLA), Bestand/Nr.",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Archivportal-D (Generallandesarchiv Karlsruhe, Landesarchiv BW)",
+    "url": "https://www.archivportal-d.de/",
+    "plattform": "Archivportal-D / LABW OLF",
+    "sicherheit": "mittel",
+    "notiz": "Suche «Generallandesarchiv Karlsruhe <Bestand> Nr. <Nr>»; GLA 65 (Handschriften) z. T. digitalisiert bei UB Heidelberg, Schema https://digi.ub.uni-heidelberg.de/diglit/gla_bestand_65_nr_<Nr> (Seiten antworten mit 200, Inhalt hinter Bot-Schutz)"
+   },
+   {
+    "titel": "UB Heidelberg: GLA Bestand 65 digital",
+    "url": "https://digi.ub.uni-heidelberg.de/diglit/gla_bestand_65_nr_11255",
+    "plattform": "Heidelberger historische Bestände digital",
+    "sicherheit": "mittel",
+    "notiz": "Schema gla_bestand_65_nr_<Nr>; nur für Bestand 65 (Handschriften), Existenz je Nr. nicht geprüft"
+   }
+  ],
+  "notiz": "Vorschlag bestätigt."
+ },
+ {
+  "id": "stagr",
+  "aufloesung": "Staatsarchiv Graubünden (StAGR), u. a. Urkundensammlung (Urk.Slg.)",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Staatsarchiv Graubünden in portacultura.gr.ch",
+    "url": "https://portacultura.gr.ch/home-en/institutions/staatsarchiv-graubunden/",
+    "plattform": "portacultura GR",
+    "sicherheit": "mittel",
+    "notiz": "Archivdatenbank StAGR; Signatursuche z. B. «AB IV 06/…»; Bot-Schutz, nicht automatisch geprüft · automatisch nicht prüfbar (HTTP 403, vermutlich Bot-Schutz)"
+   }
+  ],
+  "notiz": ""
+ },
+ {
+  "id": "tlainnsbruckrepschatzarchiv",
+  "aufloesung": "Tiroler Landesarchiv Innsbruck, Repertorium des Schatzarchivs (Putsch, Bd. I–VI)",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Tiroler Landesarchiv",
+    "url": "https://www.tirol.gv.at/kunst-kultur/landesarchiv/",
+    "plattform": "Website TLA",
+    "sicherheit": "niedrig",
+    "notiz": "Digitales Schatzarchiv-Repertorium nicht gefunden"
+   }
+  ],
+  "notiz": ""
+ },
+ {
+  "id": "stadtakonstanz",
+  "aufloesung": "Stadtarchiv Konstanz, v. a. Abteilung C V (Thurgau), Bände",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "mittel",
+  "kandidaten": [
+   {
+    "titel": "Archivportal-D",
+    "url": "https://www.archivportal-d.de/",
+    "plattform": "Archivportal-D",
+    "sicherheit": "niedrig",
+    "notiz": "Stadtarchiv-Findbücher teils als PDF auf konstanz.de; Repertorium 1938 auch in StATG Slg. 14"
+   }
+  ],
+  "notiz": ""
+ },
+ {
+  "id": "stiastgallen",
+  "aufloesung": "Stiftsarchiv St. Gallen (Rubriken/Bände)",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Stiftsarchiv St. Gallen, Bestände",
+    "url": "https://www.sg.ch/kultur/stiftsarchiv/bestaende.html",
+    "plattform": "Website Stiftsarchiv",
+    "sicherheit": "mittel",
+    "notiz": "Kein öffentlicher Online-Katalog gefunden; Grossdigitalisierung läuft (Pfäfers-Pilot 2026 abgeschlossen, Rest bis 2028)"
+   }
+  ],
+  "notiz": "Folgezahl römisch = Rubrik?"
+ },
+ {
+  "id": "tatarinoffurk",
+  "aufloesung": "E. Tatarinoff, Die Beteiligung Solothurns am Schwabenkriege (1899), Urkundenanhang Nr.",
+  "art": "Literatur",
+  "sicherheit_aufloesung": "mittel",
+  "kandidaten": [],
+  "notiz": "Digitalisat nicht geprüft."
+ },
+ {
+  "id": "stagrdsm",
+  "aufloesung": "Staatsarchiv Graubünden, Dokumentensammlung Mohr (DSM = AB IV 6/1–29)",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Staatsarchiv Graubünden in portacultura.gr.ch",
+    "url": "https://portacultura.gr.ch/home-en/institutions/staatsarchiv-graubunden/",
+    "plattform": "portacultura GR",
+    "sicherheit": "mittel",
+    "notiz": "Archivdatenbank StAGR; Signatursuche z. B. «AB IV 06/…»; Bot-Schutz, nicht automatisch geprüft · automatisch nicht prüfbar (HTTP 403, vermutlich Bot-Schutz)"
+   }
+  ],
+  "notiz": "Vorschlag bestätigt."
+ },
+ {
+  "id": "stadtakonstanzcvakte",
+  "aufloesung": "Stadtarchiv Konstanz, Abteilung C V (Thurgau), Akten <Nr>",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "mittel",
+  "kandidaten": [
+   {
+    "titel": "Archivportal-D",
+    "url": "https://www.archivportal-d.de/",
+    "plattform": "Archivportal-D",
+    "sicherheit": "niedrig",
+    "notiz": "Online-Verzeichnung von C V unklar"
+   }
+  ],
+  "notiz": ""
+ },
+ {
+  "id": "staatsarchivlucern-allgemabschiede",
+  "aufloesung": "Staatsarchiv Luzern, Allgemeine Abschiede (TA), Bandzählung römisch/Buchstaben (I, CC2)",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "mittel",
+  "kandidaten": [
+   {
+    "titel": "Digitaler Lesesaal Staatsarchiv Luzern (Archivkatalog, Nachfolger von query-staatsarchiv.lu.ch)",
+    "url": "https://dls.staatsarchiv.lu.ch/",
+    "plattform": "DLS StALU",
+    "sicherheit": "mittel",
+    "notiz": "Suche nach Signatur (z. B. «RP 3», «URK 226»); Seite hat Bot-Schutz, Treffer nicht automatisch prüfbar; alter Query-Host query-staatsarchiv.lu.ch löst nicht mehr auf · automatisch nicht prüfbar (HTTP 403, vermutlich Bot-Schutz)"
+   }
+  ],
+  "notiz": ""
+ },
+ {
+  "id": "stadtailanzakten",
+  "aufloesung": "Stadtarchiv Ilanz, Akten Nr.",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "mittel",
+  "kandidaten": [],
+  "notiz": "Kein Online-Katalog gefunden."
+ },
+ {
+  "id": "archivstiftsaberom-nsterfasc",
+  "aufloesung": "Stiftsarchiv Beromünster (Chorherrenstift St. Michael), Faszikel Nr.",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Archiv des Chorherrenstifts Beromünster (ISIL)",
+    "url": "https://www.isil.nb.admin.ch/en/institutions/archiv-des-chorherrenstiftes-st-michael-beromunster-ch-000240-4/",
+    "plattform": "ISIL-Verzeichnis",
+    "sicherheit": "niedrig",
+    "notiz": "Kein Online-Katalog; Archivverzeichnis Wallimann 1931"
+   }
+  ],
+  "notiz": ""
+ },
+ {
+  "id": "ogasargansurk",
+  "aufloesung": "Ortsgemeindearchiv Sargans, Urkunden (Römisch/Nr.)",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "mittel",
+  "kandidaten": [],
+  "notiz": ""
+ },
+ {
+  "id": "msbeziif",
+  "aufloesung": "Handschrift «Ms. Bez. II» (Statutenhandschrift, Engadin?), fol.",
+  "art": "Handschrift",
+  "sicherheit_aufloesung": "niedrig",
+  "kandidaten": [],
+  "notiz": "Abkürzungsverzeichnis GR B I/2 prüfen."
+ },
+ {
+  "id": "staluta",
+  "aufloesung": "Staatsarchiv Luzern, Tagsatzungsabschiede (TA <Nr>)",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Digitaler Lesesaal Staatsarchiv Luzern (Archivkatalog, Nachfolger von query-staatsarchiv.lu.ch)",
+    "url": "https://dls.staatsarchiv.lu.ch/",
+    "plattform": "DLS StALU",
+    "sicherheit": "mittel",
+    "notiz": "Suche nach Signatur (z. B. «RP 3», «URK 226»); Seite hat Bot-Schutz, Treffer nicht automatisch prüfbar; alter Query-Host query-staatsarchiv.lu.ch löst nicht mehr auf · automatisch nicht prüfbar (HTTP 403, vermutlich Bot-Schutz)"
+   }
+  ],
+  "notiz": ""
+ },
+ {
+  "id": "staatsarchivbern-allgeidgabschiede",
+  "aufloesung": "Staatsarchiv Bern, Allgemeine eidgenössische Abschiede (A IV, alte Buchstabenbände A, LL, X …)",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "mittel",
+  "kandidaten": [
+   {
+    "titel": "Staatsarchiv Bern, Query",
+    "url": "https://www.query.sta.be.ch/",
+    "plattform": "Query StABE",
+    "sicherheit": "hoch",
+    "notiz": "Signatursuche, z. B. «A IV …» bzw. «A III …»; Katalog, keine Digitalisate geprüft · automatisch nicht prüfbar (HTTP 403, vermutlich Bot-Schutz)"
+   }
+  ],
+  "notiz": ""
+ },
+ {
+  "id": "stadtailanzurk",
+  "aufloesung": "Stadtarchiv Ilanz, Urkunden Nr.",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "mittel",
+  "kandidaten": [],
+  "notiz": ""
+ },
+ {
+  "id": "b-rgerabischofszellpapierurk",
+  "aufloesung": "Bürgerarchiv Bischofszell, Papierurkunden (Röm. Abt., Nr.)",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "mittel",
+  "kandidaten": [
+   {
+    "titel": "Archivportal Thurgau (Staatsarchiv TG, Query)",
+    "url": "https://query-staatsarchiv.tg.ch/",
+    "plattform": "Query/Archivportal StATG",
+    "sicherheit": "hoch",
+    "notiz": "Leitet auf archivportal.tg.ch weiter; Detailseiten detail.aspx?ID=…; Signatursuche z. B. «0'08'54» (Reihe 0'08 Thurg. Abschiede/Sachen); Katalog, kaum Digitalisate · automatisch nicht prüfbar (HTTP 403, vermutlich Bot-Schutz)"
+   }
+  ],
+  "notiz": ""
+ },
+ {
+  "id": "stalusa",
+  "aufloesung": "Staatsarchiv Luzern, Bestand SA (vermutlich Schachtelarchiv), Nr.",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "mittel",
+  "kandidaten": [
+   {
+    "titel": "Digitaler Lesesaal Staatsarchiv Luzern (Archivkatalog, Nachfolger von query-staatsarchiv.lu.ch)",
+    "url": "https://dls.staatsarchiv.lu.ch/",
+    "plattform": "DLS StALU",
+    "sicherheit": "mittel",
+    "notiz": "Suche nach Signatur (z. B. «RP 3», «URK 226»); Seite hat Bot-Schutz, Treffer nicht automatisch prüfbar; alter Query-Host query-staatsarchiv.lu.ch löst nicht mehr auf · automatisch nicht prüfbar (HTTP 403, vermutlich Bot-Schutz)"
+   }
+  ],
+  "notiz": "Bezeichnung «Schachtelarchiv» nicht online bestätigt."
+ },
+ {
+  "id": "stiapfcodfab",
+  "aufloesung": "Stiftsarchiv St. Gallen (Abtei Pfäfers), Codices Fabarienses (Cod. Fab.)",
+  "art": "Handschrift",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "e-codices: Stiftsarchiv St. Gallen (inkl. Codices Fabarienses)",
+    "url": "https://www.e-codices.ch/de/list/ssg",
+    "plattform": "e-codices",
+    "sicherheit": "mittel",
+    "notiz": "Pfäfers-Codices z. B. https://e-codices.ch/de/ssg/fab0002/3r ; Schema vermutlich ssg/fab<4-stellige Nr>"
+   }
+  ],
+  "notiz": "Ältere Cod. Fab. auf e-codices; Nr. 27–30 (16.–19. Jh.) ggf. nicht."
+ },
+ {
+  "id": "gdeaflimsurk",
+  "aufloesung": "Gemeindearchiv Flims, Urkunden Nr.",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "mittel",
+  "kandidaten": [],
+  "notiz": ""
+ },
+ {
+  "id": "staatsarchivz-rich-abschiedbd",
+  "aufloesung": "Staatsarchiv Zürich, Abschiedbände B VIII (Bd. n = B VIII n, z. B. B VIII 130)",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "mittel",
+  "kandidaten": [
+   {
+    "titel": "StAZH B VIII 81–171 Allgemeine Abschiede in Sammelbänden 1463–1711",
+    "url": "https://archivkatalog.ji.zh.ch/detail.aspx?ID=262361",
+    "plattform": "Archivkatalog StAZH",
+    "sicherheit": "hoch",
+    "notiz": "Bandnummer EA → B VIII <Nr> prüfen (z. B. B VIII 130 = Abschiede 1650–1652, ID 262206); ab 1712 B VIII 172–223 Einzelhefte (ID 262362); ohne Digitalisate"
+   }
+  ],
+  "notiz": "B VIII 130 = Abschiede 1650–1652, passt zum Bandschema."
+ },
+ {
+  "id": "kafreiburg-missivenbuch",
+  "aufloesung": "Staatsarchiv Freiburg (Kantonsarchiv), Missivenbücher Nr.",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "StAFR friXplore (Inventar und virtueller Lesesaal)",
+    "url": "https://www.fr.ch/de/sk/staf/inventare-und-dokumente-online/online-inventar-und-virtueller-lesesaal",
+    "plattform": "friXplore StAFR",
+    "sicherheit": "mittel",
+    "notiz": "Suche «Missivenbuch»; Digitalisierung nicht bestätigt · automatisch nicht prüfbar (HTTP 503, vermutlich Bot-Schutz)"
+   }
+  ],
+  "notiz": ""
+ },
+ {
+  "id": "stabern-teutschmissr",
+  "aufloesung": "Staatsarchiv Bern, Deutsche Missivenbücher (A III)",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Staatsarchiv Bern, Query",
+    "url": "https://www.query.sta.be.ch/",
+    "plattform": "Query StABE",
+    "sicherheit": "hoch",
+    "notiz": "Signatursuche, z. B. «A IV …» bzw. «A III …»; Katalog, keine Digitalisate geprüft · automatisch nicht prüfbar (HTTP 403, vermutlich Bot-Schutz)"
+   }
+  ],
+  "notiz": ""
+ },
+ {
+  "id": "heinrichgolzstalurp",
+  "aufloesung": "Staatsarchiv Luzern, Ratsprotokolle (RP), Eintrag von Heinrich Golz – Personenname + Sigle",
+  "art": "kein Siglum",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "StALU Ratsprotokolle 1381–1798 (digitalisierte Mikrofilme)",
+    "url": "https://dls.staatsarchiv.lu.ch/records/hierarchy/1221813",
+    "plattform": "DLS StALU",
+    "sicherheit": "hoch",
+    "notiz": "Laut StALU-Seite «Archivalien online» digitalisierte Mikrofilme (FamilySearch, z. T. Konto nötig), im Katalog je Band verlinkt; Band RP n in der Hierarchie wählen · automatisch nicht prüfbar (HTTP 403, vermutlich Bot-Schutz)"
+   }
+  ],
+  "notiz": "Satzrest; eigentliche Sigle StALU RP."
+ },
+ {
+  "id": "gamaienfeld",
+  "aufloesung": "Gemeindearchiv Maienfeld, Urkunden Nr.",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "mittel",
+  "kandidaten": [],
+  "notiz": ""
+ },
+ {
+  "id": "stabefwangenperg",
+  "aufloesung": "Staatsarchiv Bern, Fach Wangen, Pergamenturkunden (F. Wangen)",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Staatsarchiv Bern, Query",
+    "url": "https://www.query.sta.be.ch/",
+    "plattform": "Query StABE",
+    "sicherheit": "hoch",
+    "notiz": "Signatursuche, z. B. «A IV …» bzw. «A III …»; Katalog, keine Digitalisate geprüft · automatisch nicht prüfbar (HTTP 403, vermutlich Bot-Schutz)"
+   }
+  ],
+  "notiz": ""
+ },
+ {
+  "id": "fehltincod",
+  "aufloesung": "Satzrest «Fehlt in» + Staatsarchiv Luzern COD",
+  "art": "kein Siglum",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Digitaler Lesesaal Staatsarchiv Luzern (Archivkatalog, Nachfolger von query-staatsarchiv.lu.ch)",
+    "url": "https://dls.staatsarchiv.lu.ch/",
+    "plattform": "DLS StALU",
+    "sicherheit": "mittel",
+    "notiz": "Suche nach Signatur (z. B. «RP 3», «URK 226»); Seite hat Bot-Schutz, Treffer nicht automatisch prüfbar; alter Query-Host query-staatsarchiv.lu.ch löst nicht mehr auf · automatisch nicht prüfbar (HTTP 403, vermutlich Bot-Schutz)"
+   }
+  ],
+  "notiz": ""
+ },
+ {
+  "id": "archivstiftsaengelbergd",
+  "aufloesung": "Stiftsarchiv Engelberg, Signatur D (Urkunden)",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Urkundenrepositorium Marburg (Engelberger Urkunden)",
+    "url": "https://urkundenrepositorium.uni-marburg.de/",
+    "plattform": "Urkundenrepositorium",
+    "sicherheit": "niedrig",
+    "notiz": "Nur frühe Urkunden"
+   }
+  ],
+  "notiz": ""
+ },
+ {
+  "id": "kopialbuchcapaul",
+  "aufloesung": "Kopialbuch Capaul (Abschriftenband, Gruob/Ilanz)",
+  "art": "Handschrift",
+  "sicherheit_aufloesung": "niedrig",
+  "kandidaten": [],
+  "notiz": "Aufbewahrungsort unklar."
+ },
+ {
+  "id": "museumbischofszellextractusrp",
+  "aufloesung": "Museum Bischofszell, Extractus Ratsprotokolle (Auszüge), S.",
+  "art": "Handschrift",
+  "sicherheit_aufloesung": "mittel",
+  "kandidaten": [],
+  "notiz": ""
+ },
+ {
+  "id": "aasmcha",
+  "aufloesung": "Archives de l'Abbaye de Saint-Maurice, CHA (Chartes)",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "AASM Online-Fonds",
+    "url": "https://www.aasm.ch/fonds/aasm/index.php?action=beginThesaurusSearch",
+    "plattform": "aasm.ch",
+    "sicherheit": "mittel",
+    "notiz": "Viele Digitalisate; Signatur CHA x/y/z"
+   }
+  ],
+  "notiz": ""
+ },
+ {
+  "id": "stabern-teutschmiss",
+  "aufloesung": "Staatsarchiv Bern, Deutsche Missivenbücher (A III)",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Staatsarchiv Bern, Query",
+    "url": "https://www.query.sta.be.ch/",
+    "plattform": "Query StABE",
+    "sicherheit": "hoch",
+    "notiz": "Signatursuche, z. B. «A IV …» bzw. «A III …»; Katalog, keine Digitalisate geprüft · automatisch nicht prüfbar (HTTP 403, vermutlich Bot-Schutz)"
+   }
+  ],
+  "notiz": ""
+ },
+ {
+  "id": "landbuchdesktappjnnerrh",
+  "aufloesung": "Landbuch des Kantons Appenzell Innerrhoden (gedruckt)",
+  "art": "Edition",
+  "sicherheit_aufloesung": "mittel",
+  "kandidaten": [],
+  "notiz": ""
+ },
+ {
+  "id": "staaraa",
+  "aufloesung": "Staatsarchiv Appenzell Ausserrhoden, Aa. (Altes Archiv), Aa.2 Landbücher",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Staatsarchiv Appenzell Ausserrhoden, Online-Katalog",
+    "url": "https://query-staatsarchiv.ar.ch/archivplansuche.aspx?ID=668801",
+    "plattform": "Query StAAR",
+    "sicherheit": "mittel",
+    "notiz": "Signatursuche z. B. «Aa.2»; Archivführer 2012: https://ar.ch/fileadmin/user_upload/Kantonskanzlei/Staatsarchiv/Archivfuehrer/StAAR-Archivfuehrer_2012.pdf"
+   }
+  ],
+  "notiz": ""
+ },
+ {
+  "id": "stalurs",
+  "aufloesung": "Staatsarchiv Luzern, Bestand RS (Protokollserie, nicht verifiziert)",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "niedrig",
+  "kandidaten": [
+   {
+    "titel": "Digitaler Lesesaal Staatsarchiv Luzern (Archivkatalog, Nachfolger von query-staatsarchiv.lu.ch)",
+    "url": "https://dls.staatsarchiv.lu.ch/",
+    "plattform": "DLS StALU",
+    "sicherheit": "mittel",
+    "notiz": "Suche nach Signatur (z. B. «RP 3», «URK 226»); Seite hat Bot-Schutz, Treffer nicht automatisch prüfbar; alter Query-Host query-staatsarchiv.lu.ch löst nicht mehr auf · automatisch nicht prüfbar (HTTP 403, vermutlich Bot-Schutz)"
+   }
+  ],
+  "notiz": ""
+ },
+ {
+  "id": "b-rgerabischofszellaktenmappe",
+  "aufloesung": "Bürgerarchiv Bischofszell, Akten, Mappe",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "mittel",
+  "kandidaten": [
+   {
+    "titel": "Archivportal Thurgau (Staatsarchiv TG, Query)",
+    "url": "https://query-staatsarchiv.tg.ch/",
+    "plattform": "Query/Archivportal StATG",
+    "sicherheit": "hoch",
+    "notiz": "Leitet auf archivportal.tg.ch weiter; Detailseiten detail.aspx?ID=…; Signatursuche z. B. «0'08'54» (Reihe 0'08 Thurg. Abschiede/Sachen); Katalog, kaum Digitalisate · automatisch nicht prüfbar (HTTP 403, vermutlich Bot-Schutz)"
+   }
+  ],
+  "notiz": ""
+ },
+ {
+  "id": "stalupa",
+  "aufloesung": "Staatsarchiv Luzern, Privatarchive (PA)",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Digitaler Lesesaal Staatsarchiv Luzern (Archivkatalog, Nachfolger von query-staatsarchiv.lu.ch)",
+    "url": "https://dls.staatsarchiv.lu.ch/",
+    "plattform": "DLS StALU",
+    "sicherheit": "mittel",
+    "notiz": "Suche nach Signatur (z. B. «RP 3», «URK 226»); Seite hat Bot-Schutz, Treffer nicht automatisch prüfbar; alter Query-Host query-staatsarchiv.lu.ch löst nicht mehr auf · automatisch nicht prüfbar (HTTP 403, vermutlich Bot-Schutz)"
+   }
+  ],
+  "notiz": ""
+ },
+ {
+  "id": "archivsignatur",
+  "aufloesung": "Wort «Archivsignatur» (Dorsualnotiz), kein Siglum",
+  "art": "kein Siglum",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [],
+  "notiz": ""
+ },
+ {
+  "id": "galangwiesmappe",
+  "aufloesung": "Gemeindearchiv Langwies, Mappe",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "mittel",
+  "kandidaten": [],
+  "notiz": ""
+ },
+ {
+  "id": "staatsarchivz-rich-allgabschiede",
+  "aufloesung": "Staatsarchiv Zürich, Allgemeine Abschiede B VIII",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "mittel",
+  "kandidaten": [
+   {
+    "titel": "StAZH B VIII 81–171 Allgemeine Abschiede in Sammelbänden 1463–1711",
+    "url": "https://archivkatalog.ji.zh.ch/detail.aspx?ID=262361",
+    "plattform": "Archivkatalog StAZH",
+    "sicherheit": "hoch",
+    "notiz": "Bandnummer EA → B VIII <Nr> prüfen (z. B. B VIII 130 = Abschiede 1650–1652, ID 262206); ab 1712 B VIII 172–223 Einzelhefte (ID 262362); ohne Digitalisate"
+   }
+  ],
+  "notiz": ""
+ },
+ {
+  "id": "thurgurk",
+  "aufloesung": "Thurgauisches Urkundenbuch",
+  "art": "Edition",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [],
+  "notiz": "Digitalisat nicht geprüft."
+ },
+ {
+  "id": "stalurp",
+  "aufloesung": "Staatsarchiv Luzern, Ratsprotokolle (RP 1–…, 1381–1798), Band + fol.",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "StALU Ratsprotokolle 1381–1798 (digitalisierte Mikrofilme)",
+    "url": "https://dls.staatsarchiv.lu.ch/records/hierarchy/1221813",
+    "plattform": "DLS StALU",
+    "sicherheit": "hoch",
+    "notiz": "laut StALU-Seite «Archivalien online»: RP 1381–1798 als digitalisierte Mikrofilme; Band RP n im Baum wählen, dann fol. blättern · automatisch nicht prüfbar (HTTP 403, vermutlich Bot-Schutz)"
+   },
+   {
+    "titel": "StALU Register zu den Ratsprotokollen",
+    "url": "https://dls.staatsarchiv.lu.ch/records/hierarchy/2073480",
+    "plattform": "DLS StALU",
+    "sicherheit": "mittel",
+    "notiz": "Link von der StALU-Seite «Archivalien online» (dieselbe ID ist dort auch für Kundschaftsbücher gesetzt) · automatisch nicht prüfbar (HTTP 403, vermutlich Bot-Schutz)"
+   },
+   {
+    "titel": "Digitaler Lesesaal Staatsarchiv Luzern (Archivkatalog)",
+    "url": "https://dls.staatsarchiv.lu.ch/",
+    "plattform": "DLS StALU (Nachfolger von Query; query-staatsarchiv.lu.ch existiert nicht mehr)",
+    "sicherheit": "mittel",
+    "notiz": "Katalogsuche nach Signatur (z. B. «COD 1245», «URK 491/8741», «AKT 11H»); Seite hat Bot-Schutz (Altcha), Datensätze /records/<ID>, Baum /records/hierarchy/<ID>; Suchschema nicht direkt geprüft · automatisch nicht prüfbar (HTTP 403, vermutlich Bot-Schutz)"
+   }
+  ],
+  "notiz": "RP vor 1800 als digitalisierte Mikrofilme im DLS (seit 2026); Zitierform RP <Band> fol. <n>"
+ },
+ {
+  "id": "stalucod",
+  "aufloesung": "Staatsarchiv Luzern, Codices (COD <Nr.>), Amtsbücher/Handschriften",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Digitaler Lesesaal Staatsarchiv Luzern (Archivkatalog)",
+    "url": "https://dls.staatsarchiv.lu.ch/",
+    "plattform": "DLS StALU (Nachfolger von Query; query-staatsarchiv.lu.ch existiert nicht mehr)",
+    "sicherheit": "mittel",
+    "notiz": "Katalogsuche nach Signatur (z. B. «COD 1245», «URK 491/8741», «AKT 11H»); Seite hat Bot-Schutz (Altcha), Datensätze /records/<ID>, Baum /records/hierarchy/<ID>; Suchschema nicht direkt geprüft · automatisch nicht prüfbar (HTTP 403, vermutlich Bot-Schutz)"
+   },
+   {
+    "titel": "e-codices: Staatsarchiv Luzern",
+    "url": "https://www.e-codices.unifr.ch/en/list/stalu",
+    "plattform": "e-codices",
+    "sicherheit": "hoch",
+    "notiz": "nur ca. 17 Codices (z. B. COD 1075, 1080, 3655, 3665); Schema https://www.e-codices.unifr.ch/en/list/one/stalu/COD-<Nr>"
+   }
+  ],
+  "notiz": "Katalog im DLS; nur wenige COD auf e-codices digitalisiert; 1100 Bände im DLS digitalisiert, welche nicht geprüft"
+ },
+ {
+  "id": "staagaa",
+  "aufloesung": "Staatsarchiv Aargau, Altes Archiv (AA/<Nr.> nach Repertorium Merz)",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "StAAG Online-Archivkatalog: Altes Archiv 1150–1798",
+    "url": "https://www.ag.ch/staatsarchiv/suche/detail.aspx?ID=1123",
+    "plattform": "scopeArchiv StAAG",
+    "sicherheit": "hoch",
+    "notiz": "AA/<Nr> nach Repertorium Merz; Katalog verzeichnet Bände/Dossiers einzeln (z. B. AA/2859 = detail.aspx?ID=202447); Suche nach «AA/2531» in der Volltextsuche; keine Bilder"
+   }
+  ],
+  "notiz": "Bandweise im Online-Katalog; Digitalisate nicht nachgewiesen"
+ },
+ {
+  "id": "lgp",
+  "aufloesung": "Landesarchiv des Kantons Glarus, Landsgemeindeprotokolle (LGP I, II …)",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "mittel",
+  "kandidaten": [
+   {
+    "titel": "Archivinformationssystem Landesarchiv Glarus",
+    "url": "https://archivverzeichnis.gl.ch/",
+    "plattform": "CMI STAR Landesarchiv GL",
+    "sicherheit": "mittel",
+    "notiz": "Katalog (Angular-App); Landsgemeindeprotokolle dort zu suchen; Digitalisate nicht nachgewiesen"
+   }
+  ],
+  "notiz": "Auflösung aus Kontext (LG = Landsgemeinde); nur Katalog"
+ },
+ {
+  "id": "stdtabiel",
+  "aufloesung": "Stadtarchiv Biel, Altes Archiv (Signaturen in röm. Ziffern, z. B. CCXLVII 3, LXXXV 149)",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Online-Archivkatalog Stadtarchiv Biel",
+    "url": "https://query.biel-bienne.ch/",
+    "plattform": "scopeArchiv Stadtarchiv Biel",
+    "sicherheit": "mittel",
+    "notiz": "Archivplan hat Abteilung «Altes Archiv (bis ca. 1835)»; Verzeichnung der alten röm. Signaturen nicht geprüft; keine Digitalisate bekannt"
+   }
+  ],
+  "notiz": "nur Katalog"
+ },
+ {
+  "id": "stasgaa",
+  "aufloesung": "Staatsarchiv St. Gallen, Bestand AA (Akten und Urkunden der alten Landvogteien/Landschaften vor 1798, z. B. AA 1 U 32, AA 4 A 1b-9)",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "mittel",
+  "kandidaten": [
+   {
+    "titel": "Digitaler Lesesaal Staatsarchiv St. Gallen",
+    "url": "https://dls.staatsarchiv.sg.ch/",
+    "plattform": "DLS StASG",
+    "sicherheit": "mittel",
+    "notiz": "Archivkatalog StASG (Bot-Schutz); Datensätze /records/<ID>; Suche nach Signatur · automatisch nicht prüfbar (HTTP 403, vermutlich Bot-Schutz)"
+   }
+  ],
+  "notiz": "Bestandsbezeichnung AA nicht im Katalog verifiziert (DLS mit Bot-Schutz)"
+ },
+ {
+  "id": "stadtawil",
+  "aufloesung": "Stadtarchiv Wil (SG), Bücher/Bände (Bd. <Nr.>)",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "ISIL-Eintrag Stadtarchiv Wil",
+    "url": "https://www.isil.nb.admin.ch/isil/CH-001284-3",
+    "plattform": "ISIL",
+    "sicherheit": "mittel",
+    "notiz": "nur Bestandsbeschreibung (ca. 1000 Urkunden bis 1795, Rats-/Gerichtsprotokolle); kein Online-Katalog gefunden"
+   }
+  ],
+  "notiz": "nicht online erschlossen"
+ },
+ {
+  "id": "staatsarchivz-rich-abschiede",
+  "aufloesung": "Staatsarchiv Zürich, Abschiede (heute B VIII 81 ff., Allgemeine Abschiede in Sammelbänden), alte Bandzählung",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "StAZH Archivkatalog: B VIII 81–171 Allgemeine Abschiede in Sammelbänden",
+    "url": "https://archivkatalog.ji.zh.ch/detail.aspx?ID=262361",
+    "plattform": "Archivkatalog StAZH",
+    "sicherheit": "mittel",
+    "notiz": "alte Bandzählung «Abschiede IV» ist auf B VIII-Signatur umzurechnen (Konkordanz nicht geprüft)"
+   }
+  ],
+  "notiz": "EA-Zitat nach alter Bandzählung; Katalog mit Band-Signaturen B VIII"
+ },
+ {
+  "id": "stiasgrubr",
+  "aufloesung": "Stiftsarchiv St. Gallen, Rubriken (Rubr. <Nr.>, Fasz. <Nr.>)",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Archivkatalog Stiftsarchiv St. Gallen (scopeArchiv)",
+    "url": "https://www.scope.stiftsarchiv.sg.ch/suchinfo.aspx",
+    "plattform": "scopeArchiv StiASG",
+    "sicherheit": "mittel",
+    "notiz": "verlinkt von sg.ch/kultur/stiftsarchiv/recherche; automatisierte Abrufe werden abgewiesen"
+   },
+   {
+    "titel": "Monasterium: Stiftsarchiv St. Gallen, Urkunden (1004–1500)",
+    "url": "https://www.monasterium.net/mom/CH-StiASG/Urkunden/fond",
+    "plattform": "monasterium.net",
+    "sicherheit": "mittel",
+    "notiz": "Urkunden bis 1500 mit Signaturen «Rubr. 13, Fasz. 3» usw.; Akten nach 1500 nicht enthalten; Fond-URL gibt automatisierten Abrufen 403 (Einzelurkunden-Schema …/<Signatur>/charter belegt) · automatisch nicht prüfbar (HTTP 403, vermutlich Bot-Schutz)"
+   }
+  ],
+  "notiz": "Akten 17./18. Jh. nur im Katalog; Urkunden bis 1500 auf Monasterium"
+ },
+ {
+  "id": "staarab",
+  "aufloesung": "Staatsarchiv Appenzell Ausserrhoden, Altes Archiv, Bücher (Ab. 1–1 usw., hier Landbücher)",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "mittel",
+  "kandidaten": [
+   {
+    "titel": "Archivportal Appenzellerland (Query StAAR/LAAI)",
+    "url": "https://query-staatsarchiv.ar.ch/suchinfo.aspx",
+    "plattform": "scopeArchiv StAAR",
+    "sicherheit": "mittel",
+    "notiz": "Katalog für AR und AI; Volltextsuche nach Signatur; detail.aspx?ID=<n>"
+   },
+   {
+    "titel": "SSRQ AR/AI 1 (Appenzeller Landbücher) online",
+    "url": "https://www.ssrq-sds-fds.ch/online/AR_AI_1/",
+    "plattform": "SSRQ Online",
+    "sicherheit": "mittel",
+    "notiz": "SSRQ AR/AI 1 online (URL erreichbar)"
+   }
+  ],
+  "notiz": "Signaturgruppe Ab. nicht im Katalog verifiziert"
+ },
+ {
+  "id": "star",
+  "aufloesung": "Zug: Protokolle von Stadt- und Amtrat (StAR <Band>, <Seite>), Bürgerarchiv Zug",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "niedrig",
+  "kandidaten": [
+   {
+    "titel": "Bürgerarchiv/Stadtarchiv Zug: Hinweis Gemeindearchive",
+    "url": "https://zg.ch/de/staat-politik/archivierung-von-unterlagen/unterlagen-von-gemeinden",
+    "plattform": "zg.ch",
+    "sicherheit": "niedrig",
+    "notiz": "kein Online-Katalog gefunden"
+   }
+  ],
+  "notiz": "Auflösung vermutet (Abkürzungsverzeichnis ZG 1 nicht eingesehen)"
+ },
+ {
+  "id": "statgslg",
+  "aufloesung": "Staatsarchiv Thurgau, Slg. 15 (Einzelstücke und Kleinstbestände), Abt. 0: Landvogtei und Landgrafschaft (Slg. 15, 0/0)",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Archivportal Staatsarchiv Thurgau",
+    "url": "https://archivportal.tg.ch/",
+    "plattform": "DLS StATG (ehem. query-staatsarchiv.tg.ch)",
+    "sicherheit": "mittel",
+    "notiz": "alte Query-Links leiten hierher; Suche nach Signatur («Slg. 15, 0/0») · automatisch nicht prüfbar (HTTP 403, vermutlich Bot-Schutz)"
+   }
+  ],
+  "notiz": "Katalogeintrag «Slg. 15, 0 … Landvogtei und Landgrafschaft, 1461–ca. 1798» per Websuche bestätigt"
+ },
+ {
+  "id": "archivstaatsaluzernsturban",
+  "aufloesung": "Staatsarchiv Luzern, Urkunden St. Urban (alte Fach-/Kistenordnung, heute StALU URK)",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "mittel",
+  "kandidaten": [
+   {
+    "titel": "Digitaler Lesesaal Staatsarchiv Luzern (Archivkatalog)",
+    "url": "https://dls.staatsarchiv.lu.ch/",
+    "plattform": "DLS StALU (Nachfolger von Query; query-staatsarchiv.lu.ch existiert nicht mehr)",
+    "sicherheit": "mittel",
+    "notiz": "Katalogsuche nach Signatur (z. B. «COD 1245», «URK 491/8741», «AKT 11H»); Seite hat Bot-Schutz (Altcha), Datensätze /records/<ID>, Baum /records/hierarchy/<ID>; Suchschema nicht direkt geprüft · automatisch nicht prüfbar (HTTP 403, vermutlich Bot-Schutz)"
+   }
+  ],
+  "notiz": "QW-Zitierung nach alter Ordnung; Konkordanz zur heutigen URK-Signatur nötig"
+ },
+ {
+  "id": "stdtabielrp",
+  "aufloesung": "Stadtarchiv Biel, Ratsprotokolle (RP <Band>, <Seite>)",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Online-Archivkatalog Stadtarchiv Biel",
+    "url": "https://query.biel-bienne.ch/",
+    "plattform": "scopeArchiv Stadtarchiv Biel",
+    "sicherheit": "mittel",
+    "notiz": "Archivplan hat Abteilung «Altes Archiv (bis ca. 1835)»; Verzeichnung der alten röm. Signaturen nicht geprüft; keine Digitalisate bekannt"
+   }
+  ],
+  "notiz": "nur Katalog, Verzeichnung der Bände nicht geprüft"
+ },
+ {
+  "id": "staluakt",
+  "aufloesung": "Staatsarchiv Luzern, Akten Altes Archiv (AKT <Nr.>, z. B. AKT 11H/21)",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Digitaler Lesesaal Staatsarchiv Luzern (Archivkatalog)",
+    "url": "https://dls.staatsarchiv.lu.ch/",
+    "plattform": "DLS StALU (Nachfolger von Query; query-staatsarchiv.lu.ch existiert nicht mehr)",
+    "sicherheit": "mittel",
+    "notiz": "Katalogsuche nach Signatur (z. B. «COD 1245», «URK 491/8741», «AKT 11H»); Seite hat Bot-Schutz (Altcha), Datensätze /records/<ID>, Baum /records/hierarchy/<ID>; Suchschema nicht direkt geprüft · automatisch nicht prüfbar (HTTP 403, vermutlich Bot-Schutz)"
+   }
+  ],
+  "notiz": "nur Katalog"
+ },
+ {
+  "id": "hanskielrp",
+  "aufloesung": "kein eigenes Siglum: Registereintrag des Luzerner Schreibers Hans Kiel in StALU RP 4 (Ratsprotokolle)",
+  "art": "kein Siglum",
+  "sicherheit_aufloesung": "mittel",
+  "kandidaten": [
+   {
+    "titel": "StALU Ratsprotokolle 1381–1798 (digitalisierte Mikrofilme)",
+    "url": "https://dls.staatsarchiv.lu.ch/records/hierarchy/1221813",
+    "plattform": "DLS StALU",
+    "sicherheit": "hoch",
+    "notiz": "laut StALU-Seite «Archivalien online»: RP 1381–1798 als digitalisierte Mikrofilme; Band RP n im Baum wählen, dann fol. blättern · automatisch nicht prüfbar (HTTP 403, vermutlich Bot-Schutz)"
+   }
+  ],
+  "notiz": "verweist auf StALU RP"
+ },
+ {
+  "id": "bazug",
+  "aufloesung": "Bürgerarchiv Zug, Urkunden (Nr.)",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "mittel",
+  "kandidaten": [
+   {
+    "titel": "UBZG / Bürgerarchiv Zug – kein Online-Katalog gefunden",
+    "url": "https://zg.ch/de/staat-politik/archivierung-von-unterlagen/unterlagen-von-gemeinden",
+    "plattform": "zg.ch",
+    "sicherheit": "niedrig",
+    "notiz": "Regesten im Urkundenbuch Zug (UBZG)"
+   }
+  ],
+  "notiz": "Urkunden regestiert im UBZG"
+ },
+ {
+  "id": "lrvcodtheod",
+  "aufloesung": "Lex Romana Visigothorum (Breviarium Alaricianum), Teil Codex Theodosianus, Buch/Titel/Lex – Vergleichstext zur Lex Romana Curiensis",
+  "art": "Edition",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Lex Romana Visigothorum, ed. Haenel 1849 (Suche)",
+    "url": "https://archive.org/search?query=Lex+Romana+Visigothorum+Haenel",
+    "plattform": "Internet Archive",
+    "sicherheit": "niedrig",
+    "notiz": "Rechtstext, keine Archivsigle; Stelle nach Buch/Titel/Lex"
+   }
+  ],
+  "notiz": "kein Archivbestand"
+ },
+ {
+  "id": "b-rgerabischofszelldiethelm",
+  "aufloesung": "Bürgerarchiv Bischofszell, Diethelm (Bd. I–III): Sammlung/Memorabilia episcopiscellana des Stadtschreibers Johann Caspar Diethelm (Abschriften), weitere Exemplare im Museum Bischofszell",
+  "art": "Handschrift",
+  "sicherheit_aufloesung": "mittel",
+  "kandidaten": [
+   {
+    "titel": "StATG 8'694: Abschriften aus Diethelms Memorabilia episcopiscellana",
+    "url": "https://query-staatsarchiv.tg.ch/detail.aspx?ID=229099",
+    "plattform": "Archivportal StATG",
+    "sicherheit": "mittel",
+    "notiz": "Abschriften im Staatsarchiv TG; leitet auf archivportal.tg.ch um · automatisch nicht prüfbar (HTTP 403, vermutlich Bot-Schutz)"
+   }
+  ],
+  "notiz": "Bürgerarchiv selbst ohne Online-Katalog"
+ },
+ {
+  "id": "ogamels",
+  "aufloesung": "Ortsgemeindearchiv Mels, Urkunden/Akten (Nr.)",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [],
+  "notiz": "kein Online-Inventar gefunden"
+ },
+ {
+  "id": "b-rgerabischofszellrp",
+  "aufloesung": "Bürgerarchiv Bischofszell, Ratsprotokolle (nach Jahr zitiert)",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [],
+  "notiz": "nicht online; Abschriften im Museum Bischofszell"
+ },
+ {
+  "id": "staatsarchivlucern-allgabschiede",
+  "aufloesung": "Staatsarchiv Luzern, Allgemeine Abschiede (heute Signaturgruppe TA), Band + fol.",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "mittel",
+  "kandidaten": [
+   {
+    "titel": "Digitaler Lesesaal Staatsarchiv Luzern (Archivkatalog)",
+    "url": "https://dls.staatsarchiv.lu.ch/",
+    "plattform": "DLS StALU (Nachfolger von Query; query-staatsarchiv.lu.ch existiert nicht mehr)",
+    "sicherheit": "mittel",
+    "notiz": "Katalogsuche nach Signatur (z. B. «COD 1245», «URK 491/8741», «AKT 11H»); Seite hat Bot-Schutz (Altcha), Datensätze /records/<ID>, Baum /records/hierarchy/<ID>; Suchschema nicht direkt geprüft · automatisch nicht prüfbar (HTTP 403, vermutlich Bot-Schutz)"
+   }
+  ],
+  "notiz": "TA = allgemeine Abschiede laut Quellenverzeichnis-Beispiel Uni Basel; Bandkonkordanz nicht geprüft"
+ },
+ {
+  "id": "babperg",
+  "aufloesung": "Burgerarchiv Burgdorf, Original auf Pergament – «Perg.» ist Materialangabe, die Zahl ist die Massangabe (cm), keine Signatur",
+  "art": "kein Siglum",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [],
+  "notiz": "Sigle ist Fehlparse: «BAB, Perg. 27 x 17 cm»"
+ },
+ {
+  "id": "jecklinurk",
+  "aufloesung": "Constanz Jecklin, Urkunden zur Verfassungsgeschichte Graubündens (Codex diplomaticus Bd. V, 1883–1886), Nr.",
+  "art": "Edition",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Porta Cultura GR (Katalog Kantonsbibliothek)",
+    "url": "https://portacultura.gr.ch/",
+    "plattform": "Porta Cultura GR",
+    "sicherheit": "niedrig",
+    "notiz": "Digitalisat nicht gefunden; Jahresbericht HAGG · automatisch nicht prüfbar (HTTP 403, vermutlich Bot-Schutz)"
+   }
+  ],
+  "notiz": "gedruckte Edition"
+ },
+ {
+  "id": "stadtawilurk",
+  "aufloesung": "Stadtarchiv Wil (SG), Urkunden (Urk. Nr.)",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "ISIL-Eintrag Stadtarchiv Wil",
+    "url": "https://www.isil.nb.admin.ch/isil/CH-001284-3",
+    "plattform": "ISIL",
+    "sicherheit": "mittel",
+    "notiz": "ca. 1000 Urkunden bis 1795; kein Online-Katalog"
+   }
+  ],
+  "notiz": "nicht online"
+ },
+ {
+  "id": "staatsarchivbern-allgemeineeidgen-ssischeabschiede",
+  "aufloesung": "Staatsarchiv Bern, Allgemeine Eidgenössische Abschiede (Bandserie, heute A IV), alte Bandbuchstaben + Seite",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "mittel",
+  "kandidaten": [
+   {
+    "titel": "Digitaler Lesesaal / Archivkatalog Staatsarchiv Bern",
+    "url": "https://dls.sta.be.ch/",
+    "plattform": "DLS StABE (ehem. query.sta.be.ch)",
+    "sicherheit": "mittel",
+    "notiz": "alte Query-Links leiten hierher; Suche nach Signatur · automatisch nicht prüfbar (HTTP 403, vermutlich Bot-Schutz)"
+   }
+  ],
+  "notiz": "Bern A IV-Bände im Katalog belegt (z. B. A IV 142 Band G); Konkordanz nicht geprüft"
+ },
+ {
+  "id": "kazugth",
+  "aufloesung": "Kantons-/Staatsarchiv Zug, Altes Archiv, Theke (Th. <Nr.>)",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "mittel",
+  "kandidaten": [
+   {
+    "titel": "Online-Archivkatalog / Lesesaal Staatsarchiv Zug",
+    "url": "https://lesesaal.zg.ch/",
+    "plattform": "DLS StAZG",
+    "sicherheit": "mittel",
+    "notiz": "Katalog mit verlinkten Digitalisaten (Bot-Schutz); dazu archives-quickaccess.ch/stazg (u. a. Urkunden) · automatisch nicht prüfbar (HTTP 403, vermutlich Bot-Schutz)"
+   }
+  ],
+  "notiz": "Theken-Signatur im Katalog nicht verifiziert"
+ },
+ {
+  "id": "landbuchdesktappinnerrh",
+  "aufloesung": "Gedrucktes Landbuch des Kantons Appenzell Innerrhoden (19. Jh.), Seite",
+  "art": "Edition",
+  "sicherheit_aufloesung": "mittel",
+  "kandidaten": [
+   {
+    "titel": "e-codices: Landesarchiv AI (Älteres Landbuch, Silbernes Landbuch)",
+    "url": "https://www.e-codices.unifr.ch/en/list/laai",
+    "plattform": "e-codices",
+    "sicherheit": "niedrig",
+    "notiz": "handschriftliche Vorlagen digitalisiert; Druck selbst nicht gefunden"
+   }
+  ],
+  "notiz": "Druckausgabe; Jahr nicht geprüft"
+ },
+ {
+  "id": "staluzernurk",
+  "aufloesung": "Staatsarchiv Luzern, Urkunden (URK <Schachtel>/<Nr.>)",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Digitaler Lesesaal Staatsarchiv Luzern (Archivkatalog)",
+    "url": "https://dls.staatsarchiv.lu.ch/",
+    "plattform": "DLS StALU (Nachfolger von Query; query-staatsarchiv.lu.ch existiert nicht mehr)",
+    "sicherheit": "mittel",
+    "notiz": "Katalogsuche nach Signatur (z. B. «COD 1245», «URK 491/8741», «AKT 11H»); Seite hat Bot-Schutz (Altcha), Datensätze /records/<ID>, Baum /records/hierarchy/<ID>; Suchschema nicht direkt geprüft · automatisch nicht prüfbar (HTTP 403, vermutlich Bot-Schutz)"
+   }
+  ],
+  "notiz": "Katalog; Digitalisate nicht nachgewiesen"
+ },
+ {
+  "id": "staatsarchivlucern-allgabsch",
+  "aufloesung": "Staatsarchiv Luzern, Allgemeine Abschiede (TA), Band + fol.",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "mittel",
+  "kandidaten": [
+   {
+    "titel": "Digitaler Lesesaal Staatsarchiv Luzern (Archivkatalog)",
+    "url": "https://dls.staatsarchiv.lu.ch/",
+    "plattform": "DLS StALU (Nachfolger von Query; query-staatsarchiv.lu.ch existiert nicht mehr)",
+    "sicherheit": "mittel",
+    "notiz": "Katalogsuche nach Signatur (z. B. «COD 1245», «URK 491/8741», «AKT 11H»); Seite hat Bot-Schutz (Altcha), Datensätze /records/<ID>, Baum /records/hierarchy/<ID>; Suchschema nicht direkt geprüft · automatisch nicht prüfbar (HTTP 403, vermutlich Bot-Schutz)"
+   }
+  ],
+  "notiz": "wie Allg. Abschiede"
+ },
+ {
+  "id": "ogasargansmappe",
+  "aufloesung": "Ortsgemeindearchiv Sargans, Mappe <röm.>, Nr.",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [],
+  "notiz": "kein Online-Inventar gefunden"
+ },
+ {
+  "id": "msbez",
+  "aufloesung": "unklar: Handschrift «Ms. Bez.» (Bd. I/II) in GR B I 2 (Engadin), evtl. Manuskript aus Besitz Bezzola",
+  "art": "Handschrift",
+  "sicherheit_aufloesung": "niedrig",
+  "kandidaten": [
+   {
+    "titel": "Porta Cultura Graubünden (Archivkatalog Staatsarchiv GR, Gemeindearchiv-Regesten)",
+    "url": "https://portacultura.gr.ch/",
+    "plattform": "Porta Cultura GR",
+    "sicherheit": "mittel",
+    "notiz": "Staatsarchiv GR hat die handschriftlichen Regesten/Register der Gemeinde-, Kreis- und Landschaftsarchive bis 1799 digitalisiert und online gestellt; Suche nach Gemeinde · automatisch nicht prüfbar (HTTP 403, vermutlich Bot-Schutz)"
+   }
+  ],
+  "notiz": "Auflösung nicht gefunden; Abkürzungsverzeichnis des Bandes prüfen"
+ },
+ {
+  "id": "weechcodsalem",
+  "aufloesung": "Friedrich von Weech, Codex diplomaticus Salemitanus (3 Bde., 1883–1895), Bd., Seite",
+  "art": "Edition",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Codex diplomaticus Salemitanus Bd. 1 (BSB-Digitalisat via DDB)",
+    "url": "https://www.deutsche-digitale-bibliothek.de/item/T63VI5OSSPL3VZDNZXSFCO2EA7GZGYIO",
+    "plattform": "DDB/BSB",
+    "sicherheit": "mittel",
+    "notiz": "Bd. 2: URN urn:nbn:de:bvb:12-bsb11620188-2; Bd. 3 nicht geprüft"
+   }
+  ],
+  "notiz": "gedruckte Edition"
+ },
+ {
+  "id": "stiapfurk",
+  "aufloesung": "Stiftsarchiv Pfäfers (im Stiftsarchiv St. Gallen), Urkunden (Signatur = Datum, z. B. Urk. 06.10.1299)",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Monasterium: Urkunden Pfäfers (861–1500)",
+    "url": "https://www.monasterium.net/mom/CH-StiASG/StiAPfae/fond",
+    "plattform": "monasterium.net",
+    "sicherheit": "mittel",
+    "notiz": "Urkunden bis 1500, teils mit Bild; Monasterium-ID nicht = Datumssignatur; Fond-URL gibt automatisierten Abrufen 403 (Einzelurkunden-Schema …/<Signatur>/charter belegt) · automatisch nicht prüfbar (HTTP 403, vermutlich Bot-Schutz)"
+   },
+   {
+    "titel": "Archivkatalog Stiftsarchiv St. Gallen (scopeArchiv)",
+    "url": "https://www.scope.stiftsarchiv.sg.ch/suchinfo.aspx",
+    "plattform": "scopeArchiv StiASG",
+    "sicherheit": "mittel",
+    "notiz": "verlinkt von sg.ch/kultur/stiftsarchiv/recherche; automatisierte Abrufe werden abgewiesen"
+   }
+  ],
+  "notiz": ""
+ },
+ {
+  "id": "galangwies",
+  "aufloesung": "Gemeindearchiv Langwies (GR), Urkunden/Akten Nr.",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Porta Cultura Graubünden (Archivkatalog Staatsarchiv GR, Gemeindearchiv-Regesten)",
+    "url": "https://portacultura.gr.ch/",
+    "plattform": "Porta Cultura GR",
+    "sicherheit": "mittel",
+    "notiz": "Staatsarchiv GR hat die handschriftlichen Regesten/Register der Gemeinde-, Kreis- und Landschaftsarchive bis 1799 digitalisiert und online gestellt; Suche nach Gemeinde · automatisch nicht prüfbar (HTTP 403, vermutlich Bot-Schutz)"
+   }
+  ],
+  "notiz": "Regesten der Gemeindearchive bis 1799 digitalisiert beim Staatsarchiv GR"
+ },
+ {
+  "id": "aefct",
+  "aufloesung": "Archives de l'Etat de Fribourg, Comptes des trésoriers (CT <Nr.>)",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Archives de l'Etat de Fribourg: inventaires et documents en ligne",
+    "url": "https://www.fr.ch/cha/aef/inventaires-et-documents-en-ligne/documents-en-ligne",
+    "plattform": "fr.ch AEF",
+    "sicherheit": "niedrig",
+    "notiz": "Seite am 18.12.2026 nicht erreichbar; AEF hat virtuellen Lesesaal (Urkunden, Pläne) – CT/Manuaux als Digitalisat nicht nachgewiesen · automatisch nicht prüfbar (HTTP 503, vermutlich Bot-Schutz)"
+   }
+  ],
+  "notiz": "Digitalisate nicht nachgewiesen"
+ },
+ {
+  "id": "ogamelsa",
+  "aufloesung": "Ortsgemeindearchiv Mels, Abteilung A. I. 8 (Urkundenbücher UB I/II)",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "mittel",
+  "kandidaten": [],
+  "notiz": "kein Online-Inventar"
+ },
+ {
+  "id": "stabefburgdorfperg",
+  "aufloesung": "Staatsarchiv Bern, Fach Burgdorf (Urkunden) – «Perg.» ist Materialangabe, Zahl = Mass in cm",
+  "art": "kein Siglum",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Digitaler Lesesaal / Archivkatalog Staatsarchiv Bern",
+    "url": "https://dls.sta.be.ch/",
+    "plattform": "DLS StABE (ehem. query.sta.be.ch)",
+    "sicherheit": "mittel",
+    "notiz": "alte Query-Links leiten hierher; Suche nach Signatur · automatisch nicht prüfbar (HTTP 403, vermutlich Bot-Schutz)"
+   }
+  ],
+  "notiz": "Fehlparse; eigentliche Signatur F. Burgdorf + Datum"
+ },
+ {
+  "id": "staatsarchivstgallen-gasterfasz",
+  "aufloesung": "Staatsarchiv St. Gallen, Bestand Gaster (Landvogtei Gaster), Fasz. <Nr.>, Nr.",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "mittel",
+  "kandidaten": [
+   {
+    "titel": "Digitaler Lesesaal Staatsarchiv St. Gallen",
+    "url": "https://dls.staatsarchiv.sg.ch/",
+    "plattform": "DLS StASG",
+    "sicherheit": "mittel",
+    "notiz": "Archivkatalog StASG (Bot-Schutz); Datensätze /records/<ID>; Suche nach Signatur · automatisch nicht prüfbar (HTTP 403, vermutlich Bot-Schutz)"
+   }
+  ],
+  "notiz": "nur Katalog, nicht verifiziert"
+ },
+ {
+  "id": "stiftsarchivstgallentom",
+  "aufloesung": "Stiftsarchiv St. Gallen, Bücherabteilung «Tomus» (Bd. <Nr.>, z. B. Tom. 74, 1032)",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "mittel",
+  "kandidaten": [
+   {
+    "titel": "Archivkatalog Stiftsarchiv St. Gallen (scopeArchiv)",
+    "url": "https://www.scope.stiftsarchiv.sg.ch/suchinfo.aspx",
+    "plattform": "scopeArchiv StiASG",
+    "sicherheit": "mittel",
+    "notiz": "verlinkt von sg.ch/kultur/stiftsarchiv/recherche; automatisierte Abrufe werden abgewiesen"
+   }
+  ],
+  "notiz": "Tomi = Bände; Online-Katalog"
+ },
+ {
+  "id": "kbagzurlactahelv",
+  "aufloesung": "Kantonsbibliothek Aargau, Sammlung Zurlauben (Zurlaubiana), Acta Helvetica (AH Bd., Seite)",
+  "art": "Handschrift",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Aargau Digital: Acta Helvetica (Regesten-Edition)",
+    "url": "https://kbaargau.visual-library.de/ah/nav/index/all",
+    "plattform": "Visual Library KB Aargau",
+    "sicherheit": "mittel",
+    "notiz": "volltextdurchsuchbare Regesten aller Bände; Bot-Schutz"
+   }
+  ],
+  "notiz": "Regesten online, Originalbilder nicht geprüft"
+ },
+ {
+  "id": "staatsarchivlucern-ennetbirgabschiede",
+  "aufloesung": "Staatsarchiv Luzern, Ennetbirgische Abschiede (Abschiedsbände der ennetbirgischen Vogteien), Band + Seite",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "mittel",
+  "kandidaten": [
+   {
+    "titel": "Digitaler Lesesaal Staatsarchiv Luzern (Archivkatalog)",
+    "url": "https://dls.staatsarchiv.lu.ch/",
+    "plattform": "DLS StALU (Nachfolger von Query; query-staatsarchiv.lu.ch existiert nicht mehr)",
+    "sicherheit": "mittel",
+    "notiz": "Katalogsuche nach Signatur (z. B. «COD 1245», «URK 491/8741», «AKT 11H»); Seite hat Bot-Schutz (Altcha), Datensätze /records/<ID>, Baum /records/hierarchy/<ID>; Suchschema nicht direkt geprüft · automatisch nicht prüfbar (HTTP 403, vermutlich Bot-Schutz)"
+   }
+  ],
+  "notiz": "heutige Signatur nicht geprüft"
+ },
+ {
+  "id": "archivstaatsaschwyz",
+  "aufloesung": "Staatsarchiv Schwyz, Urkunden (Nr.)",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Online-Archivkatalog Staatsarchiv Schwyz",
+    "url": "https://query.staatsarchiv.sz.ch/suchinfo.aspx",
+    "plattform": "scopeArchiv StASZ",
+    "sicherheit": "mittel",
+    "notiz": "Volltext-/Feldsuche nach Signatur; detail.aspx?ID=<n>"
+   }
+  ],
+  "notiz": "Katalog"
+ },
+ {
+  "id": "kreisalugnezaa",
+  "aufloesung": "Kreisarchiv Lugnez (GR), Abteilung AA (Zivilprotokollbücher), Bd.",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "mittel",
+  "kandidaten": [
+   {
+    "titel": "Porta Cultura Graubünden (Archivkatalog Staatsarchiv GR, Gemeindearchiv-Regesten)",
+    "url": "https://portacultura.gr.ch/",
+    "plattform": "Porta Cultura GR",
+    "sicherheit": "mittel",
+    "notiz": "Staatsarchiv GR hat die handschriftlichen Regesten/Register der Gemeinde-, Kreis- und Landschaftsarchive bis 1799 digitalisiert und online gestellt; Suche nach Gemeinde · automatisch nicht prüfbar (HTTP 403, vermutlich Bot-Schutz)"
+   }
+  ],
+  "notiz": ""
+ },
+ {
+  "id": "aargauerurk",
+  "aufloesung": "Die Aargauer Urkunden (Edition, 15 Bde., Aarau 1930–1965), Bd. (Stadt), Seite/Nr.",
+  "art": "Edition",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "StAAG: Urkunden-Fonds UR (Regesten in Datenbank)",
+    "url": "https://www.ag.ch/staatsarchiv/suche/archivplansuche.aspx?ID=83950",
+    "plattform": "scopeArchiv StAAG",
+    "sicherheit": "niedrig",
+    "notiz": "Bände nicht digitalisiert gefunden · Adresse am 18.12.2026 nicht erreichbar"
+   }
+  ],
+  "notiz": "gedruckte Edition"
+ },
+ {
+  "id": "archivstaatsaz-richkappel",
+  "aufloesung": "Staatsarchiv Zürich, Urkunden Kloster Kappel (C II 4, Nr.)",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "StAZH Archivkatalog: C II 4 Kappel (Zisterzienserkloster)",
+    "url": "https://archivkatalog.ji.zh.ch/detail.aspx?ID=273625",
+    "plattform": "Archivkatalog StAZH",
+    "sicherheit": "hoch",
+    "notiz": "Urkunden einzeln verzeichnet als «C II 4, Nr. <n>» mit Regest; Suche nach «C II 4, Nr. 102»; MCP zentraleserien catalog_search"
+   }
+  ],
+  "notiz": ""
+ },
+ {
+  "id": "staz-richkappel",
+  "aufloesung": "Staatsarchiv Zürich, Urkunden Kloster Kappel (C II 4, Nr.)",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "StAZH Archivkatalog: C II 4 Kappel (Zisterzienserkloster)",
+    "url": "https://archivkatalog.ji.zh.ch/detail.aspx?ID=273625",
+    "plattform": "Archivkatalog StAZH",
+    "sicherheit": "hoch",
+    "notiz": "Urkunden einzeln verzeichnet als «C II 4, Nr. <n>» mit Regest; Suche nach «C II 4, Nr. 102»; MCP zentraleserien catalog_search"
+   }
+  ],
+  "notiz": "identisch mit archivstaatsaz-richkappel"
+ },
+ {
+  "id": "stabefthunperg",
+  "aufloesung": "Staatsarchiv Bern, Fach Thun (Urkunden) – «Perg.» ist Materialangabe, Zahl = Mass in cm",
+  "art": "kein Siglum",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Digitaler Lesesaal / Archivkatalog Staatsarchiv Bern",
+    "url": "https://dls.sta.be.ch/",
+    "plattform": "DLS StABE (ehem. query.sta.be.ch)",
+    "sicherheit": "mittel",
+    "notiz": "alte Query-Links leiten hierher; Suche nach Signatur · automatisch nicht prüfbar (HTTP 403, vermutlich Bot-Schutz)"
+   }
+  ],
+  "notiz": "Fehlparse"
+ },
+ {
+  "id": "aefmanual",
+  "aufloesung": "Archives de l'Etat de Fribourg, Manuaux du Conseil (RM <Nr.>)",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Archives de l'Etat de Fribourg: inventaires et documents en ligne",
+    "url": "https://www.fr.ch/cha/aef/inventaires-et-documents-en-ligne/documents-en-ligne",
+    "plattform": "fr.ch AEF",
+    "sicherheit": "niedrig",
+    "notiz": "Seite am 18.12.2026 nicht erreichbar; AEF hat virtuellen Lesesaal (Urkunden, Pläne) – CT/Manuaux als Digitalisat nicht nachgewiesen · automatisch nicht prüfbar (HTTP 503, vermutlich Bot-Schutz)"
+   }
+  ],
+  "notiz": "Digitalisate nicht nachgewiesen"
+ },
+ {
+  "id": "archivstaatsaluzernfasc",
+  "aufloesung": "Staatsarchiv Luzern, Urkunden in alter Faszikel-Ordnung (Fasc. <Nr.>, heute URK)",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "mittel",
+  "kandidaten": [
+   {
+    "titel": "Digitaler Lesesaal Staatsarchiv Luzern (Archivkatalog)",
+    "url": "https://dls.staatsarchiv.lu.ch/",
+    "plattform": "DLS StALU (Nachfolger von Query; query-staatsarchiv.lu.ch existiert nicht mehr)",
+    "sicherheit": "mittel",
+    "notiz": "Katalogsuche nach Signatur (z. B. «COD 1245», «URK 491/8741», «AKT 11H»); Seite hat Bot-Schutz (Altcha), Datensätze /records/<ID>, Baum /records/hierarchy/<ID>; Suchschema nicht direkt geprüft · automatisch nicht prüfbar (HTTP 403, vermutlich Bot-Schutz)"
+   }
+  ],
+  "notiz": "Konkordanz nötig"
+ },
+ {
+  "id": "gdealaaxgerichtsakten",
+  "aufloesung": "Gemeindearchiv Laax (GR), Gerichtsakten Nr.",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Porta Cultura Graubünden (Archivkatalog Staatsarchiv GR, Gemeindearchiv-Regesten)",
+    "url": "https://portacultura.gr.ch/",
+    "plattform": "Porta Cultura GR",
+    "sicherheit": "mittel",
+    "notiz": "Staatsarchiv GR hat die handschriftlichen Regesten/Register der Gemeinde-, Kreis- und Landschaftsarchive bis 1799 digitalisiert und online gestellt; Suche nach Gemeinde · automatisch nicht prüfbar (HTTP 403, vermutlich Bot-Schutz)"
+   }
+  ],
+  "notiz": ""
+ },
+ {
+  "id": "stluallgabsch",
+  "aufloesung": "Staatsarchiv Luzern, Allgemeine Abschiede (TA), Band/fol.",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "mittel",
+  "kandidaten": [
+   {
+    "titel": "Digitaler Lesesaal Staatsarchiv Luzern (Archivkatalog)",
+    "url": "https://dls.staatsarchiv.lu.ch/",
+    "plattform": "DLS StALU (Nachfolger von Query; query-staatsarchiv.lu.ch existiert nicht mehr)",
+    "sicherheit": "mittel",
+    "notiz": "Katalogsuche nach Signatur (z. B. «COD 1245», «URK 491/8741», «AKT 11H»); Seite hat Bot-Schutz (Altcha), Datensätze /records/<ID>, Baum /records/hierarchy/<ID>; Suchschema nicht direkt geprüft · automatisch nicht prüfbar (HTTP 403, vermutlich Bot-Schutz)"
+   }
+  ],
+  "notiz": ""
+ },
+ {
+  "id": "urk",
+  "aufloesung": "Staatsarchiv Luzern, Urkunden (URK <Schachtel>/<Nr.>)",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Digitaler Lesesaal Staatsarchiv Luzern (Archivkatalog)",
+    "url": "https://dls.staatsarchiv.lu.ch/",
+    "plattform": "DLS StALU (Nachfolger von Query; query-staatsarchiv.lu.ch existiert nicht mehr)",
+    "sicherheit": "mittel",
+    "notiz": "Katalogsuche nach Signatur (z. B. «COD 1245», «URK 491/8741», «AKT 11H»); Seite hat Bot-Schutz (Altcha), Datensätze /records/<ID>, Baum /records/hierarchy/<ID>; Suchschema nicht direkt geprüft · automatisch nicht prüfbar (HTTP 403, vermutlich Bot-Schutz)"
+   }
+  ],
+  "notiz": "in LU-Bänden"
+ },
+ {
+  "id": "kreisarheinwaldurk",
+  "aufloesung": "Kreisarchiv Rheinwald (GR), Urkunden Nr.",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Porta Cultura Graubünden (Archivkatalog Staatsarchiv GR, Gemeindearchiv-Regesten)",
+    "url": "https://portacultura.gr.ch/",
+    "plattform": "Porta Cultura GR",
+    "sicherheit": "mittel",
+    "notiz": "Staatsarchiv GR hat die handschriftlichen Regesten/Register der Gemeinde-, Kreis- und Landschaftsarchive bis 1799 digitalisiert und online gestellt; Suche nach Gemeinde · automatisch nicht prüfbar (HTTP 403, vermutlich Bot-Schutz)"
+   }
+  ],
+  "notiz": ""
+ },
+ {
+  "id": "kafreiburg-instructionsbuch",
+  "aufloesung": "Archives de l'Etat de Fribourg, Instructionsbücher (Gesandteninstruktionen), Nr., fol.",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "mittel",
+  "kandidaten": [
+   {
+    "titel": "Archives de l'Etat de Fribourg: inventaires et documents en ligne",
+    "url": "https://www.fr.ch/cha/aef/inventaires-et-documents-en-ligne/documents-en-ligne",
+    "plattform": "fr.ch AEF",
+    "sicherheit": "niedrig",
+    "notiz": "Seite am 18.12.2026 nicht erreichbar; AEF hat virtuellen Lesesaal (Urkunden, Pläne) – CT/Manuaux als Digitalisat nicht nachgewiesen · automatisch nicht prüfbar (HTTP 503, vermutlich Bot-Schutz)"
+   }
+  ],
+  "notiz": ""
+ },
+ {
+  "id": "staatsaluzernsturbancod",
+  "aufloesung": "Staatsarchiv Luzern, Codices aus St. Urban (heute COD; z. B. Schwarzbuch St. Urban)",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "mittel",
+  "kandidaten": [
+   {
+    "titel": "Digitaler Lesesaal Staatsarchiv Luzern (Archivkatalog)",
+    "url": "https://dls.staatsarchiv.lu.ch/",
+    "plattform": "DLS StALU (Nachfolger von Query; query-staatsarchiv.lu.ch existiert nicht mehr)",
+    "sicherheit": "mittel",
+    "notiz": "Katalogsuche nach Signatur (z. B. «COD 1245», «URK 491/8741», «AKT 11H»); Seite hat Bot-Schutz (Altcha), Datensätze /records/<ID>, Baum /records/hierarchy/<ID>; Suchschema nicht direkt geprüft · automatisch nicht prüfbar (HTTP 403, vermutlich Bot-Schutz)"
+   },
+   {
+    "titel": "e-codices: Staatsarchiv Luzern",
+    "url": "https://www.e-codices.unifr.ch/en/list/stalu",
+    "plattform": "e-codices",
+    "sicherheit": "hoch",
+    "notiz": "nur ca. 17 Codices (z. B. COD 1075, 1080, 3655, 3665); Schema https://www.e-codices.unifr.ch/en/list/one/stalu/COD-<Nr>"
+   }
+  ],
+  "notiz": "Konkordanz QW-Zitat → heutige COD-Nr. nicht geprüft"
+ },
+ {
+  "id": "staszurk",
+  "aufloesung": "Staatsarchiv Schwyz, Urkunden (Nr.)",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Online-Archivkatalog Staatsarchiv Schwyz",
+    "url": "https://query.staatsarchiv.sz.ch/suchinfo.aspx",
+    "plattform": "scopeArchiv StASZ",
+    "sicherheit": "mittel",
+    "notiz": "Volltext-/Feldsuche nach Signatur; detail.aspx?ID=<n>"
+   }
+  ],
+  "notiz": ""
+ },
+ {
+  "id": "stabernrm",
+  "aufloesung": "Staatsarchiv Bern, Ratsmanuale (RM <Bd.>.<Seite>; Signatur A II)",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Digitaler Lesesaal / Archivkatalog Staatsarchiv Bern",
+    "url": "https://dls.sta.be.ch/",
+    "plattform": "DLS StABE (ehem. query.sta.be.ch)",
+    "sicherheit": "mittel",
+    "notiz": "alte Query-Links leiten hierher; Suche nach Signatur · automatisch nicht prüfbar (HTTP 403, vermutlich Bot-Schutz)"
+   }
+  ],
+  "notiz": "Digitalisierung nicht nachgewiesen"
+ },
+ {
+  "id": "stiftsarchivstgallen",
+  "aufloesung": "Stiftsarchiv St. Gallen (allgemein; Urkunden-Signaturen z. B. X. 3, X. 4)",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "mittel",
+  "kandidaten": [
+   {
+    "titel": "Archivkatalog Stiftsarchiv St. Gallen (scopeArchiv)",
+    "url": "https://www.scope.stiftsarchiv.sg.ch/suchinfo.aspx",
+    "plattform": "scopeArchiv StiASG",
+    "sicherheit": "mittel",
+    "notiz": "verlinkt von sg.ch/kultur/stiftsarchiv/recherche; automatisierte Abrufe werden abgewiesen"
+   },
+   {
+    "titel": "Monasterium: Stiftsarchiv St. Gallen, Urkunden (1004–1500)",
+    "url": "https://www.monasterium.net/mom/CH-StiASG/Urkunden/fond",
+    "plattform": "monasterium.net",
+    "sicherheit": "mittel",
+    "notiz": "Urkunden bis 1500 mit Signaturen «Rubr. 13, Fasz. 3» usw.; Akten nach 1500 nicht enthalten; Fond-URL gibt automatisierten Abrufen 403 (Einzelurkunden-Schema …/<Signatur>/charter belegt) · automatisch nicht prüfbar (HTTP 403, vermutlich Bot-Schutz)"
+   }
+  ],
+  "notiz": ""
+ },
+ {
+  "id": "staatsarchivlucern-ennetbirgabsch",
+  "aufloesung": "Staatsarchiv Luzern, Ennetbirgische Abschiede, Band + Seite",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "mittel",
+  "kandidaten": [
+   {
+    "titel": "Digitaler Lesesaal Staatsarchiv Luzern (Archivkatalog)",
+    "url": "https://dls.staatsarchiv.lu.ch/",
+    "plattform": "DLS StALU (Nachfolger von Query; query-staatsarchiv.lu.ch existiert nicht mehr)",
+    "sicherheit": "mittel",
+    "notiz": "Katalogsuche nach Signatur (z. B. «COD 1245», «URK 491/8741», «AKT 11H»); Seite hat Bot-Schutz (Altcha), Datensätze /records/<ID>, Baum /records/hierarchy/<ID>; Suchschema nicht direkt geprüft · automatisch nicht prüfbar (HTTP 403, vermutlich Bot-Schutz)"
+   }
+  ],
+  "notiz": ""
+ },
+ {
+  "id": "staszakten",
+  "aufloesung": "Staatsarchiv Schwyz, Akten 1 (Theke, Fasz., Nr.)",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Online-Archivkatalog Staatsarchiv Schwyz",
+    "url": "https://query.staatsarchiv.sz.ch/suchinfo.aspx",
+    "plattform": "scopeArchiv StASZ",
+    "sicherheit": "mittel",
+    "notiz": "Volltext-/Feldsuche nach Signatur; detail.aspx?ID=<n>"
+   }
+  ],
+  "notiz": ""
+ },
+ {
+  "id": "abschiedeband",
+  "aufloesung": "Amtliche Sammlung der älteren Eidgenössischen Abschiede (EA), gedruckter Band",
+  "art": "Edition",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "EA-Bände (Suche Internet Archive)",
+    "url": "https://archive.org/search?query=Amtliche+Sammlung+der+%C3%A4lteren+eidgen%C3%B6ssischen+Abschiede",
+    "plattform": "Internet Archive",
+    "sicherheit": "niedrig",
+    "notiz": "Digitalisate einzelner Bände; Band/Seite"
+   }
+  ],
+  "notiz": "Verweis innerhalb der EA"
+ },
+ {
+  "id": "kasolothurn-absch",
+  "aufloesung": "Staatsarchiv Solothurn, Abschiede (Bd.)",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "mittel",
+  "kandidaten": [
+   {
+    "titel": "Staatsarchiv Solothurn: Archivbestände / Online-Katalog (seit 2024)",
+    "url": "https://so.ch/verwaltung/staatskanzlei/staatsarchiv/besuch-und-recherche/archivbestaende/",
+    "plattform": "so.ch",
+    "sicherheit": "niedrig",
+    "notiz": "Online-Katalog seit Jan. 2024, erst 186 von 660 Beständen; Abschiede-Bände dort nicht geprüft"
+   }
+  ],
+  "notiz": ""
+ },
+ {
+  "id": "vuorzurk",
+  "aufloesung": "Gemeindearchiv Waltensburg/Vuorz (GR), Urkunden Nr.",
+  "art": "Archivbestand",
+  "sicherheit_aufloesung": "hoch",
+  "kandidaten": [
+   {
+    "titel": "Porta Cultura Graubünden (Archivkatalog Staatsarchiv GR, Gemeindearchiv-Regesten)",
+    "url": "https://portacultura.gr.ch/",
+    "plattform": "Porta Cultura GR",
+    "sicherheit": "mittel",
+    "notiz": "Staatsarchiv GR hat die handschriftlichen Regesten/Register der Gemeinde-, Kreis- und Landschaftsarchive bis 1799 digitalisiert und online gestellt; Suche nach Gemeinde · automatisch nicht prüfbar (HTTP 403, vermutlich Bot-Schutz)"
+   }
+  ],
+  "notiz": ""
+ }
+]

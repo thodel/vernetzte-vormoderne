@@ -57,6 +57,15 @@ abweichend» im Hauptblatt zählt die abweichenden Auflösungen.
 - Archivsignaturen sind nach der Sigle zusammengefasst, nicht nach Bestand: «StALU RP» steht für alle Ratsprotokolle.
 - e-periodica ist nicht durchsucht; Beispiele und Links stammen nur aus den eigenen Editionsseiten.
 
+## Zuweisen und Recherche (18.12.2026)
+
+Die 300 häufigsten Siglen lassen sich im Artefakt «Siglen zuweisen» auflösen (claude.ai, privat; Eingaben in dessen
+Datenbank, Export als TSV). Zu 299 davon hat eine Recherche Auflösung, Art und Digitalisat-Kandidaten mit Sicherheit
+(hoch/mittel/niedrig) vorgeschlagen: [`siglen-recherche.json`](siglen-recherche.json). 193 Siglen haben mindestens
+eine Adresse, 73 eine mit Sicherheit «hoch»; 22 sind als «kein Siglum» erkannt. Von 160 Adressen antworteten 140
+direkt; die übrigen liegen meist hinter Bot-Schutz (neue digitale Lesesäle der Staatsarchive LU, BE, SG, TG, ZG,
+Porta Cultura GR) und sind in der Notiz so markiert. Die Vorschläge sind ungeprüft zu übernehmen.
+
 ## Neu erzeugen
 
 `tools/siglen/README.md`. Die Arbeitsmappe wird dabei überschrieben: eine ausgefüllte Fassung vorher sichern bzw. die
