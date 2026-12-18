@@ -11,8 +11,8 @@ dieselbe Zerlegung. Es gibt zwei Reihen:
 
 | Reihe | Was eingebettet ist | Dokumente |
 |---|---|---|
-| `inhalt` | das Regest; sonst der Titel, ein kurzer zusammen mit dem Textanfang; bei Titeln ohne Aussage (Briefe «X an Y», Signaturen) nur der Textanfang | 100 938 |
-| `text` | der Quellentext in Abschnitten von rund 1 500 Zeichen, höchstens 24 je Dokument; auf der Karte deren Mittel | 87 380 |
+| `inhalt` | das Regest; sonst der Titel, ein kurzer zusammen mit dem Textanfang; bei Titeln ohne Aussage (Briefe «X an Y», Signaturen) nur der Textanfang | 102 988 |
+| `text` | der Quellentext in Abschnitten von rund 1 500 Zeichen, höchstens 24 je Dokument; auf der Karte deren Mittel | 89 207 |
 
 Die Vektoren und die Texte liegen nicht im Repo. Im Netz stehen nur Positionen, Titel und Links.
 
@@ -48,6 +48,14 @@ UMAP ordnet die Dokumente in der Fläche und im Raum an, k-means teilt die Fläc
 Die Namen der Gebiete schlägt ein Sprachmodell aus einer Stichprobe vor; sie sind von Claude durchgesehen und stehen in
 `config/kartengebiete.json`. Ein Name sagt, worum es in vielen Dokumenten des Gebiets geht, nicht in allen.
 
+**Später hinzugekommene Dokumente** werden in die bestehende Anordnung eingesetzt, statt sie neu zu rechnen
+(`python -m vv.docmap place`): Jedes neue Dokument kommt in das Gebiet seines nächsten Nachbarn auf der Karte und dort an
+die mittlere Lage seiner zehn nächsten Nachbarn in diesem Gebiet, gewichtet nach der Ähnlichkeit. So bleiben Lage,
+Gebiete und ihre Namen gleich. Am 18.12.2026 kamen so die sechs gemeinfreien Bände der QSG, Neue Folge dazu (2 050
+Dokumente in `inhalt`, 1 827 in `text`). Die Gebiete haben sie nicht mitbestimmt; wo sie nirgends hinpassen, liegen sie
+trotzdem bei ihrem nächsten Nachbarn. Ein Teil der lateinischen Briefe Schiners liegt so bei Bullingers lateinischen
+Briefen, eher nach dem Briefstil als nach der Sache. Eine neue Anordnung (`layout`) verlangt auch neue Gebietsnamen.
+
 ### Arten der Linien
 
 Gleicher Wortlaut (`docs/textstellen.md`) ist nicht immer dasselbe Stück. Gelesen wurden Paare mit ihren Texten:
@@ -59,20 +67,24 @@ Gleicher Wortlaut (`docs/textstellen.md`) ist nicht immer dasselbe Stück. Geles
 | gleicher Wortlaut, eine Quelle, gleiches Jahr | 20 | 6 dasselbe, 7 Parallelurkunde oder Formular, 4 übernommene Stelle, 3 Formel |
 | gleicher Wortlaut, eine Quelle, verschiedene Jahre | 25 | gemischt: Fassungen eines Rechtsbuchs, etwa 6 Formularbriefe, Erneuerungen, Bestätigungen mit Insert |
 
-Daraus die fünf Arten der Linien (`KINDS` in `vv/docmap.py`):
+Daraus die sechs Arten der Linien (`KINDS` in `vv/docmap.py`; Zahlen vom 18.12.2026):
 
 | Art | Regel | Linien |
 |---|---|---|
-| dasselbe Stück | gleicher Wortlaut, zwei Quellen, höchstens ein Jahr auseinander | 1 459 |
-| gleicher Text | gleicher Wortlaut sonst: Abschrift, Fassung, Erneuerung oder Formular, maschinell nicht zu trennen | 2 481 |
-| gleiche Textstelle | ein gemeinsamer Abschnitt | 12 161 |
-| Verweis der Herausgeber | nur die Edition verbindet die beiden | 3 845 |
-| gleiche Sache? (Vorschlag) | zwei Quellen, gegenseitig der nächste Nachbar nach Inhalt, Kosinus ≥ 0,75, höchstens ein Jahr auseinander, noch nicht anders verbunden | 732 |
+| dasselbe Stück | gleicher Wortlaut, zwei Quellen, höchstens ein Jahr auseinander | 1 472 |
+| gleicher Text | gleicher Wortlaut sonst: Abschrift, Fassung, Erneuerung oder Formular, maschinell nicht zu trennen | 2 505 |
+| gleiche Textstelle | ein gemeinsamer Abschnitt | 12 270 |
+| Verweis der Herausgeber | nur die Edition verbindet die beiden | 3 846 |
+| gleiche Sache? (Vorschlag) | zwei Quellen, gegenseitig der nächste Nachbar nach Inhalt, Kosinus ≥ 0,75, höchstens ein Jahr auseinander, noch nicht anders verbunden | 758 |
+| gleicher Tag (Vorschlag) | zwei Quellen, gleiches Tagesdatum, Kosinus nach Inhalt ≥ 0,75, noch nicht anders verbunden ([dasselbe.md](dasselbe.md)) | 379 |
 
 Für die Vorschläge wurden 30 gegenseitig nächste Paare mit Kosinus ≥ 0,75 ohne Rücksicht auf das Jahr gelesen: 11 dasselbe
 Stück, 1 gleiche Angelegenheit, 6 nur gleiches Thema, 12 nichts. Mit der Jahresbedingung (30 gelesen): etwa 18 dasselbe
 Stück, 9 dieselbe Angelegenheit, 3 schwach oder nichts. Deshalb die Jahresbedingung, und deshalb bleibt die Linie ein
 Vorschlag, der erst angezeigt wird, wenn man ihn wählt. Die Zahlen sind Lesungen von Claude, nicht von Fachleuten.
+
+Unabhängig von der Art trägt jede Linie die Stufe aus [dasselbe.md](dasselbe.md), wenn das Paar dort steht (sicher,
+wahrscheinlich, möglich). Die Auswahl «dasselbe Dokument» zeigt die Linien nach dieser Stufe statt nach der Art.
 
 ### Person oder Ort
 
@@ -116,6 +128,7 @@ python -m vv.embed items | inhalt | text    # GPUStack, zwischengespeichert; ein
 python -m vv.neighbours check               # die Tabelle oben
 python -m vv.neighbours near                # nächste Nachbarn (rund 100 000 × 100 000, auf einem Server)
 python -m vv.docmap layout                  # braucht umap-learn und scikit-learn
+python -m vv.docmap place                   # neue Dokumente in die bestehende Anordnung (statt layout)
 python -m vv.docmap names                   # Vorschläge für die Gebietsnamen, danach durchsehen
 python -m vv.mentions                       # wer in welchem Dokument genannt ist (auch `make mentions`)
 python -m vv.docmap site                    # -> site/data/dok/ (auch `make docmap`)

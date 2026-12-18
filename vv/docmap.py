@@ -1,6 +1,7 @@
 """The map of all documents (issue #7): layout by UMAP, regions by k-means, data files for site/dokumente.html.
 
   python -m vv.docmap layout    # needs umap-learn and scikit-learn -> data/cache/embed/layout_<set>.npz
+  python -m vv.docmap place     # new documents into the existing layout, which keeps its regions and their names
   python -m vv.docmap names     # GPUStack -> config/kartengebiete.json
   python -m vv.docmap site      # -> site/data/dok/
 
@@ -8,8 +9,9 @@ site/data/dok/ (numbers little-endian, documents always in the order of vv.neigh
   stand.json    sources, kinds, languages, names of the groups, matrix of the links, figures of the check
   punkte.bin    6 bytes per document: source, kind, language, 0 (uint8 each), year (int16, 0 = none)
   <set>.bin     12 bytes per document: x, y (map), x, y, z (space), group (uint16 each; x = 65535: not on this map)
-  linien.bin    12 bytes per link: a, b (uint32), kind (uint8, KINDS), share of the shorter text in % (uint8),
-                1 = the editors refer to it as well (uint8), 0
+  linien.bin    12 bytes per link: a, b (uint32), kind (uint8, KINDS), share of the shorter text in % (uint8; for
+                «gleicher Tag» the cosine in %), 1 = the editors refer to it as well (uint8),
+                the same document by vv.samedoc (uint8, 1 + index in GRADES, 0 = not listed)
   n/<letter>.json  persons and places of the joint index that documents name:
                 [jid, label, years, "p"/"o", number of documents, sources]
   e/<xx>.json   {jid: [label, "p"/"o", [numbers of the documents]]}, xx = the first two hex digits of sha1(jid), as
@@ -41,12 +43,17 @@ MENTIONS = CACHE / "mentions.json"
 SETS = ("inhalt", "text")
 CHUNK = 1000
 TITLE = 140
+PLACE_K = 10        # a document set into an existing layout goes to the mean of so many nearest
+BLOCK = 2048
 REGIONS = 80        # the flat map is cut into so many regions, each named by its typical words
 CORE, PULL = .95, .6
 LIFT = 1.9          # a word names a group only if it is this much more frequent there
 #: kinds of lines, in the order of the site (docs/aehnlichkeit.md, «Arten der Linien»)
-KINDS = ("dasselbe Stück", "gleicher Text", "gleiche Textstelle", "Verweis der Herausgeber", "gleiche Sache?")
-SAME_PIECE, SAME_TEXT, PASSAGE, REFERENCE, MATTER = range(5)
+KINDS = ("dasselbe Stück", "gleicher Text", "gleiche Textstelle", "Verweis der Herausgeber", "gleiche Sache?",
+         "gleicher Tag")
+SAME_PIECE, SAME_TEXT, PASSAGE, REFERENCE, MATTER, SAME_DAY = range(6)
+SAME = LINKS / "same_documents.csv"   # vv.samedoc: the same document in two sources, by grade
+GRADES = ("sicher", "wahrscheinlich", "möglich")
 SIMILAR = .75       # gleiche Sache?: each the other's nearest from another source, cosine at least this,
 NEAR_YEARS = 1      # and dated no more than this many years apart
 NEAR_SAME, NEAR_OTHER = 5, 5
@@ -66,6 +73,42 @@ def layout(kind: str, centre: bool = False) -> None:
     name = f"layout_{kind}{'_centred' if centre else ''}.npz"
     np.savez_compressed(OUT / name, ids=np.array(ids), flat=flat, space=space, group=group)
     print(f"{kind}: {len(ids)} documents -> {name}", flush=True)
+
+
+def place(kind: str, k: int = PLACE_K) -> None:
+    """Set documents that came after the layout into it, so that the map and the names of its regions stay: each new
+    document goes to the region of its nearest placed document and to the mean place, weighted by the cosine, of its `k`
+    nearest placed documents in that region. Documents that are gone leave the map. A new layout is `layout`."""
+    z = np.load(OUT / f"layout_{kind}.npz")
+    ids, x, _ = whole(kind)
+    row = {i: n for n, i in enumerate(ids)}
+    keep = np.array([i in row for i in z["ids"]])
+    old_ids, flat, space, group = z["ids"][keep], z["flat"][keep], z["space"][keep], z["group"][keep]
+    old = x[[row[i] for i in old_ids]]
+    placed = set(old_ids)
+    new = [i for i in ids if i not in placed]
+    add_flat, add_space, add_group = [], [], []
+    for i in range(0, len(new), BLOCK):
+        s = x[[row[j] for j in new[i:i + BLOCK]]] @ old.T
+        for c in s:
+            g = group[np.argmax(c)]
+            c = np.where(group == g, c, -1)
+            top = np.argpartition(-c, k)[:k]
+            w = np.maximum(c[top], 0) + 1e-6
+            add_flat.append(w @ flat[top] / w.sum())
+            add_space.append(w @ space[top] / w.sum())
+            add_group.append(g)
+    names = json.loads(NAMES.read_text()) if NAMES.exists() else {}
+    named = names.get(kind, {}).get("stand") == cut(z["group"])
+    out = {"ids": np.concatenate([old_ids, np.array(new, dtype=old_ids.dtype)]),
+           "flat": np.concatenate([flat, np.array(add_flat, flat.dtype).reshape(-1, flat.shape[1])]),
+           "space": np.concatenate([space, np.array(add_space, space.dtype).reshape(-1, space.shape[1])]),
+           "group": np.concatenate([group, np.array(add_group, group.dtype)])}
+    np.savez_compressed(OUT / f"layout_{kind}.npz", **out)
+    if named:       # the regions are the same, only larger: their names still hold
+        names[kind]["stand"] = cut(out["group"])
+        NAMES.write_text(json.dumps(names, ensure_ascii=False, indent=1) + "\n")
+    print(f"{kind}: {len(new)} documents set in, {int((~keep).sum())} gone, {len(out['ids'])} on the map", flush=True)
 
 
 def scaled(a: np.ndarray) -> np.ndarray:
@@ -199,6 +242,25 @@ def entities(no: dict[str, int]) -> dict:
 
 # ------------------------------------------------------------------ site data
 
+def same_documents(no: dict[str, int], said: set, lines: dict) -> dict[tuple[int, int], int]:
+    """Grades of vv.samedoc for the pairs (1 + index in GRADES). A pair without a line yet gets one of its own
+    kind: the same day and content alike (the other evidence already draws a line)."""
+    if not SAME.exists():
+        print("no links/same_documents.csv: run python -m vv.samedoc")
+        return {}
+    out = {}
+    for r in csv.DictReader(SAME.open()):
+        if r["a"] not in no or r["b"] not in no:
+            continue
+        a, b = sorted((no[r["a"]], no[r["b"]]))
+        out[a, b] = GRADES.index(r["stufe"]) + 1
+        if (a, b) not in lines:
+            if "tag" not in r["belege"].split():
+                raise ValueError(f"{r['a']} {r['b']}: listed as {r['belege']} but without a line on the map")
+            lines[a, b] = (SAME_DAY, round(float(r["cos"]) * 100), int(tuple(sorted((r["a"], r["b"]))) in said))
+    return out
+
+
 def prefix(urls: list[str]) -> str:
     a, b = min(urls), max(urls)
     n = next((i for i, (p, q) in enumerate(zip(a, b, strict=False)) if p != q), len(a))
@@ -250,13 +312,18 @@ def site() -> None:
         a, b = sorted((no[p[0]], no[p[1]]))
         if docs[a]["source"] != docs[b]["source"]:
             lines.setdefault((a, b), (REFERENCE, 0, 1))
-    matrix = defaultdict(lambda: [0] * (len(KINDS) + 1))     # last: found in the text, and no editor refers to it
+    same = same_documents(no, said, lines)
+    # per pair of sources: the kinds, then the grades of vv.samedoc, last: found in the text and no editor refers to it
+    matrix = defaultdict(lambda: [0] * (len(KINDS) + len(GRADES) + 1))
     out = np.zeros(len(lines), [("a", "<u4"), ("b", "<u4"), ("k", "u1"), ("p", "u1"), ("e", "u1"), ("o", "u1")])
     for i, ((a, b), (k, p, e)) in enumerate(sorted(lines.items())):
-        out[i] = (a, b, k, p, e, 0)
+        g = same.get((a, b), 0)
+        out[i] = (a, b, k, p, e, g)
         m = matrix["|".join(sorted((docs[a]["source"], docs[b]["source"]), key=src.index))]
         m[k] += 1
-        m[-1] += int(k not in (REFERENCE, MATTER) and not e)
+        if g:
+            m[len(KINDS) + g - 1] += 1
+        m[-1] += int(k not in (REFERENCE, MATTER, SAME_DAY) and not e)
     (DEST / "linien.bin").write_bytes(out.tobytes())
 
     near = {}
@@ -285,7 +352,7 @@ def site() -> None:
         "stand": stamp.hexdigest()[:10], "n": n, "chunk": CHUNK, "lines": len(out),
         "sources": [{"id": s, "short": cfg[s].get("short", s), "title": cfg[s]["title"], "url": start[s],
                      "n": sum(d["source"] == s for d in docs)} for s in src],
-        "kinds": kinds, "langs": langs, "sets": sets, "matrix": matrix, "lineKinds": KINDS,
+        "kinds": kinds, "langs": langs, "sets": sets, "matrix": matrix, "lineKinds": KINDS, "grades": GRADES,
         "named": named}, ensure_ascii=False, separators=(",", ":")))
     size = sum(p.stat().st_size for p in Path(DEST).rglob("*") if p.is_file())
     print(f"site/data/dok: {n} documents, {len(out)} lines, {size / 1e6:.1f} MB")
@@ -293,7 +360,7 @@ def site() -> None:
 
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    ap.add_argument("what", choices=["layout", "names", "site"])
+    ap.add_argument("what", choices=["layout", "place", "names", "site"])
     ap.add_argument("--set", choices=SETS, action="append")
     ap.add_argument("--centred", action="store_true", help="take the mean of each source off first (for comparison)")
     a = ap.parse_args()
@@ -302,6 +369,8 @@ def main() -> None:
     for kind in a.set or SETS:
         if a.what == "names":
             label(kind)
+        elif a.what == "place":
+            place(kind)
         else:
             layout(kind, a.centred)
 

@@ -6,9 +6,12 @@ const FORM = { ssrq: 0, ea: 0, qw: 0, qsg: 0, kf: 2, sg: 3, thun: 3, bullinger: 
 const REIHE = ["#d21938", "#2f6ea5", "#0f9a78", "#c98a00", "#520a6a", "#e282e2", "#0a0a0a", "#9ae20a"], REST = "#9a9a9a";
 const JH = ["#c6dbe9", "#9fc3dc", "#74a7cd", "#4c88b8", "#2f6ea5", "#1c4f80", "#0c2f55", "#04162b"];   // ein Ton, hell bis dunkel
 const SPRACHE = { de: "Deutsch", la: "Latein", fr: "Französisch", it: "Italienisch", el: "Griechisch", "": "nicht bestimmt" };
-// Arten der Linien wie vv/docmap.py KINDS: dasselbe Stück, gleicher Text, gleiche Textstelle, Verweis der Herausgeber, gleiche Sache?
-const LINIE = [[0.05, 0.05, 0.05], [0.25, 0.25, 0.4], [0.45, 0.45, 0.6], [0.65, 0.32, 0.02], [0.05, 0.5, 0.42]];
-const BELEGT = [0, 1, 2, 3], VORSCHLAG = 4;
+// Arten der Linien wie vv/docmap.py KINDS: dasselbe Stück, gleicher Text, gleiche Textstelle, Verweis der Herausgeber, gleiche Sache?, gleicher Tag;
+// danach die Stufen von vv/samedoc.py (dasselbe Dokument: sicher, wahrscheinlich, möglich), wenn die Linien danach gewählt sind
+const LINIE = [[0.05, 0.05, 0.05], [0.25, 0.25, 0.4], [0.45, 0.45, 0.6], [0.65, 0.32, 0.02], [0.05, 0.5, 0.42], [0.18, 0.43, 0.65]];
+const STUFE = [[0.05, 0.05, 0.05], [0.18, 0.43, 0.65], [0.05, 0.5, 0.42]];
+const BELEGT = [0, 1, 2, 3], VORSCHLAG = 4, TAG = 5;
+const hex = (c) => `#${c.map((v) => Math.round(v * 255).toString(16).padStart(2, "0")).join("")}`;
 const BASIS = { r: "Regest", t: "Titel", ta: "Titel und Textanfang", a: "Textanfang" };
 const rgb = (h) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16));
 const form = (f, c) => `<svg viewBox="-6 -6 12 12" aria-hidden="true">${[`<circle r="5"`, `<rect x="-4.5" y="-4.5" width="9" height="9"`, `<path d="M0 -5.5L5.5 5H-5.5Z"`, `<path d="M0 -6L6 0L0 6L-6 0Z"`][f]} fill="${c}"/></svg>`;
@@ -111,13 +114,14 @@ async function docPage() {
     fuelle(buf.c, c); fuelle(buf.f, f);
   }
   function ziehe() {
-    const art3 = ARTEN.map(() => []);
-    const will = st.linien === "aus" ? [] : st.linien === "belegt" ? BELEGT : st.linien === "alle" ? [...BELEGT, VORSCHLAG] : [+st.linien];
+    const art3 = [...ARTEN, ...S.grades].map(() => []);
+    const stufe = st.linien[0] === "d" ? (st.linien === "d" ? [1, 2, 3] : [+st.linien[1]]) : null;   // dasselbe Dokument nach Stufe
+    const will = st.linien === "aus" || stufe ? [] : st.linien === "belegt" ? BELEGT : st.linien === "alle" ? [...BELEGT, VORSCHLAG, TAG] : [+st.linien];
     for (let i = 0; i < LN; i++) {
-      const a = L32[i * 3], b = L32[i * 3 + 1], k = L8[i * 12 + 8], e = L8[i * 12 + 10];
-      if (!will.includes(k) || !sichtbar[a] || !sichtbar[b]) continue;
+      const a = L32[i * 3], b = L32[i * 3 + 1], k = L8[i * 12 + 8], e = L8[i * 12 + 10], g = L8[i * 12 + 11];
+      if (!(stufe ? stufe.includes(g) : will.includes(k)) || !sichtbar[a] || !sichtbar[b]) continue;
       if ((st.zwischen && quelle(a) === quelle(b)) || (st.neu && e)) continue;
-      art3[k].push(a, b);
+      art3[stufe ? ARTEN.length + g - 1 : k].push(a, b);
     }
     lz = art3.map((l) => l.length);
     const alle = lz.reduce((x, y) => x + y, 0), v = new Float32Array(alle * 3);
@@ -125,7 +129,8 @@ async function docPage() {
     fuelle(buf.l, v);
     const w = bezug.filter((j) => auf(j)).flatMap((j) => [...pos.subarray(gewaehlt * 3, gewaehlt * 3 + 3), ...pos.subarray(j * 3, j * 3 + 3)]);
     wz = gewaehlt >= 0 && auf(gewaehlt) ? w.length / 3 : 0; fuelle(buf.w, new Float32Array(w));
-    $("#dlinien").textContent = st.linien === "aus" ? "" : ` · ${num(alle / 2)} Linien`;
+    $("#dlinien").innerHTML = st.linien === "aus" ? "" : ` · ${num(alle / 2)} Linien` + (stufe
+      ? `: ${stufe.map((g) => `<span class="lst"><i style="background:${hex(STUFE[g - 1])}"></i>${esc(S.grades[g - 1])} ${num(lz[ARTEN.length + g - 1] / 2)}</span>`).join(" ")}` : "");
   }
 
   // ── Blick: 2D verschieben und zoomen, 3D drehen ──
@@ -162,7 +167,7 @@ async function docPage() {
     gl.useProgram(striche); gl.uniformMatrix4fv(U(striche, "m"), false, M);
     attr(striche, "p", buf.l, 3, gl.FLOAT, false);
     const dicht = Math.max(0.12, Math.min(0.8, 9 / Math.sqrt(1 + lz.reduce((x, y) => x + y, 0))));      // viele Linien blasser
-    lz.reduce((ab, n, k) => { if (n) { gl.uniform4fv(U(striche, "c"), [...LINIE[k], dicht]); gl.drawArrays(gl.LINES, ab, n); } return ab + n; }, 0);
+    lz.reduce((ab, n, k) => { if (n) { gl.uniform4fv(U(striche, "c"), [...(LINIE[k] || STUFE[k - LINIE.length]), dicht]); gl.drawArrays(gl.LINES, ab, n); } return ab + n; }, 0);
     if (wz) { attr(striche, "p", buf.w, 3, gl.FLOAT, false); gl.uniform4fv(U(striche, "c"), [0, 0, 0, 0.9]); gl.drawArrays(gl.LINES, 0, wz); }
     beschrifte();
   }
@@ -264,17 +269,19 @@ async function docPage() {
     if (i < 0) { blatt.innerHTML = LEER; history.replaceState(null, "", location.pathname + location.search); setzeHash(); ziehe(); neu(); return; }
     const d = await dok(i), fest = [];
     if (gewaehlt !== i) return;
-    for (let n = 0; n < LN; n++) { const a = L32[n * 3], b = L32[n * 3 + 1]; if (a === i || b === i) fest.push([a === i ? b : a, L8[n * 12 + 8], L8[n * 12 + 9], L8[n * 12 + 10]]); }
-    fest.sort((p, q) => p[1] - q[1] || q[2] - p[2]);
+    for (let n = 0; n < LN; n++) { const a = L32[n * 3], b = L32[n * 3 + 1]; if (a === i || b === i) fest.push([a === i ? b : a, L8[n * 12 + 8], L8[n * 12 + 9], L8[n * 12 + 10], L8[n * 12 + 11]]); }
+    fest.sort((p, q) => (p[4] || 9) - (q[4] || 9) || p[1] - q[1] || q[2] - p[2]);
     const schon = new Set(fest.map((f) => f[0])), nah = d.nah.filter((j) => !schon.has(j));
     const F = await Promise.all(fest.slice(0, 30).map((f) => dok(f[0]))), A = await Promise.all(nah.map(dok));
     if (gewaehlt !== i) return;
     bezug = [...schon, ...nah];
     const beleg = (f) => {
       const auch = f[3] ? "; auch von den Herausgebern verwiesen" : "";
-      if (f[1] === 3) return ARTEN[3];
-      if (f[1] === VORSCHLAG) return `${ARTEN[4]} Vorschlag: gegenseitig am ähnlichsten und gleich datiert, nicht geprüft${auch}`;
-      return `${ARTEN[f[1]]}, ${f[2] < 1 ? "unter 1" : f[2]} % des kürzeren Texts gleich${auch}`;
+      const dasselbe = f[4] ? `Dasselbe Dokument: ${S.grades[f[4] - 1]} (maschinell). ` : "";
+      if (f[1] === 3) return dasselbe + ARTEN[3];
+      if (f[1] === VORSCHLAG) return `${dasselbe}${ARTEN[4]} Vorschlag: gegenseitig am ähnlichsten und gleich datiert, nicht geprüft${auch}`;
+      if (f[1] === TAG) return `${dasselbe}Gleiches Tagesdatum, inhaltlich ähnlich (Kosinus 0,${String(f[2]).padStart(2, "0")}), nicht geprüft${auch}`;
+      return `${dasselbe}${ARTEN[f[1]]}, ${f[2] < 1 ? "unter 1" : f[2]} % des kürzeren Texts gleich${auch}`;
     };
     blatt.innerHTML = `${marke(i)}<h2>${esc(d.titel || d.rest)}</h2><p class="small">${[d.datum || jahr(i) || "ohne Jahr", d.ort, S.kinds[art(i)], SPRACHE[S.langs[sprache(i)]] && S.langs[sprache(i)] ? SPRACHE[S.langs[sprache(i)]] : ""].filter(Boolean).map(esc).join(" · ")}</p>
       <p><a href="${esc(d.url)}">In der Edition öffnen</a></p>${auf(i) ? "" : "<p class=small>Auf dieser Karte ohne Platz: Dafür fehlt der Text.</p>"}
@@ -408,8 +415,8 @@ async function docPage() {
   $("#dwerweg").addEventListener("click", () => waehleWer(null));
 
   function matrix() {
-    const z = (a, b) => S.matrix[[a, b].sort((p, q) => src.findIndex((s) => s.id === p) - src.findIndex((s) => s.id === q)).join("|")] || [0, 0, 0, 0];
-    const w = $("#dmart").value, wert = (m) => (w === "neu" ? m[m.length - 1] : w === "belegt" ? m[0] + m[1] + m[2] + m[3] : m[+w]);
+    const z = (a, b) => S.matrix[[a, b].sort((p, q) => src.findIndex((s) => s.id === p) - src.findIndex((s) => s.id === q)).join("|")] || Array(ARTEN.length + S.grades.length + 1).fill(0);
+    const w = $("#dmart").value, wert = (m) => (w === "neu" ? m[m.length - 1] : w === "belegt" ? m[0] + m[1] + m[2] + m[3] : w[0] === "d" ? m[ARTEN.length + +w[1] - 1] : m[+w]);
     const gr = Math.max(1, ...src.flatMap((a) => src.filter((b) => b !== a).map((b) => wert(z(a.id, b.id)))));
     $("#dmatrix").innerHTML = `<thead><tr><th></th>${src.map((s) => `<th>${esc(s.short)}</th>`).join("")}</tr></thead><tbody>${src.map((a) => `<tr><th>${esc(a.short)}</th>${src.map((b) => {
       const v = wert(z(a.id, b.id));

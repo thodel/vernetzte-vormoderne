@@ -18,6 +18,8 @@ button:focus-visible, .dctl :focus-visible, #buehne:focus-visible { outline: 2px
 #dlegende small { color: var(--muted); font-variant-numeric: tabular-nums; font-weight: 400; }
 #dlegende svg { width: 13px; height: 13px; flex: none; }
 #dzahl { font: 1.02rem var(--font-nav); margin: 0 0 8px; }
+#dlinien .lst { white-space: nowrap; }
+#dlinien .lst i { display: inline-block; width: 16px; height: 3px; margin: 0 4px 0 6px; vertical-align: middle; border-radius: 2px; }
 .dflaeche { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 12px; max-width: 1500px; margin: 0 auto; padding: 0 16px; }
 #buehne { position: relative; height: min(78vh, 860px); min-height: 420px; background: #fff; border: 1px solid var(--border); overflow: hidden; touch-action: none; cursor: crosshair; }
 #buehne canvas { display: block; width: 100%; height: 100%; }
