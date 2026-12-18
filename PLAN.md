@@ -71,7 +71,8 @@ aller Dokumente. Entschieden am 17.12.2026:
 Stand: Die Dokumentenliste steht (104 152 Dokumente aus neun Quellen, #2). Der Vergleich
 des Wortlauts (#3) findet 3 326 Paare zwischen den Quellen und 12 921 innerhalb einer Quelle
 (`docs/textstellen.md`). Gemeinsame Einbettungen (#5) und die Karte (#7, `dokumente.html`) sind gebaut; rund die Hälfte
-der bekannten Paare steht unter den ersten zehn Nachbarn ([docs/aehnlichkeit.md](docs/aehnlichkeit.md)). Filter nach Person
+der bekannten Paare steht unter den ersten zehn Nachbarn ([docs/aehnlichkeit.md](docs/aehnlichkeit.md)). Dasselbe Dokument ohne gleichen Wortlaut (#4): 3 237 Paare in drei Stufen, 379 davon
+bisher unverbunden ([docs/dasselbe.md](docs/dasselbe.md)). Filter nach Person
 und Ort aus den Registern und fünf Arten der Linien (#6) sind gebaut. Offen: Prüfung je Sprache, Zoomen auf dem Telefon.
 
 **M6 — Verweisnetz.** ✔ ausdrückliche Verweise, 17.12.2026: 94 956 zwischen SSRQ, QW, EA, QSG, weiteren Werken und
