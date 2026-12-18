@@ -1252,8 +1252,7 @@ geonames-2658455,hls-001883,bullinger:l1337,qsg:p3e1e9e0d,wahrscheinlich,name+0.
 geonames-2658455,ssrq-place5013090,bullinger:l1337,ssrq:place5013090,möglich,name
 geonames-2658457,hls-001631,bullinger:l497,kf:loc009761,wahrscheinlich,name+0.0 km
 geonames-2658457,ssrq-place027603,bullinger:l497,ssrq:place027603,wahrscheinlich,name+0.3 km
-geonames-2658489,hls-001288,bullinger:l489,qsg:p7351df23,wahrscheinlich,name+0.0 km
-geonames-2658489,qsg-p48413b89,bullinger:l489,qsg:p48413b89,möglich,name
+geonames-2658489,hls-001288,bullinger:l489,qsg:p48413b89,wahrscheinlich,name+0.0 km
 geonames-2658489,ssrq-place027107,bullinger:l489,ssrq:place027107,wahrscheinlich,name+0.0 km
 geonames-2658489,ssrq-place027112,bullinger:l489,ssrq:place027112,möglich,name
 geonames-2658489,ssrq-place5007335,bullinger:l489,ssrq:place5007335,möglich,name
@@ -1696,8 +1695,8 @@ geonames-2659591,hls-002754,bullinger:l3237,ssrq:place018167,wahrscheinlich,name
 geonames-2659670,hls-000009,bullinger:l1146,qsg:ped44955d,wahrscheinlich,name+0.1 km
 geonames-2659670,ssrq-place5011159,bullinger:l1146,ssrq:place5011159,möglich,name
 geonames-2659674,ssrq-place017727,bullinger:l2824,ssrq:place017727,wahrscheinlich,name+0.3 km
+geonames-2659675,hls-008073,bullinger:l323,qsg:p75e0b3b4,möglich,name+10 km
 geonames-2659675,qsg-p1d39b5a8,bullinger:l323,qsg:p1d39b5a8,möglich,name
-geonames-2659675,qsg-p75e0b3b4,bullinger:l323,qsg:p75e0b3b4,möglich,name
 geonames-2659675,qsg-pc8a583ba,bullinger:l323,qsg:pc8a583ba,möglich,name
 geonames-2659683,hls-001789,bullinger:l1421,qsg:p03f7ad32,wahrscheinlich,name+0.3 km
 geonames-2659683,ssrq-place017688,bullinger:l1421,ssrq:place017688,wahrscheinlich,name+0.3 km
@@ -1948,9 +1947,9 @@ geonames-2660308,ssrq-place012719,bullinger:l2635,ssrq:place012719,möglich,name
 geonames-2660309,hls-000108,bullinger:l1361,qsg:p83f5a718,wahrscheinlich,name+0.1 km
 geonames-2660309,ssrq-place012725,bullinger:l1361,ssrq:place012725,wahrscheinlich,name+0.1 km
 geonames-2660309,ssrq-place5008708,bullinger:l1361,ssrq:place5008708,wahrscheinlich,name+0.1 km
-geonames-2660320,qsg-p01618093,bullinger:l1217,qsg:p01618093,möglich,name
 geonames-2660320,ssrq-place007991,bullinger:l1217,ssrq:place007991,möglich,name
 geonames-2660320,ssrq-place034148,bullinger:l1217,ssrq:place034148,möglich,name
+geonames-2660320,wikidata-Q16656,bullinger:l1217,qsg:p01618093,möglich,name
 geonames-2660329,hls-001100,bullinger:l2912,qsg:p219ab2b1,wahrscheinlich,name+0.4 km
 geonames-2660329,ssrq-place012425,bullinger:l2912,ssrq:place012425,möglich,name
 geonames-2660334,hls-000601,bullinger:l1086,qsg:pe693d17c,wahrscheinlich,name+0.2 km
@@ -2320,8 +2319,7 @@ geonames-2661374,ssrq-place5000195,bullinger:l69,ssrq:place5000195,wahrscheinlic
 geonames-2661374,ssrq-place5010760,bullinger:l69,ssrq:place5010760,möglich,name
 geonames-2661374,thun-pl-44d5394f,bullinger:l69,thun:pl-44d5394f,wahrscheinlich,name+0.0 km
 geonames-2661384,hls-001813,bullinger:l1045,kf:loc014030,wahrscheinlich,name+0.0 km
-geonames-2661394,hls-002662,bullinger:l1995,qsg:p8426558d,wahrscheinlich,name+1.3 km
-geonames-2661394,qsg-p2b68331d,bullinger:l1995,qsg:p2b68331d,möglich,name
+geonames-2661394,hls-002662,bullinger:l1995,qsg:p2b68331d,wahrscheinlich,name+1.3 km
 geonames-2661394,ssrq-place003777,bullinger:l1995,ssrq:place003777,wahrscheinlich,name+1.3 km
 geonames-2661394,thun-pl-568d6257,bullinger:l1995,thun:pl-568d6257,wahrscheinlich,name+1.3 km
 geonames-2661400,qsg-n89ae743a,bullinger:l3782,qsg:n89ae743a,wahrscheinlich,name+0.0 km
@@ -2907,7 +2905,7 @@ geonames-2866073,qsg-pb23d3c65,bullinger:l3355,qsg:pb23d3c65,möglich,name
 geonames-2866073,ssrq-place004426,bullinger:l3355,ssrq:place004426,möglich,name
 geonames-2866564,qsg-p8a387dcc,bullinger:l2078,qsg:p8a387dcc,möglich,name
 geonames-2866564,ssrq-place019007,bullinger:l2078,ssrq:place019007,möglich,name
-geonames-2866784,qsg-p8612d78d,bullinger:l2847,qsg:p8612d78d,möglich,name
+geonames-2866784,wikidata-Q1673,bullinger:l2847,qsg:p8612d78d,möglich,name
 geonames-2867037,qsg-p2c2039b2,bullinger:l1229,qsg:p2c2039b2,möglich,name
 geonames-2867543,gnd-4040608-8,bullinger:l1097,sg:stadtasg-places-277,wahrscheinlich,name+0.0 km
 geonames-2867543,qsg-n00933688,bullinger:l1097,qsg:n00933688,wahrscheinlich,name+0.0 km
@@ -3898,8 +3896,7 @@ geonames-6295370,ssrq-place031331,bullinger:l1550,ssrq:place031331,möglich,name
 geonames-6295370,ssrq-place5010878,bullinger:l1550,ssrq:place5010878,möglich,name
 geonames-6295475,hls-003134,bullinger:l1818,qsg:pd21a6df0,wahrscheinlich,name+0.3 km
 geonames-6295475,ssrq-place5010875,bullinger:l1818,ssrq:place5010875,wahrscheinlich,name+0.3 km
-geonames-6295491,hls-003126,bullinger:l1128,ssrq:place025374,möglich,name
-geonames-6295491,qsg-pe2b027b2,bullinger:l1128,qsg:pe2b027b2,möglich,name
+geonames-6295491,hls-003126,bullinger:l1128,qsg:pe2b027b2,wahrscheinlich,name+0.0 km
 geonames-6295491,ssrq-place5008714,bullinger:l1128,ssrq:place5008714,möglich,name
 geonames-6295491,ssrq-place5009859,bullinger:l1128,ssrq:place5009859,wahrscheinlich,name+0.0 km
 geonames-6295495,hls-003135,bullinger:l1037,qsg:pea0d3121,wahrscheinlich,name+0.4 km
@@ -4024,7 +4021,7 @@ geonames-6691389,ssrq-place003058,bullinger:l2825,ssrq:place003058,möglich,name
 geonames-6691392,hls-012146,bullinger:l2742,ssrq:place026802,wahrscheinlich,name+0.1 km
 geonames-6692542,ssrq-place020453,bullinger:l2904,ssrq:place020453,möglich,name
 geonames-6695944,gnd-7832601-1,bullinger:l2435,kf:loc013789,wahrscheinlich,name+0.0 km
-geonames-6697807,qsg-p2be05864,bullinger:l2965,qsg:p2be05864,möglich,name
+geonames-6697807,wikidata-Q1196055,bullinger:l2965,qsg:p2be05864,möglich,name
 geonames-6941264,hls-000205,bullinger:l1666,qsg:p64dbf6ae,wahrscheinlich,name+0.1 km
 geonames-6941264,ssrq-place028461,bullinger:l1666,ssrq:place028461,wahrscheinlich,name+0.1 km
 geonames-7115584,hls-001840,bullinger:l1648,qsg:p90521970,wahrscheinlich,name+0.0 km
@@ -4628,8 +4625,8 @@ gnd-4290149-2,ssrq-place018194,kf:loc010028,ssrq:place018194,wahrscheinlich,name
 gnd-4290149-2,ssrq-place018197,kf:loc010028,ssrq:place018197,möglich,name
 gnd-4304239-9,hls-001974,kf:loc013782,ssrq:place011955,wahrscheinlich,name+0.9 km
 gnd-4304239-9,ssrq-place5012134,kf:loc013782,ssrq:place5012134,möglich,name
-gnd-4306421-8,qsg-pef35411a,qsg:pef35411a,sg:stadtasg-places-163,möglich,name
 gnd-4306421-8,ssrq-place5006434,sg:stadtasg-places-163,ssrq:place5006434,möglich,name
+gnd-4306421-8,wikidata-Q252848,qsg:pef35411a,sg:stadtasg-places-163,möglich,name
 gnd-4320622-0,hls-001349,sg:stadtasg-places-223,qsg:p1131134d,Konflikt,hls:001349
 gnd-4320622-0,hls-049625,sg:stadtasg-places-223,ssrq:place024189,möglich,name
 gnd-4320622-0,ssrq-place024185,sg:stadtasg-places-223,ssrq:place024185,möglich,name
@@ -5332,7 +5329,7 @@ hls-000466,thun-pl-71d34782,thun:pl-71d34782,qsg:p503fcfa7,wahrscheinlich,thun-k
 hls-000471,qsg-pac0cfc03,qsg:pac0cfc03,ssrq:place017563,wahrscheinlich,qsg-kandidat:qsg_print:hls:000471
 hls-000471,thun-pl-e2886017,thun:pl-e2886017,ssrq:place017563,möglich,thun-kandidat:name:hls:000471
 hls-000475,qsg-nea14d2af,qsg:nea14d2af,ssrq:place026784,wahrscheinlich,qsg-kandidat:qsg_print:hls:000475
-hls-000477,qsg-p7970ee9b,qsg:p7970ee9b,ssrq:place010893,möglich,name
+hls-000477,hls-008826,qsg:p7970ee9b,ssrq:place010893,möglich,name
 hls-000479,ssrq-place009861,qsg:p3341e94a,ssrq:place009861,wahrscheinlich,name+0.0 km
 hls-000479,ssrq-place023960,qsg:p3341e94a,ssrq:place023960,wahrscheinlich,name+0.0 km
 hls-000479,ssrq-place023964,qsg:p3341e94a,ssrq:place023964,möglich,name
@@ -5879,10 +5876,9 @@ hls-001283,ssrq-place025025,qsg:p4aed23b5,ssrq:place025025,wahrscheinlich,name+0
 hls-001287,ssrq-place5010640,qsg:pa91a498b,ssrq:place5010640,wahrscheinlich,name+0.0 km
 hls-001287,thun-pl-17ec332b,thun:pl-17ec332b,ssrq:place022156,möglich,thun-kandidat:name:hls:001287
 hls-001288,hls-011601,sg:stadtasg-places-68,ssrq:place036966,möglich,name
-hls-001288,qsg-p48413b89,qsg:p48413b89,sg:stadtasg-places-68,möglich,name
 hls-001288,ssrq-place027107,qsg:p7351df23,ssrq:place027107,wahrscheinlich,name+0.0 km
 hls-001288,ssrq-place027108,qsg:p3d8196d0,ssrq:place027108,möglich,name
-hls-001288,ssrq-place027112,qsg:p7351df23,ssrq:place027112,möglich,name
+hls-001288,ssrq-place027112,qsg:p48413b89,ssrq:place027112,möglich,name
 hls-001288,ssrq-place027115,qsg:p7351df23,ssrq:place027115,wahrscheinlich,name+0.0 km
 hls-001288,ssrq-place036961,qsg:p7351df23,ssrq:place036961,möglich,name
 hls-001288,ssrq-place036962,qsg:p7351df23,ssrq:place036962,möglich,name
@@ -5933,15 +5929,16 @@ hls-001327,ssrq-place5006618,qsg:p128c4a13,ssrq:place5006618,möglich,name
 hls-001329,sg-stadtasg-places-218,qsg:pb229db85,sg:stadtasg-places-218,wahrscheinlich,name+0.4 km
 hls-001331,hls-008185,sg:stadtasg-places-296,ssrq:place031699,möglich,name
 hls-001334,ssrq-place002544,qsg:p0d216d60,ssrq:place002544,wahrscheinlich,name+0.0 km
-hls-001336,qsg-p38f0d656,qsg:p38f0d656,ssrq:place022600,möglich,name
-hls-001336,ssrq-place022592,qsg:nc5516e7d,ssrq:place022592,möglich,name
+hls-001336,hls-008768,qsg:p38f0d656,ssrq:place022873,möglich,name
+hls-001336,ssrq-place022592,qsg:p38f0d656,ssrq:place022592,möglich,name
 hls-001336,ssrq-place022601,qsg:nc5516e7d,ssrq:place022601,möglich,name
-hls-001336,ssrq-place022632,qsg:nc5516e7d,ssrq:place022632,möglich,name
+hls-001336,ssrq-place022620,qsg:p38f0d656,ssrq:place022620,möglich,name
+hls-001336,ssrq-place022632,qsg:p38f0d656,ssrq:place022632,möglich,name
 hls-001336,ssrq-place5000644,qsg:nc5516e7d,ssrq:place5000644,möglich,name
 hls-001336,ssrq-place5000650,sg:stadtasg-places-88,ssrq:place5000650,möglich,name
 hls-001336,ssrq-place5006036,sg:stadtasg-places-88,ssrq:place5006036,möglich,name
 hls-001336,ssrq-place5007128,sg:stadtasg-places-88,ssrq:place5007128,wahrscheinlich,name+0.7 km
-hls-001336,ssrq-place5008199,qsg:nc5516e7d,ssrq:place5008199,möglich,name
+hls-001336,ssrq-place5008199,qsg:p38f0d656,ssrq:place5008199,möglich,name
 hls-001337,qsg-n1de8d2d6,qsg:n1de8d2d6,sg:stadtasg-places-116,wahrscheinlich,qsg-kandidat:qsg_print:hls:001337
 hls-001337,ssrq-place024395,qsg:p8ce82614,ssrq:place024395,möglich,name
 hls-001337,ssrq-place026724,sg:stadtasg-places-116,ssrq:place026724,wahrscheinlich,name+0.5 km
@@ -6608,7 +6605,7 @@ hls-001916,ssrq-place032344,qsg:pc9bea954,ssrq:place032344,wahrscheinlich,name+0
 hls-001916,ssrq-place037803,qsg:pc9bea954,ssrq:place037803,möglich,name
 hls-001918,qsg-n362453ac,qsg:n362453ac,ssrq:place000678,wahrscheinlich,qsg-kandidat:qsg_print:hls:001918
 hls-001919,qsg-n71c04831,qsg:n71c04831,ssrq:place000712,wahrscheinlich,qsg-kandidat:qsg_print:hls:001919
-hls-001926,ssrq-place007819,qsg:p6bff40cf,ssrq:place007819,wahrscheinlich,name+0.0 km
+hls-001926,ssrq-place007819,qsg:p2367e8e7,ssrq:place007819,wahrscheinlich,name+0.0 km
 hls-001926,ssrq-place007820,qsg:p6bff40cf,ssrq:place007820,möglich,name
 hls-001927,ssrq-place5009262,sg:stadtasg-places-347,ssrq:place5009262,möglich,name
 hls-001928,ssrq-place011136,sg:stadtasg-places-377,ssrq:place011136,wahrscheinlich,name+0.8 km
@@ -6801,8 +6798,12 @@ hls-002620,ssrq-place5008023,qsg:p380c94bd,ssrq:place5008023,möglich,name+5 km
 hls-002620,ssrq-place5008099,qsg:p380c94bd,ssrq:place5008099,wahrscheinlich,name+0.0 km
 hls-002626,qsg-n4c1b7c44,qsg:n4c1b7c44,ssrq:place004996,wahrscheinlich,qsg-kandidat:qsg_print:hls:002626
 hls-002634,qsg-n106311a2,qsg:n106311a2,ssrq:place005720,wahrscheinlich,qsg-kandidat:qsg_print:hls:002634
-hls-002662,ssrq-place003777,qsg:p8426558d,ssrq:place003777,wahrscheinlich,name+0.0 km
-hls-002662,thun-pl-568d6257,thun:pl-568d6257,qsg:p8426558d,wahrscheinlich,thun-kandidat:name:hls:002662
+hls-002659,hls-007585,qsg:p7ea3183a,ssrq:place013897,wahrscheinlich,name+0.3 km
+hls-002659,ssrq-place5007618,qsg:p7ea3183a,ssrq:place5007618,möglich,name
+hls-002659,ssrq-place5013004,qsg:p7ea3183a,ssrq:place5013004,möglich,name
+hls-002662,ssrq-place003761,qsg:p2b68331d,ssrq:place003761,möglich,name
+hls-002662,ssrq-place003777,qsg:p2b68331d,ssrq:place003777,wahrscheinlich,name+0.0 km
+hls-002662,thun-pl-568d6257,thun:pl-568d6257,qsg:p2b68331d,wahrscheinlich,thun-kandidat:name:hls:002662
 hls-002663,qsg-nc5d96c34,qsg:nc5d96c34,ssrq:place034017,wahrscheinlich,qsg-kandidat:qsg_print:hls:002663
 hls-002664,ssrq-place017996,qsg:nfcf47706,ssrq:place017996,möglich,name
 hls-002664,ssrq-place018668,qsg:nfcf47706,ssrq:place018668,möglich,name
@@ -6952,7 +6953,8 @@ hls-003118,thun-pl-b4666640,thun:pl-b4666640,ssrq:place012894,möglich,thun-kand
 hls-003122,ssrq-place5010598,qsg:pb46ffaed,ssrq:place5010598,wahrscheinlich,name+0.0 km
 hls-003123,ssrq-loc013369,kf:loc013369,ssrq:place022062,möglich,name
 hls-003123,thun-pl-359ce0ca,thun:pl-359ce0ca,ssrq:place022062,wahrscheinlich,thun-kandidat:name:hls:003123
-hls-003126,qsg-pe2b027b2,qsg:pe2b027b2,ssrq:place025374,möglich,name
+hls-003126,ssrq-place5008714,qsg:pe2b027b2,ssrq:place5008714,möglich,name
+hls-003126,ssrq-place5009859,qsg:pe2b027b2,ssrq:place5009859,wahrscheinlich,name+0.0 km
 hls-003129,hls-011878,qsg:p9af25561,ssrq:place028719,möglich,name
 hls-003129,qsg-n1e0efea1,qsg:n1e0efea1,sg:stadtasg-places-239,möglich,name
 hls-003129,qsg-n99e3c57e,qsg:n99e3c57e,sg:stadtasg-places-239,möglich,name
@@ -6998,6 +7000,9 @@ hls-003194,ssrq-place5013506,qsg:p87319027,ssrq:place5013506,möglich,name
 hls-003197,ssrq-place031432,qsg:p2ed3b49b,ssrq:place031432,wahrscheinlich,name+0.0 km
 hls-003207,qsg-n7024c600,qsg:n7024c600,ssrq:place030165,wahrscheinlich,qsg-kandidat:qsg_print:hls:003207
 hls-003207,qsg-ne08fecba,qsg:ne08fecba,ssrq:place030165,wahrscheinlich,qsg-kandidat:qsg_print:hls:003207
+hls-003212,ssrq-place015397,qsg:p8db5a3a5,ssrq:place015397,möglich,name
+hls-003212,ssrq-place015814,qsg:p8db5a3a5,ssrq:place015814,möglich,name
+hls-003212,ssrq-place5007792,qsg:p8db5a3a5,ssrq:place5007792,wahrscheinlich,name+0.0 km
 hls-003225,ssrq-place013350,qsg:pe95db29a,ssrq:place013350,wahrscheinlich,name+0.0 km
 hls-003225,ssrq-place013357,qsg:pe95db29a,ssrq:place013357,wahrscheinlich,name+0.0 km
 hls-003225,ssrq-place035068,qsg:pe95db29a,ssrq:place035068,wahrscheinlich,name+0.0 km
@@ -7452,9 +7457,9 @@ hls-007122,wikidata-Q108564999,qsg:n933f5ca2,ssrq:place027690,möglich,name
 hls-007125,qsg-pc01a4a73,qsg:pc01a4a73,ssrq:place009200,möglich,name
 hls-007125,thun-pl-e59ed265,thun:pl-e59ed265,ssrq:place009200,möglich,thun-kandidat:name:hls:007125
 hls-007127,qsg-p939b1fd3,qsg:p939b1fd3,ssrq:place028579,wahrscheinlich,qsg-kandidat:qsg_print:hls:007127
-hls-007129,qsg-p1b1c5070,qsg:p1b1c5070,sg:stadtasg-places-234,möglich,name
-hls-007129,ssrq-place028866,sg:stadtasg-places-234,ssrq:place028866,möglich,name
-hls-007129,ssrq-place5000425,sg:stadtasg-places-234,ssrq:place5000425,möglich,name
+hls-007129,ssrq-place028866,qsg:p1b1c5070,ssrq:place028866,möglich,name
+hls-007129,ssrq-place5000425,qsg:p1b1c5070,ssrq:place5000425,möglich,name
+hls-007129,ssrq-place5008164,qsg:p1b1c5070,ssrq:place5008164,möglich,name
 hls-007131,qsg-pfb171aaa,qsg:pfb171aaa,sg:stadtasg-places-99,möglich,name
 hls-007131,ssrq-place5000780,sg:stadtasg-places-99,ssrq:place5000780,möglich,name
 hls-007131,thun-pl-55406bbb,thun:pl-55406bbb,ssrq:place028584,wahrscheinlich,thun-kandidat:name:hls:007131
@@ -7750,7 +7755,6 @@ hls-007567,qsg-p7a2b2f9f,qsg:p7a2b2f9f,ssrq:place000130,möglich,name
 hls-007576,qsg-n4a33c387,qsg:n4a33c387,ssrq:place016547,möglich,name
 hls-007576,qsg-p327f98eb,qsg:p327f98eb,ssrq:place016547,möglich,name
 hls-007579,qsg-paf02c615,qsg:paf02c615,ssrq:place019539,möglich,name
-hls-007585,qsg-p7ea3183a,qsg:p7ea3183a,ssrq:place013897,möglich,name
 hls-007585,qsg-pd51f39ac,qsg:pd51f39ac,ssrq:place013897,möglich,name
 hls-007590,qsg-n5bd0abf5,qsg:n5bd0abf5,ssrq:place032468,möglich,name
 hls-007595,ssrq-place019099,qsg:pb09da44c,ssrq:place019099,wahrscheinlich,name+1.3 km
@@ -7853,6 +7857,8 @@ hls-008071,ssrq-place5000120,qsg:p1733bbdf,ssrq:place5000120,möglich,name
 hls-008071,ssrq-place5000925,qsg:p1733bbdf,ssrq:place5000925,möglich,name
 hls-008071,ssrq-place5010890,qsg:p1733bbdf,ssrq:place5010890,möglich,name
 hls-008071,thun-pl-ee63361e,qsg:p1733bbdf,thun:pl-ee63361e,möglich,name
+hls-008073,ssrq-place017725,qsg:p75e0b3b4,ssrq:place017725,wahrscheinlich,name+0.7 km
+hls-008073,ssrq-place017851,qsg:p75e0b3b4,ssrq:place017851,wahrscheinlich,name+0.0 km
 hls-008076,ssrq-place006671,qsg:p1b44e70d,ssrq:place006671,wahrscheinlich,name+1.1 km
 hls-008077,ssrq-place021695,qsg:p09cdeb36,ssrq:place021695,möglich,name
 hls-008077,ssrq-place021788,qsg:p09cdeb36,ssrq:place021788,möglich,name
@@ -8066,6 +8072,8 @@ hls-008567,ssrq-place013896,qsg:p2c44cd18,ssrq:place013896,möglich,name
 hls-008569,ssrq-place000558,qsg:p944428d1,ssrq:place000558,möglich,name
 hls-008569,ssrq-place000561,qsg:n3ab6ac69,ssrq:place000561,möglich,name
 hls-008569,ssrq-place008093,qsg:p944428d1,ssrq:place008093,möglich,name
+hls-008573,ssrq-place033081,qsg:p3a27070e,ssrq:place033081,möglich,name
+hls-008573,ssrq-place5011570,qsg:p3a27070e,ssrq:place5011570,möglich,name
 hls-008640,qsg-p00faefdb,qsg:p00faefdb,ssrq:place012796,möglich,name
 hls-008640,ssrq-loc008506,sg:stadtasg-places-81,ssrq:place012796,möglich,name
 hls-008640,ssrq-loc013344,kf:loc013344,ssrq:place012796,möglich,name
@@ -8120,8 +8128,8 @@ hls-008761,ssrq-place5010547,qsg:p70a4af3c,ssrq:place5010547,möglich,name
 hls-008762,thun-pl-09725000,thun:pl-09725000,ssrq:place010066,wahrscheinlich,thun-kandidat:name:hls:008762
 hls-008764,qsg-p6a43b164,qsg:p6a43b164,ssrq:place029200,möglich,name
 hls-008764,qsg-pb80077d7,qsg:pb80077d7,ssrq:place028468,wahrscheinlich,qsg-kandidat:qsg_print:hls:008764
+hls-008765,ssrq-place002907,qsg:p096fae48,ssrq:place002907,möglich,name
 hls-008767,qsg-n44e33606,qsg:n44e33606,ssrq:place021375,wahrscheinlich,qsg-kandidat:qsg_print:hls:008767
-hls-008768,qsg-p38f0d656,qsg:p38f0d656,ssrq:place022873,möglich,name
 hls-008768,ssrq-loc010061,kf:loc010061,qsg:n0a9b506a,möglich,name
 hls-008768,ssrq-loc010183,kf:loc010183,qsg:n0a9b506a,möglich,name
 hls-008768,ssrq-loc012421,kf:loc012421,qsg:n0a9b506a,möglich,name
@@ -8151,13 +8159,27 @@ hls-008771,ssrq-place022546,qsg:pd278da00,ssrq:place022546,möglich,name
 hls-008771,ssrq-place022549,qsg:pd278da00,ssrq:place022549,möglich,name
 hls-008771,ssrq-place5001093,kf:loc001093,ssrq:place5001093,möglich,name
 hls-008771,ssrq-place5008011,qsg:pd278da00,ssrq:place5008011,möglich,name
-hls-008778,qsg-p0143a5e2,qsg:p0143a5e2,ssrq:place026061,möglich,name
-hls-008778,thun-pl-7b2902c0,ssrq:place026061,thun:pl-7b2902c0,möglich,name
+hls-008778,ssrq-place032753,qsg:p0143a5e2,ssrq:place032753,möglich,name
+hls-008778,ssrq-place032761,qsg:p0143a5e2,ssrq:place032761,möglich,name
+hls-008778,ssrq-place5010518,qsg:p0143a5e2,ssrq:place5010518,möglich,name
+hls-008778,ssrq-place5010519,qsg:p0143a5e2,ssrq:place5010519,möglich,name
+hls-008778,thun-pl-7b2902c0,qsg:p0143a5e2,thun:pl-7b2902c0,möglich,name
 hls-008782,qsg-n16201bc9,qsg:n16201bc9,ssrq:place036193,wahrscheinlich,qsg-kandidat:qsg_print:hls:008782
 hls-008785,thun-pl-3fff336e,thun:pl-3fff336e,ssrq:place035708,möglich,thun-kandidat:name:hls:008785
 hls-008815,ssrq-place002466,qsg:p2e8cbd52,ssrq:place002466,möglich,name+14 km
 hls-008815,ssrq-place025871,qsg:p2e8cbd52,ssrq:place025871,möglich,name
 hls-008815,ssrq-place025918,qsg:p2e8cbd52,ssrq:place025918,möglich,name
+hls-008826,ssrq-loc009770,kf:loc009770,qsg:p7970ee9b,möglich,name
+hls-008826,ssrq-loc013269,kf:loc013269,qsg:p7970ee9b,möglich,name
+hls-008826,ssrq-place016929,qsg:p7970ee9b,ssrq:place016929,möglich,name
+hls-008826,ssrq-place027096,qsg:p7970ee9b,ssrq:place027096,möglich,name
+hls-008826,ssrq-place029189,qsg:p7970ee9b,ssrq:place029189,möglich,name
+hls-008826,ssrq-place036959,qsg:p7970ee9b,ssrq:place036959,möglich,name
+hls-008826,ssrq-place5013476,qsg:p7970ee9b,ssrq:place5013476,möglich,name
+hls-008851,ssrq-place010629,qsg:pd625f86e,ssrq:place010629,möglich,name
+hls-008851,ssrq-place010630,qsg:pd625f86e,ssrq:place010630,möglich,name
+hls-008851,ssrq-place010631,qsg:pd625f86e,ssrq:place010631,möglich,name
+hls-008851,ssrq-place010634,qsg:pd625f86e,ssrq:place010634,möglich,name
 hls-008851,thun-pl-46acaf36,thun:pl-46acaf36,ssrq:place034535,wahrscheinlich,thun-kandidat:name:hls:008851
 hls-008865,qsg-p3e8c3372,qsg:p3e8c3372,ssrq:place037021,möglich,name
 hls-008869,ssrq-place021035,qsg:p731a04e5,ssrq:place021035,möglich,name
@@ -8395,7 +8417,6 @@ hls-049954,ssrq-place5005948,qsg:pecea9e75,ssrq:place5005948,wahrscheinlich,name
 hls-049954,thun-pl-7bc9f079,qsg:pecea9e75,thun:pl-7bc9f079,wahrscheinlich,name+0.3 km
 hls-050026,ssrq-place024955,kf:loc009758,ssrq:place024955,wahrscheinlich,name+0.4 km
 hls-050102,ssrq-place006671,qsg:p258bb185,ssrq:place006671,wahrscheinlich,name+0.0 km
-hls-050189,qsg-pd6b21709,qsg:pd6b21709,ssrq:place003065,möglich,name
 hls-050189,thun-pl-83115126,ssrq:place003065,thun:pl-83115126,möglich,name
 hls-050191,qsg-p5274f3b8,qsg:p5274f3b8,ssrq:place020332,möglich,name
 hls-050195,ssrq-place010244,qsg:pafce2d6f,ssrq:place010244,möglich,name
@@ -8994,13 +9015,6 @@ qsg-p01173a91,ssrq-place012722,qsg:p01173a91,ssrq:place012722,möglich,name
 qsg-p01173a91,ssrq-place5000389,qsg:p01173a91,ssrq:place5000389,möglich,name
 qsg-p01173a91,ssrq-place5008688,qsg:p01173a91,ssrq:place5008688,möglich,name
 qsg-p01173a91,wikidata-Q99764637,qsg:p01173a91,sg:stadtasg-places-321,möglich,name
-qsg-p0143a5e2,ssrq-place032753,qsg:p0143a5e2,ssrq:place032753,möglich,name
-qsg-p0143a5e2,ssrq-place032761,qsg:p0143a5e2,ssrq:place032761,möglich,name
-qsg-p0143a5e2,ssrq-place5010518,qsg:p0143a5e2,ssrq:place5010518,möglich,name
-qsg-p0143a5e2,ssrq-place5010519,qsg:p0143a5e2,ssrq:place5010519,möglich,name
-qsg-p0143a5e2,thun-pl-7b2902c0,qsg:p0143a5e2,thun:pl-7b2902c0,möglich,name
-qsg-p01618093,ssrq-place007991,qsg:p01618093,ssrq:place007991,möglich,name
-qsg-p01618093,ssrq-place034148,qsg:p01618093,ssrq:place034148,möglich,name
 qsg-p019b12e4,ssrq-place034474,qsg:p019b12e4,ssrq:place034474,möglich,name
 qsg-p022284e6,ssrq-place028272,qsg:p022284e6,ssrq:place028272,wahrscheinlich,name+0.0 km
 qsg-p022284e6,ssrq-place5007549,qsg:p022284e6,ssrq:place5007549,möglich,name
@@ -9076,7 +9090,6 @@ qsg-p08bb0378,ssrq-place028249,qsg:p08bb0378,ssrq:place028249,möglich,name
 qsg-p0902e99b,ssrq-place020365,qsg:p0902e99b,ssrq:place020365,möglich,name
 qsg-p0906abd3,ssrq-place003635,qsg:p0906abd3,ssrq:place003635,möglich,name
 qsg-p091bbd1e,ssrq-place006354,qsg:p091bbd1e,ssrq:place006354,wahrscheinlich,name+0.0 km
-qsg-p096fae48,ssrq-place002907,qsg:p096fae48,ssrq:place002907,möglich,name
 qsg-p0a59c408,ssrq-place020727,qsg:p0a59c408,ssrq:place020727,möglich,name
 qsg-p0bdce383,ssrq-loc011058,kf:loc011058,qsg:p0bdce383,möglich,name
 qsg-p0bdce383,ssrq-loc012638,kf:loc012638,qsg:p0bdce383,möglich,name
@@ -9189,9 +9202,6 @@ qsg-p1a8d928f,ssrq-place011430,qsg:p1a8d928f,ssrq:place011430,möglich,name
 qsg-p1ab3e722,ssrq-place023430,qsg:p1ab3e722,ssrq:place023430,wahrscheinlich,name+0.0 km
 qsg-p1ab3e722,ssrq-place5000678,qsg:p1ab3e722,ssrq:place5000678,möglich,name
 qsg-p1ab3e722,thun-pl-e45d24ce,qsg:p1ab3e722,thun:pl-e45d24ce,wahrscheinlich,name+0.2 km
-qsg-p1b1c5070,ssrq-place028866,qsg:p1b1c5070,ssrq:place028866,möglich,name
-qsg-p1b1c5070,ssrq-place5000425,qsg:p1b1c5070,ssrq:place5000425,möglich,name
-qsg-p1b1c5070,ssrq-place5008164,qsg:p1b1c5070,ssrq:place5008164,möglich,name
 qsg-p1b21b32f,ssrq-place009547,qsg:p1b21b32f,ssrq:place009547,wahrscheinlich,name+0.0 km
 qsg-p1b34051d,ssrq-place018182,qsg:p1b34051d,ssrq:place018182,möglich,name
 qsg-p1b34051d,ssrq-place018221,qsg:p1b34051d,ssrq:place018221,möglich,name
@@ -9199,8 +9209,6 @@ qsg-p1b5a0483,ssrq-place005478,qsg:p1b5a0483,ssrq:place005478,möglich,name
 qsg-p1b76994c,ssrq-place007397,qsg:p1b76994c,ssrq:place007397,möglich,name
 qsg-p1b76994c,ssrq-place011979,qsg:p1b76994c,ssrq:place011979,wahrscheinlich,name+0.0 km
 qsg-p1b93343f,ssrq-place035287,qsg:p1b93343f,ssrq:place035287,möglich,name
-qsg-p1b99c702,ssrq-place026065,qsg:p1b99c702,ssrq:place026065,möglich,name
-qsg-p1b99c702,ssrq-place5012247,qsg:p1b99c702,ssrq:place5012247,möglich,name
 qsg-p1b9ca9bf,ssrq-place008675,qsg:p1b9ca9bf,ssrq:place008675,möglich,name
 qsg-p1bcc21ef,ssrq-place011366,qsg:p1bcc21ef,ssrq:place011366,möglich,name
 qsg-p1bcc21ef,ssrq-place012578,qsg:p1bcc21ef,ssrq:place012578,möglich,name
@@ -9281,7 +9289,6 @@ qsg-p23273d2d,ssrq-place011550,qsg:p23273d2d,ssrq:place011550,möglich,name
 qsg-p23273d2d,ssrq-place011552,qsg:p23273d2d,ssrq:place011552,möglich,name
 qsg-p23273d2d,ssrq-place034698,qsg:p23273d2d,ssrq:place034698,möglich,name
 qsg-p23350c6e,ssrq-place026072,qsg:p23350c6e,ssrq:place026072,möglich,name
-qsg-p2367e8e7,ssrq-place007819,qsg:p2367e8e7,ssrq:place007819,möglich,name
 qsg-p23b85c4d,ssrq-place5006590,qsg:p23b85c4d,ssrq:place5006590,möglich,name
 qsg-p245e7a04,ssrq-place025033,qsg:p245e7a04,ssrq:place025033,möglich,name
 qsg-p245e7a04,ssrq-place5007836,qsg:p245e7a04,ssrq:place5007836,möglich,name
@@ -9331,9 +9338,6 @@ qsg-p2b2a2201,ssrq-place030133,qsg:p2b2a2201,ssrq:place030133,möglich,name
 qsg-p2b3e8f05,ssrq-place009163,qsg:p2b3e8f05,ssrq:place009163,möglich,name
 qsg-p2b639978,ssrq-place017214,qsg:p2b639978,ssrq:place017214,möglich,name
 qsg-p2b639978,ssrq-place5010555,qsg:p2b639978,ssrq:place5010555,möglich,name
-qsg-p2b68331d,ssrq-place003761,qsg:p2b68331d,ssrq:place003761,möglich,name
-qsg-p2b68331d,ssrq-place003777,qsg:p2b68331d,ssrq:place003777,möglich,name
-qsg-p2b68331d,thun-pl-568d6257,qsg:p2b68331d,thun:pl-568d6257,möglich,name
 qsg-p2b764134,ssrq-place016237,qsg:p2b764134,ssrq:place016237,möglich,name
 qsg-p2b764134,ssrq-place016284,qsg:p2b764134,ssrq:place016284,möglich,name
 qsg-p2b764134,ssrq-place5000486,qsg:p2b764134,ssrq:place5000486,möglich,name
@@ -9393,8 +9397,6 @@ qsg-p31684494,ssrq-place5013101,qsg:p31684494,ssrq:place5013101,möglich,name
 qsg-p3196b077,ssrq-place000805,qsg:p3196b077,ssrq:place000805,möglich,name
 qsg-p31f8e026,ssrq-place023016,qsg:p31f8e026,ssrq:place023016,möglich,name
 qsg-p31f8e026,ssrq-place5008462,qsg:p31f8e026,ssrq:place5008462,möglich,name
-qsg-p326751d0,ssrq-loc012984,kf:loc012984,qsg:p326751d0,möglich,name
-qsg-p326751d0,ssrq-place010292,qsg:p326751d0,ssrq:place010292,möglich,name
 qsg-p327d0b19,ssrq-loc016084,qsg:p327d0b19,sg:stadtasg-places-193,wahrscheinlich,name+1.0 km
 qsg-p327d0b19,ssrq-place026047,qsg:p327d0b19,ssrq:place026047,wahrscheinlich,name+0.0 km
 qsg-p327f98eb,ssrq-place015787,qsg:p327f98eb,ssrq:place015787,möglich,name
@@ -9466,18 +9468,6 @@ qsg-p38f0a712,ssrq-place032641,qsg:p38f0a712,ssrq:place032641,möglich,name
 qsg-p38f0a712,ssrq-place037830,qsg:p38f0a712,ssrq:place037830,möglich,name
 qsg-p38f0a712,ssrq-place037832,qsg:p38f0a712,ssrq:place037832,möglich,name
 qsg-p38f0a712,ssrq-place5008717,qsg:p38f0a712,ssrq:place5008717,möglich,name
-qsg-p38f0d656,ssrq-place022415,qsg:p38f0d656,ssrq:place022415,möglich,name
-qsg-p38f0d656,ssrq-place022418,qsg:p38f0d656,ssrq:place022418,möglich,name
-qsg-p38f0d656,ssrq-place022588,qsg:p38f0d656,ssrq:place022588,möglich,name
-qsg-p38f0d656,ssrq-place022592,qsg:p38f0d656,ssrq:place022592,möglich,name
-qsg-p38f0d656,ssrq-place022601,qsg:p38f0d656,ssrq:place022601,möglich,name
-qsg-p38f0d656,ssrq-place022620,qsg:p38f0d656,ssrq:place022620,möglich,name
-qsg-p38f0d656,ssrq-place022632,qsg:p38f0d656,ssrq:place022632,möglich,name
-qsg-p38f0d656,ssrq-place036274,qsg:p38f0d656,ssrq:place036274,möglich,name
-qsg-p38f0d656,ssrq-place5000650,qsg:p38f0d656,ssrq:place5000650,möglich,name
-qsg-p38f0d656,ssrq-place5007128,qsg:p38f0d656,ssrq:place5007128,möglich,name
-qsg-p38f0d656,ssrq-place5008199,qsg:p38f0d656,ssrq:place5008199,möglich,name
-qsg-p38f0d656,thun-pl-fb2034b4,qsg:p38f0d656,thun:pl-fb2034b4,möglich,name
 qsg-p39425b35,ssrq-place017639,qsg:p39425b35,ssrq:place017639,möglich,name
 qsg-p39425b35,ssrq-place017642,qsg:p39425b35,ssrq:place017642,möglich,name
 qsg-p39425b35,ssrq-place5006978,qsg:p39425b35,ssrq:place5006978,möglich,name
@@ -9487,8 +9477,6 @@ qsg-p396f8137,ssrq-place027000,qsg:p396f8137,ssrq:place027000,möglich,name
 qsg-p396f8137,ssrq-place027002,qsg:p396f8137,ssrq:place027002,möglich,name
 qsg-p396f8137,ssrq-place027003,qsg:p396f8137,ssrq:place027003,möglich,name
 qsg-p39743519,ssrq-place001359,qsg:p39743519,ssrq:place001359,möglich,name
-qsg-p3a27070e,ssrq-place033081,qsg:p3a27070e,ssrq:place033081,möglich,name
-qsg-p3a27070e,ssrq-place5011570,qsg:p3a27070e,ssrq:place5011570,möglich,name
 qsg-p3abf6b6d,ssrq-place5007900,qsg:p3abf6b6d,ssrq:place5007900,möglich,name
 qsg-p3ac754d3,ssrq-place010352,qsg:p3ac754d3,ssrq:place010352,wahrscheinlich,name+0.0 km
 qsg-p3ac754d3,ssrq-place5006173,qsg:p3ac754d3,ssrq:place5006173,möglich,name
@@ -9637,9 +9625,6 @@ qsg-p48213ed5,ssrq-place018749,qsg:p48213ed5,ssrq:place018749,möglich,name
 qsg-p48284274,ssrq-place031369,qsg:p48284274,ssrq:place031369,möglich,name
 qsg-p48284274,ssrq-place032467,qsg:p48284274,ssrq:place032467,möglich,name
 qsg-p48284274,ssrq-place5008099,qsg:p48284274,ssrq:place5008099,möglich,name
-qsg-p48413b89,ssrq-place027107,qsg:p48413b89,ssrq:place027107,möglich,name
-qsg-p48413b89,ssrq-place027112,qsg:p48413b89,ssrq:place027112,möglich,name
-qsg-p48413b89,ssrq-place5007335,qsg:p48413b89,ssrq:place5007335,möglich,name
 qsg-p48509b78,ssrq-place025465,qsg:p48509b78,ssrq:place025465,möglich,name
 qsg-p48509b78,ssrq-place025496,qsg:p48509b78,ssrq:place025496,möglich,name
 qsg-p48871de0,ssrq-place029676,qsg:p48871de0,ssrq:place029676,möglich,name
@@ -10068,8 +10053,6 @@ qsg-p741b88bc,ssrq-place5012284,qsg:p741b88bc,ssrq:place5012284,möglich,name
 qsg-p753440b1,ssrq-place5008023,qsg:p753440b1,ssrq:place5008023,möglich,name
 qsg-p758ec908,thun-pl-8dbb55a1,qsg:p758ec908,thun:pl-8dbb55a1,möglich,name
 qsg-p75b18b40,ssrq-place008145,qsg:p75b18b40,ssrq:place008145,möglich,name
-qsg-p75e0b3b4,ssrq-place017725,qsg:p75e0b3b4,ssrq:place017725,möglich,name
-qsg-p75e0b3b4,ssrq-place017851,qsg:p75e0b3b4,ssrq:place017851,möglich,name
 qsg-p75ee2427,ssrq-place017080,qsg:p75ee2427,ssrq:place017080,möglich,name
 qsg-p761316e8,ssrq-place002321,qsg:p761316e8,ssrq:place002321,möglich,name
 qsg-p761316e8,ssrq-place002322,qsg:p761316e8,ssrq:place002322,möglich,name
@@ -10097,13 +10080,6 @@ qsg-p79095a21,ssrq-place005828,qsg:p79095a21,ssrq:place005828,möglich,name
 qsg-p792242a6,ssrq-place020690,qsg:p792242a6,ssrq:place020690,möglich,name
 qsg-p79709b59,ssrq-place020521,qsg:p79709b59,ssrq:place020521,möglich,name
 qsg-p79709b59,ssrq-place020528,qsg:p79709b59,ssrq:place020528,möglich,name
-qsg-p7970ee9b,ssrq-loc009770,kf:loc009770,qsg:p7970ee9b,möglich,name
-qsg-p7970ee9b,ssrq-loc013269,kf:loc013269,qsg:p7970ee9b,möglich,name
-qsg-p7970ee9b,ssrq-place016929,qsg:p7970ee9b,ssrq:place016929,möglich,name
-qsg-p7970ee9b,ssrq-place027096,qsg:p7970ee9b,ssrq:place027096,möglich,name
-qsg-p7970ee9b,ssrq-place029189,qsg:p7970ee9b,ssrq:place029189,möglich,name
-qsg-p7970ee9b,ssrq-place036959,qsg:p7970ee9b,ssrq:place036959,möglich,name
-qsg-p7970ee9b,ssrq-place5013476,qsg:p7970ee9b,ssrq:place5013476,möglich,name
 qsg-p799e3b7f,ssrq-place012433,qsg:p799e3b7f,ssrq:place012433,möglich,name
 qsg-p799e3b7f,ssrq-place012471,qsg:p799e3b7f,ssrq:place012471,möglich,name
 qsg-p799e3b7f,ssrq-place012927,qsg:p799e3b7f,ssrq:place012927,möglich,name
@@ -10147,8 +10123,6 @@ qsg-p7df55227,ssrq-place022596,qsg:p7df55227,ssrq:place022596,wahrscheinlich,nam
 qsg-p7df55227,ssrq-place5001074,qsg:p7df55227,ssrq:place5001074,wahrscheinlich,name+0.0 km
 qsg-p7e8fc716,ssrq-place016591,qsg:p7e8fc716,ssrq:place016591,möglich,name
 qsg-p7e8fc716,ssrq-place016602,qsg:p7e8fc716,ssrq:place016602,möglich,name
-qsg-p7ea3183a,ssrq-place5007618,qsg:p7ea3183a,ssrq:place5007618,möglich,name
-qsg-p7ea3183a,ssrq-place5013004,qsg:p7ea3183a,ssrq:place5013004,möglich,name
 qsg-p7f39e887,ssrq-place5007940,qsg:p7f39e887,ssrq:place5007940,möglich,name
 qsg-p7f655db1,ssrq-place014172,qsg:p7f655db1,ssrq:place014172,möglich,name
 qsg-p7f7a2c9a,ssrq-place029393,qsg:p7f7a2c9a,ssrq:place029393,möglich,name
@@ -10176,9 +10150,6 @@ qsg-p82be15b8,ssrq-place029515,qsg:p82be15b8,ssrq:place029515,möglich,name
 qsg-p82be15b8,ssrq-place035850,qsg:p82be15b8,ssrq:place035850,möglich,name
 qsg-p82c5d7c4,ssrq-place032720,qsg:p82c5d7c4,ssrq:place032720,möglich,name
 qsg-p82c5d7c4,ssrq-place032801,qsg:p82c5d7c4,ssrq:place032801,möglich,name
-qsg-p832cfa48,ssrq-place001180,qsg:p832cfa48,ssrq:place001180,möglich,name
-qsg-p832cfa48,ssrq-place001189,qsg:p832cfa48,ssrq:place001189,möglich,name
-qsg-p832cfa48,ssrq-place5006306,qsg:p832cfa48,ssrq:place5006306,möglich,name
 qsg-p833b28b6,ssrq-place005976,qsg:p833b28b6,ssrq:place005976,möglich,name
 qsg-p833b28b6,ssrq-place005977,qsg:p833b28b6,ssrq:place005977,möglich,name
 qsg-p837d153f,ssrq-place008454,qsg:p837d153f,ssrq:place008454,möglich,name
@@ -10207,7 +10178,6 @@ qsg-p8567552b,ssrq-place5013195,qsg:p8567552b,ssrq:place5013195,möglich,name
 qsg-p8568dfc9,ssrq-place022575,qsg:p8568dfc9,ssrq:place022575,wahrscheinlich,name+0.0 km
 qsg-p8568dfc9,ssrq-place5007139,qsg:p8568dfc9,ssrq:place5007139,möglich,name
 qsg-p860de880,ssrq-place022628,qsg:p860de880,ssrq:place022628,möglich,name
-qsg-p8612d78d,ssrq-place018984,qsg:p8612d78d,ssrq:place018984,möglich,name
 qsg-p864a4d89,ssrq-place026984,qsg:p864a4d89,ssrq:place026984,wahrscheinlich,name+0.0 km
 qsg-p864a4d89,ssrq-place5007328,qsg:p864a4d89,ssrq:place5007328,möglich,name
 qsg-p864a4d89,ssrq-place5011165,qsg:p864a4d89,ssrq:place5011165,möglich,name
@@ -10281,9 +10251,6 @@ qsg-p8dacc90f,ssrq-place009328,qsg:p8dacc90f,ssrq:place009328,möglich,name
 qsg-p8dacc90f,ssrq-place009330,qsg:p8dacc90f,ssrq:place009330,möglich,name
 qsg-p8dacc90f,ssrq-place5007849,qsg:p8dacc90f,ssrq:place5007849,möglich,name
 qsg-p8dacc90f,ssrq-place5012105,qsg:p8dacc90f,ssrq:place5012105,möglich,name
-qsg-p8db5a3a5,ssrq-place015397,qsg:p8db5a3a5,ssrq:place015397,möglich,name
-qsg-p8db5a3a5,ssrq-place015814,qsg:p8db5a3a5,ssrq:place015814,möglich,name
-qsg-p8db5a3a5,ssrq-place5007792,qsg:p8db5a3a5,ssrq:place5007792,möglich,name
 qsg-p8db6a3f2,ssrq-place022596,qsg:p8db6a3f2,ssrq:place022596,wahrscheinlich,name+0.0 km
 qsg-p8db6a3f2,ssrq-place5000981,qsg:p8db6a3f2,ssrq:place5000981,möglich,name
 qsg-p8db6a3f2,ssrq-place5001074,qsg:p8db6a3f2,ssrq:place5001074,wahrscheinlich,name+0.0 km
@@ -10851,14 +10818,6 @@ qsg-pc34873cb,ssrq-place019979,qsg:pc34873cb,ssrq:place019979,möglich,name
 qsg-pc3c6a1ab,ssrq-place006468,qsg:pc3c6a1ab,ssrq:place006468,möglich,name
 qsg-pc3c6a1ab,ssrq-place015804,qsg:pc3c6a1ab,ssrq:place015804,möglich,name
 qsg-pc3c6a1ab,ssrq-place5007805,qsg:pc3c6a1ab,ssrq:place5007805,möglich,name
-qsg-pc3d1d0e8,ssrq-place019138,qsg:pc3d1d0e8,ssrq:place019138,möglich,name
-qsg-pc3d1d0e8,ssrq-place019140,qsg:pc3d1d0e8,ssrq:place019140,möglich,name
-qsg-pc3d1d0e8,ssrq-place019146,qsg:pc3d1d0e8,ssrq:place019146,möglich,name
-qsg-pc3d1d0e8,ssrq-place019147,qsg:pc3d1d0e8,ssrq:place019147,möglich,name
-qsg-pc3d1d0e8,ssrq-place019154,qsg:pc3d1d0e8,ssrq:place019154,möglich,name
-qsg-pc3d1d0e8,ssrq-place019694,qsg:pc3d1d0e8,ssrq:place019694,möglich,name
-qsg-pc3d1d0e8,ssrq-place5013176,qsg:pc3d1d0e8,ssrq:place5013176,möglich,name
-qsg-pc3d1d0e8,thun-pl-229a1836,qsg:pc3d1d0e8,thun:pl-229a1836,möglich,name
 qsg-pc3e36e91,ssrq-place017714,qsg:pc3e36e91,ssrq:place017714,möglich,name
 qsg-pc4169d69,ssrq-place006571,qsg:pc4169d69,ssrq:place006571,möglich,name
 qsg-pc4169d69,ssrq-place006614,qsg:pc4169d69,ssrq:place006614,möglich,name
@@ -11026,11 +10985,6 @@ qsg-pd5888a3d,ssrq-place5012230,qsg:pd5888a3d,ssrq:place5012230,möglich,name
 qsg-pd5888a3d,ssrq-place5013183,qsg:pd5888a3d,ssrq:place5013183,möglich,name
 qsg-pd5888a3d,ssrq-place5013184,qsg:pd5888a3d,ssrq:place5013184,möglich,name
 qsg-pd61e4081,ssrq-place020156,qsg:pd61e4081,ssrq:place020156,möglich,name
-qsg-pd625f86e,ssrq-place010629,qsg:pd625f86e,ssrq:place010629,möglich,name
-qsg-pd625f86e,ssrq-place010630,qsg:pd625f86e,ssrq:place010630,möglich,name
-qsg-pd625f86e,ssrq-place010631,qsg:pd625f86e,ssrq:place010631,möglich,name
-qsg-pd625f86e,ssrq-place010634,qsg:pd625f86e,ssrq:place010634,möglich,name
-qsg-pd625f86e,thun-pl-46acaf36,qsg:pd625f86e,thun:pl-46acaf36,möglich,name
 qsg-pd64fdf81,ssrq-place022782,qsg:pd64fdf81,ssrq:place022782,möglich,name
 qsg-pd67ef984,ssrq-place001114,qsg:pd67ef984,ssrq:place001114,möglich,name
 qsg-pd67ef984,ssrq-place002855,qsg:pd67ef984,ssrq:place002855,möglich,name
@@ -11058,11 +11012,6 @@ qsg-pd67ef984,ssrq-place035157,qsg:pd67ef984,ssrq:place035157,möglich,name
 qsg-pd67ef984,ssrq-place5000015,qsg:pd67ef984,ssrq:place5000015,möglich,name
 qsg-pd67ef984,ssrq-place5008959,qsg:pd67ef984,ssrq:place5008959,möglich,name
 qsg-pd67ef984,ssrq-place5010398,qsg:pd67ef984,ssrq:place5010398,möglich,name
-qsg-pd6b21709,ssrq-place001886,qsg:pd6b21709,ssrq:place001886,möglich,name
-qsg-pd6b21709,ssrq-place002337,qsg:pd6b21709,ssrq:place002337,möglich,name
-qsg-pd6b21709,ssrq-place002348,qsg:pd6b21709,ssrq:place002348,möglich,name
-qsg-pd6b21709,ssrq-place5005575,qsg:pd6b21709,ssrq:place5005575,möglich,name
-qsg-pd6b21709,thun-pl-83115126,qsg:pd6b21709,thun:pl-83115126,möglich,name
 qsg-pd6b68a98,ssrq-place014382,qsg:pd6b68a98,ssrq:place014382,möglich,name
 qsg-pd6b6ef42,ssrq-place016635,qsg:pd6b6ef42,ssrq:place016635,möglich,name
 qsg-pd76a7632,ssrq-place020839,qsg:pd76a7632,ssrq:place020839,möglich,name
@@ -11149,8 +11098,6 @@ qsg-pe2371e30,ssrq-place034361,qsg:pe2371e30,ssrq:place034361,möglich,name
 qsg-pe2371e30,ssrq-place5012115,qsg:pe2371e30,ssrq:place5012115,möglich,name
 qsg-pe26230ad,ssrq-place014001,qsg:pe26230ad,ssrq:place014001,möglich,name
 qsg-pe26230ad,ssrq-place014003,qsg:pe26230ad,ssrq:place014003,möglich,name
-qsg-pe2b027b2,ssrq-place5008714,qsg:pe2b027b2,ssrq:place5008714,möglich,name
-qsg-pe2b027b2,ssrq-place5009859,qsg:pe2b027b2,ssrq:place5009859,möglich,name
 qsg-pe3197784,ssrq-place019993,qsg:pe3197784,ssrq:place019993,möglich,name
 qsg-pe3197784,ssrq-place029878,qsg:pe3197784,ssrq:place029878,möglich,name
 qsg-pe3197784,ssrq-place5000120,qsg:pe3197784,ssrq:place5000120,möglich,name
@@ -11288,8 +11235,6 @@ qsg-pee8624e4,ssrq-place033631,qsg:pee8624e4,ssrq:place033631,möglich,name
 qsg-peeb1efc7,ssrq-place032389,qsg:peeb1efc7,ssrq:place032389,möglich,name
 qsg-peeb1efc7,ssrq-place032401,qsg:peeb1efc7,ssrq:place032401,möglich,name
 qsg-peeb1efc7,thun-pl-3ef296e8,qsg:peeb1efc7,thun:pl-3ef296e8,möglich,name
-qsg-pef35411a,ssrq-place5006434,qsg:pef35411a,ssrq:place5006434,möglich,name
-qsg-pef35411a,ssrq-place5013134,qsg:pef35411a,ssrq:place5013134,möglich,name
 qsg-pef8c5598,ssrq-place5006590,qsg:pef8c5598,ssrq:place5006590,möglich,name
 qsg-pefe7d3df,ssrq-place020201,qsg:pefe7d3df,ssrq:place020201,möglich,name
 qsg-pefee3bb9,ssrq-place003810,qsg:pefee3bb9,ssrq:place003810,möglich,name
@@ -12006,6 +11951,7 @@ ssrq-loc012975,ssrq-place5008529,kf:loc012975,ssrq:place5008529,möglich,name
 ssrq-loc012975,ssrq-place5008540,kf:loc012975,ssrq:place5008540,möglich,name
 ssrq-loc012975,ssrq-place5008554,kf:loc012975,ssrq:place5008554,möglich,name
 ssrq-loc012984,ssrq-place010292,kf:loc012984,ssrq:place010292,möglich,name
+ssrq-loc012984,wikidata-Q12900180,kf:loc012984,qsg:p326751d0,möglich,name
 ssrq-loc012989,ssrq-place023981,kf:loc012989,ssrq:place023981,möglich,name
 ssrq-loc012989,ssrq-place023988,kf:loc012989,ssrq:place023988,möglich,name
 ssrq-loc012989,ssrq-place023993,kf:loc012989,ssrq:place023993,möglich,name
@@ -12355,6 +12301,8 @@ ssrq-place001162,thun-pl-b80afda2,ssrq:place001162,thun:pl-b80afda2,möglich,nam
 ssrq-place001164,thun-pl-b80afda2,ssrq:place001164,thun:pl-b80afda2,möglich,name
 ssrq-place001165,thun-pl-b80afda2,ssrq:place001165,thun:pl-b80afda2,möglich,name
 ssrq-place001170,thun-pl-b80afda2,ssrq:place001170,thun:pl-b80afda2,möglich,name
+ssrq-place001180,wikidata-Q17189229,qsg:p832cfa48,ssrq:place001180,möglich,name
+ssrq-place001189,wikidata-Q17189229,qsg:p832cfa48,ssrq:place001189,möglich,name
 ssrq-place001224,thun-pl-74655921,ssrq:place001224,thun:pl-74655921,möglich,name
 ssrq-place001255,thun-pl-9c2996da,ssrq:place001255,thun:pl-9c2996da,möglich,name
 ssrq-place001281,wikidata-Q13696,qsg:pc66afd2d,ssrq:place001281,möglich,name
@@ -12476,6 +12424,7 @@ ssrq-place007904,thun-pl-3e6ff3d1,ssrq:place007904,thun:pl-3e6ff3d1,möglich,nam
 ssrq-place007968,thun-pl-6800e715,ssrq:place007968,thun:pl-6800e715,möglich,name
 ssrq-place007968,wikidata-Q13696,qsg:nc06cd13d,ssrq:place007968,möglich,name
 ssrq-place007980,thun-pl-e4c55a30,ssrq:place007980,thun:pl-e4c55a30,wahrscheinlich,name+0.1 km
+ssrq-place007991,wikidata-Q16656,qsg:p01618093,ssrq:place007991,möglich,name
 ssrq-place008209,thun-pl-9f0b5ec0,ssrq:place008209,thun:pl-9f0b5ec0,möglich,name
 ssrq-place008245,thun-pl-8193d621,ssrq:place008245,thun:pl-8193d621,möglich,name
 ssrq-place008391,wikidata-Q141780612,qsg:p67a80b27,ssrq:place008391,möglich,name
@@ -12520,6 +12469,7 @@ ssrq-place010044,thun-pl-24219e94,ssrq:place010044,thun:pl-24219e94,möglich,nam
 ssrq-place010046,thun-pl-24219e94,ssrq:place010046,thun:pl-24219e94,möglich,name+6 km
 ssrq-place010048,thun-pl-24219e94,ssrq:place010048,thun:pl-24219e94,möglich,name
 ssrq-place010048,thun-pl-399b90b2,ssrq:place010048,thun:pl-399b90b2,möglich,name
+ssrq-place010292,wikidata-Q12900180,qsg:p326751d0,ssrq:place010292,möglich,name
 ssrq-place010338,thun-pl-b80afda2,ssrq:place010338,thun:pl-b80afda2,möglich,name
 ssrq-place010485,wikidata-Q23319,qsg:p60a14026,ssrq:place010485,möglich,name
 ssrq-place010528,thun-pl-25aa8ee0,ssrq:place010528,thun:pl-25aa8ee0,möglich,name+3 km
@@ -12688,12 +12638,17 @@ ssrq-place018801,thun-pl-2c34c3ca,ssrq:place018801,thun:pl-2c34c3ca,möglich,nam
 ssrq-place018801,thun-pl-4c942095,ssrq:place018801,thun:pl-4c942095,wahrscheinlich,name+0.0 km
 ssrq-place018805,thun-pl-4c942095,ssrq:place018805,thun:pl-4c942095,wahrscheinlich,name+0.0 km
 ssrq-place018900,thun-pl-346d7c31,ssrq:place018900,thun:pl-346d7c31,möglich,name
+ssrq-place018984,wikidata-Q1673,qsg:p8612d78d,ssrq:place018984,möglich,name
 ssrq-place019138,thun-pl-4f137765,ssrq:place019138,thun:pl-4f137765,möglich,name
 ssrq-place019140,thun-pl-4f137765,ssrq:place019140,thun:pl-4f137765,möglich,name
+ssrq-place019140,wikidata-Q509783,qsg:pc3d1d0e8,ssrq:place019140,wahrscheinlich,name+0.0 km
 ssrq-place019146,thun-pl-229a1836,ssrq:place019146,thun:pl-229a1836,möglich,name
+ssrq-place019146,wikidata-Q509783,qsg:pc3d1d0e8,ssrq:place019146,möglich,name
 ssrq-place019147,thun-pl-229a1836,ssrq:place019147,thun:pl-229a1836,möglich,name
+ssrq-place019147,wikidata-Q509783,qsg:pc3d1d0e8,ssrq:place019147,möglich,name
 ssrq-place019152,thun-pl-229a1836,ssrq:place019152,thun:pl-229a1836,möglich,name
 ssrq-place019154,thun-pl-229a1836,ssrq:place019154,thun:pl-229a1836,möglich,name
+ssrq-place019154,wikidata-Q509783,qsg:pc3d1d0e8,ssrq:place019154,möglich,name
 ssrq-place019165,thun-pl-7ad21dba,ssrq:place019165,thun:pl-7ad21dba,möglich,name+3 km
 ssrq-place019231,thun-pl-131c984a,ssrq:place019231,thun:pl-131c984a,wahrscheinlich,name+0.0 km
 ssrq-place019236,thun-pl-131c984a,ssrq:place019236,thun:pl-131c984a,möglich,name
@@ -12704,6 +12659,7 @@ ssrq-place019649,wikidata-Q141709964,qsg:pf9141344,ssrq:place019649,wahrscheinli
 ssrq-place019658,thun-pl-051ea4e3,ssrq:place019658,thun:pl-051ea4e3,wahrscheinlich,name+0.6 km
 ssrq-place019658,wikidata-Q169276,qsg:pb7823d1e,ssrq:place019658,möglich,name
 ssrq-place019694,thun-pl-229a1836,ssrq:place019694,thun:pl-229a1836,möglich,name
+ssrq-place019694,wikidata-Q509783,qsg:pc3d1d0e8,ssrq:place019694,möglich,name
 ssrq-place019716,wikidata-Q700907,qsg:pa1fbb686,ssrq:place019716,wahrscheinlich,name+0.0 km
 ssrq-place019807,thun-pl-6dd62732,ssrq:place019807,thun:pl-6dd62732,möglich,name
 ssrq-place019826,thun-pl-0d0ce3ab,ssrq:place019826,thun:pl-0d0ce3ab,wahrscheinlich,name+0.6 km
@@ -12802,6 +12758,7 @@ ssrq-place026058,thun-pl-fa02920c,ssrq:place026058,thun:pl-fa02920c,möglich,nam
 ssrq-place026059,thun-pl-571ff60e,ssrq:place026059,thun:pl-571ff60e,wahrscheinlich,name+0.0 km
 ssrq-place026059,thun-pl-cbed8645,ssrq:place026059,thun:pl-cbed8645,wahrscheinlich,name+0.0 km
 ssrq-place026059,thun-pl-fa02920c,ssrq:place026059,thun:pl-fa02920c,wahrscheinlich,name+0.0 km
+ssrq-place026065,wikidata-Q370104,qsg:p1b99c702,ssrq:place026065,möglich,name
 ssrq-place026112,thun-pl-df48f56f,ssrq:place026112,thun:pl-df48f56f,möglich,name
 ssrq-place026137,thun-pl-ab8abc28,ssrq:place026137,thun:pl-ab8abc28,möglich,name
 ssrq-place026144,thun-pl-58f7987e,ssrq:place026144,thun:pl-58f7987e,möglich,name
@@ -13006,6 +12963,7 @@ ssrq-place034037,thun-pl-f87d7035,ssrq:place034037,thun:pl-f87d7035,möglich,nam
 ssrq-place034107,thun-pl-d2f48999,ssrq:place034107,thun:pl-d2f48999,möglich,name
 ssrq-place034127,thun-pl-b80afda2,ssrq:place034127,thun:pl-b80afda2,möglich,name
 ssrq-place034142,wikidata-Q13696,qsg:pc66afd2d,ssrq:place034142,möglich,name
+ssrq-place034148,wikidata-Q16656,qsg:p01618093,ssrq:place034148,möglich,name
 ssrq-place034157,thun-pl-e4025700,ssrq:place034157,thun:pl-e4025700,möglich,name
 ssrq-place034179,thun-pl-00efca28,ssrq:place034179,thun:pl-00efca28,möglich,name
 ssrq-place034183,thun-pl-9f0b5ec0,ssrq:place034183,thun:pl-9f0b5ec0,wahrscheinlich,name+0.0 km
@@ -13241,7 +13199,9 @@ ssrq-place5006039,thun-pl-24219e94,ssrq:place5006039,thun:pl-24219e94,möglich,n
 ssrq-place5006081,thun-pl-505ce844,ssrq:place5006081,thun:pl-505ce844,möglich,name
 ssrq-place5006150,thun-pl-8193d621,ssrq:place5006150,thun:pl-8193d621,möglich,name
 ssrq-place5006192,thun-pl-bde0c497,ssrq:place5006192,thun:pl-bde0c497,wahrscheinlich,name+0.1 km
+ssrq-place5006306,wikidata-Q17189229,qsg:p832cfa48,ssrq:place5006306,möglich,name
 ssrq-place5006348,thun-pl-58f7987e,ssrq:place5006348,thun:pl-58f7987e,möglich,name
+ssrq-place5006434,wikidata-Q252848,qsg:pef35411a,ssrq:place5006434,möglich,name
 ssrq-place5006531,thun-pl-c8d4c292,ssrq:place5006531,thun:pl-c8d4c292,möglich,name
 ssrq-place5006540,thun-pl-c1a2a723,ssrq:place5006540,thun:pl-c1a2a723,möglich,name
 ssrq-place5006564,thun-pl-37c2d895,ssrq:place5006564,thun:pl-37c2d895,möglich,name
@@ -13359,6 +13319,7 @@ ssrq-place5011573,thun-pl-f6411429,ssrq:place5011573,thun:pl-f6411429,möglich,n
 ssrq-place5011652,thun-pl-a3005da9,ssrq:place5011652,thun:pl-a3005da9,möglich,name
 ssrq-place5011718,thun-pl-79e9f20e,ssrq:place5011718,thun:pl-79e9f20e,möglich,name
 ssrq-place5012230,thun-pl-a77018e2,ssrq:place5012230,thun:pl-a77018e2,möglich,name
+ssrq-place5012247,wikidata-Q370104,qsg:p1b99c702,ssrq:place5012247,möglich,name
 ssrq-place5012251,wikidata-Q145008,qsg:p19b772d4,ssrq:place5012251,wahrscheinlich,name+0.0 km
 ssrq-place5012459,thun-pl-ffe1e88c,ssrq:place5012459,thun:pl-ffe1e88c,möglich,name
 ssrq-place5012700,thun-pl-68f54c69,ssrq:place5012700,thun:pl-68f54c69,möglich,name
@@ -13371,7 +13332,9 @@ ssrq-place5013008,thun-pl-7daf3c10,ssrq:place5013008,thun:pl-7daf3c10,möglich,n
 ssrq-place5013066,wikidata-Q13696,qsg:pc66afd2d,ssrq:place5013066,möglich,name
 ssrq-place5013124,wikidata-Q217196,qsg:nd2a2cac0,ssrq:place5013124,möglich,name
 ssrq-place5013125,wikidata-Q5705,qsg:n36b497d9,ssrq:place5013125,möglich,name
+ssrq-place5013134,wikidata-Q252848,qsg:pef35411a,ssrq:place5013134,möglich,name
 ssrq-place5013176,thun-pl-229a1836,ssrq:place5013176,thun:pl-229a1836,möglich,name
+ssrq-place5013176,wikidata-Q509783,qsg:pc3d1d0e8,ssrq:place5013176,möglich,name
 ssrq-place5013182,wikidata-Q505967,qsg:p28b62e3c,ssrq:place5013182,wahrscheinlich,name+0.0 km
 ssrq-place5013802,thun-pl-817550d2,ssrq:place5013802,thun:pl-817550d2,möglich,name
 thun-pl-2a96136c,wikidata-Q11812551,qsg:n071a6366,thun:pl-2a96136c,möglich,name
