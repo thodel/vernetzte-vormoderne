@@ -1,0 +1,32 @@
+Konkordanz der ungelesenen Siglen – Verweisnetz (SSRQ, QW, QSG, EA)
+Stand: 18.12.2026. Erzeugt aus den Texten aller vier Editionen; erfasst sind Stellen der Form «Sigle + Band/Seite/Nr.», die keiner der bestehenden Leser (vv/refs/read.py) als Verweis erkennt und die nicht schon verlinkt sind.
+Ziel: die oft zitierten Werke und Bestände auflösen und, wo ein Digitalisat besteht, als Verweisziel aufbereiten.
+
+Blätter
+  Siglen – eine Zeile je Sigle (mindestens 3 Stellen), nach Häufigkeit. Gleich geschriebene Siglen sind zusammengefasst, auch wenn sie in verschiedenen Bänden Verschiedenes bedeuten (dann «gilt für Bände» ausfüllen oder das Blatt «Nach Band» benützen).
+  Nach Band – dieselben Siglen, aufgeteilt nach zitierendem Band, mit der Auflösung aus dem Abkürzungs- oder Literaturverzeichnis dieses Bandes, soweit gefunden.
+  Alle Siglen, auch die mit 1–2 Stellen, stehen in docs/siglen-alle.tsv.
+
+Spalten, automatisch
+  Sigle / Varianten – häufigste Schreibung und weitere Schreibungen derselben Sigle.
+  Archiv/Ort davor – steht unmittelbar davor ein Archiv («Staatsarchiv Zürich.», «K. A. Solothurn:»), gehört die Sigle zu diesem Archiv.
+  Stellen / Stücke / Bände / Editionen / Hauptbände – wie oft, in wie vielen Stücken und Bänden, in welchen Editionen.
+  Kategorie (Vorschlag) – grobe Einteilung nach der Form: Archiv/Handschrift, Druck/Literatur, Kurztitel (Autor), intern, unklar.
+  Auflösung (Vorschlag) / Quelle des Vorschlags – aus dem gedruckten Abkürzungs- oder Literaturverzeichnis eines zitierenden Bandes (Band und PDF-Seite angegeben), sonst aus config/werke.tsv oder der QW-Siglenliste. Vorschläge sind maschinell gefunden und zu prüfen.
+  Vorschläge abweichend – Zahl weiterer, anderer Auflösungen in anderen Bänden: Hinweis auf mehrdeutige Siglen.
+  Bekanntes Werk – die Sigle passt auf ein Werk, das das Verweisnetz schon kennt (dann fehlt meist nur eine Zitierform im Leser).
+  Zitierform – die Locatoren mit Ziffern als 9, zeigt, wie zitiert wird (Band römisch, Seite, Nr.).
+  Beispiel 1–3 / Link 1–3 – Zufallsbeispiele mit Kontext; die Fundstelle ist in ⟦ ⟧ gesetzt.
+
+Spalten zum Ausfüllen (gelb)
+  Auflösung – vollständiger Titel bzw. Bestand.
+  Art – Edition, Regesten, Literatur, Zeitschrift, Chronik, Lexikon/Atlas, Archivbestand, Handschrift, intern, kein Siglum, unklar.
+  gilt für Bände – leer = überall; sonst die Bände, für die die Auflösung gilt (z. B. «ZH_NF_I_1_1»).
+  Digitalisat (URL) / Plattform – z. B. e-rara, e-manuscripta, e-periodica, archive.org, MGH, Archivkatalog.
+  Zielschema – wie aus Band/Seite/Nr. eine Adresse wird (z. B. «Bd. röm. → ID, Seite → #page=»).
+  Priorität – 1 = zuerst aufbereiten.
+
+Hinweise
+  Nicht erfasst: Verweise, die das Netz schon liest (SSRQ, QW, QSG, EA, die Werke in config/werke.tsv in ihren bekannten Formen), Register-, Glossar- und Verzeichnisstücke, Datumsangaben, Kolumnentitel und Zählungen.
+  Die Erkennung ist eine Heuristik: es bleiben falsche Siglen (Satzenden, Wörter vor Zahlen) und es fehlen Siglen ohne Locator. «kein Siglum» markieren genügt.
+  Texte aus e-periodica sind nicht berücksichtigt; die Beispiele stammen nur aus den eigenen Editionsseiten.

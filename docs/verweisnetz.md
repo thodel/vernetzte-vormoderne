@@ -108,7 +108,9 @@ stehen in der Adresse, eine Ansicht lässt sich also verlinken (`verweise.html?p
 
 ### Grenzen
 
-- «ebenda», «a. a. O.» und Siglen ausserhalb von `config/werke.tsv` werden nicht gelesen.
+- «ebenda», «a. a. O.» und Siglen ausserhalb von `config/werke.tsv` werden nicht gelesen. Die ungelesenen Siglen mit Stellenzahl,
+  Beispielen und Vorschlägen zur Auflösung stehen in [`siglen-konkordanz.md`](siglen-konkordanz.md) (18.12.2026: 5 799 Siglen mit
+  mindestens 3 Stellen, 123 699 Stellen).
 - Die Online-Edition der SSRQ ist nur Ziel, nicht Ausgangspunkt: Ihre Texte werden auf der Seite nachgeladen.
 - Von e-periodica sind nur Zitate der EA ausgewertet. Aus den Aufsätzen (urheberrechtlich geschützt) werden
   nur Titel, Link und die kurze Zitatform übernommen.
