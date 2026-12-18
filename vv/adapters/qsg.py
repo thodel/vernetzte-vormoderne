@@ -1,4 +1,5 @@
-"""Quellen zur Schweizer Geschichte, Alte Folge and the free volumes of the Neue Folge (qsg_print): the joint register of the printed volumes.
+"""Quellen zur Schweizer Geschichte, Alte Folge and the free volumes of the Neue Folge (qsg_print): the joint register
+of the printed volumes.
 
 Input: data/raw/qsg/g/register.json of the published site, so only volumes that are out of copyright. The
 entries are the printed registers' own; their links (HLS, Wikidata, GND, Königsfelden) were matched

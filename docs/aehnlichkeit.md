@@ -11,8 +11,8 @@ dieselbe Zerlegung. Es gibt zwei Reihen:
 
 | Reihe | Was eingebettet ist | Dokumente |
 |---|---|---|
-| `inhalt` | das Regest; sonst der Titel, ein kurzer zusammen mit dem Textanfang; bei Titeln ohne Aussage (Briefe «X an Y», Signaturen) nur der Textanfang | 100 938 |
-| `text` | der Quellentext in Abschnitten von rund 1 500 Zeichen, höchstens 24 je Dokument; auf der Karte deren Mittel | 87 380 |
+| `inhalt` | das Regest; sonst der Titel, ein kurzer zusammen mit dem Textanfang; bei Titeln ohne Aussage (Briefe «X an Y», Signaturen) nur der Textanfang | 102 988 |
+| `text` | der Quellentext in Abschnitten von rund 1 500 Zeichen, höchstens 24 je Dokument; auf der Karte deren Mittel | 89 207 |
 
 Die Vektoren und die Texte liegen nicht im Repo. Im Netz stehen nur Positionen, Titel und Links.
 
@@ -47,6 +47,14 @@ UMAP ordnet die Dokumente in der Fläche und im Raum an, k-means teilt die Fläc
 
 Die Namen der Gebiete schlägt ein Sprachmodell aus einer Stichprobe vor; sie sind von Claude durchgesehen und stehen in
 `config/kartengebiete.json`. Ein Name sagt, worum es in vielen Dokumenten des Gebiets geht, nicht in allen.
+
+**Später hinzugekommene Dokumente** werden in die bestehende Anordnung eingesetzt, statt sie neu zu rechnen
+(`python -m vv.docmap place`): Jedes neue Dokument kommt in das Gebiet seines nächsten Nachbarn auf der Karte und dort an
+die mittlere Lage seiner zehn nächsten Nachbarn in diesem Gebiet, gewichtet nach der Ähnlichkeit. So bleiben Lage,
+Gebiete und ihre Namen gleich. Am 18.12.2026 kamen so die sechs gemeinfreien Bände der QSG, Neue Folge dazu (2 050
+Dokumente in `inhalt`, 1 827 in `text`). Die Gebiete haben sie nicht mitbestimmt; wo sie nirgends hinpassen, liegen sie
+trotzdem bei ihrem nächsten Nachbarn. Ein Teil der lateinischen Briefe Schiners liegt so bei Bullingers lateinischen
+Briefen, eher nach dem Briefstil als nach der Sache. Eine neue Anordnung (`layout`) verlangt auch neue Gebietsnamen.
 
 ### Arten der Linien
 
@@ -116,6 +124,7 @@ python -m vv.embed items | inhalt | text    # GPUStack, zwischengespeichert; ein
 python -m vv.neighbours check               # die Tabelle oben
 python -m vv.neighbours near                # nächste Nachbarn (rund 100 000 × 100 000, auf einem Server)
 python -m vv.docmap layout                  # braucht umap-learn und scikit-learn
+python -m vv.docmap place                   # neue Dokumente in die bestehende Anordnung (statt layout)
 python -m vv.docmap names                   # Vorschläge für die Gebietsnamen, danach durchsehen
 python -m vv.mentions                       # wer in welchem Dokument genannt ist (auch `make mentions`)
 python -m vv.docmap site                    # -> site/data/dok/ (auch `make docmap`)

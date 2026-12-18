@@ -90,7 +90,7 @@ def qsg(add) -> None:
             for printed in entry[0]:
                 word = fold(re.split(r"[,(]", printed[3])[0]).split(" ")[0]
                 for _, url in printed[4]:
-                    if m := re.search(r"v/(QSG_AF_[\w]+)/p\.html#(\d+)", url):
+                    if m := re.search(r"v/(QSG_(?:AF|NF)_[\w]+)/p\.html#(\d+)", url):
                         docs = on_page.get((m.group(1), int(m.group(2))), [])
                         for doc in docs:
                             if len(docs) == 1 or (len(word) > 3 and word in text.get(doc, "")):

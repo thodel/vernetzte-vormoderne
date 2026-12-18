@@ -1,9 +1,9 @@
 # Gleicher Wortlaut
 
-Stand 17.12.2026. Code: `vv/textlinks.py`, Ausgabe: `links/document_edges.csv`, Issue
+Stand 18.12.2026. Code: `vv/textlinks.py`, Ausgabe: `links/document_edges.csv`, Issue
 [#3](https://github.com/thodel/vernetzte-vormoderne/issues/3).
 
-Verglichen werden die Quellentexte aller Dokumente untereinander: 89 376 Texte aus neun Quellen. Die Paare sind
+Verglichen werden die Quellentexte aller Dokumente untereinander: 91 213 Texte aus neun Quellen, seit 18.12.2026 mit den sechs gemeinfreien Bänden der QSG, Neue Folge. Die Paare sind
 **maschinell gefunden**. Gelesen wurden nur Stichproben.
 
 ## Verfahren
@@ -56,12 +56,12 @@ etwas mehr, bringen aber auch mehr fremde Paare.
 
 | | `wortlaut` | `stelle` |
 |---|---|---|
-| zwischen zwei Quellen | 1 737 | 1 516 |
+| zwischen zwei Quellen | 1 756 | 1 570 |
 | davon Bullinger – QSG | 1 018 | 288 |
-| innerhalb einer Quelle | 2 203 | 10 645 |
+| innerhalb einer Quelle | 2 221 | 10 700 |
 
 Die QSG-Bände 23–25 drucken Briefe aus Bullingers Korrespondenz. Die Paare mit Bullinger Digital sind deshalb
-meist derselbe Brief. Von den 1 737 Paaren mit gleichem Wortlaut sind 222 bereits durch einen ausdrücklichen Verweis
+meist derselbe Brief. Von den 1 756 Paaren mit gleichem Wortlaut sind 231 bereits durch einen ausdrücklichen Verweis
 auf das einzelne Stück verbunden (`docs/verweisnetz.md`).
 
 ## Prüfung
@@ -76,6 +76,13 @@ längste gemeinsame Stelle mit Titel und Datum, nicht das ganze Dokument. In der
 | `stelle` (45) | 32 gemeinsamer Text (dasselbe Dokument, übernommene Passage oder gleiche Vorlage), 13 blosse Formel |
 
 Seltene Quellpaare wiegen in dieser Auswahl gleich viel wie häufige. Die Anteile gelten deshalb nicht für die ganze Liste.
+
+**QSG, Neue Folge (18.12.2026):** Die sechs Bände bringen 173 neue Paare. Die 19 mit gleichem Wortlaut zu einer anderen
+Quelle sind nur nach Titel und Datum beurteilt, nicht gelesen: etwa 5 dasselbe Dokument (Zusatz zum englischen Bündnis
+1516 in den EA, Zürcher Sittenmandat 1488), 7 Parallelurkunden (Bannerbriefe Schiners vom 24.7.1512 an verschiedene
+Empfänger), 6 Chronik und Vorlage (Brennwald übernimmt das «Herkommen der Schwyzer» aus dem Quellenwerk und ein Stück der
+EA), 1 verwandtes, aber anderes Stück. Mit den neuen Texten stehen einige Folgen in mehr als zwölf Dokumenten und zählen
+nicht mehr; dadurch fielen 27 bisherige Paare weg (26 `stelle`, 1 `wortlaut`), 2 sanken von `wortlaut` auf `stelle`.
 
 **Vollständig?**
 - **Derselbe Brief bei Bullinger Digital und in der QSG** (gleicher Tag, Absender und Empfänger, beide im Wortlaut): 437

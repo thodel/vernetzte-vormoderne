@@ -1,6 +1,7 @@
 """The map of all documents (issue #7): layout by UMAP, regions by k-means, data files for site/dokumente.html.
 
   python -m vv.docmap layout    # needs umap-learn and scikit-learn -> data/cache/embed/layout_<set>.npz
+  python -m vv.docmap place     # new documents into the existing layout, which keeps its regions and their names
   python -m vv.docmap names     # GPUStack -> config/kartengebiete.json
   python -m vv.docmap site      # -> site/data/dok/
 
@@ -41,6 +42,8 @@ MENTIONS = CACHE / "mentions.json"
 SETS = ("inhalt", "text")
 CHUNK = 1000
 TITLE = 140
+PLACE_K = 10        # a document set into an existing layout goes to the mean of so many nearest
+BLOCK = 2048
 REGIONS = 80        # the flat map is cut into so many regions, each named by its typical words
 CORE, PULL = .95, .6
 LIFT = 1.9          # a word names a group only if it is this much more frequent there
@@ -66,6 +69,42 @@ def layout(kind: str, centre: bool = False) -> None:
     name = f"layout_{kind}{'_centred' if centre else ''}.npz"
     np.savez_compressed(OUT / name, ids=np.array(ids), flat=flat, space=space, group=group)
     print(f"{kind}: {len(ids)} documents -> {name}", flush=True)
+
+
+def place(kind: str, k: int = PLACE_K) -> None:
+    """Set documents that came after the layout into it, so that the map and the names of its regions stay: each new
+    document goes to the region of its nearest placed document and to the mean place, weighted by the cosine, of its `k`
+    nearest placed documents in that region. Documents that are gone leave the map. A new layout is `layout`."""
+    z = np.load(OUT / f"layout_{kind}.npz")
+    ids, x, _ = whole(kind)
+    row = {i: n for n, i in enumerate(ids)}
+    keep = np.array([i in row for i in z["ids"]])
+    old_ids, flat, space, group = z["ids"][keep], z["flat"][keep], z["space"][keep], z["group"][keep]
+    old = x[[row[i] for i in old_ids]]
+    placed = set(old_ids)
+    new = [i for i in ids if i not in placed]
+    add_flat, add_space, add_group = [], [], []
+    for i in range(0, len(new), BLOCK):
+        s = x[[row[j] for j in new[i:i + BLOCK]]] @ old.T
+        for c in s:
+            g = group[np.argmax(c)]
+            c = np.where(group == g, c, -1)
+            top = np.argpartition(-c, k)[:k]
+            w = np.maximum(c[top], 0) + 1e-6
+            add_flat.append(w @ flat[top] / w.sum())
+            add_space.append(w @ space[top] / w.sum())
+            add_group.append(g)
+    names = json.loads(NAMES.read_text()) if NAMES.exists() else {}
+    named = names.get(kind, {}).get("stand") == cut(z["group"])
+    out = {"ids": np.concatenate([old_ids, np.array(new, dtype=old_ids.dtype)]),
+           "flat": np.concatenate([flat, np.array(add_flat, flat.dtype).reshape(-1, flat.shape[1])]),
+           "space": np.concatenate([space, np.array(add_space, space.dtype).reshape(-1, space.shape[1])]),
+           "group": np.concatenate([group, np.array(add_group, group.dtype)])}
+    np.savez_compressed(OUT / f"layout_{kind}.npz", **out)
+    if named:       # the regions are the same, only larger: their names still hold
+        names[kind]["stand"] = cut(out["group"])
+        NAMES.write_text(json.dumps(names, ensure_ascii=False, indent=1) + "\n")
+    print(f"{kind}: {len(new)} documents set in, {int((~keep).sum())} gone, {len(out['ids'])} on the map", flush=True)
 
 
 def scaled(a: np.ndarray) -> np.ndarray:
@@ -293,7 +332,7 @@ def site() -> None:
 
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    ap.add_argument("what", choices=["layout", "names", "site"])
+    ap.add_argument("what", choices=["layout", "place", "names", "site"])
     ap.add_argument("--set", choices=SETS, action="append")
     ap.add_argument("--centred", action="store_true", help="take the mean of each source off first (for comparison)")
     a = ap.parse_args()
@@ -302,6 +341,8 @@ def main() -> None:
     for kind in a.set or SETS:
         if a.what == "names":
             label(kind)
+        elif a.what == "place":
+            place(kind)
         else:
             layout(kind, a.centred)
 

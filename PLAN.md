@@ -68,8 +68,8 @@ aller Dokumente. Entschieden am 17.12.2026:
   Zahlen und Links.
 - Dokumente werden nie zusammengeführt. Jede Verbindung ist eine Kante mit ihrem Beleg.
 
-Stand: Die Dokumentenliste steht (101 998 Dokumente aus neun Quellen, #2). Der Vergleich
-des Wortlauts (#3) findet 3 253 Paare zwischen den Quellen und 12 848 innerhalb einer Quelle
+Stand: Die Dokumentenliste steht (104 152 Dokumente aus neun Quellen, #2). Der Vergleich
+des Wortlauts (#3) findet 3 326 Paare zwischen den Quellen und 12 921 innerhalb einer Quelle
 (`docs/textstellen.md`). Gemeinsame Einbettungen (#5) und die Karte (#7, `dokumente.html`) sind gebaut; rund die Hälfte
 der bekannten Paare steht unter den ersten zehn Nachbarn ([docs/aehnlichkeit.md](docs/aehnlichkeit.md)). Filter nach Person
 und Ort aus den Registern und fünf Arten der Linien (#6) sind gebaut. Offen: Prüfung je Sprache, Zoomen auf dem Telefon.

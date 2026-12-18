@@ -98,3 +98,23 @@ def test_named_persons_and_places_point_to_existing_documents():
     assert listed.keys() == chunks.keys() and len(listed) == s["named"]["persons"] + s["named"]["places"]
     assert all(len(chunks[j][2]) == r[4] and min(chunks[j][2]) >= 0 and max(chunks[j][2]) < s["n"]
                for j, r in listed.items())
+
+
+def test_new_documents_are_set_into_the_layout_and_the_names_stay(tmp_path, monkeypatch):
+    e = np.eye(4, dtype=np.float32)
+    old = {"ids": np.array(["a", "b", "c"]), "flat": np.array([[0., 0.], [10., 0.], [0., 10.]]),
+           "space": np.zeros((3, 3)), "group": np.array([0, 1, 1])}
+    np.savez(tmp_path / "layout_inhalt.npz", **old)
+    names = tmp_path / "kartengebiete.json"
+    names.write_text(json.dumps({"inhalt": {"stand": docmap.cut(old["group"]), "names": ["Erstes", "Zweites"]}}))
+    near_b = (e[1] * .9 + e[3] * .1) / np.linalg.norm(e[1] * .9 + e[3] * .1)
+    vectors = np.stack([e[0], e[1], e[2], near_b])
+    monkeypatch.setattr(docmap, "OUT", tmp_path)
+    monkeypatch.setattr(docmap, "NAMES", names)
+    monkeypatch.setattr(docmap, "whole", lambda kind: (["a", "b", "c", "d"], vectors, []))
+    docmap.place("inhalt", k=1)
+    z = np.load(tmp_path / "layout_inhalt.npz")
+    assert list(z["ids"]) == ["a", "b", "c", "d"]
+    assert z["group"][3] == 1 and z["flat"][3].tolist() == [10., 0.]
+    assert z["flat"][:3].tolist() == old["flat"].tolist()
+    assert json.loads(names.read_text())["inhalt"]["stand"] == docmap.cut(z["group"])
