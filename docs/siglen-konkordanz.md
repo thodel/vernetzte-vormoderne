@@ -87,3 +87,15 @@ Abteilung bekannt), die Sammlungen (Slg. 15, 316 Zitate), die nicht aufgeklappte
 
 `tools/siglen/README.md`. Die Arbeitsmappe wird dabei überschrieben: eine ausgefüllte Fassung vorher sichern bzw. die
 Auflösungen in eine eigene Konfigurationsdatei überführen, sobald sie gebraucht werden.
+
+## Ausbau der Werkliste (18.12.2026, abends)
+
+Aus der Recherche zu den Siglen (`docs/siglen-recherche.json`) sind alle Werke mit einem freien Digitalisat in
+`config/werke.tsv` eingegangen: 31 neue Werke (u. a. MDR, M. D. G., Mollat, Egger, JHGG, Rickenmann, Stettler, Boyve,
+St. Galler Mitteilungen, Krüger, Pupikofer, LB Davos, Roder, Wartmann Kriessern und Widnau-Haslach, Mohr Reg. Schanfigg,
+Rieder, Weech, Fürstenb. UB, Act. Helv., Hohenz. Mitt., Waldkirch, Ott, LRC, Grimm, Jahn, Acta pontif. Helv., RC, FEW,
+Gerbert, ASR, Motta/Tagliabue, HLS/DHS); dazu Links und Muster für bestehende Werke (Mohr CD «CD IV», Basl. Chron.,
+Tschudi, HBL, Urk. St. Gallen, Urk. Basel, An. Bern. Chron. → Justinger, MG Necr., Segesser RG LU, «F. IV. 425 Nr.» → FRB).
+Ergebnis: 5 257 neue Verweise, keiner verloren. Nicht aufgenommen: Siglen nur mit Katalogeintrag (Wyssmann, Chronik von
+Altstätten, Fässler, AppGesch, Merz Burganlagen), mehrdeutige (Meyer, HB) und SSRQ-interne (SDS BE/FR, Rqu. Bern, RQGR) —
+diese gehören in die SSRQ-Siglen von `vv/refs/read.py`, nicht in die Werkliste.

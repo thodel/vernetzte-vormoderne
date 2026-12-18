@@ -40,9 +40,9 @@ Zählungen, Verworfenes mit Grund).
 
 ### Stand 18.12.2026
 
-100 983 Verweise; davon sind 31 572 die EA-internen Verbindungen von Sachartikel und
+106 253 Verweise (nach dem Ausbau der Werkliste am 18.12.2026 abends: +5 257, keiner verloren); davon sind 31 572 die EA-internen Verbindungen von Sachartikel und
 Abschied, die auf der Seite erst der Filter «Art» zuschaltet. Ohne sie und ohne Verweise innerhalb desselben Bandes zeigt die
-Seite 50 631.
+Seite rund 55 900.
 
 | von \ nach | SSRQ | EA | QW | QSG | Zeitschriften | weitere Werke |
 |---|---:|---:|---:|---:|---:|---:|

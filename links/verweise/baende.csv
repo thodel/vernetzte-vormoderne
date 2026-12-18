@@ -184,57 +184,88 @@ ZH_NF_I_1_1,ssrq,SSRQ ZH NF I/1/1,SSRQ ZH NF I/1/1,edition,https://thodel.github
 ZH_NF_I_1_11,ssrq,SSRQ ZH NF I/1/11,SSRQ ZH NF I/1/11,edition,https://thodel.github.io/ssrq_print_pages/e/ZH_NF_I_1_11/index.html
 ZH_NF_I_1_3,ssrq,SSRQ ZH NF I/1/3,SSRQ ZH NF I/1/3,edition,https://thodel.github.io/ssrq_print_pages/e/ZH_NF_I_1_3/index.html
 ZH_NF_I_2_1,ssrq,SSRQ ZH NF I/2/1,SSRQ ZH NF I/2/1,edition,https://thodel.github.io/ssrq_print_pages/e/ZH_NF_I_2_1/index.html
+actapontif,werk,Acta pontif. Helv.,"Acta pontificum Helvetica, hg. J. Bernoulli, Bd. 1, 1891",edition,https://archive.org/details/actapontificumh00basegoog
+acthelv,werk,Act. Helv.,"J. Strickler (Hg.), Amtliche Sammlung der Acten aus der Zeit der Helvetischen Republik",edition,https://archive.org/search?query=title%3A%28Actensammlung+aus+der+Zeit+der+Helvetischen+Republik%29
 afb-001,zeitschrift,Annales fribourgeoises,Annales fribourgeoises,zeitschrift,https://www.e-periodica.ch/digbib/volumes?UID=afb-001
 anshelm,werk,Anshelm,"Valerius Anshelm, Berner Chronik",chronik,
 anz,zeitschrift,Anz. Schweiz. Gesch.,Anzeiger für schweizerische Geschichte,zeitschrift,
 arg,zeitschrift,Argovia,Argovia. Jahresschrift der Historischen Gesellschaft des Kantons Aargau,zeitschrift,https://www.e-periodica.ch/journals/arg-001
 asg,zeitschrift,Arch. Schweiz. Gesch.,Archiv für schweizerische Geschichte,zeitschrift,
 asj-006,zeitschrift,Actes SJE,Actes de la Société jurassienne d’émulation,zeitschrift,https://www.e-periodica.ch/digbib/volumes?UID=asj-006
-baschron,werk,Basler Chroniken,Basler Chroniken,chronik,
+asr,zeitschrift,ASR,Annalas da la Societad Retorumantscha,zeitschrift,
+baschron,werk,Basler Chroniken,Basler Chroniken,chronik,https://archive.org/search?query=title%3A%28basler+chroniken%29
 bbh-001,zeitschrift,Baselbieter Heimatblätter,Baselbieter Heimatblätter,zeitschrift,https://www.e-periodica.ch/digbib/volumes?UID=bbh-001
 bjb-002,zeitschrift,Bündner Jahrbuch,Bündner Jahrbuch,zeitschrift,https://www.e-periodica.ch/digbib/volumes?UID=bjb-002
 blumer,werk,"Blumer, Urk.","J. J. Blumer, Urkundensammlung zur Geschichte des Kantons Glarus",edition,
 bmb-001,zeitschrift,Bündnerisches Monatsblatt,Bündnerisches Monatsblatt,zeitschrift,https://www.e-periodica.ch/digbib/volumes?UID=bmb-001
 bmb-002,zeitschrift,Bündner Monatsblatt,Bündner Monatsblatt,zeitschrift,https://www.e-periodica.ch/digbib/volumes?UID=bmb-002
 boehmer,werk,"Böhmer, Fontes","J. F. Böhmer, Fontes rerum Germanicarum",edition,
+boyve,werk,"Boyve, Remarques","Jacques-François Boyve, Remarques sur les loix et statuts du Pays de Vaud",literatur,https://books.google.com/books?vid=BCUL1092191044
 bub,werk,Bündner UB,Bündner Urkundenbuch,edition,
 csg,werk,Chart. Sangall.,Chartularium Sangallense,edition,
 dierauer,werk,Dierauer,"Johannes Dierauer, Geschichte der schweizerischen Eidgenossenschaft, 5 Bde., Gotha 1887–1917 (Auflagen bis 1924, Seitenzahlen verschieden)",literatur,https://archive.org/search?query=creator%3ADierauer+title%3A%28Geschichte+der+schweizerischen+Eidgenossenschaft%29
+egger,werk,Egger,"Flavian Egger, Urkunden- und Akten-Sammlung der Gemeinde Ragaz, 1872",edition,https://archive.org/details/urkundenundakten00egge
 egli,werk,"Egli, Actens.","E. Egli, Actensammlung zur Geschichte der Zürcher Reformation",edition,
 feller,werk,Feller,"Richard Feller, Geschichte Berns, 4 Bde., Bern 1946–1960 (Archiv des Historischen Vereins des Kantons Bern)",literatur,https://doi.org/10.5169/seals-370975
+few,werk,FEW,"Walther von Wartburg, Französisches Etymologisches Wörterbuch",lexikon,https://lecteur-few.atilf.fr/
 frb,werk,FRB,Fontes rerum Bernensium. Berns Geschichtsquellen,edition,https://www.digibern.ch/katalog/fontes-rerum-bernensium
+fuerstenb,werk,Fürstenb. UB,"Fürstenbergisches Urkundenbuch, 7 Bde., 1877–1891",edition,https://archive.org/search?query=title%3A%28F%C3%BCrstenbergisches+Urkundenbuch%29
 genhdb,werk,Gen. Hdb.,Genealogisches Handbuch zur Schweizer Geschichte,literatur,
+gerbert,werk,"Gerbert, Hist. Nigrae Silvae","Martin Gerbert, Historia Nigrae Silvae, 3 Bde., 1783–1788",literatur,https://archive.org/details/bub_gb_GsQWAAAAQAAJ
 gfr,zeitschrift,Gfr.,Der Geschichtsfreund. Mitteilungen des Historischen Vereins der fünf Orte,zeitschrift,https://www.e-periodica.ch/digbib/volumes?UID=gfr-001
 gremaud,werk,Gremaud,"J. Gremaud, Documents relatifs à l'histoire du Vallais",edition,
+grimm,werk,"Grimm, Weistümer","Jacob Grimm (Hg.), Weisthümer, 7 Bde., 1840–1878",edition,https://de.wikisource.org/wiki/Weisth%C3%BCmer
 gruyere,werk,"Gremaud, Gruyère","J. J. Hisely, J. Gremaud, Monuments de l'histoire de l'ancien comté de Gruyère (MDR 22/23)",edition,
-hbls,werk,HBLS,Historisch-Biographisches Lexikon der Schweiz,lexikon,
+hbls,werk,HBLS,Historisch-Biographisches Lexikon der Schweiz,lexikon,https://www.digibern.ch/katalog/historisch-biographisches-lexikon-der-schweiz
 herrgott,werk,Herrgott,"M. Herrgott, Genealogia diplomatica augustae gentis Habsburgicae",edition,
 hidber,werk,Hidber,"B. Hidber, Schweizerisches Urkundenregister",regesten,
+hls,werk,HLS,Historisches Lexikon der Schweiz (gedruckt 2002–2014; online),lexikon,https://hls-dhs-dss.ch/
+hohenz,zeitschrift,Hohenz. Mitt.,Mitteilungen des Vereins für Geschichte und Altertumskunde in Hohenzollern,zeitschrift,https://archive.org/search?query=title%3A%28Mitteilungen+des+Vereins+f%C3%BCr+Geschichte+und+Altertumskunde+in+Hohenzollern%29
 idiot,werk,Idiotikon,Schweizerisches Idiotikon,lexikon,https://www.idiotikon.ch/
 iti-001,zeitschrift,Itinera,Itinera,zeitschrift,https://www.e-periodica.ch/digbib/volumes?UID=iti-001
+jahn,werk,Jahn,"Albert Jahn, Der Kanton Bern, deutschen Theils, antiquarisch-topographisch beschrieben, 1850",lexikon,https://archive.org/details/derkantonberndeu00jahn
+jhgg,zeitschrift,JHGG,Jahresbericht der Historisch-Antiquarischen Gesellschaft von Graubünden,zeitschrift,
 jsg,zeitschrift,Jahrb. Schweiz. Gesch.,Jahrbuch für schweizerische Geschichte,zeitschrift,
-justinger,werk,Justinger,"Conrad Justinger, Berner Chronik",chronik,
+justinger,werk,Justinger,"Conrad Justinger, Berner Chronik",chronik,https://archive.org/details/diebernerchronik00just
 koppgesch,werk,"Kopp, Gesch.","J. E. Kopp, Geschichte der eidgenössischen Bünde",literatur,
 koppurk,werk,"Kopp, Urk.","J. E. Kopp, Urkunden zur Geschichte der eidgenössischen Bünde",edition,
+kriessern,werk,"Wartmann, Kriessern","J. Hardegger / H. Wartmann, Der Hof Kriessern, 1878",edition,https://archive.org/details/derhkriessern00wartgoog
+krueger,werk,"Krüger, Reg.","Emil Krüger, Die Grafen von Werdenberg-Heiligenberg und von Werdenberg-Sargans (Regesten), MVG 22, 1887",regesten,https://books.google.com/books?id=KxjvmJWoW7MC
+lbdavos,werk,LB Davos,"Landbuch der Landschaft Davos, ed. M. Valèr, 1912",edition,https://books.google.com/books?id=W9xJ9BlhYYUC
 lichn,werk,Lichnowsky,"E. M. Lichnowsky, Geschichte des Hauses Habsburg (mit Regesten von E. Birk)",regesten,
+lrc,werk,LRC,Lex Romana Curiensis (MGH LL 5),edition,https://www.dmgh.de/mgh_ll_5/index.htm
+mdgt,zeitschrift,M. D. G.,Mémoires et documents publiés par la Société d'histoire et d'archéologie de Genève,zeitschrift,https://archive.org/search?query=title%3A%28M%C3%A9moires+et+documents%29+AND+%28Gen%C3%A8ve%29
+mdr,zeitschrift,MDR,Mémoires et documents publiés par la Société d'histoire de la Suisse romande,zeitschrift,https://archive.org/search?query=title%3A%28M%C3%A9moires+et+documents+Suisse+romande%29
 mgh,werk,MGH,Monumenta Germaniae Historica,edition,https://www.dmgh.de/
 mit-002,zeitschrift,Nachrichten Burgenverein,Nachrichten des Schweizerischen Burgenvereins,zeitschrift,https://www.e-periodica.ch/digbib/volumes?UID=mit-002
-mohr,werk,"Mohr, CD","Th. von Mohr, Codex diplomaticus (Graubünden)",edition,
+mohr,werk,"Mohr, CD","Th. von Mohr, Codex diplomaticus (Graubünden)",edition,https://archive.org/search?query=title%3A%28codex+diplomaticus%29+AND+creator%3AMohr
+mollat,werk,Mollat,"G. Mollat (Hg.), Jean XXII (1316–1334). Lettres communes",regesten,https://archive.org/search?query=title%3A%28lettres+communes+analys%C3%A9es%29+AND+%28Jean+XXII%29
+motta,werk,Motta/Tagliabue,"E. Motta / E. Tagliabue, Pel quarto centenario della battaglia di Calven, 1899",edition,https://archive.org/details/bub_gb_AiMuAAAAYAAJ
 neugart,werk,Neugart,"T. Neugart, Codex diplomaticus Alemanniae",edition,
 oechsli,werk,"Oechsli, Anfänge","W. Oechsli, Die Anfänge der Schweizerischen Eidgenossenschaft",literatur,
+ott,werk,"Ott, Richtebrief","F. Ott (Hg.), Der Richtebrief der Burger von Zürich (Archiv für schweiz. Geschichte 5, 1847)",edition,https://archive.org/details/archivfrschweize05zric
+pupikofer,werk,Pupikofer n. A.,"J. A. Pupikofer, Geschichte des Thurgaus, 2. Aufl., 1886–1889",literatur,https://books.google.com/books?id=FNS5W_otK24C
 qgi-001,zeitschrift,Quaderni grigionitaliani,Quaderni grigionitaliani,zeitschrift,https://www.e-periodica.ch/digbib/volumes?UID=qgi-001
+rc,werk,RC,"Caspar Decurtins (Hg.), Rätoromanische Chrestomathie, 13 Bde., 1896–1919",edition,https://archive.org/search?query=title%3A%28R%C3%A4toromanische+Chrestomathie%29
 rec,werk,REC,Regesta episcoporum Constantiensium,regesten,
 regeins,werk,Reg. Einsiedeln,"G. Morel, Die Regesten der Benediktiner-Abtei Einsiedeln",regesten,
 reghabsb,werk,Reg. Habsb.,Regesta Habsburgica,regesten,
 regimp,werk,Reg. Imp.,"J. F. Böhmer u. a., Regesta Imperii",regesten,https://www.regesta-imperii.de/
 regkap,werk,Reg. Kappel,Regesten des Klosters Kappel,regesten,
 rhv-001,zeitschrift,RHV,Revue historique vaudoise,zeitschrift,https://www.e-periodica.ch/digbib/volumes?UID=rhv-001
+rickenmanng,werk,"Rickenmann, Geschichte","Xaver Rickenmann, Geschichte der Stadt Rapperswil, 1855",literatur,https://archive.org/details/10454103bsb
+rickenmannr,werk,"Rickenmann, Regesten","Xaver Rickenmann, Regesten des Archivs der Stadt Rapperswil (in: Die Regesten der Archive in der schweizerischen Eidgenossenschaft)",regesten,https://archive.org/details/bub_gb_Q5s0AQAAMAAJ
+rieder,werk,"Rieder, Röm. Quellen","Karl Rieder, Römische Quellen zur Konstanzer Bistumsgeschichte 1305–1378, 1908",regesten,https://archive.org/details/rmischequellenz00riedgoog
+roder,werk,Roder,"Christian Roder, Regesten und Akten zur Geschichte des Schwabenkriegs (Schriften Bodensee 29, 1900)",regesten,https://regionalia.blb-karlsruhe.de/files/19753/BLB_Schriften_Bodensee_1900_29.pdf
 rsq,werk,RSQ,"C. Wirz, Regesten zur Schweizergeschichte aus den päpstlichen Archiven 1447–1513",edition,
-segesser,werk,Segesser,"A. Ph. Segesser, Rechtsgeschichte der Stadt und Republik Luzern",literatur,
+schanfigg,werk,"Mohr, Reg. Schanfigg","Conradin von Mohr, Die Regesten der Landschaft Schanfigg, 1850",regesten,https://archive.org/details/bub_gb_a1hBAAAAcAAJ
+segesser,werk,Segesser,"A. Ph. Segesser, Rechtsgeschichte der Stadt und Republik Luzern",literatur,https://archive.org/details/bub_gb_bx0sAAAAYAAJ
 sgw-001,zeitschrift,SGWSG,Schweizerische Gesellschaft für Wirtschafts- und Sozialgeschichte,zeitschrift,https://www.e-periodica.ch/digbib/volumes?UID=sgw-001
 sgw-002,zeitschrift,Jahrbuch SGWSG,Schweizerisches Jahrbuch für Wirtschafts- und Sozialgeschichte,zeitschrift,https://www.e-periodica.ch/digbib/volumes?UID=sgw-002
 sowobl,zeitschrift,Solothurner Wochenbl.,Solothurnisches Wochenblatt,zeitschrift,
 stecktob,werk,Steck/Tobler,"R. Steck, G. Tobler, Aktensammlung zur Geschichte der Berner Reformation",edition,
+stettler,werk,Stettlers Reg.,"Friedrich Stettler, Regesten (in: Die Regesten der Archive in der schweizerischen Eidgenossenschaft)",regesten,https://archive.org/details/bub_gb_Q5s0AQAAMAAJ
+stgmitt,zeitschrift,St. Galler Mitteilungen,Mitteilungen zur vaterländischen Geschichte (Historischer Verein St. Gallen),zeitschrift,https://archive.org/search?query=title%3A%28mitteilungen+zur+vaterl%C3%A4ndischen+geschichte%29
 strickler,werk,Strickler,"J. Strickler, Actensammlung zur Schweizerischen Reformationsgeschichte",edition,
 szg-003,zeitschrift,Anzeiger (1860–1868),Anzeiger für schweizerische Geschichte und Alterthumskunde,zeitschrift,https://www.e-periodica.ch/digbib/volumes?UID=szg-003
 szg-005,zeitschrift,ZSG,Zeitschrift für schweizerische Geschichte,zeitschrift,https://www.e-periodica.ch/digbib/volumes?UID=szg-005
@@ -243,18 +274,21 @@ thommen,werk,Thommen,"R. Thommen, Urkunden zur Schweizer Geschichte aus österre
 topatlas,werk,Top. Atlas,"Topographischer Atlas der Schweiz (Siegfriedkarte), 1870–1949",karte,https://www.swisstopo.admin.ch/de/digitale-siegfriedkarte
 tra-001,zeitschrift,traverse,traverse,zeitschrift,https://www.e-periodica.ch/digbib/volumes?UID=tra-001
 trouillat,werk,Trouillat,"J. Trouillat, Monuments de l'histoire de l'ancien évêché de Bâle",edition,
-tschudi,werk,Tschudi,"Aegidius Tschudi, Chronicon Helveticum",chronik,
+tschudi,werk,Tschudi,"Aegidius Tschudi, Chronicon Helveticum",chronik,https://archive.org/search?query=title%3A%28Chronicon+Helveticum%29
 tub,werk,Thurg. UB,Thurgauisches Urkundenbuch,edition,https://hvtg.ch/
 ubaub,werk,App. UB,Appenzeller Urkundenbuch,edition,
 ubberom,werk,UB Beromünster,Urkundenbuch des Stiftes Beromünster,edition,
-ubbs,werk,UB Basel,Urkundenbuch der Stadt Basel,edition,
+ubbs,werk,UB Basel,Urkundenbuch der Stadt Basel,edition,https://de.wikisource.org/wiki/Basel
 ublbl,werk,UB Basel-Landschaft,Urkundenbuch der Landschaft Basel (Boos),edition,
-ubsg,werk,UB St. Gallen,Urkundenbuch der Abtei Sanct Gallen (Wartmann u. a.),edition,
+ubsg,werk,UB St. Gallen,Urkundenbuch der Abtei Sanct Gallen (Wartmann u. a.),edition,https://de.wikisource.org/wiki/St._Gallen
 ubso,werk,UB Solothurn,Solothurner Urkundenbuch,edition,
 ubzg,werk,UB Zug,Urkundenbuch von Stadt und Amt Zug,edition,
 ubzh,werk,UB Zürich,Urkundenbuch der Stadt und Landschaft Zürich,edition,
 urzh,werk,URZH,"Urkundenregesten des Staatsarchivs des Kantons Zürich 1336–1460, 7 Bde., Zürich 1987–2007",regesten,https://www.archives-quickaccess.ch/search/stazh/urkunden
+waldkirch,werk,Waldkirch,"J. R. von Waldkirch, Gründliche Einleitung zu der Eydgnossischen Bunds- und Staats-Historie, 1721",literatur,https://archive.org/details/grndlicheeinlei00waldgoog
+weech,werk,"Weech, Cod. Salem.","Friedrich von Weech (Hg.), Codex diplomaticus Salemitanus, 3 Bde., 1883–1895",edition,https://archive.org/search?query=title%3A%28Codex+diplomaticus+Salemitanus%29
 wegelin,werk,Wegelin,"K. Wegelin, Die Regesten der Benediktiner-Abtei Pfävers und der Landschaft Sargans",regesten,
+widnau,werk,"Wartmann, Widnau-Haslach","H. Wartmann, Der Hof Widnau-Haslach, 1887",edition,https://archive.org/details/bub_gb_MmIXAAAAYAAJ
 wirt,werk,Wirt. UB,Wirtembergisches Urkundenbuch,edition,
 x-urkunden-der-historischen-abteilung-des,werk,Urkunden der historischen Abteilung des ,"Urkunden der historischen Abteilung des Stadtarchivs Thun (e-rara), S. 171",literatur,https://www.e-rara.ch/bes_1/content/pageview/15651751
 zak-002,zeitschrift,ASA,Anzeiger für schweizerische Altertumskunde,zeitschrift,https://www.e-periodica.ch/digbib/volumes?UID=zak-002
