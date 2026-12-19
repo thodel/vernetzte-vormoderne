@@ -3241,7 +3241,7 @@
 {"ids": {"gnd": "4214668-9", "wikidata": "Q881597"}, "jid": "gnd-4214668-9", "label": "Lindau Kanonissenstift", "lat": null, "lon": null, "members": ["sg:stadtasg-places-319"], "sources": ["sg"], "years": null}
 {"ids": {"gnd": "4216223-3", "wikidata": "Q1036150"}, "jid": "gnd-4216223-3", "label": "Carignano", "lat": 44.90599, "lon": 7.67253, "members": ["sg:stadtasg-places-427"], "sources": ["sg"], "years": null}
 {"ids": {"gnd": "4223677-0", "wikidata": "Q309460"}, "jid": "gnd-4223677-0", "label": "Hennegau Grafschaft", "lat": 50.5, "lon": 3.83333, "members": ["sg:stadtasg-places-387"], "sources": ["sg"], "years": null}
-{"ids": {"gnd": "4224916-8", "ssrq": "loc011586", "viaf": "157130249", "wikidata": "Q207570"}, "jid": "gnd-4224916-8", "label": "Thann", "lat": 47.8062, "lon": 7.1045, "members": ["kf:loc011586", "sg:stadtasg-places-470"], "sources": ["kf", "sg"], "years": [1398, 1398]}
+{"ids": {"gnd": "4224916-8", "ssrq": "loc011586", "viaf": "157130249", "wikidata": "Q207570"}, "jid": "gnd-4224916-8", "label": "Tann", "lat": 47.8062, "lon": 7.1045, "members": ["kf:loc011586", "qsg:pe7e9841e", "sg:stadtasg-places-470"], "sources": ["kf", "qsg", "sg"], "years": [1398, 1398]}
 {"ids": {"gnd": "4228374-7", "ssrq": "loc006784"}, "jid": "gnd-4228374-7", "label": "Höchst", "lat": 47.45934, "lon": 9.6405, "members": ["sg:stadtasg-places-54"], "sources": ["sg"], "years": null}
 {"ids": {"gnd": "4229740-0", "ssrq": "loc006856"}, "jid": "gnd-4229740-0", "label": "Chiemsee", "lat": 47.88333, "lon": 12.46667, "members": ["sg:stadtasg-places-142"], "sources": ["sg"], "years": null}
 {"ids": {"gnd": "4229867-2", "viaf": "135580175", "wikidata": "Q16333"}, "jid": "gnd-4229867-2", "label": "Casale Monferrato", "lat": 45.13338, "lon": 8.4525, "members": ["sg:stadtasg-places-430"], "sources": ["sg"], "years": null}
@@ -3432,7 +3432,7 @@
 {"ids": {"hls": "000106", "wikidata": "Q69203"}, "jid": "hls-000106", "label": "Erlenbach", "lat": 47.30444, "lon": 8.59222, "members": ["qsg:pe3a6e664"], "sources": ["qsg"], "years": [1402, 1489]}
 {"ids": {"hls": "000107", "wikidata": "Q69224"}, "jid": "hls-000107", "label": "Hellberg", "lat": 47.29716, "lon": 8.63018, "members": ["qsg:p3558500c", "ssrq:place011860"], "sources": ["qsg", "ssrq"], "years": [1350, 1790]}
 {"ids": {"hls": "000108", "wikidata": "Q69188"}, "jid": "hls-000108", "label": "Hombrechtikon", "lat": 47.25333, "lon": 8.77028, "members": ["qsg:p83f5a718"], "sources": ["qsg"], "years": null}
-{"ids": {"hls": "000109", "wikidata": "Q69216"}, "jid": "hls-000109", "label": "Küsnacht", "lat": 47.31806, "lon": 8.5825, "members": ["qsg:pa031a004"], "sources": ["qsg"], "years": [1342, 1445]}
+{"ids": {"hls": "000109", "wikidata": "Q69216"}, "jid": "hls-000109", "label": "Küssnach", "lat": 47.31806, "lon": 8.5825, "members": ["qsg:p94c3ff08", "qsg:pa031a004"], "sources": ["qsg"], "years": [1267, 1835]}
 {"ids": {"hls": "000110", "wikidata": "Q64627"}, "jid": "hls-000110", "label": "Männedorf", "lat": 47.25528, "lon": 8.69167, "members": ["qsg:pe7c69798"], "sources": ["qsg"], "years": [1425, 1491]}
 {"ids": {"hls": "000111", "wikidata": "Q68261"}, "jid": "hls-000111", "label": "Meilen", "lat": 47.27028, "lon": 8.64111, "members": ["qsg:p67a70c2e"], "sources": ["qsg"], "years": [1354, 1822]}
 {"ids": {"hls": "000112", "wikidata": "Q67354"}, "jid": "hls-000112", "label": "Oetwil", "lat": 47.27083, "lon": 8.72111, "members": ["qsg:p6b2c1012", "ssrq:place020510"], "sources": ["qsg", "ssrq"], "years": [1525, 1771]}
@@ -3720,7 +3720,7 @@
 {"ids": {"hls": "000627", "wikidata": "Q14574"}, "jid": "hls-000627", "label": "Meierskappel", "lat": 47.12556, "lon": 8.44417, "members": ["qsg:pf4e6c94b", "ssrq:place017530"], "sources": ["qsg", "ssrq"], "years": [1303, 1767]}
 {"ids": {"hls": "000628", "ssrq": "loc001531", "wikidata": "Q14575"}, "jid": "hls-000628", "label": "Root", "lat": 47.11583, "lon": 8.39139, "members": ["kf:loc001531", "qsg:pfab21267", "ssrq:place023190", "ssrq:place023192", "ssrq:place023416"], "sources": ["kf", "qsg", "ssrq"], "years": [1303, 1683]}
 {"ids": {"hls": "000632", "wikidata": "Q14580"}, "jid": "hls-000632", "label": "Weggis", "lat": 47.03222, "lon": 8.43833, "members": ["qsg:p50d7e09e", "ssrq:place030287"], "sources": ["qsg", "ssrq"], "years": [1291, 1796]}
-{"ids": {"hls": "000633", "ssrq": "loc001482", "wikidata": "Q7146"}, "jid": "hls-000633", "label": "Beromünster", "lat": 47.20612, "lon": 8.19265, "members": ["kf:loc001482", "qsg:p82fbb0ee"], "sources": ["kf", "qsg"], "years": [1324, 1487]}
+{"ids": {"hls": "000633", "ssrq": "loc001482", "wikidata": "Q7146"}, "jid": "hls-000633", "label": "Münster", "lat": 47.20612, "lon": 8.19265, "members": ["kf:loc001482", "qsg:p63c08beb", "qsg:p82fbb0ee"], "sources": ["kf", "qsg"], "years": [1324, 1487]}
 {"ids": {"hls": "000634", "wikidata": "Q7139"}, "jid": "hls-000634", "label": "Büron", "lat": 47.21333, "lon": 8.09472, "members": ["qsg:p6eefaa63"], "sources": ["qsg"], "years": [1386, 1386]}
 {"ids": {"hls": "000635", "wikidata": "Q7132"}, "jid": "hls-000635", "label": "Buttisholz", "lat": 47.11361, "lon": 8.09444, "members": ["qsg:pace9c714"], "sources": ["qsg"], "years": [1375, 1386]}
 {"ids": {"hls": "000636", "wikidata": "Q7147"}, "jid": "hls-000636", "label": "Eich", "lat": 47.15056, "lon": 8.16778, "members": ["qsg:pf8c94719"], "sources": ["qsg"], "years": null}
@@ -3837,7 +3837,7 @@
 {"ids": {"hls": "000786", "wikidata": "Q659986"}, "jid": "hls-000786", "label": "Sool", "lat": 47.00111, "lon": 9.08611, "members": ["qsg:p340ae8d9", "ssrq:place026327"], "sources": ["qsg", "ssrq"], "years": [1303, 1787]}
 {"ids": {"gnd": "4086178-8", "hls": "000787", "viaf": "160185143", "wikidata": "Q64087"}, "jid": "hls-000787", "label": "Bar", "lat": 47.19625, "lon": 8.52954, "members": ["qsg:n0026d4c1", "qsg:p867f7e4a", "sg:stadtasg-places-461"], "sources": ["qsg", "sg"], "years": [1443, 1443]}
 {"ids": {"hls": "000788", "wikidata": "Q69235"}, "jid": "hls-000788", "label": "Cham", "lat": 47.18028, "lon": 8.45944, "members": ["qsg:pc12e8141"], "sources": ["qsg"], "years": [1388, 1388]}
-{"ids": {"hls": "000789", "wikidata": "Q66256"}, "jid": "hls-000789", "label": "Hünenberg", "lat": 47.17611, "lon": 8.42639, "members": ["qsg:p45a8f762"], "sources": ["qsg"], "years": [1315, 1315]}
+{"ids": {"hls": "000789", "wikidata": "Q66256"}, "jid": "hls-000789", "label": "Hünaberg", "lat": 47.17611, "lon": 8.42639, "members": ["qsg:p45a8f762", "qsg:p6c7a1ce6"], "sources": ["qsg"], "years": [1315, 1315]}
 {"ids": {"hls": "000790", "wikidata": "Q66050"}, "jid": "hls-000790", "label": "Menzingen", "lat": 47.18028, "lon": 8.59167, "members": ["qsg:p05a7a081"], "sources": ["qsg"], "years": [1461, 1479]}
 {"ids": {"hls": "000791", "wikidata": "Q65986"}, "jid": "hls-000791", "label": "Neuheim (Nüheim)", "lat": 47.20667, "lon": 8.57778, "members": ["qsg:p89d66c85", "ssrq:place019117", "ssrq:place019118"], "sources": ["qsg", "ssrq"], "years": [1300, 1777]}
 {"ids": {"hls": "000792", "wikidata": "Q65017"}, "jid": "hls-000792", "label": "Aegeri", "lat": 47.13583, "lon": 8.61361, "members": ["qsg:n08a72a47", "qsg:paee32609"], "sources": ["qsg"], "years": null}
@@ -4134,6 +4134,7 @@
 {"ids": {"hls": "001411"}, "jid": "hls-001411", "label": "Mütten", "lat": 46.67123, "lon": 9.49233, "members": ["ssrq:place018866"], "sources": ["ssrq"], "years": [1450, 1450]}
 {"ids": {"hls": "001414", "wikidata": "Q64647"}, "jid": "hls-001414", "label": "Vaz/Obervaz", "lat": 46.71639, "lon": 9.55, "members": ["qsg:pb361e8ec", "ssrq:place030174"], "sources": ["qsg", "ssrq"], "years": [1431, 1643]}
 {"ids": {"hls": "001415", "wikidata": "Q64229"}, "jid": "hls-001415", "label": "Alvaneu", "lat": 46.68306, "lon": 9.64972, "members": ["qsg:pc775d886"], "sources": ["qsg"], "years": null}
+{"ids": {"hls": "001419", "wikidata": "Q68319"}, "jid": "hls-001419", "label": "Bergün", "lat": 46.63, "lon": 9.75, "members": ["qsg:p73d40ae9"], "sources": ["qsg"], "years": [1499, 1573]}
 {"ids": {"hls": "001420", "wikidata": "Q66214"}, "jid": "hls-001420", "label": "Filisur", "lat": 46.67222, "lon": 9.6875, "members": ["qsg:pa1137b15"], "sources": ["qsg"], "years": null}
 {"ids": {"gnd": "4222568-1", "hls": "001422", "viaf": "151333119", "wikidata": "Q68332"}, "jid": "hls-001422", "label": "Bivio", "lat": 46.46972, "lon": 9.65111, "members": ["sg:stadtasg-places-207", "ssrq:place002973"], "sources": ["sg", "ssrq"], "years": [1375, 1426]}
 {"ids": {"hls": "001430"}, "jid": "hls-001430", "label": "Sur", "lat": 46.51639, "lon": 9.61639, "members": ["ssrq:place027737", "ssrq:place037043"], "sources": ["ssrq"], "years": [1400, 1793]}
@@ -4235,21 +4236,21 @@
 {"ids": {"gnd": "4088844-7", "hls": "001622", "ssrq": "loc012515"}, "jid": "hls-001622", "label": "Buchs", "lat": 47.39358, "lon": 8.08233, "members": ["kf:loc012515"], "sources": ["kf"], "years": [1341, 1526]}
 {"ids": {"gnd": "7564533-6", "hls": "001623", "ssrq": "loc012721"}, "jid": "hls-001623", "label": "Densbüren", "lat": 47.45528, "lon": 8.05361, "members": ["kf:loc012721", "ssrq:place006378", "ssrq:place033902"], "sources": ["kf", "ssrq"], "years": [1333, 1742]}
 {"ids": {"hls": "001624", "ssrq": "loc008451", "wikidata": "Q65415"}, "jid": "hls-001624", "label": "Erlinsbach", "lat": 47.40523, "lon": 8.01515, "members": ["kf:loc008451", "qsg:pbbb34b6e"], "sources": ["kf", "qsg"], "years": [1349, 1564]}
-{"ids": {"gnd": "4413374-1", "hls": "001625", "ssrq": "loc009358"}, "jid": "hls-001625", "label": "Gränichen", "lat": 47.3593, "lon": 8.10243, "members": ["kf:loc009358"], "sources": ["kf"], "years": [1324, 1455]}
+{"ids": {"gnd": "4413374-1", "hls": "001625", "ssrq": "loc009358", "wikidata": "Q64267"}, "jid": "hls-001625", "label": "Gränichen", "lat": 47.3593, "lon": 8.10243, "members": ["kf:loc009358", "qsg:p006ec09c"], "sources": ["kf", "qsg"], "years": [1324, 1455]}
 {"ids": {"gnd": "4788682-1", "hls": "001626", "ssrq": "loc013320"}, "jid": "hls-001626", "label": "Hirschthal", "lat": 47.32056, "lon": 8.05167, "members": ["kf:loc013320", "ssrq:place012283"], "sources": ["kf", "ssrq"], "years": [1333, 1334]}
 {"ids": {"hls": "001627", "ssrq": "loc012637"}, "jid": "hls-001627", "label": "Küttigen", "lat": 47.41484, "lon": 8.04979, "members": ["kf:loc012637"], "sources": ["kf"], "years": [1343, 1421]}
 {"ids": {"hls": "001628", "ssrq": "loc011700"}, "jid": "hls-001628", "label": "Muhen", "lat": 47.33578, "lon": 8.05536, "members": ["kf:loc011700"], "sources": ["kf"], "years": [1324, 1330]}
 {"ids": {"hls": "001629", "ssrq": "loc007776"}, "jid": "hls-001629", "label": "Oberentfelden", "lat": 47.35972, "lon": 8.04861, "members": ["kf:loc007776", "ssrq:place019883"], "sources": ["kf", "ssrq"], "years": [1340, 1433]}
 {"ids": {"gnd": "4218093-4", "hls": "001630", "ssrq": "loc012516"}, "jid": "hls-001630", "label": "Rohr", "lat": 47.40166, "lon": 8.07959, "members": ["kf:loc012516"], "sources": ["kf"], "years": [1526, 1526]}
-{"ids": {"hls": "001631", "ssrq": "loc009761", "wikidata": "Q65195"}, "jid": "hls-001631", "label": "Suhr", "lat": 47.37172, "lon": 8.07967, "members": ["kf:loc009761", "qsg:pc70c0c0a"], "sources": ["kf", "qsg"], "years": [1327, 1798]}
+{"ids": {"hls": "001631", "ssrq": "loc009761", "wikidata": "Q65195"}, "jid": "hls-001631", "label": "Sur", "lat": 47.37172, "lon": 8.07967, "members": ["kf:loc009761", "qsg:pa261c0f9", "qsg:pc70c0c0a"], "sources": ["kf", "qsg"], "years": [1327, 1798]}
 {"ids": {"hls": "001632", "ssrq": "loc009858"}, "jid": "hls-001632", "label": "Unterentfelden", "lat": 47.36815, "lon": 8.05023, "members": ["kf:loc009858"], "sources": ["kf"], "years": [1341, 1341]}
 {"ids": {"hls": "001633", "ssrq": "loc000020", "wikidata": "Q63939"}, "jid": "hls-001633", "label": "Baden", "lat": 47.47333, "lon": 8.30592, "members": ["kf:loc000020", "qsg:p2a5153ee", "sg:stadtasg-places-53", "ssrq:place001755"], "sources": ["kf", "qsg", "sg", "ssrq"], "years": [1309, 1792]}
 {"ids": {"hls": "001634", "wikidata": "Q64521"}, "jid": "hls-001634", "label": "Bellikon", "lat": 47.38909, "lon": 8.34362, "members": ["qsg:p480d9e88"], "sources": ["qsg"], "years": null}
 {"ids": {"hls": "001635", "wikidata": "Q68302"}, "jid": "hls-001635", "label": "Bergdietikon", "lat": 47.39417, "lon": 8.38611, "members": ["qsg:pb2ac042d", "ssrq:place002463"], "sources": ["qsg", "ssrq"], "years": [1440, 1440]}
-{"ids": {"gnd": "4314900-5", "hls": "001636", "ssrq": "loc009231", "wikidata": "Q64457"}, "jid": "hls-001636", "label": "Birmenstorf", "lat": 47.45477, "lon": 8.25648, "members": ["kf:loc009231", "qsg:pc48cbcbd"], "sources": ["kf", "qsg"], "years": [1351, 1659]}
+{"ids": {"gnd": "4314900-5", "hls": "001636", "ssrq": "loc009231", "wikidata": "Q64457"}, "jid": "hls-001636", "label": "Birmenstorf", "lat": 47.45477, "lon": 8.25648, "members": ["kf:loc009231", "qsg:p50880e59", "qsg:pc48cbcbd"], "sources": ["kf", "qsg"], "years": [1351, 1659]}
 {"ids": {"hls": "001637", "wikidata": "Q64424"}, "jid": "hls-001637", "label": "Ennet-Baden", "lat": 47.48167, "lon": 8.31667, "members": ["qsg:p94ba66c1"], "sources": ["qsg"], "years": null}
 {"ids": {"hls": "001638", "wikidata": "Q64469"}, "jid": "hls-001638", "label": "Fislisbach", "lat": 47.43861, "lon": 8.29444, "members": ["qsg:pc29468c5", "ssrq:place034227"], "sources": ["qsg", "ssrq"], "years": [1300, 1681]}
-{"ids": {"hls": "001640", "ssrq": "loc009219"}, "jid": "hls-001640", "label": "Gebenstorf", "lat": 47.48136, "lon": 8.23949, "members": ["kf:loc009219"], "sources": ["kf"], "years": [1315, 1557]}
+{"ids": {"hls": "001640", "ssrq": "loc009219", "wikidata": "Q64486"}, "jid": "hls-001640", "label": "Gebisdorf", "lat": 47.48136, "lon": 8.23949, "members": ["kf:loc009219", "qsg:pd15aa44c"], "sources": ["kf", "qsg"], "years": [1315, 1557]}
 {"ids": {"hls": "001641", "wikidata": "Q64547"}, "jid": "hls-001641", "label": "Killwangen", "lat": 47.4316, "lon": 8.34605, "members": ["qsg:p678d0384", "ssrq:place014455", "ssrq:place035240"], "sources": ["qsg", "ssrq"], "years": [1440, 1637]}
 {"ids": {"hls": "001642"}, "jid": "hls-001642", "label": "Künlen", "lat": 47.38959, "lon": 8.33028, "members": ["ssrq:place015172", "ssrq:place015175"], "sources": ["ssrq"], "years": [1275, 1759]}
 {"ids": {"hls": "001643", "ssrq": "loc009996", "wikidata": "Q64551"}, "jid": "hls-001643", "label": "Mägenwil", "lat": 47.41361, "lon": 8.23333, "members": ["kf:loc009996", "qsg:p7b7d6a9b", "ssrq:place016961"], "sources": ["kf", "qsg", "ssrq"], "years": [1284, 1788]}
@@ -4279,7 +4280,7 @@
 {"ids": {"gnd": "4448621-2", "hls": "001675", "ssrq": "loc009991", "viaf": "247370301", "wikidata": "Q65217"}, "jid": "hls-001675", "label": "Sarmenstorf", "lat": 47.31109, "lon": 8.2495, "members": ["kf:loc009991", "qsg:p5d41d1d0", "sg:stadtasg-places-328"], "sources": ["kf", "qsg", "sg"], "years": [1314, 1557]}
 {"ids": {"hls": "001676", "ssrq": "loc009850", "wikidata": "Q65190"}, "jid": "hls-001676", "label": "Tägerig", "lat": 47.40565, "lon": 8.27677, "members": ["kf:loc009850", "qsg:pe3065eca"], "sources": ["kf", "qsg"], "years": [1336, 1470]}
 {"ids": {"hls": "001679", "ssrq": "loc000954", "wikidata": "Q64232"}, "jid": "hls-001679", "label": "Vilmergen", "lat": 47.35009, "lon": 8.24762, "members": ["kf:loc000954", "qsg:p5f222cfd"], "sources": ["kf", "qsg"], "years": [1314, 1572]}
-{"ids": {"hls": "001681", "ssrq": "loc009263"}, "jid": "hls-001681", "label": "Wohlen", "lat": 47.35066, "lon": 8.27517, "members": ["kf:loc009263"], "sources": ["kf"], "years": [1354, 1515]}
+{"ids": {"hls": "001681", "ssrq": "loc009263", "wikidata": "Q68244"}, "jid": "hls-001681", "label": "Wolen", "lat": 47.35066, "lon": 8.27517, "members": ["kf:loc009263", "qsg:p06cadf48"], "sources": ["kf", "qsg"], "years": [1354, 1515]}
 {"ids": {"hls": "001682", "wikidata": "Q64221"}, "jid": "hls-001682", "label": "Zufikon", "lat": 47.34591, "lon": 8.35945, "members": ["qsg:p9f2f5f50", "ssrq:place032916"], "sources": ["qsg", "ssrq"], "years": [1258, 1685]}
 {"ids": {"gnd": "7727671-1", "hls": "001684", "ssrq": "loc013011", "wikidata": "Q64504"}, "jid": "hls-001684", "label": "Auenstein", "lat": 47.41702, "lon": 8.13963, "members": ["kf:loc013011", "qsg:p8df26b5b"], "sources": ["kf", "qsg"], "years": [1333, 1617]}
 {"ids": {"gnd": "4637222-2", "hls": "001685", "ssrq": "loc008681", "wikidata": "Q64411"}, "jid": "hls-001685", "label": "Birr", "lat": 47.43583, "lon": 8.20278, "members": ["kf:loc008681", "qsg:p7978adc6", "ssrq:place002894"], "sources": ["kf", "qsg", "ssrq"], "years": [1270, 1759]}
@@ -4287,7 +4288,7 @@
 {"ids": {"hls": "001687", "ssrq": "loc009773", "wikidata": "Q66620"}, "jid": "hls-001687", "label": "Bözen", "lat": 47.49568, "lon": 8.08451, "members": ["kf:loc009773", "qsg:p543e2733"], "sources": ["kf", "qsg"], "years": [1310, 1517]}
 {"ids": {"hls": "001688", "ssrq": "loc000195", "wikidata": "Q64099"}, "jid": "hls-001688", "label": "Brugg", "lat": 47.48639, "lon": 8.20833, "members": ["kf:loc000195", "qsg:pa95ec684", "ssrq:place003889", "ssrq:place033670"], "sources": ["kf", "qsg", "ssrq"], "years": [1145, 1798]}
 {"ids": {"hls": "001689"}, "jid": "hls-001689", "label": "Ossingen", "lat": 47.49139, "lon": 8.10417, "members": ["ssrq:place033999"], "sources": ["ssrq"], "years": [1284, 1762]}
-{"ids": {"gnd": "4453326-3", "hls": "001690", "ssrq": "loc009772"}, "jid": "hls-001690", "label": "Elfingen", "lat": 47.5085, "lon": 8.0995, "members": ["kf:loc009772"], "sources": ["kf"], "years": [1310, 1557]}
+{"ids": {"gnd": "4453326-3", "hls": "001690", "ssrq": "loc009772", "wikidata": "Q66291"}, "jid": "hls-001690", "label": "Elfingen", "lat": 47.5085, "lon": 8.0995, "members": ["kf:loc009772", "qsg:p42cc8b26"], "sources": ["kf", "qsg"], "years": [1310, 1557]}
 {"ids": {"hls": "001691"}, "jid": "hls-001691", "label": "Gallenkirch", "lat": 47.48028, "lon": 8.12639, "members": ["ssrq:place009321"], "sources": ["ssrq"], "years": [1342, 1350]}
 {"ids": {"hls": "001692", "ssrq": "loc000963", "wikidata": "Q64131"}, "jid": "hls-001692", "label": "Habsburg", "lat": 47.46228, "lon": 8.18503, "members": ["kf:loc000963", "qsg:p6c39f57f"], "sources": ["kf", "qsg"], "years": [1315, 1539]}
 {"ids": {"gnd": "4594607-3", "hls": "001693", "ssrq": "loc008677"}, "jid": "hls-001693", "label": "Hausen", "lat": 47.46145, "lon": 8.20726, "members": ["kf:loc008677"], "sources": ["kf"], "years": [1310, 1644]}
@@ -4470,7 +4471,7 @@
 {"ids": {"hls": "001909", "wikidata": "Q65020"}, "jid": "hls-001909", "label": "Neunforn", "lat": 47.59972, "lon": 8.78306, "members": ["qsg:p4528c4b8", "ssrq:place019160"], "sources": ["qsg", "ssrq"], "years": [1573, 1696]}
 {"ids": {"gnd": "4691656-8", "hls": "001910", "viaf": "233892999", "wikidata": "Q15837280"}, "jid": "hls-001910", "label": "Oberneunforn", "lat": 47.60771, "lon": 8.77126, "members": ["sg:stadtasg-places-458"], "sources": ["sg"], "years": null}
 {"ids": {"hls": "001912", "wikidata": "Q65828"}, "jid": "hls-001912", "label": "Stettfurt", "lat": 47.52611, "lon": 8.95556, "members": ["qsg:p29d3a249", "ssrq:place027279"], "sources": ["qsg", "ssrq"], "years": [1487, 1766]}
-{"ids": {"hls": "001913"}, "jid": "hls-001913", "label": "Lustorff", "lat": 47.55056, "lon": 8.98694, "members": ["ssrq:place016790", "ssrq:place016792"], "sources": ["ssrq"], "years": [1410, 1704]}
+{"ids": {"hls": "001913", "wikidata": "Q688018"}, "jid": "hls-001913", "label": "Lustorf", "lat": 47.55056, "lon": 8.98694, "members": ["qsg:p1eaf11e8", "ssrq:place016790", "ssrq:place016792"], "sources": ["qsg", "ssrq"], "years": [1410, 1704]}
 {"ids": {"hls": "001914", "wikidata": "Q64847"}, "jid": "hls-001914", "label": "Tundorf", "lat": 47.54722, "lon": 8.96444, "members": ["qsg:pdd8de3f3", "ssrq:place028451"], "sources": ["qsg", "ssrq"], "years": [1519, 1780]}
 {"ids": {"hls": "001916", "wikidata": "Q7877472"}, "jid": "hls-001916", "label": "Űsslingen", "lat": 47.5816, "lon": 8.8327, "members": ["qsg:pc9bea954"], "sources": ["qsg"], "years": null}
 {"ids": {"hls": "001918"}, "jid": "hls-001918", "label": "Alterswilen", "lat": 47.609, "lon": 9.15427, "members": ["ssrq:place000678"], "sources": ["ssrq"], "years": [1519, 1519]}
@@ -4819,7 +4820,7 @@
 {"ids": {"hls": "003124", "wikidata": "Q15842447"}, "jid": "hls-003124", "label": "Rieden", "lat": 47.4205, "lon": 8.5993, "members": ["qsg:p36a4f6e5"], "sources": ["qsg"], "years": null}
 {"ids": {"hls": "003126", "wikidata": "Q657525"}, "jid": "hls-003126", "label": "Schwamendingen", "lat": 47.406, "lon": 8.572, "members": ["qsg:pe2b027b2", "ssrq:place025374"], "sources": ["qsg", "ssrq"], "years": [1351, 1733]}
 {"ids": {"hls": "003127", "wikidata": "Q276792"}, "jid": "hls-003127", "label": "Seebach", "lat": 47.4194, "lon": 8.54783, "members": ["qsg:pbb43c8ac"], "sources": ["qsg"], "years": null}
-{"ids": {"hls": "003128"}, "jid": "hls-003128", "label": "Seen", "lat": 47.4764, "lon": 8.76972, "members": ["ssrq:place025708"], "sources": ["ssrq"], "years": [1477, 1534]}
+{"ids": {"hls": "003128", "wikidata": "Q2265422"}, "jid": "hls-003128", "label": "Seen", "lat": 47.4764, "lon": 8.76972, "members": ["qsg:p23ae5d7a", "ssrq:place025708"], "sources": ["qsg", "ssrq"], "years": [1477, 1534]}
 {"ids": {"gnd": "4355064-2", "hls": "003129", "viaf": "238357946", "wikidata": "Q1699150"}, "jid": "hls-003129", "label": "Töss", "lat": 47.5519, "lon": 8.55398, "members": ["qsg:p9af25561", "sg:stadtasg-places-239"], "sources": ["qsg", "sg"], "years": [1442, 1458]}
 {"ids": {"hls": "003131", "wikidata": "Q282014"}, "jid": "hls-003131", "label": "Veltheim", "lat": 47.5142, "lon": 8.71694, "members": ["qsg:p6e2d31a6"], "sources": ["qsg"], "years": null}
 {"ids": {"hls": "003132", "wikidata": "Q675017"}, "jid": "hls-003132", "label": "Wiedikon", "lat": 47.36667, "lon": 8.51667, "members": ["qsg:pf5b9c9d9"], "sources": ["qsg"], "years": [1352, 1443]}
@@ -5010,12 +5011,13 @@
 {"ids": {"hls": "007043", "wikidata": "Q40131"}, "jid": "hls-007043", "label": "Chiavenna", "lat": 46.32079, "lon": 9.3978, "members": ["qsg:n2861858e", "qsg:n4e33eb32", "qsg:p87005c56", "qsg:pac5d58a0", "ssrq:place005237"], "sources": ["qsg", "ssrq"], "years": [1116, 1802]}
 {"ids": {"gnd": "4010401-1", "hls": "007044", "ssrq": "loc010685", "viaf": "147352239", "wikidata": "Q130994"}, "jid": "hls-007044", "label": "Colmar", "lat": 48.08492, "lon": 7.3603, "members": ["kf:loc010685", "sg:stadtasg-places-469", "ssrq:place005538", "ssrq:place014772"], "sources": ["kf", "sg", "ssrq"], "years": [1146, 1678]}
 {"ids": {"gnd": "4032215-4", "hls": "007046", "ssrq": "loc000008", "wikidata": "Q3834"}, "jid": "hls-007046", "label": "Konstanz", "lat": 47.66128, "lon": 9.17518, "members": ["kf:loc000008", "qsg:pad5b0eee"], "sources": ["kf", "qsg"], "years": [852, 1825]}
+{"ids": {"hls": "007048", "wikidata": "Q676305"}, "jid": "hls-007048", "label": "Dattenriet", "lat": 47.50694, "lon": 6.99806, "members": ["qsg:pc88a174b"], "sources": ["qsg"], "years": null}
 {"ids": {"hls": "007049"}, "jid": "hls-007049", "label": "Dôle", "lat": 47.08979, "lon": 5.48891, "members": ["ssrq:place006657"], "sources": ["ssrq"], "years": [1465, 1741]}
 {"ids": {"hls": "007050"}, "jid": "hls-007050", "label": "Domodossola", "lat": 46.10686, "lon": 8.29881, "members": ["ssrq:place006674"], "sources": ["ssrq"], "years": [1515, 1592]}
 {"ids": {"gnd": "4016680-6", "hls": "007055", "ssrq": "loc000061", "wikidata": "Q183104"}, "jid": "hls-007055", "label": "Feldkirch", "lat": 47.23886, "lon": 9.59818, "members": ["kf:loc000061", "qsg:p0d8e5104", "qsg:p5073eee6", "qsg:p8a9cc6b6", "qsg:pb2dead78", "qsg:pb7d0ca07", "qsg:pd1cd81e7", "qsg:pd90561d4", "ssrq:place008264"], "sources": ["kf", "qsg", "ssrq"], "years": [1080, 1795]}
-{"ids": {"hls": "007056"}, "jid": "hls-007056", "label": "Pfiert", "lat": 47.4947, "lon": 7.31497, "members": ["ssrq:place020961", "ssrq:place020973", "ssrq:place020974"], "sources": ["ssrq"], "years": [1145, 1687]}
+{"ids": {"hls": "007056", "wikidata": "Q392059"}, "jid": "hls-007056", "label": "Pfiert", "lat": 47.4947, "lon": 7.31497, "members": ["qsg:p2aebcdc0", "ssrq:place020961", "ssrq:place020973", "ssrq:place020974"], "sources": ["qsg", "ssrq"], "years": [1145, 1687]}
 {"ids": {"hls": "007057"}, "jid": "hls-007057", "label": "Friedrichshafen", "lat": 47.65288, "lon": 9.47337, "members": ["ssrq:place008934"], "sources": ["ssrq"], "years": [1385, 1601]}
-{"ids": {"hls": "007059"}, "jid": "hls-007059", "label": "Ailingen", "lat": 47.69689, "lon": 8.75483, "members": ["ssrq:place000334", "ssrq:place009263", "ssrq:place009266"], "sources": ["ssrq"], "years": [1534, 1534]}
+{"ids": {"hls": "007059", "wikidata": "Q62026"}, "jid": "hls-007059", "label": "Geilingen", "lat": 47.69689, "lon": 8.75483, "members": ["qsg:p12e62d6c", "ssrq:place000334", "ssrq:place009263", "ssrq:place009266"], "sources": ["qsg", "ssrq"], "years": [1534, 1534]}
 {"ids": {"hls": "007060"}, "jid": "hls-007060", "label": "Galliardum", "lat": 46.18507, "lon": 6.20641, "members": ["ssrq:place009264", "ssrq:place009325"], "sources": ["ssrq"], "years": [1336, 1474]}
 {"ids": {"hls": "007064"}, "jid": "hls-007064", "label": "Sondrio", "lat": 46.17068, "lon": 9.87008, "members": ["ssrq:place026303"], "sources": ["ssrq"], "years": [1585, 1728]}
 {"ids": {"gnd": "4217624-4", "hls": "007065", "viaf": "168132242", "wikidata": "Q550231"}, "jid": "hls-007065", "label": "Grönenbach", "lat": 47.87714, "lon": 10.22207, "members": ["sg:stadtasg-places-298"], "sources": ["sg"], "years": null}
@@ -5083,6 +5085,7 @@
 {"ids": {"hls": "007342", "wikidata": "Q170174"}, "jid": "hls-007342", "label": "Kirchenstaat", "lat": null, "lon": null, "members": ["qsg:pdf60aeb4"], "sources": ["qsg"], "years": null}
 {"ids": {"hls": "007343"}, "jid": "hls-007343", "label": "Heiliger Stuhl", "lat": 41.902, "lon": 12.453, "members": ["ssrq:place011762"], "sources": ["ssrq"], "years": [1431, 1686]}
 {"ids": {"hls": "007348"}, "jid": "hls-007348", "label": "Grimmelshofen", "lat": 47.78517, "lon": 8.49564, "members": ["ssrq:place010624"], "sources": ["ssrq"], "years": null}
+{"ids": {"hls": "007349", "wikidata": "Q520054"}, "jid": "hls-007349", "label": "Tengen", "lat": 47.81444, "lon": 8.65917, "members": ["qsg:p7219e71f"], "sources": ["qsg"], "years": null}
 {"ids": {"hls": "007355", "wikidata": "Q208119"}, "jid": "hls-007355", "label": "Altkirch", "lat": 47.62152, "lon": 7.2349, "members": ["qsg:pfe8dfe80", "ssrq:place000702"], "sources": ["qsg", "ssrq"], "years": [1387, 1593]}
 {"ids": {"hls": "007358"}, "jid": "hls-007358", "label": "Armoï", "lat": 46.34765, "lon": 6.52008, "members": ["ssrq:place001200"], "sources": ["ssrq"], "years": [1603, 1603]}
 {"ids": {"hls": "007361"}, "jid": "hls-007361", "label": "Drailant", "lat": 46.305, "lon": 6.45917, "members": ["ssrq:place006801"], "sources": ["ssrq"], "years": [1357, 1574]}
@@ -5108,6 +5111,7 @@
 {"ids": {"hls": "007395", "wikidata": "Q12771"}, "jid": "hls-007395", "label": "Waadt", "lat": null, "lon": null, "members": ["qsg:p0f29b131", "qsg:pd9851531"], "sources": ["qsg"], "years": [1420, 1836]}
 {"ids": {"hls": "007396", "wikidata": "Q834"}, "jid": "hls-007396", "label": "Wallis", "lat": null, "lon": null, "members": ["qsg:ped2be3f1"], "sources": ["qsg"], "years": [1289, 1818]}
 {"ids": {"hls": "007400"}, "jid": "hls-007400", "label": "Gangolfswil", "lat": 47.15421, "lon": 8.46128, "members": ["ssrq:place009368"], "sources": ["ssrq"], "years": [1395, 1798]}
+{"ids": {"hls": "007402", "wikidata": "Q95379385"}, "jid": "hls-007402", "label": "Ober-Wil", "lat": null, "lon": null, "members": ["qsg:p20a353ea"], "sources": ["qsg"], "years": null}
 {"ids": {"hls": "007403", "wikidata": "Q1630904"}, "jid": "hls-007403", "label": "Rotkreuz", "lat": 47.1413, "lon": 8.43164, "members": ["qsg:p3353f150", "ssrq:place036465"], "sources": ["qsg", "ssrq"], "years": [1388, 1388]}
 {"ids": {"gnd": "4062039-6", "hls": "007409", "ssrq": "loc000568", "wikidata": "Q214069"}, "jid": "hls-007409", "label": "Unterwalden", "lat": 46.9228728, "lon": 8.3311312, "members": ["kf:loc000568", "qsg:n0409b81a", "qsg:p0ab646c4", "qsg:p9d2725ac", "qsg:pe521fe84", "sg:stadtasg-places-72"], "sources": ["kf", "qsg", "sg"], "years": [1315, 1836]}
 {"ids": {"gnd": "4078653-5", "hls": "007410", "ssrq": "loc000567", "wikidata": "Q12573"}, "jid": "hls-007410", "label": "Obwalden", "lat": 46.87983, "lon": 8.26557, "members": ["kf:loc000567", "qsg:p8d7fff95", "sg:stadtasg-places-186"], "sources": ["kf", "qsg", "sg"], "years": [1410, 1811]}
@@ -5227,7 +5231,7 @@
 {"ids": {"hls": "007697"}, "jid": "hls-007697", "label": "Ror", "lat": null, "lon": null, "members": ["ssrq:place023198"], "sources": ["ssrq"], "years": [1528, 1608]}
 {"ids": {"hls": "007698"}, "jid": "hls-007698", "label": "St. Verena", "lat": 47.22169, "lon": 7.54279, "members": ["ssrq:place026808"], "sources": ["ssrq"], "years": null}
 {"ids": {"hls": "007705"}, "jid": "hls-007705", "label": "Ramiswil", "lat": 47.3455, "lon": 7.6582, "members": ["ssrq:place022134"], "sources": ["ssrq"], "years": [1417, 1417]}
-{"ids": {"hls": "007708"}, "jid": "hls-007708", "label": "Wartenfels", "lat": 47.39067, "lon": 7.93464, "members": ["ssrq:place030041"], "sources": ["ssrq"], "years": [1363, 1363]}
+{"ids": {"hls": "007708", "wikidata": "Q20012602"}, "jid": "hls-007708", "label": "Wartenfels", "lat": 47.39067, "lon": 7.93464, "members": ["qsg:p14182f71", "ssrq:place030041"], "sources": ["qsg", "ssrq"], "years": [1363, 1363]}
 {"ids": {"hls": "007710"}, "jid": "hls-007710", "label": "Sax", "lat": null, "lon": null, "members": ["ssrq:place024602", "ssrq:place024603"], "sources": ["ssrq"], "years": [1516, 1754]}
 {"ids": {"hls": "007711"}, "jid": "hls-007711", "label": "Fridau", "lat": 47.26918, "lon": 7.82813, "members": ["ssrq:place008905"], "sources": ["ssrq"], "years": [1363, 1640]}
 {"ids": {"hls": "007712", "wikidata": "Q99455288"}, "jid": "hls-007712", "label": "Balmegg", "lat": 47.10473, "lon": 7.42477, "members": ["qsg:p23e5f585", "ssrq:place001900"], "sources": ["qsg", "ssrq"], "years": [1314, 1738]}
@@ -5249,6 +5253,7 @@
 {"ids": {"hls": "007800", "wikidata": "Q22697283"}, "jid": "hls-007800", "label": "Adetswil", "lat": 47.33933, "lon": 8.84016, "members": ["qsg:p27454312", "ssrq:place000196"], "sources": ["qsg", "ssrq"], "years": [1473, 1707]}
 {"ids": {"hls": "007801", "wikidata": "Q99515960"}, "jid": "hls-007801", "label": "Gfenn", "lat": null, "lon": null, "members": ["qsg:pd24ef001", "ssrq:place009887"], "sources": ["qsg", "ssrq"], "years": [1272, 1715]}
 {"ids": {"hls": "007803"}, "jid": "hls-007803", "label": "Schottikon", "lat": 47.5012, "lon": 8.8133, "members": ["ssrq:place025307"], "sources": ["ssrq"], "years": [1551, 1551]}
+{"ids": {"hls": "007804", "wikidata": "Q67668296"}, "jid": "hls-007804", "label": "Teufen", "lat": 47.55139, "lon": 8.56544, "members": ["qsg:pb504a493"], "sources": ["qsg"], "years": null}
 {"ids": {"hls": "007805", "wikidata": "Q22702108"}, "jid": "hls-007805", "label": "Wezwil", "lat": 47.29523, "lon": 8.63119, "members": ["qsg:p2822d1ec"], "sources": ["qsg"], "years": null}
 {"ids": {"hls": "007809", "wikidata": "Q488293"}, "jid": "hls-007809", "label": "Rikon", "lat": 47.43333, "lon": 8.78333, "members": ["qsg:p244c06a1"], "sources": ["qsg"], "years": null}
 {"ids": {"hls": "007810", "wikidata": "Q22698735"}, "jid": "hls-007810", "label": "Effretikon", "lat": 47.42575, "lon": 8.69094, "members": ["qsg:pdf312f81", "ssrq:place007053"], "sources": ["qsg", "ssrq"], "years": [1439, 1439]}
@@ -5407,6 +5412,7 @@
 {"ids": {"hls": "008375"}, "jid": "hls-008375", "label": "Zollbrücke", "lat": 46.975, "lon": 7.74444, "members": ["ssrq:place032837"], "sources": ["ssrq"], "years": [1531, 1659]}
 {"ids": {"hls": "008378"}, "jid": "hls-008378", "label": "Ouchy", "lat": 46.50983, "lon": 6.62819, "members": ["ssrq:place020537"], "sources": ["ssrq"], "years": [1251, 1769]}
 {"ids": {"hls": "008382"}, "jid": "hls-008382", "label": "Chalières", "lat": 47.27368, "lon": 7.36135, "members": ["ssrq:place004940"], "sources": ["ssrq"], "years": null}
+{"ids": {"hls": "008394", "wikidata": "Q155699"}, "jid": "hls-008394", "label": "Gallen", "lat": null, "lon": null, "members": ["qsg:p07841830"], "sources": ["qsg"], "years": null}
 {"ids": {"hls": "008397"}, "jid": "hls-008397", "label": "Cordona", "lat": 46.3314, "lon": 7.55585, "members": ["ssrq:place005669"], "sources": ["ssrq"], "years": null}
 {"ids": {"hls": "008414"}, "jid": "hls-008414", "label": "Saint-Gingolph", "lat": 46.39167, "lon": 6.80638, "members": ["ssrq:place024085"], "sources": ["ssrq"], "years": [1346, 1346]}
 {"ids": {"hls": "008418", "wikidata": "Q156789"}, "jid": "hls-008418", "label": "Rhætia", "lat": null, "lon": null, "members": ["qsg:n38c1f558", "qsg:ne80be547", "qsg:ned4cb077"], "sources": ["qsg"], "years": [1607, 1607]}
@@ -5471,6 +5477,7 @@
 {"ids": {"hls": "008575"}, "jid": "hls-008575", "label": "Ogoz", "lat": null, "lon": null, "members": ["ssrq:place020194"], "sources": ["ssrq"], "years": [1195, 1195]}
 {"ids": {"hls": "008640"}, "jid": "hls-008640", "label": "Horw", "lat": 47.21952, "lon": 8.32596, "members": ["ssrq:place012796", "ssrq:place012873"], "sources": ["ssrq"], "years": [1338, 1795]}
 {"ids": {"hls": "008647", "wikidata": "Q14426"}, "jid": "hls-008647", "label": "Thunersee", "lat": 46.75445, "lon": 7.63071, "members": ["qsg:p6e78f049", "ssrq:place028454"], "sources": ["qsg", "ssrq"], "years": [1146, 1647]}
+{"ids": {"hls": "008649", "wikidata": "Q14514"}, "jid": "hls-008649", "label": "Pfäffikersee", "lat": null, "lon": null, "members": ["qsg:p2c962377"], "sources": ["qsg"], "years": null}
 {"ids": {"hls": "008651", "wikidata": "Q14407"}, "jid": "hls-008651", "label": "Zürichsee", "lat": null, "lon": null, "members": ["qsg:p274181ac"], "sources": ["qsg"], "years": [1268, 1491]}
 {"ids": {"hls": "008652", "wikidata": "Q14507"}, "jid": "hls-008652", "label": "Ägerisee", "lat": null, "lon": null, "members": ["qsg:p80e46dae"], "sources": ["qsg"], "years": [1315, 1331]}
 {"ids": {"hls": "008653", "wikidata": "Q14436"}, "jid": "hls-008653", "label": "Zugersee", "lat": null, "lon": null, "members": ["qsg:n423d3b4d", "qsg:n677c0a65", "qsg:nae60d533", "qsg:nd024bd3e"], "sources": ["qsg"], "years": null}
@@ -5706,6 +5713,7 @@
 {"ids": {"hls": "017163", "wikidata": "Q3240467"}, "jid": "hls-017163", "label": "Zehngerichtebund", "lat": null, "lon": null, "members": ["qsg:nd2c3d46b", "qsg:p63c7f22c"], "sources": ["qsg"], "years": [1512, 1512]}
 {"ids": {"hls": "017169", "wikidata": "Q687124"}, "jid": "hls-017169", "label": "Schwäbischer Bund", "lat": null, "lon": null, "members": ["qsg:pbc1f7288"], "sources": ["qsg"], "years": [1488, 1521]}
 {"ids": {"hls": "018256", "wikidata": "Q228379"}, "jid": "hls-018256", "label": "Zugerberg", "lat": 47.13923, "lon": 8.53758, "members": ["qsg:pc4013a1c", "ssrq:place032932"], "sources": ["qsg", "ssrq"], "years": [1403, 1536]}
+{"ids": {"hls": "020005", "wikidata": "Q947416"}, "jid": "hls-020005", "label": "Mõrsberg", "lat": null, "lon": null, "members": ["qsg:p4bb9c1d7"], "sources": ["qsg"], "years": null}
 {"ids": {"gnd": "4007202-2", "hls": "020036", "ssrq": "loc000933"}, "jid": "hls-020036", "label": "Bludenz", "lat": 47.15476, "lon": 9.82255, "members": ["sg:stadtasg-places-90"], "sources": ["sg"], "years": null}
 {"ids": {"hls": "020264", "wikidata": "Q99512032"}, "jid": "hls-020264", "label": "Kapfenberg", "lat": 47.02537, "lon": 8.06092, "members": ["qsg:pa3c9721f", "ssrq:place014095"], "sources": ["qsg", "ssrq"], "years": [1610, 1610]}
 {"ids": {"hls": "024560", "wikidata": "Q23784099"}, "jid": "hls-024560", "label": "Simmenegg", "lat": 46.63879, "lon": 7.40894, "members": ["qsg:p10232ffb", "ssrq:place013439", "ssrq:place026095", "ssrq:place026107"], "sources": ["qsg", "ssrq"], "years": [1336, 1530]}
@@ -6306,7 +6314,6 @@
 {"ids": {}, "jid": "qsg-p0050bd5b", "label": "Hegnau", "lat": null, "lon": null, "members": ["qsg:p0050bd5b"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p005c622e", "label": "Lanzengast", "lat": null, "lon": null, "members": ["qsg:p005c622e"], "sources": ["qsg"], "years": [1499, 1499]}
 {"ids": {}, "jid": "qsg-p006a9582", "label": "Herdmaningen", "lat": null, "lon": null, "members": ["qsg:p006a9582"], "sources": ["qsg"], "years": null}
-{"ids": {}, "jid": "qsg-p006ec09c", "label": "Gränichen", "lat": null, "lon": null, "members": ["qsg:p006ec09c"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p0079aa49", "label": "Spilhover", "lat": null, "lon": null, "members": ["qsg:p0079aa49"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p0090d77f", "label": "Hall", "lat": null, "lon": null, "members": ["qsg:p0090d77f"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p0091d640", "label": "Münstertal", "lat": null, "lon": null, "members": ["qsg:p0091d640"], "sources": ["qsg"], "years": [1499, 1499]}
@@ -6412,8 +6419,6 @@
 {"ids": {}, "jid": "qsg-p0674ef7c", "label": "Oberwil", "lat": null, "lon": null, "members": ["qsg:p0674ef7c"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p06942b9e", "label": "Beglingen", "lat": null, "lon": null, "members": ["qsg:p06942b9e"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p06ac6fec", "label": "Pföny", "lat": null, "lon": null, "members": ["qsg:p06ac6fec"], "sources": ["qsg"], "years": null}
-{"ids": {}, "jid": "qsg-p06bb3fb4", "label": "Hochsal", "lat": null, "lon": null, "members": ["qsg:p06bb3fb4"], "sources": ["qsg"], "years": null}
-{"ids": {}, "jid": "qsg-p06cadf48", "label": "Wolen", "lat": null, "lon": null, "members": ["qsg:p06cadf48"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p06cfc1b9", "label": "Bedford", "lat": null, "lon": null, "members": ["qsg:p06cfc1b9"], "sources": ["qsg"], "years": [1375, 1375]}
 {"ids": {}, "jid": "qsg-p06de0329", "label": "Otlingen", "lat": null, "lon": null, "members": ["qsg:p06de0329"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p06e0c9a8", "label": "Kindhausen", "lat": null, "lon": null, "members": ["qsg:p06e0c9a8"], "sources": ["qsg"], "years": null}
@@ -6434,7 +6439,6 @@
 {"ids": {}, "jid": "qsg-p0764b905", "label": "Badenweiler", "lat": 47.80167, "lon": 7.67194, "members": ["qsg:p0764b905"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p0769bb0b", "label": "Galtür i. Vorarlberg", "lat": null, "lon": null, "members": ["qsg:p0769bb0b"], "sources": ["qsg"], "years": [1499, 1499]}
 {"ids": {}, "jid": "qsg-p077de87f", "label": "Buchsgäu", "lat": null, "lon": null, "members": ["qsg:p077de87f"], "sources": ["qsg"], "years": null}
-{"ids": {}, "jid": "qsg-p07841830", "label": "Gallen", "lat": null, "lon": null, "members": ["qsg:p07841830"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p078befd3", "label": "Randen", "lat": null, "lon": null, "members": ["qsg:p078befd3"], "sources": ["qsg"], "years": [1100, 1167]}
 {"ids": {}, "jid": "qsg-p079f7a18", "label": "Wil", "lat": null, "lon": null, "members": ["qsg:p079f7a18"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p07f15607", "label": "Haigerloch", "lat": 48.36472, "lon": 8.805, "members": ["qsg:p07f15607"], "sources": ["qsg"], "years": [1096, 1167]}
@@ -6511,9 +6515,7 @@
 {"ids": {}, "jid": "qsg-p0d349f19", "label": "Mâcon", "lat": 46.30667, "lon": 4.83194, "members": ["qsg:p0d349f19"], "sources": ["qsg"], "years": [1562, 1567]}
 {"ids": {}, "jid": "qsg-p0d3d4794", "label": "Staldern", "lat": null, "lon": null, "members": ["qsg:p0d3d4794"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p0d3f945f", "label": "Isenbergswil", "lat": null, "lon": null, "members": ["qsg:p0d3f945f"], "sources": ["qsg"], "years": null}
-{"ids": {}, "jid": "qsg-p0d46ea26", "label": "Rochelle", "lat": null, "lon": null, "members": ["qsg:p0d46ea26"], "sources": ["qsg"], "years": [1569, 1837]}
 {"ids": {}, "jid": "qsg-p0d4e01d7", "label": "Roseneegg", "lat": null, "lon": null, "members": ["qsg:p0d4e01d7"], "sources": ["qsg"], "years": null}
-{"ids": {}, "jid": "qsg-p0d6889b0", "label": "Ottikon", "lat": null, "lon": null, "members": ["qsg:p0d6889b0"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p0d7c400d", "label": "Barer", "lat": null, "lon": null, "members": ["qsg:p0d7c400d"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p0d886467", "label": "Blaubeuren, Benediktinerkloster", "lat": null, "lon": null, "members": ["qsg:p0d886467"], "sources": ["qsg"], "years": [1457, 1457]}
 {"ids": {}, "jid": "qsg-p0d8b2659", "label": "Blamont", "lat": 47.38556, "lon": 6.84806, "members": ["qsg:p0d8b2659"], "sources": ["qsg"], "years": [1425, 1425]}
@@ -6525,7 +6527,6 @@
 {"ids": {}, "jid": "qsg-p0e04c046", "label": "Stehellin", "lat": null, "lon": null, "members": ["qsg:p0e04c046"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p0e07a56f", "label": "Lugnez", "lat": 47.48333, "lon": 7.1, "members": ["qsg:p0e07a56f"], "sources": ["qsg"], "years": [1322, 1607]}
 {"ids": {}, "jid": "qsg-p0e091b5d", "label": "Leukerbad", "lat": null, "lon": null, "members": ["qsg:p0e091b5d"], "sources": ["qsg"], "years": [1496, 1517]}
-{"ids": {}, "jid": "qsg-p0e184a3c", "label": "Madetswil", "lat": null, "lon": null, "members": ["qsg:p0e184a3c"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p0e211fcb", "label": "Arquà", "lat": null, "lon": null, "members": ["qsg:p0e211fcb"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p0e3ef038", "label": "Sack", "lat": null, "lon": null, "members": ["qsg:p0e3ef038"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p0e4da659", "label": "Landegg", "lat": null, "lon": null, "members": ["qsg:p0e4da659"], "sources": ["qsg"], "years": null}
@@ -6588,7 +6589,6 @@
 {"ids": {}, "jid": "qsg-p1299cd2c", "label": "Tierberg", "lat": null, "lon": null, "members": ["qsg:p1299cd2c"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p12b377e7", "label": "Adelmatzwil", "lat": null, "lon": null, "members": ["qsg:p12b377e7"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p12c0dfc7", "label": "Troja", "lat": null, "lon": null, "members": ["qsg:p12c0dfc7"], "sources": ["qsg"], "years": [1494, 1494]}
-{"ids": {}, "jid": "qsg-p12e62d6c", "label": "Geilingen", "lat": null, "lon": null, "members": ["qsg:p12e62d6c"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p12ee4329", "label": "Ober-Embrach", "lat": null, "lon": null, "members": ["qsg:p12ee4329"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p130da580", "label": "Gaildorf", "lat": null, "lon": null, "members": ["qsg:p130da580"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p1314c450", "label": "Esch", "lat": null, "lon": null, "members": ["qsg:p1314c450"], "sources": ["qsg"], "years": null}
@@ -6604,7 +6604,6 @@
 {"ids": {}, "jid": "qsg-p13c9674b", "label": "Biber", "lat": null, "lon": null, "members": ["qsg:p13c9674b"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p13f3933d", "label": "Halberstadt", "lat": 51.89583, "lon": 11.04667, "members": ["qsg:p13f3933d"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p141550bd", "label": "Rechterhöfe", "lat": null, "lon": null, "members": ["qsg:p141550bd"], "sources": ["qsg"], "years": null}
-{"ids": {}, "jid": "qsg-p14182f71", "label": "Wartenfels", "lat": null, "lon": null, "members": ["qsg:p14182f71"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p14192cf7", "label": "Gösigen", "lat": null, "lon": null, "members": ["qsg:p14192cf7"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p141ebd61", "label": "Varese", "lat": 45.81667, "lon": 8.83333, "members": ["qsg:p141ebd61"], "sources": ["qsg"], "years": [1499, 1499]}
 {"ids": {}, "jid": "qsg-p14294850", "label": "Parma", "lat": 44.80147, "lon": 10.328, "members": ["qsg:p14294850"], "sources": ["qsg"], "years": null}
@@ -6734,7 +6733,6 @@
 {"ids": {}, "jid": "qsg-p1bb54503", "label": "Krüzach", "lat": null, "lon": null, "members": ["qsg:p1bb54503"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p1bcc21ef", "label": "Weil", "lat": null, "lon": null, "members": ["qsg:p1bcc21ef"], "sources": ["qsg"], "years": [1167, 1167]}
 {"ids": {}, "jid": "qsg-p1bd2e477", "label": "Pfäffikon", "lat": 47.36667, "lon": 8.78222, "members": ["qsg:p1bd2e477"], "sources": ["qsg"], "years": [1462, 1490]}
-{"ids": {}, "jid": "qsg-p1bd902ab", "label": "Landser", "lat": null, "lon": null, "members": ["qsg:p1bd902ab"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p1bdbe813", "label": "Spaichingen", "lat": null, "lon": null, "members": ["qsg:p1bdbe813"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p1be1a02a", "label": "Wittersheim", "lat": null, "lon": null, "members": ["qsg:p1be1a02a"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p1bfce4bd", "label": "Adria", "lat": 45.05, "lon": 12.05, "members": ["qsg:p1bfce4bd"], "sources": ["qsg"], "years": null}
@@ -6787,7 +6785,6 @@
 {"ids": {}, "jid": "qsg-p1e95802a", "label": "Rœteln", "lat": null, "lon": null, "members": ["qsg:p1e95802a"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p1e9b30e8", "label": "Slüsseli", "lat": null, "lon": null, "members": ["qsg:p1e9b30e8"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p1ea56564", "label": "Reichlingen", "lat": null, "lon": null, "members": ["qsg:p1ea56564"], "sources": ["qsg"], "years": null}
-{"ids": {}, "jid": "qsg-p1eaf11e8", "label": "Lustorf", "lat": null, "lon": null, "members": ["qsg:p1eaf11e8"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p1eb26972", "label": "Maggiatal", "lat": null, "lon": null, "members": ["qsg:p1eb26972"], "sources": ["qsg"], "years": [1499, 1499]}
 {"ids": {}, "jid": "qsg-p1ec11e5f", "label": "Hôptz", "lat": null, "lon": null, "members": ["qsg:p1ec11e5f"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p1ec722fa", "label": "Winterhalde", "lat": null, "lon": null, "members": ["qsg:p1ec722fa"], "sources": ["qsg"], "years": null}
@@ -6815,7 +6812,6 @@
 {"ids": {}, "jid": "qsg-p2061f3fa", "label": "Kanzach-Tal", "lat": null, "lon": null, "members": ["qsg:p2061f3fa"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p2066fa2b", "label": "Saluzzo", "lat": 44.64528, "lon": 7.49056, "members": ["qsg:p2066fa2b"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p206a4c74", "label": "Haldenhüsli", "lat": null, "lon": null, "members": ["qsg:p206a4c74"], "sources": ["qsg"], "years": null}
-{"ids": {}, "jid": "qsg-p20a353ea", "label": "Ober-Wil", "lat": null, "lon": null, "members": ["qsg:p20a353ea"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p20ac4593", "label": "Dornbirn", "lat": 47.41667, "lon": 9.75, "members": ["qsg:p20ac4593"], "sources": ["qsg"], "years": [1425, 1460]}
 {"ids": {}, "jid": "qsg-p20b41418", "label": "Schwanden", "lat": null, "lon": null, "members": ["qsg:p20b41418"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p20be8990", "label": "Neuamt", "lat": null, "lon": null, "members": ["qsg:p20be8990"], "sources": ["qsg"], "years": [1460, 1489]}
@@ -6865,7 +6861,6 @@
 {"ids": {}, "jid": "qsg-p2366fed0", "label": "Aesch", "lat": null, "lon": null, "members": ["qsg:p2366fed0"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p23704870", "label": "Treviso", "lat": 45.66583, "lon": 12.24556, "members": ["qsg:p23704870"], "sources": ["qsg"], "years": [1499, 1499]}
 {"ids": {}, "jid": "qsg-p23818722", "label": "Morbegno", "lat": 46.13333, "lon": 9.56667, "members": ["qsg:p23818722"], "sources": ["qsg"], "years": [1559, 1607]}
-{"ids": {}, "jid": "qsg-p23ae5d7a", "label": "Seen", "lat": null, "lon": null, "members": ["qsg:p23ae5d7a"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p23b85c4d", "label": "Esslingen", "lat": 48.74056, "lon": 9.31083, "members": ["qsg:p23b85c4d"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p23ba1c0e", "label": "Struet", "lat": null, "lon": null, "members": ["qsg:p23ba1c0e"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p23bce8e6", "label": "Wagmannes", "lat": null, "lon": null, "members": ["qsg:p23bce8e6"], "sources": ["qsg"], "years": null}
@@ -6974,10 +6969,8 @@
 {"ids": {}, "jid": "qsg-p2a66b048", "label": "Anggistalden", "lat": null, "lon": null, "members": ["qsg:p2a66b048"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p2a7651f8", "label": "Notikon", "lat": null, "lon": null, "members": ["qsg:p2a7651f8"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p2a768017", "label": "Hollande", "lat": 53.59667, "lon": 7.20556, "members": ["qsg:p2a768017"], "sources": ["qsg"], "years": [1665, 1671]}
-{"ids": {}, "jid": "qsg-p2a84f8e5", "label": "Wehr", "lat": null, "lon": null, "members": ["qsg:p2a84f8e5"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p2a9fabe1", "label": "Oberhelfetswil", "lat": null, "lon": null, "members": ["qsg:p2a9fabe1"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p2aa702ca", "label": "Rappoltsweiler", "lat": null, "lon": null, "members": ["qsg:p2aa702ca"], "sources": ["qsg"], "years": [1563, 1565]}
-{"ids": {}, "jid": "qsg-p2aebcdc0", "label": "Pfirt", "lat": null, "lon": null, "members": ["qsg:p2aebcdc0"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p2af86b13", "label": "Ruppen", "lat": 47.39003, "lon": 9.5096, "members": ["qsg:p2af86b13"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p2afcd99f", "label": "Lautlingen", "lat": null, "lon": null, "members": ["qsg:p2afcd99f"], "sources": ["qsg"], "years": [1386, 1386]}
 {"ids": {}, "jid": "qsg-p2b038dad", "label": "Bencher", "lat": null, "lon": null, "members": ["qsg:p2b038dad"], "sources": ["qsg"], "years": null}
@@ -7006,7 +6999,6 @@
 {"ids": {}, "jid": "qsg-p2c7c2027", "label": "Dürst", "lat": null, "lon": null, "members": ["qsg:p2c7c2027"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p2c7ca66e", "label": "Attenschweiler", "lat": null, "lon": null, "members": ["qsg:p2c7ca66e"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p2c7dc894", "label": "Berkamer zehend", "lat": null, "lon": null, "members": ["qsg:p2c7dc894"], "sources": ["qsg"], "years": null}
-{"ids": {}, "jid": "qsg-p2c962377", "label": "Pfäffikersee", "lat": null, "lon": null, "members": ["qsg:p2c962377"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p2ca37107", "label": "Pizzighetone", "lat": null, "lon": null, "members": ["qsg:p2ca37107"], "sources": ["qsg"], "years": [1512, 1512]}
 {"ids": {}, "jid": "qsg-p2cbedfb4", "label": "Totmoos", "lat": 47.73944, "lon": 8.00083, "members": ["qsg:p2cbedfb4"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p2cc254a0", "label": "Holzheim", "lat": null, "lon": null, "members": ["qsg:p2cc254a0"], "sources": ["qsg"], "years": [858, 1049]}
@@ -7062,7 +7054,6 @@
 {"ids": {}, "jid": "qsg-p2ffddcde", "label": "Latium", "lat": null, "lon": null, "members": ["qsg:p2ffddcde"], "sources": ["qsg"], "years": [1561, 1561]}
 {"ids": {}, "jid": "qsg-p300a3a22", "label": "Leodegar St", "lat": null, "lon": null, "members": ["qsg:p300a3a22"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p302f39fb", "label": "Scultetissa senior", "lat": null, "lon": null, "members": ["qsg:p302f39fb"], "sources": ["qsg"], "years": null}
-{"ids": {}, "jid": "qsg-p3041793a", "label": "Athen", "lat": null, "lon": null, "members": ["qsg:p3041793a"], "sources": ["qsg"], "years": [1480, 1836]}
 {"ids": {}, "jid": "qsg-p3045a225", "label": "Seheimer", "lat": null, "lon": null, "members": ["qsg:p3045a225"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p30572b3f", "label": "Freising", "lat": 48.40278, "lon": 11.74889, "members": ["qsg:p30572b3f"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p305a3744", "label": "Botzenhausen", "lat": null, "lon": null, "members": ["qsg:p305a3744"], "sources": ["qsg"], "years": null}
@@ -7112,7 +7103,6 @@
 {"ids": {}, "jid": "qsg-p33553747", "label": "Herrenberg", "lat": 48.59667, "lon": 8.87083, "members": ["qsg:p33553747"], "sources": ["qsg"], "years": [1499, 1499]}
 {"ids": {}, "jid": "qsg-p335f28bb", "label": "Meienhart", "lat": null, "lon": null, "members": ["qsg:p335f28bb"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p33624df2", "label": "Bergamo", "lat": 45.695, "lon": 9.67, "members": ["qsg:p33624df2"], "sources": ["qsg"], "years": [1514, 1526]}
-{"ids": {}, "jid": "qsg-p3363f5b0", "label": "Dogern", "lat": null, "lon": null, "members": ["qsg:p3363f5b0"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p337a4b8b", "label": "Blumenberg", "lat": null, "lon": null, "members": ["qsg:p337a4b8b"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p337a5d5c", "label": "Habsheim", "lat": null, "lon": null, "members": ["qsg:p337a5d5c"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p337c1c40", "label": "Markolsheim", "lat": 48.16389, "lon": 7.54389, "members": ["qsg:p337c1c40"], "sources": ["qsg"], "years": null}
@@ -7147,7 +7137,6 @@
 {"ids": {}, "jid": "qsg-p3532f959", "label": "Paris, Universität", "lat": null, "lon": null, "members": ["qsg:p3532f959"], "sources": ["qsg"], "years": [1499, 1499]}
 {"ids": {}, "jid": "qsg-p3538ad37", "label": "Blumpenbach", "lat": null, "lon": null, "members": ["qsg:p3538ad37"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p3561d309", "label": "Schwendi", "lat": null, "lon": null, "members": ["qsg:p3561d309"], "sources": ["qsg"], "years": null}
-{"ids": {}, "jid": "qsg-p356609b5", "label": "Wagenberg", "lat": null, "lon": null, "members": ["qsg:p356609b5"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p356d2f99", "label": "Affoltern a. A", "lat": null, "lon": null, "members": ["qsg:p356d2f99"], "sources": ["qsg"], "years": [1467, 1490]}
 {"ids": {}, "jid": "qsg-p356ea658", "label": "Senn", "lat": null, "lon": null, "members": ["qsg:p356ea658"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p35745b69", "label": "Amarin", "lat": null, "lon": null, "members": ["qsg:p35745b69"], "sources": ["qsg"], "years": null}
@@ -7195,7 +7184,6 @@
 {"ids": {}, "jid": "qsg-p38176c1b", "label": "Eichholter", "lat": null, "lon": null, "members": ["qsg:p38176c1b"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p3841235b", "label": "Compendium", "lat": null, "lon": null, "members": ["qsg:p3841235b"], "sources": ["qsg"], "years": [1574, 1574]}
 {"ids": {}, "jid": "qsg-p385420f5", "label": "Moos-Affoltern", "lat": null, "lon": null, "members": ["qsg:p385420f5"], "sources": ["qsg"], "years": null}
-{"ids": {}, "jid": "qsg-p38576269", "label": "Etzwil", "lat": null, "lon": null, "members": ["qsg:p38576269"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p385a0d29", "label": "Eroser", "lat": null, "lon": null, "members": ["qsg:p385a0d29"], "sources": ["qsg"], "years": [1574, 1574]}
 {"ids": {}, "jid": "qsg-p385d6764", "label": "Realp", "lat": 46.59861, "lon": 8.50306, "members": ["qsg:p385d6764"], "sources": ["qsg"], "years": [1519, 1519]}
 {"ids": {}, "jid": "qsg-p3865b7a8", "label": "Obkilchun", "lat": null, "lon": null, "members": ["qsg:p3865b7a8"], "sources": ["qsg"], "years": null}
@@ -7270,7 +7258,6 @@
 {"ids": {}, "jid": "qsg-p3d62950b", "label": "Rietweier", "lat": null, "lon": null, "members": ["qsg:p3d62950b"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p3d6419c7", "label": "Oberhausen", "lat": 47.50687, "lon": 9.04999, "members": ["qsg:p3d6419c7"], "sources": ["qsg"], "years": [1489, 1489]}
 {"ids": {}, "jid": "qsg-p3d6a1e78", "label": "Uetweiler", "lat": null, "lon": null, "members": ["qsg:p3d6a1e78"], "sources": ["qsg"], "years": null}
-{"ids": {}, "jid": "qsg-p3d6a5067", "label": "Bussen", "lat": null, "lon": null, "members": ["qsg:p3d6a5067"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p3d7dde97", "label": "Heimsprung", "lat": null, "lon": null, "members": ["qsg:p3d7dde97"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p3d7e2e40", "label": "Stalden", "lat": null, "lon": null, "members": ["qsg:p3d7e2e40"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p3d82a29d", "label": "Schuttern", "lat": null, "lon": null, "members": ["qsg:p3d82a29d"], "sources": ["qsg"], "years": [1333, 1473]}
@@ -7308,7 +7295,6 @@
 {"ids": {}, "jid": "qsg-p3f59e07b", "label": "Hohenkrâhen, Schloss im Hegau", "lat": null, "lon": null, "members": ["qsg:p3f59e07b"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p3f73dc52", "label": "Achern", "lat": 48.63139, "lon": 8.07389, "members": ["qsg:p3f73dc52"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p3fd6d84d", "label": "Steusslingen", "lat": null, "lon": null, "members": ["qsg:p3fd6d84d"], "sources": ["qsg"], "years": null}
-{"ids": {}, "jid": "qsg-p4019e7e3", "label": "Schwandeck", "lat": null, "lon": null, "members": ["qsg:p4019e7e3"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p404e9262", "label": "Nieder-Flachs", "lat": null, "lon": null, "members": ["qsg:p404e9262"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p40743253", "label": "Neunforen", "lat": null, "lon": null, "members": ["qsg:p40743253"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p4082b4ca", "label": "Haus von —", "lat": null, "lon": null, "members": ["qsg:p4082b4ca"], "sources": ["qsg"], "years": null}
@@ -7366,7 +7352,6 @@
 {"ids": {}, "jid": "qsg-p42b75807", "label": "Dingenhartin", "lat": null, "lon": null, "members": ["qsg:p42b75807"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p42b79be7", "label": "Dürlinsdorf", "lat": null, "lon": null, "members": ["qsg:p42b79be7"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p42bead33", "label": "Nancy", "lat": 48.69278, "lon": 6.18361, "members": ["qsg:p42bead33"], "sources": ["qsg"], "years": [1420, 1798]}
-{"ids": {}, "jid": "qsg-p42cc8b26", "label": "Elflingen", "lat": null, "lon": null, "members": ["qsg:p42cc8b26"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p42d6a4ab", "label": "Belz", "lat": null, "lon": null, "members": ["qsg:p42d6a4ab"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p42f52ee5", "label": "Berg", "lat": null, "lon": null, "members": ["qsg:p42f52ee5"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p4317e097", "label": "Huber", "lat": null, "lon": null, "members": ["qsg:p4317e097"], "sources": ["qsg"], "years": null}
@@ -7433,7 +7418,6 @@
 {"ids": {}, "jid": "qsg-p46e24193", "label": "Bologna, Universität", "lat": null, "lon": null, "members": ["qsg:p46e24193"], "sources": ["qsg"], "years": [1479, 1479]}
 {"ids": {}, "jid": "qsg-p46ea5ad9", "label": "Sisin", "lat": null, "lon": null, "members": ["qsg:p46ea5ad9"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p4710382c", "label": "Turtal", "lat": null, "lon": null, "members": ["qsg:p4710382c"], "sources": ["qsg"], "years": [1408, 1499]}
-{"ids": {}, "jid": "qsg-p471bdb5a", "label": "Sicilien", "lat": null, "lon": null, "members": ["qsg:p471bdb5a"], "sources": ["qsg"], "years": [1241, 1824]}
 {"ids": {}, "jid": "qsg-p47347959", "label": "Ravensburg", "lat": 47.78306, "lon": 9.61139, "members": ["qsg:p47347959"], "sources": ["qsg"], "years": [1389, 1440]}
 {"ids": {}, "jid": "qsg-p4742ef70", "label": "Balm", "lat": null, "lon": null, "members": ["qsg:p4742ef70"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p474f229d", "label": "Ischgl i. Vorarlberg", "lat": null, "lon": null, "members": ["qsg:p474f229d"], "sources": ["qsg"], "years": [1499, 1499]}
@@ -7507,7 +7491,6 @@
 {"ids": {}, "jid": "qsg-p4ba3bfb5", "label": "Grand-Bois", "lat": null, "lon": null, "members": ["qsg:p4ba3bfb5"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p4ba69b77", "label": "Efringer", "lat": null, "lon": null, "members": ["qsg:p4ba69b77"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p4bae35cc", "label": "Kander", "lat": 46.49639, "lon": 7.67444, "members": ["qsg:p4bae35cc"], "sources": ["qsg"], "years": null}
-{"ids": {}, "jid": "qsg-p4bb9c1d7", "label": "Mõrsberg", "lat": null, "lon": null, "members": ["qsg:p4bb9c1d7"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p4bc7a9e1", "label": "Seckingen", "lat": 47.55333, "lon": 7.94722, "members": ["qsg:p4bc7a9e1"], "sources": ["qsg"], "years": [1799, 1799]}
 {"ids": {}, "jid": "qsg-p4bd2f9d0", "label": "Forstegg Kt. St. Gallen", "lat": null, "lon": null, "members": ["qsg:p4bd2f9d0"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p4be3d754", "label": "Budenheim", "lat": null, "lon": null, "members": ["qsg:p4be3d754"], "sources": ["qsg"], "years": null}
@@ -7597,7 +7580,6 @@
 {"ids": {}, "jid": "qsg-p503d8101", "label": "Kramer", "lat": null, "lon": null, "members": ["qsg:p503d8101"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p506dcb6c", "label": "Horwen", "lat": null, "lon": null, "members": ["qsg:p506dcb6c"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p5070dcd0", "label": "Avignon", "lat": 43.94861, "lon": 4.80833, "members": ["qsg:p5070dcd0"], "sources": ["qsg"], "years": [1589, 1621]}
-{"ids": {}, "jid": "qsg-p50880e59", "label": "Birmensdorf", "lat": null, "lon": null, "members": ["qsg:p50880e59"], "sources": ["qsg"], "years": [1445, 1445]}
 {"ids": {}, "jid": "qsg-p5089f7e7", "label": "Logelsheim", "lat": null, "lon": null, "members": ["qsg:p5089f7e7"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p509bd44d", "label": "Aquata", "lat": null, "lon": null, "members": ["qsg:p509bd44d"], "sources": ["qsg"], "years": [1507, 1507]}
 {"ids": {}, "jid": "qsg-p509fa7c5", "label": "Madrid", "lat": 40.40841, "lon": -3.6876, "members": ["qsg:p509fa7c5"], "sources": ["qsg"], "years": [1664, 1671]}
@@ -7674,7 +7656,6 @@
 {"ids": {}, "jid": "qsg-p54942d0b", "label": "Hagenau", "lat": 48.81667, "lon": 7.78778, "members": ["qsg:p54942d0b"], "sources": ["qsg"], "years": [1333, 1333]}
 {"ids": {}, "jid": "qsg-p54b63934", "label": "Burg wil", "lat": null, "lon": null, "members": ["qsg:p54b63934"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p54b7f325", "label": "Oulx in Piemont", "lat": null, "lon": null, "members": ["qsg:p54b7f325"], "sources": ["qsg"], "years": [1513, 1513]}
-{"ids": {}, "jid": "qsg-p54be705c", "label": "Krenkingen", "lat": null, "lon": null, "members": ["qsg:p54be705c"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p54c91936", "label": "Troyes in Burgund", "lat": null, "lon": null, "members": ["qsg:p54c91936"], "sources": ["qsg"], "years": [1499, 1499]}
 {"ids": {}, "jid": "qsg-p54d73bf7", "label": "Hausen", "lat": null, "lon": null, "members": ["qsg:p54d73bf7"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p54dbae98", "label": "Wellenberg", "lat": null, "lon": null, "members": ["qsg:p54dbae98"], "sources": ["qsg"], "years": null}
@@ -7938,7 +7919,6 @@
 {"ids": {}, "jid": "qsg-p638a611d", "label": "Kisling", "lat": null, "lon": null, "members": ["qsg:p638a611d"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p639f7fdd", "label": "Weiningen", "lat": null, "lon": null, "members": ["qsg:p639f7fdd"], "sources": ["qsg"], "years": [1464, 1489]}
 {"ids": {}, "jid": "qsg-p63a9a9f8", "label": "Löchlecher", "lat": null, "lon": null, "members": ["qsg:p63a9a9f8"], "sources": ["qsg"], "years": null}
-{"ids": {}, "jid": "qsg-p63c08beb", "label": "Münster", "lat": null, "lon": null, "members": ["qsg:p63c08beb"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p63c6966b", "label": "Unterlinden", "lat": null, "lon": null, "members": ["qsg:p63c6966b"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p63c70fa2", "label": "Brandes", "lat": null, "lon": null, "members": ["qsg:p63c70fa2"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p63d9c12f", "label": "Stieber", "lat": null, "lon": null, "members": ["qsg:p63d9c12f"], "sources": ["qsg"], "years": null}
@@ -8084,7 +8064,6 @@
 {"ids": {}, "jid": "qsg-p6c45f3b7", "label": "Glanzenberg", "lat": null, "lon": null, "members": ["qsg:p6c45f3b7"], "sources": ["qsg"], "years": [1268, 1268]}
 {"ids": {}, "jid": "qsg-p6c5dc967", "label": "Santgrüber", "lat": null, "lon": null, "members": ["qsg:p6c5dc967"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p6c6679ef", "label": "Zeller", "lat": null, "lon": null, "members": ["qsg:p6c6679ef"], "sources": ["qsg"], "years": null}
-{"ids": {}, "jid": "qsg-p6c7a1ce6", "label": "Hünaberg", "lat": null, "lon": null, "members": ["qsg:p6c7a1ce6"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p6c7f36c3", "label": "Wolfartsweiler", "lat": null, "lon": null, "members": ["qsg:p6c7f36c3"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p6c8a0c23", "label": "Castione", "lat": null, "lon": null, "members": ["qsg:p6c8a0c23"], "sources": ["qsg"], "years": [1572, 1572]}
 {"ids": {}, "jid": "qsg-p6c914886", "label": "Turquie", "lat": null, "lon": null, "members": ["qsg:p6c914886"], "sources": ["qsg"], "years": [1802, 1802]}
@@ -8178,7 +8157,6 @@
 {"ids": {}, "jid": "qsg-p71d9fd10", "label": "Rūcho der Melen", "lat": null, "lon": null, "members": ["qsg:p71d9fd10"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p71fa9a8d", "label": "Moos-Lerau", "lat": null, "lon": null, "members": ["qsg:p71fa9a8d"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p72135a32", "label": "Evreux", "lat": 49.02333, "lon": 1.1525, "members": ["qsg:p72135a32"], "sources": ["qsg"], "years": null}
-{"ids": {}, "jid": "qsg-p7219e71f", "label": "Tengen", "lat": null, "lon": null, "members": ["qsg:p7219e71f"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p7286a19c", "label": "Parma", "lat": 44.80147, "lon": 10.328, "members": ["qsg:p7286a19c"], "sources": ["qsg"], "years": [1522, 1566]}
 {"ids": {}, "jid": "qsg-p728e01a3", "label": "Horben", "lat": 47.4532, "lon": 8.9807, "members": ["qsg:p728e01a3"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p7290a96a", "label": "Wolfgangzen", "lat": null, "lon": null, "members": ["qsg:p7290a96a"], "sources": ["qsg"], "years": null}
@@ -8204,7 +8182,6 @@
 {"ids": {}, "jid": "qsg-p73a37ab3", "label": "Stucki", "lat": null, "lon": null, "members": ["qsg:p73a37ab3"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p73acb074", "label": "Erisperger", "lat": null, "lon": null, "members": ["qsg:p73acb074"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p73cf3260", "label": "Saccomarum", "lat": null, "lon": null, "members": ["qsg:p73cf3260"], "sources": ["qsg"], "years": [1565, 1565]}
-{"ids": {}, "jid": "qsg-p73d40ae9", "label": "Bergün", "lat": null, "lon": null, "members": ["qsg:p73d40ae9"], "sources": ["qsg"], "years": [1499, 1573]}
 {"ids": {}, "jid": "qsg-p73f2c8a9", "label": "Wiel?", "lat": null, "lon": null, "members": ["qsg:p73f2c8a9"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p73f89dd2", "label": "Hechi", "lat": null, "lon": null, "members": ["qsg:p73f89dd2"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p7404138c", "label": "Orbatellum", "lat": null, "lon": null, "members": ["qsg:p7404138c"], "sources": ["qsg"], "years": [1561, 1561]}
@@ -8303,7 +8280,6 @@
 {"ids": {}, "jid": "qsg-p79b1e954", "label": "Weber", "lat": null, "lon": null, "members": ["qsg:p79b1e954"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p79b7ff72", "label": "Unter-Kirrnach", "lat": 48.07889, "lon": 8.36472, "members": ["qsg:p79b7ff72"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p79d86a04", "label": "Brünig", "lat": null, "lon": null, "members": ["qsg:p79d86a04"], "sources": ["qsg"], "years": [1315, 1442]}
-{"ids": {}, "jid": "qsg-p79db6cfb", "label": "Hohen-Tengen", "lat": null, "lon": null, "members": ["qsg:p79db6cfb"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p79f01012", "label": "Italiens", "lat": null, "lon": null, "members": ["qsg:p79f01012"], "sources": ["qsg"], "years": [1665, 1665]}
 {"ids": {}, "jid": "qsg-p79f75051", "label": "Brüler", "lat": null, "lon": null, "members": ["qsg:p79f75051"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p7a0d55a3", "label": "Urserental", "lat": null, "lon": null, "members": ["qsg:p7a0d55a3"], "sources": ["qsg"], "years": null}
@@ -8404,7 +8380,6 @@
 {"ids": {}, "jid": "qsg-p802ec36e", "label": "Thomas et soror sua", "lat": null, "lon": null, "members": ["qsg:p802ec36e"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p8039bfb5", "label": "Otis", "lat": null, "lon": null, "members": ["qsg:p8039bfb5"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p803d4645", "label": "Ober-Schlatt", "lat": null, "lon": null, "members": ["qsg:p803d4645"], "sources": ["qsg"], "years": null}
-{"ids": {}, "jid": "qsg-p8047ce70", "label": "Ertingen", "lat": null, "lon": null, "members": ["qsg:p8047ce70"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p804f2757", "label": "Rümersheim", "lat": null, "lon": null, "members": ["qsg:p804f2757"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p8053b5a6", "label": "Lütschental", "lat": 46.63306, "lon": 7.94972, "members": ["qsg:p8053b5a6"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p80626ff4", "label": "Heidolzheim", "lat": null, "lon": null, "members": ["qsg:p80626ff4"], "sources": ["qsg"], "years": null}
@@ -8438,7 +8413,6 @@
 {"ids": {}, "jid": "qsg-p8291bf98", "label": "Nordhausen", "lat": 51.505, "lon": 10.79111, "members": ["qsg:p8291bf98"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p82a10144", "label": "Viterbo", "lat": 42.41861, "lon": 12.10417, "members": ["qsg:p82a10144"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p82a54afe", "label": "Morgarten", "lat": null, "lon": null, "members": ["qsg:p82a54afe"], "sources": ["qsg"], "years": [1315, 1834]}
-{"ids": {}, "jid": "qsg-p82b64b69", "label": "Reichenau", "lat": null, "lon": null, "members": ["qsg:p82b64b69"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p82be15b8", "label": "Münstertal", "lat": null, "lon": null, "members": ["qsg:p82be15b8"], "sources": ["qsg"], "years": [1514, 1514]}
 {"ids": {}, "jid": "qsg-p82c5d7c4", "label": "Zinzikon", "lat": null, "lon": null, "members": ["qsg:p82c5d7c4"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p82d12ad4", "label": "Serravalle", "lat": null, "lon": null, "members": ["qsg:p82d12ad4"], "sources": ["qsg"], "years": [1507, 1507]}
@@ -8720,7 +8694,6 @@
 {"ids": {}, "jid": "qsg-p94b7807f", "label": "Man", "lat": null, "lon": null, "members": ["qsg:p94b7807f"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p94c2a00d", "label": "Leutkirch", "lat": 47.82556, "lon": 10.02222, "members": ["qsg:p94c2a00d"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p94c3ed5e", "label": "Recke", "lat": null, "lon": null, "members": ["qsg:p94c3ed5e"], "sources": ["qsg"], "years": null}
-{"ids": {}, "jid": "qsg-p94c3ff08", "label": "Küssnach", "lat": null, "lon": null, "members": ["qsg:p94c3ff08"], "sources": ["qsg"], "years": [1267, 1835]}
 {"ids": {}, "jid": "qsg-p94c5ad5e", "label": "Donoy, Vogtei von Bern", "lat": null, "lon": null, "members": ["qsg:p94c5ad5e"], "sources": ["qsg"], "years": [1560, 1560]}
 {"ids": {}, "jid": "qsg-p94d77e08", "label": "Dresden", "lat": 51.04933, "lon": 13.73814, "members": ["qsg:p94d77e08"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p94f72f59", "label": "Aderzhofen", "lat": null, "lon": null, "members": ["qsg:p94f72f59"], "sources": ["qsg"], "years": null}
@@ -8739,7 +8712,6 @@
 {"ids": {}, "jid": "qsg-p95947dc0", "label": "Mandach", "lat": 47.54833, "lon": 8.18583, "members": ["qsg:p95947dc0"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p959cac80", "label": "Strättlingen", "lat": null, "lon": null, "members": ["qsg:p959cac80"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p959debb5", "label": "Abdorf", "lat": null, "lon": null, "members": ["qsg:p959debb5"], "sources": ["qsg"], "years": null}
-{"ids": {}, "jid": "qsg-p95a6bdeb", "label": "Masmünster", "lat": null, "lon": null, "members": ["qsg:p95a6bdeb"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p95a821d8", "label": "Unterseen", "lat": 46.6872, "lon": 7.8497, "members": ["qsg:p95a821d8"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-p95bc0d08", "label": "Cambrai", "lat": 50.17583, "lon": 3.23472, "members": ["qsg:p95bc0d08"], "sources": ["qsg"], "years": [1558, 1562]}
 {"ids": {}, "jid": "qsg-p95d06079", "label": "Ober-Bergheim", "lat": null, "lon": null, "members": ["qsg:p95d06079"], "sources": ["qsg"], "years": null}
@@ -8962,7 +8934,6 @@
 {"ids": {}, "jid": "qsg-pa2381c15", "label": "Foggia", "lat": 41.45845, "lon": 15.55188, "members": ["qsg:pa2381c15"], "sources": ["qsg"], "years": [1494, 1494]}
 {"ids": {}, "jid": "qsg-pa252f09f", "label": "Judenta", "lat": null, "lon": null, "members": ["qsg:pa252f09f"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-pa255a3fe", "label": "Rollin?", "lat": null, "lon": null, "members": ["qsg:pa255a3fe"], "sources": ["qsg"], "years": null}
-{"ids": {}, "jid": "qsg-pa261c0f9", "label": "Sur", "lat": null, "lon": null, "members": ["qsg:pa261c0f9"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-pa295016c", "label": "Steinheim", "lat": null, "lon": null, "members": ["qsg:pa295016c"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-pa2a5df06", "label": "Andwil", "lat": null, "lon": null, "members": ["qsg:pa2a5df06"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-pa2bb12db", "label": "Huser", "lat": null, "lon": null, "members": ["qsg:pa2bb12db"], "sources": ["qsg"], "years": null}
@@ -8985,7 +8956,6 @@
 {"ids": {}, "jid": "qsg-pa392dd80", "label": "Scher", "lat": null, "lon": null, "members": ["qsg:pa392dd80"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-pa3cfb7bc", "label": "Baden i. Kt. Argau", "lat": null, "lon": null, "members": ["qsg:pa3cfb7bc"], "sources": ["qsg"], "years": [1470, 1470]}
 {"ids": {}, "jid": "qsg-pa3d62f64", "label": "Spiegelwart", "lat": null, "lon": null, "members": ["qsg:pa3d62f64"], "sources": ["qsg"], "years": null}
-{"ids": {}, "jid": "qsg-pa3e2250f", "label": "Blasien St", "lat": null, "lon": null, "members": ["qsg:pa3e2250f"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-pa3e73448", "label": "Gran", "lat": 47.50278, "lon": 10.55278, "members": ["qsg:pa3e73448"], "sources": ["qsg"], "years": [1440, 1440]}
 {"ids": {}, "jid": "qsg-pa3f5e7ba", "label": "Krisental?", "lat": null, "lon": null, "members": ["qsg:pa3f5e7ba"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-pa40d9e5e", "label": "Marburg", "lat": 50.81667, "lon": 8.76667, "members": ["qsg:pa40d9e5e"], "sources": ["qsg"], "years": [1557, 1560]}
@@ -9289,7 +9259,6 @@
 {"ids": {}, "jid": "qsg-pb4f543ea", "label": "Coinat", "lat": null, "lon": null, "members": ["qsg:pb4f543ea"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-pb4fb0cca", "label": "Stentzo", "lat": null, "lon": null, "members": ["qsg:pb4fb0cca"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-pb4fb1d7b", "label": "Veatre", "lat": null, "lon": null, "members": ["qsg:pb4fb1d7b"], "sources": ["qsg"], "years": null}
-{"ids": {}, "jid": "qsg-pb504a493", "label": "Teufen", "lat": null, "lon": null, "members": ["qsg:pb504a493"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-pb505d3cf", "label": "Gerin", "lat": null, "lon": null, "members": ["qsg:pb505d3cf"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-pb50c9fac", "label": "Grundelosen", "lat": null, "lon": null, "members": ["qsg:pb50c9fac"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-pb5387c96", "label": "Rütli", "lat": null, "lon": null, "members": ["qsg:pb5387c96"], "sources": ["qsg"], "years": [1835, 1835]}
@@ -9479,7 +9448,6 @@
 {"ids": {}, "jid": "qsg-pbfb6bdc6", "label": "Asbach Ober-", "lat": null, "lon": null, "members": ["qsg:pbfb6bdc6"], "sources": ["qsg"], "years": [1499, 1499]}
 {"ids": {}, "jid": "qsg-pbfc4fa50", "label": "Morge", "lat": null, "lon": null, "members": ["qsg:pbfc4fa50"], "sources": ["qsg"], "years": [1499, 1499]}
 {"ids": {}, "jid": "qsg-pbfc5216b", "label": "Schenken", "lat": null, "lon": null, "members": ["qsg:pbfc5216b"], "sources": ["qsg"], "years": null}
-{"ids": {}, "jid": "qsg-pbfcfd843", "label": "Mõrsberg", "lat": null, "lon": null, "members": ["qsg:pbfcfd843"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-pbfed781b", "label": "Hertenberg", "lat": null, "lon": null, "members": ["qsg:pbfed781b"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-pbff11821", "label": "Auggen", "lat": 47.78694, "lon": 7.59611, "members": ["qsg:pbff11821"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-pc01a4a73", "label": "Füssen", "lat": null, "lon": null, "members": ["qsg:pc01a4a73"], "sources": ["qsg"], "years": [1561, 1561]}
@@ -9547,7 +9515,6 @@
 {"ids": {}, "jid": "qsg-pc3e36e91", "label": "Meersburg", "lat": 47.69583, "lon": 9.27083, "members": ["qsg:pc3e36e91"], "sources": ["qsg"], "years": [1338, 1338]}
 {"ids": {}, "jid": "qsg-pc3ebce9e", "label": "Hůrlinger", "lat": null, "lon": null, "members": ["qsg:pc3ebce9e"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-pc3ff06ea", "label": "Niderurnen", "lat": null, "lon": null, "members": ["qsg:pc3ff06ea"], "sources": ["qsg"], "years": [1384, 1384]}
-{"ids": {}, "jid": "qsg-pc408ebd3", "label": "Mengen", "lat": null, "lon": null, "members": ["qsg:pc408ebd3"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-pc4169d69", "label": "Dijon", "lat": 47.32306, "lon": 5.04194, "members": ["qsg:pc4169d69"], "sources": ["qsg"], "years": [1469, 1814]}
 {"ids": {}, "jid": "qsg-pc4194e30", "label": "Platta", "lat": 46.65812, "lon": 8.85354, "members": ["qsg:pc4194e30"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-pc43f0320", "label": "Dale", "lat": null, "lon": null, "members": ["qsg:pc43f0320"], "sources": ["qsg"], "years": null}
@@ -9584,7 +9551,6 @@
 {"ids": {}, "jid": "qsg-pc64b6d91", "label": "Gaiehofen", "lat": null, "lon": null, "members": ["qsg:pc64b6d91"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-pc65682c7", "label": "Mergentheim in Franken", "lat": null, "lon": null, "members": ["qsg:pc65682c7"], "sources": ["qsg"], "years": [1517, 1517]}
 {"ids": {}, "jid": "qsg-pc668dccb", "label": "Hittelín", "lat": null, "lon": null, "members": ["qsg:pc668dccb"], "sources": ["qsg"], "years": null}
-{"ids": {}, "jid": "qsg-pc6786181", "label": "Etzwil", "lat": null, "lon": null, "members": ["qsg:pc6786181"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-pc67dc0ac", "label": "Ferrara Italien", "lat": null, "lon": null, "members": ["qsg:pc67dc0ac"], "sources": ["qsg"], "years": [1386, 1386]}
 {"ids": {}, "jid": "qsg-pc689bb47", "label": "Uzwil", "lat": 47.45, "lon": 9.13333, "members": ["qsg:pc689bb47"], "sources": ["qsg"], "years": [1452, 1452]}
 {"ids": {}, "jid": "qsg-pc6a71958", "label": "Strassberg", "lat": null, "lon": null, "members": ["qsg:pc6a71958"], "sources": ["qsg"], "years": null}
@@ -9621,7 +9587,6 @@
 {"ids": {}, "jid": "qsg-pc86fa24a", "label": "Marienburg", "lat": null, "lon": null, "members": ["qsg:pc86fa24a"], "sources": ["qsg"], "years": [1557, 1559]}
 {"ids": {}, "jid": "qsg-pc87181a0", "label": "Elbe", "lat": null, "lon": null, "members": ["qsg:pc87181a0"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-pc887b40a", "label": "Erte", "lat": null, "lon": null, "members": ["qsg:pc887b40a"], "sources": ["qsg"], "years": null}
-{"ids": {}, "jid": "qsg-pc88a174b", "label": "Dattenriet", "lat": null, "lon": null, "members": ["qsg:pc88a174b"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-pc8a4ff7e", "label": "Grasslikon", "lat": null, "lon": null, "members": ["qsg:pc8a4ff7e"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-pc8a583ba", "label": "Rufflæ", "lat": null, "lon": null, "members": ["qsg:pc8a583ba"], "sources": ["qsg"], "years": [1556, 1560]}
 {"ids": {}, "jid": "qsg-pc8b51f21", "label": "Sennen", "lat": null, "lon": null, "members": ["qsg:pc8b51f21"], "sources": ["qsg"], "years": null}
@@ -9684,7 +9649,6 @@
 {"ids": {}, "jid": "qsg-pccbd3c36", "label": "Mûnch", "lat": null, "lon": null, "members": ["qsg:pccbd3c36"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-pccd89844", "label": "Tann", "lat": 47.80667, "lon": 7.10444, "members": ["qsg:pccd89844"], "sources": ["qsg"], "years": [1466, 1466]}
 {"ids": {}, "jid": "qsg-pcce98a79", "label": "Brizinach", "lat": null, "lon": null, "members": ["qsg:pcce98a79"], "sources": ["qsg"], "years": null}
-{"ids": {}, "jid": "qsg-pccfd9eeb", "label": "Sennheim", "lat": null, "lon": null, "members": ["qsg:pccfd9eeb"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-pcd08fd8f", "label": "Wolen", "lat": null, "lon": null, "members": ["qsg:pcd08fd8f"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-pcd2b4ee4", "label": "Dirlinsdorf", "lat": null, "lon": null, "members": ["qsg:pcd2b4ee4"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-pcd41a7eb", "label": "Otto beuren, Kloster", "lat": null, "lon": null, "members": ["qsg:pcd41a7eb"], "sources": ["qsg"], "years": [1482, 1487]}
@@ -9760,7 +9724,6 @@
 {"ids": {}, "jid": "qsg-pd13cc93c", "label": "Novara", "lat": 45.45, "lon": 8.62, "members": ["qsg:pd13cc93c"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-pd154ae31", "label": "Crema", "lat": 45.36667, "lon": 9.68333, "members": ["qsg:pd154ae31"], "sources": ["qsg"], "years": [1507, 1507]}
 {"ids": {}, "jid": "qsg-pd158be9f", "label": "Bayonne", "lat": 43.4925, "lon": -1.47639, "members": ["qsg:pd158be9f"], "sources": ["qsg"], "years": [1565, 1565]}
-{"ids": {}, "jid": "qsg-pd15aa44c", "label": "Gebisdorf", "lat": null, "lon": null, "members": ["qsg:pd15aa44c"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-pd163bae1", "label": "Reichenweier", "lat": 48.16639, "lon": 7.29694, "members": ["qsg:pd163bae1"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-pd1729feb", "label": "Schönberg", "lat": 46.8112, "lon": 7.17213, "members": ["qsg:pd1729feb"], "sources": ["qsg"], "years": [1388, 1388]}
 {"ids": {}, "jid": "qsg-pd18e5583", "label": "Scherenberg", "lat": null, "lon": null, "members": ["qsg:pd18e5583"], "sources": ["qsg"], "years": null}
@@ -10155,7 +10118,6 @@
 {"ids": {}, "jid": "qsg-pe7b72b88", "label": "Zubman", "lat": null, "lon": null, "members": ["qsg:pe7b72b88"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-pe7bb4ccc", "label": "Godel", "lat": null, "lon": null, "members": ["qsg:pe7bb4ccc"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-pe7bd9dd4", "label": "Schafhusen", "lat": null, "lon": null, "members": ["qsg:pe7bd9dd4"], "sources": ["qsg"], "years": null}
-{"ids": {}, "jid": "qsg-pe7e9841e", "label": "Tann", "lat": null, "lon": null, "members": ["qsg:pe7e9841e"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-pe803a064", "label": "Hegenlin", "lat": null, "lon": null, "members": ["qsg:pe803a064"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-pe80c27a2", "label": "Blatten", "lat": null, "lon": null, "members": ["qsg:pe80c27a2"], "sources": ["qsg"], "years": null}
 {"ids": {}, "jid": "qsg-pe829cd4c", "label": "Zügman?", "lat": null, "lon": null, "members": ["qsg:pe829cd4c"], "sources": ["qsg"], "years": null}
@@ -43699,6 +43661,7 @@
 {"ids": {"wikidata": "Q1015795"}, "jid": "wikidata-Q1015795", "label": "Holenstein Burg", "lat": 49.0199, "lon": 9.94563, "members": ["sg:stadtasg-places-230"], "sources": ["sg"], "years": null}
 {"ids": {"wikidata": "Q102911"}, "jid": "wikidata-Q102911", "label": "Holland", "lat": null, "lon": null, "members": ["qsg:n43bdd15f", "qsg:n5a63d529", "qsg:n8e93b695", "qsg:n94455e28", "qsg:naa65a14e", "qsg:nf1bef64d", "qsg:nf3785174"], "sources": ["qsg"], "years": [1264, 1621]}
 {"ids": {"wikidata": "Q108564999"}, "jid": "wikidata-Q108564999", "label": "Sundgau", "lat": null, "lon": null, "members": ["qsg:n933f5ca2", "qsg:p27fb5b01"], "sources": ["qsg"], "years": [1338, 1520]}
+{"ids": {"wikidata": "Q109622943"}, "jid": "wikidata-Q109622943", "label": "Hochsal", "lat": null, "lon": null, "members": ["qsg:p06bb3fb4"], "sources": ["qsg"], "years": null}
 {"ids": {"wikidata": "Q110618930"}, "jid": "wikidata-Q110618930", "label": "Bach", "lat": 48.22619, "lon": 9.48093, "members": ["qsg:p2c0e0473"], "sources": ["qsg"], "years": null}
 {"ids": {"wikidata": "Q111731447"}, "jid": "wikidata-Q111731447", "label": "Rueterswil", "lat": 47.25887, "lon": 8.98883, "members": ["qsg:p058ab4a8"], "sources": ["qsg"], "years": null}
 {"ids": {"wikidata": "Q112151173"}, "jid": "wikidata-Q112151173", "label": "Ehrenstetten", "lat": 47.91293, "lon": 7.75641, "members": ["qsg:pf5f5cfd7"], "sources": ["qsg"], "years": null}
@@ -43715,6 +43678,7 @@
 {"ids": {"wikidata": "Q1205"}, "jid": "wikidata-Q1205", "label": "Türingen", "lat": null, "lon": null, "members": ["qsg:n04aa0fd1", "qsg:n56199e01", "qsg:n7c3aa996"], "sources": ["qsg"], "years": [1390, 1390]}
 {"ids": {"wikidata": "Q121434791"}, "jid": "wikidata-Q121434791", "label": "Althäusern", "lat": 47.29506, "lon": 8.36004, "members": ["qsg:pc59a20bd"], "sources": ["qsg"], "years": null}
 {"ids": {"wikidata": "Q121580"}, "jid": "wikidata-Q121580", "label": "Meienheim", "lat": 47.91333, "lon": 7.35583, "members": ["qsg:p96e0f8b8"], "sources": ["qsg"], "years": null}
+{"ids": {"wikidata": "Q121595"}, "jid": "wikidata-Q121595", "label": "Landser", "lat": 47.685, "lon": 7.39083, "members": ["qsg:p1bd902ab"], "sources": ["qsg"], "years": null}
 {"ids": {"wikidata": "Q121659"}, "jid": "wikidata-Q121659", "label": "Merzen", "lat": 47.59028, "lon": 7.13028, "members": ["qsg:p77e61cc8"], "sources": ["qsg"], "years": null}
 {"ids": {"wikidata": "Q1218"}, "jid": "wikidata-Q1218", "label": "Jerusalem", "lat": 31.77668, "lon": 35.23416, "members": ["qsg:p85cfa1ff"], "sources": ["qsg"], "years": [1241, 1519]}
 {"ids": {"wikidata": "Q122391"}, "jid": "wikidata-Q122391", "label": "Alt-Pfirt", "lat": 47.5025, "lon": 7.29917, "members": ["qsg:n888c771f"], "sources": ["qsg"], "years": null}
@@ -43722,6 +43686,7 @@
 {"ids": {"wikidata": "Q123155"}, "jid": "wikidata-Q123155", "label": "Largitzen", "lat": 47.56194, "lon": 7.18694, "members": ["qsg:pe261c849"], "sources": ["qsg"], "years": null}
 {"ids": {"wikidata": "Q123183"}, "jid": "wikidata-Q123183", "label": "Liebsdorf", "lat": 47.47917, "lon": 7.23083, "members": ["qsg:p41b6553e"], "sources": ["qsg"], "years": null}
 {"ids": {"wikidata": "Q123645"}, "jid": "wikidata-Q123645", "label": "Ober-Magstatt", "lat": 47.6325, "lon": 7.39556, "members": ["qsg:p8344056a"], "sources": ["qsg"], "years": null}
+{"ids": {"wikidata": "Q123649"}, "jid": "wikidata-Q123649", "label": "Masmünster", "lat": 47.77361, "lon": 6.99583, "members": ["qsg:p95a6bdeb"], "sources": ["qsg"], "years": null}
 {"ids": {"wikidata": "Q124136"}, "jid": "wikidata-Q124136", "label": "Kötzingen", "lat": 47.65056, "lon": 7.39222, "members": ["qsg:p62246a9d"], "sources": ["qsg"], "years": null}
 {"ids": {"wikidata": "Q124141"}, "jid": "wikidata-Q124141", "label": "Kienzheim", "lat": 48.13611, "lon": 7.28583, "members": ["qsg:p198d0a94"], "sources": ["qsg"], "years": null}
 {"ids": {"wikidata": "Q124145"}, "jid": "wikidata-Q124145", "label": "Lüxdorf", "lat": 47.4725, "lon": 7.30528, "members": ["qsg:p32166739"], "sources": ["qsg"], "years": null}
@@ -43730,6 +43695,7 @@
 {"ids": {"wikidata": "Q126709617"}, "jid": "wikidata-Q126709617", "label": "Ruchenstein", "lat": 47.17764, "lon": 8.85797, "members": ["qsg:p71068b9a"], "sources": ["qsg"], "years": null}
 {"ids": {"wikidata": "Q1273"}, "jid": "wikidata-Q1273", "label": "Tuscia", "lat": null, "lon": null, "members": ["qsg:p40c86805", "qsg:p6f82c397", "qsg:peceb8403"], "sources": ["qsg"], "years": [1555, 1799]}
 {"ids": {"wikidata": "Q12900180"}, "jid": "wikidata-Q12900180", "label": "Göslikon", "lat": null, "lon": null, "members": ["qsg:p326751d0"], "sources": ["qsg"], "years": null}
+{"ids": {"wikidata": "Q1325353"}, "jid": "wikidata-Q1325353", "label": "Schwandeck", "lat": null, "lon": null, "members": ["qsg:p4019e7e3"], "sources": ["qsg"], "years": null}
 {"ids": {"wikidata": "Q13320"}, "jid": "wikidata-Q13320", "label": "Savona", "lat": 44.30806, "lon": 8.48111, "members": ["qsg:p9c6d29f6"], "sources": ["qsg"], "years": [1558, 1560]}
 {"ids": {"wikidata": "Q13376"}, "jid": "wikidata-Q13376", "label": "Pistoja", "lat": 43.93333, "lon": 10.91667, "members": ["qsg:p3e00fc1a"], "sources": ["qsg"], "years": [1512, 1512]}
 {"ids": {"ssrq": "loc015042", "wikidata": "Q1344703"}, "jid": "wikidata-Q1344703", "label": "Ruggburg", "lat": null, "lon": null, "members": ["sg:stadtasg-places-168"], "sources": ["sg"], "years": null}
@@ -43768,6 +43734,7 @@
 {"ids": {"wikidata": "Q141781793"}, "jid": "wikidata-Q141781793", "label": "Hinter-Wil", "lat": 47.3056, "lon": 8.00453, "members": ["qsg:pbf9a3491"], "sources": ["qsg"], "years": null}
 {"ids": {"wikidata": "Q141781814"}, "jid": "wikidata-Q141781814", "label": "Iberg", "lat": 47.4678, "lon": 8.10501, "members": ["qsg:p08885bd7"], "sources": ["qsg"], "years": null}
 {"ids": {"wikidata": "Q141781819"}, "jid": "wikidata-Q141781819", "label": "Nussbaumen", "lat": 47.53067, "lon": 8.55538, "members": ["qsg:p63755c99"], "sources": ["qsg"], "years": null}
+{"ids": {"wikidata": "Q141781840"}, "jid": "wikidata-Q141781840", "label": "Etzwil", "lat": 47.56415, "lon": 8.19456, "members": ["qsg:p38576269", "qsg:pc6786181"], "sources": ["qsg"], "years": null}
 {"ids": {"wikidata": "Q141781841"}, "jid": "wikidata-Q141781841", "label": "Galten", "lat": 47.53518, "lon": 8.11909, "members": ["qsg:p044746e4"], "sources": ["qsg"], "years": null}
 {"ids": {"wikidata": "Q141781904"}, "jid": "wikidata-Q141781904", "label": "Liebigen", "lat": 47.24062, "lon": 7.92768, "members": ["qsg:pbfa795fc"], "sources": ["qsg"], "years": null}
 {"ids": {"wikidata": "Q141781949"}, "jid": "wikidata-Q141781949", "label": "Graben", "lat": 47.28949, "lon": 7.99235, "members": ["qsg:peeec61e0"], "sources": ["qsg"], "years": null}
@@ -43833,8 +43800,8 @@
 {"ids": {"wikidata": "Q141854117"}, "jid": "wikidata-Q141854117", "label": "Lamperdingen", "lat": 47.06595, "lon": 8.32902, "members": ["qsg:n875205c4"], "sources": ["qsg"], "years": null}
 {"ids": {"wikidata": "Q141883384"}, "jid": "wikidata-Q141883384", "label": "Rotenfluh", "lat": 47.49461, "lon": 8.62802, "members": ["qsg:p5b6bcc83"], "sources": ["qsg"], "years": null}
 {"ids": {"wikidata": "Q1435279"}, "jid": "wikidata-Q1435279", "label": "Hattingen", "lat": 47.9225, "lon": 8.78528, "members": ["qsg:p05b322f4"], "sources": ["qsg"], "years": null}
-{"ids": {"wikidata": "Q145008"}, "jid": "wikidata-Q145008", "label": "St. Blasien", "lat": 47.76194, "lon": 8.12833, "members": ["qsg:p19b772d4"], "sources": ["qsg"], "years": [1082, 1167]}
-{"ids": {"wikidata": "Q1460"}, "jid": "wikidata-Q1460", "label": "Sicilia", "lat": null, "lon": null, "members": ["qsg:n285a57d5", "qsg:n69de8842"], "sources": ["qsg"], "years": [1424, 1522]}
+{"ids": {"wikidata": "Q145008"}, "jid": "wikidata-Q145008", "label": "Blasien St", "lat": 47.76194, "lon": 8.12833, "members": ["qsg:p19b772d4", "qsg:pa3e2250f"], "sources": ["qsg"], "years": [1082, 1167]}
+{"ids": {"wikidata": "Q1460"}, "jid": "wikidata-Q1460", "label": "Sicilia", "lat": null, "lon": null, "members": ["qsg:n285a57d5", "qsg:n69de8842", "qsg:p471bdb5a"], "sources": ["qsg"], "years": [1241, 1824]}
 {"ids": {"wikidata": "Q146373"}, "jid": "wikidata-Q146373", "label": "Rosenfeld", "lat": 48.28639, "lon": 8.72417, "members": ["qsg:pfef90045"], "sources": ["qsg"], "years": null}
 {"ids": {"wikidata": "Q1465502"}, "jid": "wikidata-Q1465502", "label": "Stad", "lat": 47.68056, "lon": 9.2025, "members": ["qsg:n11a495ef"], "sources": ["qsg"], "years": null}
 {"ids": {"wikidata": "Q147712"}, "jid": "wikidata-Q147712", "label": "Pfaffenheim", "lat": 47.98444, "lon": 7.28944, "members": ["qsg:pdcebc9d6"], "sources": ["qsg"], "years": null}
@@ -43852,6 +43819,7 @@
 {"ids": {"wikidata": "Q1514957"}, "jid": "wikidata-Q1514957", "label": "Gersbach", "lat": 47.6975, "lon": 7.93361, "members": ["qsg:p95d44ce2"], "sources": ["qsg"], "years": null}
 {"ids": {"wikidata": "Q1517497"}, "jid": "wikidata-Q1517497", "label": "Igelswies", "lat": 48.0056, "lon": 9.14028, "members": ["qsg:n42e278a5"], "sources": ["qsg"], "years": null}
 {"ids": {"wikidata": "Q15217543"}, "jid": "wikidata-Q15217543", "label": "Feldbach", "lat": 47.24, "lon": 8.786, "members": ["qsg:pacc10b7e"], "sources": ["qsg"], "years": null}
+{"ids": {"wikidata": "Q1524"}, "jid": "wikidata-Q1524", "label": "Athen", "lat": null, "lon": null, "members": ["qsg:p3041793a"], "sources": ["qsg"], "years": [1480, 1836]}
 {"ids": {"viaf": "189852654", "wikidata": "Q152420"}, "jid": "wikidata-Q152420", "label": "Geldern Herzogtum", "lat": 51.5203, "lon": 6.33995, "members": ["sg:stadtasg-places-422"], "sources": ["sg"], "years": null}
 {"ids": {"wikidata": "Q15298"}, "jid": "wikidata-Q15298", "label": "Albis", "lat": null, "lon": null, "members": ["qsg:p66d887e4"], "sources": ["qsg"], "years": [1268, 1444]}
 {"ids": {"wikidata": "Q1537143"}, "jid": "wikidata-Q1537143", "label": "Rossau", "lat": 47.226, "lon": 8.48415, "members": ["qsg:p033a0dc3"], "sources": ["qsg"], "years": null}
@@ -43937,6 +43905,7 @@
 {"ids": {"wikidata": "Q22701850"}, "jid": "wikidata-Q22701850", "label": "Nänikon", "lat": 47.36975, "lon": 8.68894, "members": ["qsg:p10095bff"], "sources": ["qsg"], "years": null}
 {"ids": {"wikidata": "Q22701966"}, "jid": "wikidata-Q22701966", "label": "Welsikon", "lat": 47.55478, "lon": 8.75063, "members": ["qsg:p2341ac44"], "sources": ["qsg"], "years": null}
 {"ids": {"wikidata": "Q22702948"}, "jid": "wikidata-Q22702948", "label": "Hadlikon", "lat": 47.2875, "lon": 8.85719, "members": ["qsg:p8dcff3d4"], "sources": ["qsg"], "years": null}
+{"ids": {"wikidata": "Q22703635"}, "jid": "wikidata-Q22703635", "label": "Madetswil", "lat": null, "lon": null, "members": ["qsg:p0e184a3c"], "sources": ["qsg"], "years": null}
 {"ids": {"wikidata": "Q22703694"}, "jid": "wikidata-Q22703694", "label": "Izikon", "lat": 47.28125, "lon": 8.77341, "members": ["qsg:p1a273b4e"], "sources": ["qsg"], "years": null}
 {"ids": {"wikidata": "Q22776"}, "jid": "wikidata-Q22776", "label": "Benfeld", "lat": 48.37056, "lon": 7.59222, "members": ["qsg:pf7ea497e"], "sources": ["qsg"], "years": null}
 {"ids": {"wikidata": "Q230860"}, "jid": "wikidata-Q230860", "label": "Zusmarshausen", "lat": 48.38333, "lon": 10.58333, "members": ["qsg:n150abcb7"], "sources": ["qsg"], "years": null}
@@ -43961,6 +43930,7 @@
 {"ids": {"wikidata": "Q269186"}, "jid": "wikidata-Q269186", "label": "Fessenheim", "lat": 47.91528, "lon": 7.53583, "members": ["qsg:p9b93eb0f"], "sources": ["qsg"], "years": null}
 {"ids": {"wikidata": "Q272897"}, "jid": "wikidata-Q272897", "label": "Egisheim", "lat": 48.04306, "lon": 7.30583, "members": ["qsg:pa650568a"], "sources": ["qsg"], "years": null}
 {"ids": {"wikidata": "Q273355"}, "jid": "wikidata-Q273355", "label": "Echenans", "lat": 47.52611, "lon": 6.69528, "members": ["qsg:peac6be23"], "sources": ["qsg"], "years": null}
+{"ids": {"wikidata": "Q274589"}, "jid": "wikidata-Q274589", "label": "Sennheim", "lat": 47.80667, "lon": 7.17583, "members": ["qsg:pccfd9eeb"], "sources": ["qsg"], "years": null}
 {"ids": {"wikidata": "Q274610"}, "jid": "wikidata-Q274610", "label": "Illzach", "lat": 47.78222, "lon": 7.34806, "members": ["qsg:pa0f8ae22"], "sources": ["qsg"], "years": null}
 {"ids": {"wikidata": "Q274736"}, "jid": "wikidata-Q274736", "label": "Nieder-Aspach", "lat": 47.76167, "lon": 7.15056, "members": ["qsg:p96b5162e"], "sources": ["qsg"], "years": null}
 {"ids": {"wikidata": "Q275063"}, "jid": "wikidata-Q275063", "label": "Altenach", "lat": 47.60667, "lon": 7.11194, "members": ["qsg:p9306b0c6"], "sources": ["qsg"], "years": null}
@@ -43969,6 +43939,7 @@
 {"ids": {"wikidata": "Q2888697"}, "jid": "wikidata-Q2888697", "label": "Dascio", "lat": 46.18672, "lon": 9.4163, "members": ["sg:stadtasg-places-391"], "sources": ["sg"], "years": null}
 {"ids": {"wikidata": "Q28914708"}, "jid": "wikidata-Q28914708", "label": "Pannonia", "lat": null, "lon": null, "members": ["qsg:n1b890c58"], "sources": ["qsg"], "years": null}
 {"ids": {"wikidata": "Q29345312"}, "jid": "wikidata-Q29345312", "label": "Relikon", "lat": 47.31734, "lon": 8.69871, "members": ["qsg:p3053374a"], "sources": ["qsg"], "years": null}
+{"ids": {"wikidata": "Q29932951"}, "jid": "wikidata-Q29932951", "label": "Wagenberg", "lat": null, "lon": null, "members": ["qsg:p356609b5"], "sources": ["qsg"], "years": null}
 {"ids": {"wikidata": "Q3138"}, "jid": "wikidata-Q3138", "label": "Trier", "lat": 49.75565, "lon": 6.63935, "members": ["qsg:pd26010da"], "sources": ["qsg"], "years": [1149, 1811]}
 {"ids": {"wikidata": "Q317109"}, "jid": "wikidata-Q317109", "label": "Helfranzkirch", "lat": 47.6075, "lon": 7.41611, "members": ["qsg:p5bb9f8c5"], "sources": ["qsg"], "years": null}
 {"ids": {"wikidata": "Q317589"}, "jid": "wikidata-Q317589", "label": "Ballersdorf", "lat": 47.62333, "lon": 7.16, "members": ["qsg:p1a4f0af4"], "sources": ["qsg"], "years": null}
@@ -44015,6 +43986,7 @@
 {"ids": {"wikidata": "Q455489"}, "jid": "wikidata-Q455489", "label": "Ellbach", "lat": 47.64111, "lon": 7.07889, "members": ["qsg:p6a29f66d"], "sources": ["qsg"], "years": null}
 {"ids": {"wikidata": "Q457030"}, "jid": "wikidata-Q457030", "label": "Eglingen", "lat": 47.66528, "lon": 7.18194, "members": ["qsg:pfc2ac568"], "sources": ["qsg"], "years": null}
 {"ids": {"wikidata": "Q457090"}, "jid": "wikidata-Q457090", "label": "Eschenzweiler", "lat": 47.71278, "lon": 7.39861, "members": ["qsg:p1211ebdd"], "sources": ["qsg"], "years": null}
+{"ids": {"wikidata": "Q464548"}, "jid": "wikidata-Q464548", "label": "Bussen", "lat": null, "lon": null, "members": ["qsg:p3d6a5067"], "sources": ["qsg"], "years": null}
 {"ids": {"wikidata": "Q47492737"}, "jid": "wikidata-Q47492737", "label": "Ahausen", "lat": 47.72475, "lon": 9.32277, "members": ["qsg:pea146c55"], "sources": ["qsg"], "years": null}
 {"ids": {"wikidata": "Q47501733"}, "jid": "wikidata-Q47501733", "label": "Duchtlingen", "lat": 47.7914, "lon": 8.792, "members": ["qsg:p8991171d"], "sources": ["qsg"], "years": null}
 {"ids": {"wikidata": "Q47501745"}, "jid": "wikidata-Q47501745", "label": "Ehingen", "lat": 47.8264, "lon": 8.8019, "members": ["qsg:p6c9d6be8"], "sources": ["qsg"], "years": null}
@@ -44045,6 +44017,7 @@
 {"ids": {"wikidata": "Q518965"}, "jid": "wikidata-Q518965", "label": "Buggingen", "lat": 47.84806, "lon": 7.63694, "members": ["qsg:nadcd4694"], "sources": ["qsg"], "years": null}
 {"ids": {"wikidata": "Q519779"}, "jid": "wikidata-Q519779", "label": "Unlingen", "lat": 48.1675, "lon": 9.52111, "members": ["qsg:pfeb0ab08"], "sources": ["qsg"], "years": null}
 {"ids": {"wikidata": "Q520440"}, "jid": "wikidata-Q520440", "label": "Lotstetten", "lat": 47.62889, "lon": 8.57222, "members": ["qsg:ndbf8ec48"], "sources": ["qsg"], "years": null}
+{"ids": {"wikidata": "Q527922"}, "jid": "wikidata-Q527922", "label": "Wehr", "lat": 47.63306, "lon": 7.90417, "members": ["qsg:p2a84f8e5"], "sources": ["qsg"], "years": null}
 {"ids": {"wikidata": "Q529010"}, "jid": "wikidata-Q529010", "label": "Rettenbach", "lat": 48.46667, "lon": 10.35, "members": ["qsg:n7c839f47"], "sources": ["qsg"], "years": null}
 {"ids": {"wikidata": "Q529043"}, "jid": "wikidata-Q529043", "label": "Buchenberg", "lat": 47.69583, "lon": 10.23972, "members": ["qsg:p7c4ca928"], "sources": ["qsg"], "years": null}
 {"ids": {"wikidata": "Q529127"}, "jid": "wikidata-Q529127", "label": "Mülen", "lat": 48.03056, "lon": 8.88583, "members": ["qsg:p144c2e27"], "sources": ["qsg"], "years": null}
@@ -44054,6 +44027,7 @@
 {"ids": {"wikidata": "Q537835"}, "jid": "wikidata-Q537835", "label": "Angeot", "lat": 47.69639, "lon": 7.01389, "members": ["qsg:p7b74d84c"], "sources": ["qsg"], "years": null}
 {"ids": {"wikidata": "Q538523"}, "jid": "wikidata-Q538523", "label": "Denzlingen", "lat": 48.06833, "lon": 7.8825, "members": ["qsg:n2f5aa0c3"], "sources": ["qsg"], "years": null}
 {"ids": {"wikidata": "Q538544"}, "jid": "wikidata-Q538544", "label": "Langenenslingen", "lat": 48.14778, "lon": 9.37917, "members": ["qsg:pbd3491bf"], "sources": ["qsg"], "years": [1322, 1322]}
+{"ids": {"wikidata": "Q538711"}, "jid": "wikidata-Q538711", "label": "Ertingen", "lat": 48.1, "lon": 9.46667, "members": ["qsg:p8047ce70"], "sources": ["qsg"], "years": null}
 {"ids": {"wikidata": "Q540798"}, "jid": "wikidata-Q540798", "label": "Griesingen", "lat": 48.26667, "lon": 9.7825, "members": ["qsg:pc4f333ea"], "sources": ["qsg"], "years": [1111, 1167]}
 {"ids": {"wikidata": "Q543133"}, "jid": "wikidata-Q543133", "label": "Waltenheim", "lat": 47.65694, "lon": 7.42556, "members": ["qsg:p83c49b76"], "sources": ["qsg"], "years": null}
 {"ids": {"wikidata": "Q545447"}, "jid": "wikidata-Q545447", "label": "Wattweiler", "lat": 47.83639, "lon": 7.18, "members": ["qsg:p41abca78"], "sources": ["qsg"], "years": null}
@@ -44068,6 +44042,7 @@
 {"ids": {"wikidata": "Q56273291"}, "jid": "wikidata-Q56273291", "label": "Krumbach", "lat": 47.20976, "lon": 8.1258, "members": ["qsg:pc157509b"], "sources": ["qsg"], "years": null}
 {"ids": {"wikidata": "Q56273292"}, "jid": "wikidata-Q56273292", "label": "Blatten", "lat": 47.04032, "lon": 8.22509, "members": ["qsg:pab6869b5"], "sources": ["qsg"], "years": null}
 {"ids": {"wikidata": "Q56284663"}, "jid": "wikidata-Q56284663", "label": "Wissenbach", "lat": 47.23422, "lon": 8.47407, "members": ["qsg:n828abf1c"], "sources": ["qsg"], "years": [1473, 1473]}
+{"ids": {"wikidata": "Q56284669"}, "jid": "wikidata-Q56284669", "label": "Mõrsberg", "lat": 47.53965, "lon": 8.76902, "members": ["qsg:pbfcfd843"], "sources": ["qsg"], "years": null}
 {"ids": {"wikidata": "Q56284705"}, "jid": "wikidata-Q56284705", "label": "Grinaw", "lat": 47.2164, "lon": 8.9697, "members": ["qsg:p67a6b8d3"], "sources": ["qsg"], "years": null}
 {"ids": {"wikidata": "Q56397910"}, "jid": "wikidata-Q56397910", "label": "Reutlingendorf", "lat": 48.20647, "lon": 9.56181, "members": ["qsg:pe4b167c8"], "sources": ["qsg"], "years": null}
 {"ids": {"wikidata": "Q5705"}, "jid": "wikidata-Q5705", "label": "Catalonien", "lat": null, "lon": null, "members": ["qsg:n36b497d9", "qsg:p3b0eeb6f"], "sources": ["qsg"], "years": [1519, 1809]}
@@ -44078,6 +44053,7 @@
 {"ids": {"wikidata": "Q6237"}, "jid": "wikidata-Q6237", "label": "Lecco", "lat": 45.85334, "lon": 9.39048, "members": ["qsg:p8756fada"], "sources": ["qsg"], "years": [1559, 1564]}
 {"ids": {"wikidata": "Q6252"}, "jid": "wikidata-Q6252", "label": "Monza", "lat": 45.58361, "lon": 9.27361, "members": ["qsg:pb8b9be31"], "sources": ["qsg"], "years": [1515, 1522]}
 {"ids": {"wikidata": "Q627592"}, "jid": "wikidata-Q627592", "label": "Struet", "lat": 47.58333, "lon": 7.12472, "members": ["qsg:p87624c5f"], "sources": ["qsg"], "years": null}
+{"ids": {"wikidata": "Q632790"}, "jid": "wikidata-Q632790", "label": "Dogern", "lat": 47.60861, "lon": 8.1675, "members": ["qsg:p3363f5b0"], "sources": ["qsg"], "years": null}
 {"ids": {"wikidata": "Q635223"}, "jid": "wikidata-Q635223", "label": "Sierenz", "lat": 47.65556, "lon": 7.45583, "members": ["qsg:p7427f31c"], "sources": ["qsg"], "years": null}
 {"ids": {"wikidata": "Q635229"}, "jid": "wikidata-Q635229", "label": "Wettolsheim", "lat": 48.05694, "lon": 7.29944, "members": ["qsg:p5f663704"], "sources": ["qsg"], "years": null}
 {"ids": {"wikidata": "Q635255"}, "jid": "wikidata-Q635255", "label": "Sigolsheim", "lat": 48.13444, "lon": 7.30083, "members": ["qsg:pf9eb6901"], "sources": ["qsg"], "years": null}
@@ -44091,9 +44067,11 @@
 {"ids": {"wikidata": "Q635594"}, "jid": "wikidata-Q635594", "label": "Stetten", "lat": 47.62417, "lon": 7.42583, "members": ["qsg:p19504529"], "sources": ["qsg"], "years": null}
 {"ids": {"wikidata": "Q659411"}, "jid": "wikidata-Q659411", "label": "Sundhofen", "lat": 48.04333, "lon": 7.41361, "members": ["qsg:pb5998e8b"], "sources": ["qsg"], "years": null}
 {"ids": {"wikidata": "Q678231"}, "jid": "wikidata-Q678231", "label": "Au", "lat": 47.24944, "lon": 8.64722, "members": ["qsg:p6f404aac"], "sources": ["qsg"], "years": null}
+{"ids": {"wikidata": "Q679114"}, "jid": "wikidata-Q679114", "label": "Reichenau", "lat": null, "lon": null, "members": ["qsg:p82b64b69"], "sources": ["qsg"], "years": null}
 {"ids": {"wikidata": "Q6842"}, "jid": "wikidata-Q6842", "label": "Cleve", "lat": 51.79, "lon": 6.14, "members": ["qsg:p186b4fbd"], "sources": ["qsg"], "years": null}
 {"ids": {"wikidata": "Q687219"}, "jid": "wikidata-Q687219", "label": "Stams", "lat": 47.27639, "lon": 10.98333, "members": ["qsg:pec8b56f9"], "sources": ["qsg"], "years": [1499, 1499]}
 {"ids": {"wikidata": "Q687918"}, "jid": "wikidata-Q687918", "label": "Esslingen", "lat": 47.28667, "lon": 8.71167, "members": ["qsg:pbd01a882"], "sources": ["qsg"], "years": null}
+{"ids": {"wikidata": "Q689465"}, "jid": "wikidata-Q689465", "label": "Ottikon", "lat": 47.435, "lon": 8.71694, "members": ["qsg:p0d6889b0"], "sources": ["qsg"], "years": null}
 {"ids": {"wikidata": "Q692113"}, "jid": "wikidata-Q692113", "label": "Auslikon", "lat": 47.34333, "lon": 8.80667, "members": ["qsg:p23920cf1"], "sources": ["qsg"], "years": null}
 {"ids": {"hls": "000046", "wikidata": "Q693961"}, "jid": "wikidata-Q693961", "label": "Rheinsfelden", "lat": 47.57556, "lon": 8.47694, "members": ["qsg:p443cd84e"], "sources": ["qsg"], "years": [1410, 1410]}
 {"ids": {"wikidata": "Q694344"}, "jid": "wikidata-Q694344", "label": "Grandvillars", "lat": 47.53889, "lon": 6.97306, "members": ["qsg:p1c55a742"], "sources": ["qsg"], "years": null}
@@ -44116,10 +44094,13 @@
 {"ids": {"wikidata": "Q816607"}, "jid": "wikidata-Q816607", "label": "Croix", "lat": 47.44528, "lon": 6.95472, "members": ["qsg:p5dd017cd"], "sources": ["qsg"], "years": null}
 {"ids": {"wikidata": "Q81720"}, "jid": "wikidata-Q81720", "label": "Schlesien", "lat": null, "lon": null, "members": ["qsg:n06b16e7a", "qsg:n2d98400d", "qsg:n92c200f4"], "sources": ["qsg"], "years": [1568, 1573]}
 {"ids": {"wikidata": "Q81999"}, "jid": "wikidata-Q81999", "label": "Herbertingen", "lat": 48.05997, "lon": 9.43858, "members": ["qsg:p30e6ff22"], "sources": ["qsg"], "years": null}
+{"ids": {"wikidata": "Q82185"}, "jid": "wikidata-Q82185", "label": "Rochelle", "lat": 46.15944, "lon": -1.15139, "members": ["qsg:p0d46ea26"], "sources": ["qsg"], "years": [1569, 1837]}
+{"ids": {"wikidata": "Q82279"}, "jid": "wikidata-Q82279", "label": "Mengen", "lat": 48.04972, "lon": 9.33, "members": ["qsg:pc408ebd3"], "sources": ["qsg"], "years": null}
 {"ids": {"wikidata": "Q82917"}, "jid": "wikidata-Q82917", "label": "Pfullendorf", "lat": 47.92417, "lon": 9.25667, "members": ["qsg:pfe2768f0"], "sources": ["qsg"], "years": null}
 {"ids": {"wikidata": "Q83032"}, "jid": "wikidata-Q83032", "label": "Urach", "lat": 48.4932, "lon": 9.39895, "members": ["qsg:p3d6a565c"], "sources": ["qsg"], "years": null}
 {"ids": {"wikidata": "Q83039"}, "jid": "wikidata-Q83039", "label": "Schiltach", "lat": 48.29056, "lon": 8.34472, "members": ["qsg:p140751e7"], "sources": ["qsg"], "years": null}
 {"ids": {"wikidata": "Q83062"}, "jid": "wikidata-Q83062", "label": "Asen", "lat": 47.95306, "lon": 8.50333, "members": ["qsg:p2505f676"], "sources": ["qsg"], "years": [1167, 1167]}
+{"ids": {"wikidata": "Q83082"}, "jid": "wikidata-Q83082", "label": "Hohen-Tengen", "lat": 48.03333, "lon": 9.38333, "members": ["qsg:p79db6cfb"], "sources": ["qsg"], "years": null}
 {"ids": {"wikidata": "Q83107"}, "jid": "wikidata-Q83107", "label": "Bingen", "lat": 48.11167, "lon": 9.27333, "members": ["qsg:pf4ec1d97"], "sources": ["qsg"], "years": null}
 {"ids": {"wikidata": "Q83144"}, "jid": "wikidata-Q83144", "label": "Scher", "lat": 48.07361, "lon": 9.29333, "members": ["qsg:p6eb2eeac"], "sources": ["qsg"], "years": null}
 {"ids": {"wikidata": "Q83190"}, "jid": "wikidata-Q83190", "label": "Saulgau", "lat": 48.01581, "lon": 9.50103, "members": ["qsg:pa7ab0b49"], "sources": ["qsg"], "years": null}
@@ -44138,6 +44119,7 @@
 {"ids": {"wikidata": "Q869635"}, "jid": "wikidata-Q869635", "label": "Maira", "lat": null, "lon": null, "members": ["qsg:pb2e419ea"], "sources": ["qsg"], "years": [1515, 1559]}
 {"ids": {"wikidata": "Q878919"}, "jid": "wikidata-Q878919", "label": "Bittelschiess", "lat": 47.99444, "lon": 9.22361, "members": ["qsg:p4d2e2e15"], "sources": ["qsg"], "years": null}
 {"ids": {"wikidata": "Q884636"}, "jid": "wikidata-Q884636", "label": "Blochingen", "lat": 48.0701, "lon": 9.34492, "members": ["qsg:p4594fe35"], "sources": ["qsg"], "years": null}
+{"ids": {"wikidata": "Q897235"}, "jid": "wikidata-Q897235", "label": "Krenkingen", "lat": 47.6825, "lon": 8.30611, "members": ["qsg:p54be705c"], "sources": ["qsg"], "years": null}
 {"ids": {"wikidata": "Q9004"}, "jid": "wikidata-Q9004", "label": "Angrogna", "lat": 44.84358, "lon": 7.22382, "members": ["qsg:p8deac892"], "sources": ["qsg"], "years": [1560, 1575]}
 {"ids": {"wikidata": "Q904530"}, "jid": "wikidata-Q904530", "label": "Vandoncourt", "lat": 47.46694, "lon": 6.90139, "members": ["qsg:p1427092a"], "sources": ["qsg"], "years": null}
 {"ids": {"wikidata": "Q914394"}, "jid": "wikidata-Q914394", "label": "Morvillars", "lat": 47.54694, "lon": 6.93333, "members": ["qsg:p046682b3"], "sources": ["qsg"], "years": null}
