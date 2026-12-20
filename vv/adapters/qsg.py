@@ -115,7 +115,8 @@ def documents():
     vols = list(json.loads(re.search(r"VOLS\s*=\s*(\{.*?\})\s*[;<]", page, re.S).group(1)))
     rows = {}
     for v, key, no, date, year, at, title, regest, kind in json.loads(one("qsg", "s/stuecke.json")):
-        if vols[v] not in SKIP:
+        # Abt. IV (Barth's bibliography) lists titles of books, no documents
+        if vols[v] not in SKIP and not vols[v].startswith("QSG_NF_IV_"):
             rows[f"v/{vols[v]}/d/{key}.html"] = (vols[v], key, no, date, year, at, title, regest, kind)
     for path, data in files("qsg", "v/*/d/*.html"):
         if path not in rows:
