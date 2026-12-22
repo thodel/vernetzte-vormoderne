@@ -9,10 +9,11 @@ site/data/dok/ (numbers little-endian, documents always in the order of vv.neigh
   stand.json    sources, kinds, languages, names of the groups, matrix of the links, figures of the check
   punkte.bin    6 bytes per document: source, kind, language, 0 (uint8 each), year (int16, 0 = none)
   <set>.bin     12 bytes per document: x, y (map), x, y, z (space), group (uint16 each; x = 65535: not on this map)
-  linien.bin    12 bytes per link: a, b (uint32), kind (uint8, KINDS), share of the shorter text in % (uint8; for
+  linien.bin    16 bytes per link: a, b (uint32), kind (uint8, KINDS), share of the shorter text in % (uint8; for
                 «gleicher Tag» the cosine in %, for «gleiche Signatur» 1 = one edition gives several pieces under
                 this number), 1 = the editors refer to it as well (uint8),
-                the same document by vv.samedoc (uint8, 1 + index in GRADES, 0 = not listed)
+                the same document by vv.samedoc (uint8, 1 + index in GRADES, 0 = not listed),
+                what the shared wording is by vv.arten (uint8, 1 + index in ARTEN, 0 = no shared wording), 3 × 0
   n/<letter>.json  persons and places of the joint index that documents name:
                 [jid, label, years, "p"/"o", number of documents, sources]
   e/<xx>.json   {jid: [label, "p"/"o", [numbers of the documents]]}, xx = the first two hex digits of sha1(jid), as
@@ -34,6 +35,7 @@ from pathlib import Path
 
 import numpy as np
 
+from vv.arten import ARTEN, art
 from vv.common import CACHE, CONFIG, LINKS, SITE, UA, fold, read_jsonl, sources
 from vv.embed import OUT, items
 from vv.neighbours import centred, documents, explicit, whole
@@ -307,11 +309,12 @@ def site() -> None:
         sets[kind] = {"n": len(rows), "groups": typical}
 
     said = explicit(set(no))
-    lines = {}
+    lines, arten = {}, {}
     for r in csv.DictReader((LINKS / "document_edges.csv").open()):
         a, b = sorted((no[r["a"]], no[r["b"]]))
         lines[a, b] = (kind_of(r["grade"], docs[a], docs[b]), round(float(r["share"]) * 100),
                        int(tuple(sorted((r["a"], r["b"]))) in said))
+        arten[a, b] = art(r, docs[no[r["a"]]], docs[no[r["b"]]]) + 1
     for a, b in matter(no, docs):
         lines.setdefault((a, b), (MATTER, 0, int(tuple(sorted((docs[a]["id"], docs[b]["id"]))) in said)))
     for p in said:
@@ -321,10 +324,11 @@ def site() -> None:
     same = same_documents(no, said, lines)
     # per pair of sources: the kinds, then the grades of vv.samedoc, last: found in the text and no editor refers to it
     matrix = defaultdict(lambda: [0] * (len(KINDS) + len(GRADES) + 1))
-    out = np.zeros(len(lines), [("a", "<u4"), ("b", "<u4"), ("k", "u1"), ("p", "u1"), ("e", "u1"), ("o", "u1")])
+    out = np.zeros(len(lines), [("a", "<u4"), ("b", "<u4"), ("k", "u1"), ("p", "u1"), ("e", "u1"), ("o", "u1"),
+                                ("t", "u1"), ("x", "u1", 3)])
     for i, ((a, b), (k, p, e)) in enumerate(sorted(lines.items())):
         g = same.get((a, b), 0)
-        out[i] = (a, b, k, p, e, g)
+        out[i] = (a, b, k, p, e, g, arten.get((a, b), 0), (0, 0, 0))
         m = matrix["|".join(sorted((docs[a]["source"], docs[b]["source"]), key=src.index))]
         m[k] += 1
         if g:
@@ -359,7 +363,7 @@ def site() -> None:
         "sources": [{"id": s, "short": cfg[s].get("short", s), "title": cfg[s]["title"], "url": start[s],
                      "n": sum(d["source"] == s for d in docs)} for s in src],
         "kinds": kinds, "langs": langs, "sets": sets, "matrix": matrix, "lineKinds": KINDS, "grades": GRADES,
-        "named": named}, ensure_ascii=False, separators=(",", ":")))
+        "arten": ARTEN, "named": named}, ensure_ascii=False, separators=(",", ":")))
     size = sum(p.stat().st_size for p in Path(DEST).rglob("*") if p.is_file())
     print(f"site/data/dok: {n} documents, {len(out)} lines, {size / 1e6:.1f} MB")
 

@@ -77,7 +77,9 @@ des Wortlauts (#3) findet 3 326 Paare zwischen den Quellen und 12 921 innerhalb 
 (`docs/textstellen.md`). Gemeinsame Einbettungen (#5) und die Karte (#7, `dokumente.html`) sind gebaut; rund die Hälfte
 der bekannten Paare steht unter den ersten zehn Nachbarn ([docs/aehnlichkeit.md](docs/aehnlichkeit.md)). Dasselbe Dokument ohne gleichen Wortlaut (#4): 3 247 Paare in drei Stufen, auch nach gleicher Archivsignatur; 388 davon
 bisher unverbunden, alle auf der Karte nach Stufe ([docs/dasselbe.md](docs/dasselbe.md)). Filter nach Person
-und Ort aus den Registern und sieben Arten der Linien (#6) sind gebaut. Offen: Prüfung je Sprache, Zoomen auf dem Telefon.
+und Ort aus den Registern und sieben Arten der Linien sind gebaut. Was der gemeinsame Text ist (#6: dasselbe Stück, ganz in einem
+längeren Text, Erneuerung, übernommene Stelle, Formel), steht bei jedem Gegenstück; 15 Paare je Art gelesen
+([docs/arten.md](docs/arten.md)). Offen: Prüfung je Sprache, Parallelurkunden über die Empfänger, Daten der Thuner Missiven.
 
 **M6 — Verweisnetz.** ✔ ausdrückliche Verweise, 17.12.2026: 94 956 zwischen SSRQ, QW, EA, QSG, weiteren Werken und
 Zeitschriften, mit Filtern auf `verweise.html`. Die impliziten Verweise gehören zu M5. Offen: von Hand ausgezählte Genauigkeit der

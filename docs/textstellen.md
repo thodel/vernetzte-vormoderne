@@ -97,8 +97,8 @@ nicht mehr; dadurch fielen 27 bisherige Paare weg (26 `stelle`, 1 `wortlaut`), 2
 - **Formeln** bleiben das Hauptproblem bei `stelle`, vor allem zwischen Papsturkunden (Königsfelden, QSG 21, EA 4/2).
 - **Texte in vielen Fassungen:** Was in mehr als zwölf Dokumenten steht, schlägt keine Kandidaten vor, auch wenn es ein echter,
   oft wiederholter Text ist.
-- **Art des Verweises:** Ob dasselbe Dokument, eine Erneuerung oder eine übernommene Passage vorliegt, unterscheidet
-  erst #6.
+- **Art des Verweises:** Ob dasselbe Dokument, eine Erneuerung, eine übernommene Passage oder eine Formel vorliegt,
+  schätzt `vv/arten.py` aus Datum, Länge und Seltenheit des Texts ([docs/arten.md](arten.md)).
 - **Innerhalb einer Quelle** ist die Genauigkeit mit den endgültigen Schwellen nicht gemessen. Serien nach gleichem
   Formular (Schenkungen an Allerheiligen, Lindauer Briefe) sind dort häufig.
 

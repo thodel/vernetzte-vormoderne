@@ -68,7 +68,7 @@ def test_published_files_fit_together_and_hold_no_protected_volume():
         return
     s = json.loads((docmap.DEST / "stand.json").read_text())
     size = lambda f: (docmap.DEST / f).stat().st_size  # noqa: E731
-    assert size("punkte.bin") == 6 * s["n"] and size("linien.bin") == 12 * s["lines"]
+    assert size("punkte.bin") == 6 * s["n"] and size("linien.bin") == 16 * s["lines"]
     assert size("inhalt.bin") == size("text.bin") == 12 * s["n"]
     chunks = [docmap.DEST / "t" / f"{c}.json" for c in range(-(-s["n"] // s["chunk"]))]
     rows = [r for c in chunks for r in json.loads(c.read_text())]
@@ -92,9 +92,11 @@ def test_named_persons_and_places_point_to_existing_documents():
     s = json.loads((docmap.DEST / "stand.json").read_text())
     assert len(s["lineKinds"]) == len(docmap.KINDS)
     assert all(len(m) == len(docmap.KINDS) + len(docmap.GRADES) + 1 for m in s["matrix"].values())
-    lines = np.frombuffer((docmap.DEST / "linien.bin").read_bytes(), np.uint8).reshape(-1, 12)
+    lines = np.frombuffer((docmap.DEST / "linien.bin").read_bytes(), np.uint8).reshape(-1, 16)
     assert lines[:, 8].max() < len(docmap.KINDS) and lines[:, 11].max() <= len(docmap.GRADES)
     assert (lines[lines[:, 8] == docmap.SAME_DAY, 11] > 0).all()        # a line of its own only for a listed pair
+    text = np.isin(lines[:, 8], (docmap.SAME_PIECE, docmap.SAME_TEXT, docmap.PASSAGE))
+    assert (lines[text, 12] > 0).all() and (lines[~text, 12] == 0).all() and lines[:, 12].max() <= len(s["arten"])
     listed = {r[0]: r for f in (docmap.DEST / "n").glob("*.json") for r in json.loads(f.read_text())}
     chunks = {j: e for f in (docmap.DEST / "e").glob("*.json") for j, e in json.loads(f.read_text()).items()}
     assert listed.keys() == chunks.keys() and len(listed) == s["named"]["persons"] + s["named"]["places"]

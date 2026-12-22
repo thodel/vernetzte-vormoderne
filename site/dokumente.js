@@ -24,7 +24,7 @@ async function docPage() {
   const [pb, lb] = await Promise.all([bin("punkte.bin"), bin("linien.bin")]);
   const P8 = new Uint8Array(pb), P16 = new Int16Array(pb);
   const quelle = (i) => P8[i * 6], art = (i) => P8[i * 6 + 1], sprache = (i) => P8[i * 6 + 2], jahr = (i) => P16[i * 3 + 2];
-  const L32 = new Uint32Array(lb), L8 = new Uint8Array(lb), LN = L32.length / 3;
+  const L32 = new Uint32Array(lb), L8 = new Uint8Array(lb), LN = L32.length / 4;   // 16 Bytes je Linie (vv/docmap.py)
   const farbe = (id) => getComputedStyle(document.documentElement).getPropertyValue(`--d-${id}`).trim();
   const marke = (i) => { const s = src[quelle(i)]; return `<span class="qm">${form(FORM[s.id], farbe(s.id))}${esc(s.short)}</span>`; };
 
@@ -118,7 +118,7 @@ async function docPage() {
     const stufe = st.linien[0] === "d" ? (st.linien === "d" ? [1, 2, 3] : [+st.linien[1]]) : null;   // dasselbe Dokument nach Stufe
     const will = st.linien === "aus" || stufe ? [] : st.linien === "belegt" ? BELEGT : st.linien === "alle" ? [...BELEGT, VORSCHLAG, TAG] : [+st.linien];
     for (let i = 0; i < LN; i++) {
-      const a = L32[i * 3], b = L32[i * 3 + 1], k = L8[i * 12 + 8], e = L8[i * 12 + 10], g = L8[i * 12 + 11];
+      const a = L32[i * 4], b = L32[i * 4 + 1], k = L8[i * 16 + 8], e = L8[i * 16 + 10], g = L8[i * 16 + 11];
       if (!(stufe ? stufe.includes(g) : will.includes(k)) || !sichtbar[a] || !sichtbar[b]) continue;
       if ((st.zwischen && quelle(a) === quelle(b)) || (st.neu && e)) continue;
       art3[stufe ? ARTEN.length + g - 1 : k].push(a, b);
@@ -269,7 +269,7 @@ async function docPage() {
     if (i < 0) { blatt.innerHTML = LEER; history.replaceState(null, "", location.pathname + location.search); setzeHash(); ziehe(); neu(); return; }
     const d = await dok(i), fest = [];
     if (gewaehlt !== i) return;
-    for (let n = 0; n < LN; n++) { const a = L32[n * 3], b = L32[n * 3 + 1]; if (a === i || b === i) fest.push([a === i ? b : a, L8[n * 12 + 8], L8[n * 12 + 9], L8[n * 12 + 10], L8[n * 12 + 11]]); }
+    for (let n = 0; n < LN; n++) { const a = L32[n * 4], b = L32[n * 4 + 1]; if (a === i || b === i) fest.push([a === i ? b : a, L8[n * 16 + 8], L8[n * 16 + 9], L8[n * 16 + 10], L8[n * 16 + 11], L8[n * 16 + 12]]); }
     fest.sort((p, q) => (p[4] || 9) - (q[4] || 9) || p[1] - q[1] || q[2] - p[2]);
     const schon = new Set(fest.map((f) => f[0])), nah = d.nah.filter((j) => !schon.has(j));
     const F = await Promise.all(fest.slice(0, 30).map((f) => dok(f[0]))), A = await Promise.all(nah.map(dok));
@@ -282,7 +282,8 @@ async function docPage() {
       if (f[1] === VORSCHLAG) return `${dasselbe}${ARTEN[4]} Vorschlag: gegenseitig am ähnlichsten und gleich datiert, nicht geprüft${auch}`;
       if (f[1] === SIGNATUR) return `${dasselbe}Gleiche Archivsignatur in den Angaben zur Überlieferung${f[2] ? "; die eine Edition fasst unter ihrer Nummer mehrere Stücke zusammen" : ""}${auch}`;
       if (f[1] === TAG) return `${dasselbe}Gleiches Tagesdatum, inhaltlich ähnlich (Kosinus 0,${String(f[2]).padStart(2, "0")}), nicht geprüft${auch}`;
-      return `${dasselbe}${ARTEN[f[1]]}, ${f[2] < 1 ? "unter 1" : f[2]} % des kürzeren Texts gleich${auch}`;
+      const was = f[5] ? `: ${S.arten[f[5] - 1]}` : "";
+      return `${dasselbe}${ARTEN[f[1]]}${was}, ${f[2] < 1 ? "unter 1" : f[2]} % des kürzeren Texts gleich, maschinell gefunden${auch}`;
     };
     blatt.innerHTML = `${marke(i)}<h2>${esc(d.titel || d.rest)}</h2><p class="small">${[d.datum || jahr(i) || "ohne Jahr", d.ort, S.kinds[art(i)], SPRACHE[S.langs[sprache(i)]] && S.langs[sprache(i)] ? SPRACHE[S.langs[sprache(i)]] : ""].filter(Boolean).map(esc).join(" · ")}</p>
       <p><a href="${esc(d.url)}">In der Edition öffnen</a></p>${auf(i) ? "" : "<p class=small>Auf dieser Karte ohne Platz: Dafür fehlt der Text.</p>"}
