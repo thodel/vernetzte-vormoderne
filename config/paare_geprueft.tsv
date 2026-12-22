@@ -1,0 +1,485 @@
+record_a	name_a	record_b	name_b	urteil	grund
+qsg:p7ca15558	Etterlin, Petermann	bullinger:P4731	Petermann Etterlin	gleich	Kandidat von qsg_print trägt dieselbe Id (gnd:100130909); Name, Zeit und Amt passen
+qsg:pbdeebd0b	Castellesi, Adriano	bullinger:P4520	Adriano Castellesi	gleich	Kandidat von qsg_print trägt dieselbe Id (gnd:100965415); Name, Zeit und Amt passen
+qsg:p236dec60	Sterner, Ludwig von Racoñix	bullinger:P6702	Ludwig Sterner	gleich	Kandidat von qsg_print trägt dieselbe Id (gnd:104123346); Name, Zeit und Amt passen
+qsg:pc1e616a0	Waldburg, Jakob von	sg:stadtasg-actors-61	Waldburg, Jakob von	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p4c642fdc	Agricola, Rudolf	bullinger:P4141	Rudolf Agricola	gleich	Kandidat von qsg_print trägt dieselbe Id (gnd:118501089); Name, Zeit und Amt passen
+qsg:p91aae952	Budé, Guillaume	bullinger:P4440	Guillaume Budé	gleich	Kandidat von qsg_print trägt dieselbe Id (gnd:118516868); Name, Zeit und Amt passen
+qsg:p01484eb1	Vio, Thomas	bullinger:P4496	Jakob Cajetan	gleich	Kandidat von qsg_print trägt dieselbe Id (gnd:118518348); Name, Zeit und Amt passen
+qsg:p104bb42e	Flacius, Matthias	bullinger:P18233	Matthias Flacius (gen. Illyricus)	gleich	Kandidat von qsg_print trägt dieselbe Id (gnd:118533649); Name, Zeit und Amt passen
+qsg:pde51dc40	Frundsberg, Georg	bullinger:P7479	Georg von Frundsberg	gleich	Kandidat von qsg_print trägt dieselbe Id (gnd:118536524); Name, Zeit und Amt passen
+qsg:p2643e801	Hyperius, Andreas	bullinger:P8386	Andreas Hyperius	gleich	Kandidat von qsg_print trägt dieselbe Id (gnd:118555146); Name, Zeit und Amt passen
+qsg:pd67f31a7	Lemnius, Simon	bullinger:P5643	Simon Lemnius	gleich	Kandidat von qsg_print trägt dieselbe Id (gnd:11857146X); Name, Zeit und Amt passen
+qsg:p347ef866	Luther, Martin	ssrq:person037697	Luther, Martin	zurückgestellt	SSRQ SO: «Handel» – ob der Reformator gemeint ist, bleibt offen
+qsg:p347ef866	Luther, Martin	ssrq:person102511	Luther, Martin	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p98a3b0ee	Philipp (II. von Spanien)	bullinger:P18575	Philipp II. von Spanien	gleich	Kandidat von qsg_print trägt dieselbe Id (gnd:118593862); Name, Zeit und Amt passen
+qsg:pe27238ea	Ramus, Petrus	bullinger:P8118	Petrus Ramus	gleich	Kandidat von qsg_print trägt dieselbe Id (gnd:118598228); Name, Zeit und Amt passen
+qsg:p15b85cc1	Sickingen, Franz	bullinger:P7792	Franz von Sickingen	gleich	Kandidat von qsg_print trägt dieselbe Id (gnd:118613898); Name, Zeit und Amt passen
+qsg:p08beed0e	Wilhelm (IV. von Bayern)	sg:stadtasg-actors-1324	Wilhelm IV.	gleich	Kandidat von qsg_print trägt dieselbe Id (gnd:118632868); Name, Zeit und Amt passen
+qsg:p4fb2f003	Campeggio, Lorenzo	bullinger:P18197	Lorenzo Campeggi	gleich	Kandidat von qsg_print trägt dieselbe Id (gnd:118666843); Name, Zeit und Amt passen
+qsg:p7fdbce5a	Cles, Bernhard	bullinger:P7441	Bernhard von Cles	gleich	Kandidat von qsg_print trägt dieselbe Id (gnd:118669524); Name, Zeit und Amt passen
+qsg:p854de6f5	Wied, Hermann	bullinger:P8462	Hermann von Wied	gleich	Kandidat von qsg_print trägt dieselbe Id (gnd:118702793); Name, Zeit und Amt passen
+qsg:p064e7692	Wimpfeling, Jakob	bullinger:P7052	Jakob Wimpfeling	gleich	Kandidat von qsg_print trägt dieselbe Id (gnd:118769189); Name, Zeit und Amt passen
+qsg:pfaaaa9e6	Dathenus, Petrus	bullinger:P772	Petrus Dathenus	gleich	Kandidat von qsg_print trägt dieselbe Id (gnd:118853805); Name, Zeit und Amt passen
+qsg:p8a69ee87	Frölich, Wilhelm	bullinger:P4857	Wilhelm Frölich	gleich	Kandidat von qsg_print trägt dieselbe Id (gnd:118938746); Name, Zeit und Amt passen
+qsg:p1f3aad68	Gardiner, Stephan	bullinger:P7497	Stephen Gardiner	gleich	Kandidat von qsg_print trägt dieselbe Id (gnd:118939386); Name, Zeit und Amt passen
+qsg:p6b8b49e9	Rhenanus, Beatus	bullinger:P6211	Beatus Rhenanus	gleich	Kandidat von qsg_print trägt dieselbe Id (gnd:118960563); Name, Zeit und Amt passen
+qsg:p87449882	Sarcerius, Erasmus	bullinger:P6369	Erasmus Sarcerius	gleich	Kandidat von qsg_print trägt dieselbe Id (gnd:122057635); Name, Zeit und Amt passen
+qsg:p90da99f2	Wölfli, Heinrich	bullinger:P7145	Heinrich Wölflin	gleich	Kandidat von qsg_print trägt dieselbe Id (gnd:123065305); Name, Zeit und Amt passen
+qsg:p774da481	Bär, Ludwig	bullinger:P4274	Ludwig Ber	gleich	Kandidat von qsg_print trägt dieselbe Id (gnd:123614597); Name, Zeit und Amt passen
+qsg:p4038c0db	Schenkli, Hans	sg:stadtasg-actors-1012	Schenkli, Johannes	gleich	Name, Zeit und Amt oder Ort passen
+qsg:paaafc758	Hertenstein, Peter	bullinger:P7546	Peter von Hertenstein	gleich	Kandidat von qsg_print trägt dieselbe Id (gnd:135924588); Name, Zeit und Amt passen
+qsg:p566560b7	Grebel, Jakob	bullinger:P5011	Jakob Grebel	gleich	Kandidat von qsg_print trägt dieselbe Id (gnd:136123953); Name, Zeit und Amt passen
+qsg:pa9caf18e	Sulz, Rudolf von	ssrq:person058479	Sulz, von, Rudolf	zurückgestellt	Partner-Eintrag fasst mehrere Generationen zusammen (Jahre zu weit)
+qsg:pc15a309c	Hohenburg, Richard Puler von	ssrq:person5015010	Richard Puller von Hohenburg	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p20672bbc	Roist, Diethelm	ssrq:person049832	Röist, Diethelm	gleich	Kandidat von qsg_print trägt dieselbe Id (gnd:138054088); Name, Zeit und Amt passen
+qsg:p31cba883	Sargans, Georg von	sg:stadtasg-actors-934	Werdenberg, Georg von	gleich	Kandidat von qsg_print trägt dieselbe Id (gnd:138821267); Name, Zeit und Amt passen
+qsg:pbea119eb	Sargans, Graf Georg von I	sg:stadtasg-actors-934	Werdenberg, Georg von	gleich	Kandidat von qsg_print trägt dieselbe Id (gnd:138821267); Name, Zeit und Amt passen
+qsg:pc4278132	Georgius von Sargans	sg:stadtasg-actors-934	Werdenberg, Georg von	gleich	Kandidat von qsg_print trägt dieselbe Id (gnd:138821267); Name, Zeit und Amt passen
+qsg:p249bc317	Zwingli, Ulrich	sg:stadtasg-actors-1214	Zwingli, Ulrich	gleich	Kandidat von qsg_print trägt dieselbe Id (gnd:118637533); Name, Zeit und Amt passen
+qsg:pcc40ad73	Zwingli, Ulrich	sg:stadtasg-actors-1214	Zwingli, Ulrich	gleich	Kandidat von qsg_print trägt dieselbe Id (gnd:118637533); Name, Zeit und Amt passen
+qsg:p708f4cde	Wattenwil, Niklaus von	kf:per012289	Niklaus von Wattenwyl	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p959fdbf1	Engelhardt, Heinrich	ssrq:person5012637	Heinrich Engelhard	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p7227fc31	Viret, Petrus	bullinger:P3429	Pierre Viret	gleich	Kandidat von qsg_print trägt dieselbe Id (gnd:118873954); Name, Zeit und Amt passen
+qsg:pece62228	Bonstetten, Albrecht von	qsg:pe1f00252	Bonstetten, Albrecht von	gleich	Kandidat von qsg_print trägt dieselbe Id (gnd:119540940); Name, Zeit und Amt passen
+qsg:p4253c3f3	Ringgenberg, Johannes de	ssrq:person049808	Ringgenberg, von, Johannes (I.)	gleich	Kandidat von qsg_print trägt dieselbe Id (hls:011987); Name, Zeit und Amt passen
+qsg:p2e715e80	Tschudi, Aegidius	bullinger:P8108	Ägidius (Gilg) Tschudi	gleich	Kandidat von qsg_print trägt dieselbe Id (gnd:118624326); Name, Zeit und Amt passen
+qsg:p81c578a8	Vadianus, Joachim	bullinger:P8049	Joachim Vadian (von Watt)	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p79052013	Landenberg, Hugo von	sg:stadtasg-actors-1039	Hohenlandenberg, Hugo von	gleich	Kandidat von qsg_print trägt dieselbe Id (gnd:104070072); Name, Zeit und Amt passen
+qsg:p76137068	Keller, Constans	qsg:p44c5aa54	Keller Dr., Constantin	gleich	Kandidat von qsg_print trägt dieselbe Id (gnd:1329701437); Name, Zeit und Amt passen
+qsg:pda60b5fc	Keller, Constantin	qsg:p44c5aa54	Keller Dr., Constantin	gleich	Kandidat von qsg_print trägt dieselbe Id (gnd:1329701437); Name, Zeit und Amt passen
+qsg:pfe907ade	Lefranc, Martin	ssrq:person035873	Le Franc, Martinus	gleich	Kandidat von qsg_print trägt dieselbe Id (hls:012758); Name, Zeit und Amt passen
+qsg:pf494452d	Stör, Burkhard	ssrq:person103143	Stor, Burchard	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p0f08d59c	Torberg, Peter von	ssrq:person059512	Thorberg, Petermann von	gleich	Kandidat von qsg_print trägt dieselbe Id (hls:013028); Name, Zeit und Amt passen
+qsg:pd71d2ffd	Schinner, Nicolaus	qsg:p26e589e5	Schiner, Nicolaus	gleich	Kandidat von qsg_print trägt dieselbe Id (gnd:129310964); Name, Zeit und Amt passen
+qsg:pf8511079	Häberling, Heinrich	ssrq:person023188	Häberli, Heinrich	verschieden	QSG: Freiamtsweibel von Knonau (HLS Häberling 1764–1804); SSRQ: Götighofen TG 1768
+qsg:p6c5d3023	Amrhin, Walter	ssrq:person101702	Amrhyn, Walthart	gleich	Kandidat von qsg_print trägt dieselbe Id (hls:014084); Name, Zeit und Amt passen
+qsg:p99d066c9	Fankhuser, Peter	ssrq:person5001101	Peter Fankhuser	gleich	Kandidat von qsg_print trägt dieselbe Id (gnd:1074070992); Name, Zeit und Amt passen
+qsg:pac72b21d	Golder, Hans	bullinger:P4981	Hans Golder	gleich	Kandidat von qsg_print trägt dieselbe Id (gnd:1034267574); Name, Zeit und Amt passen
+qsg:p239da856	Hasfurter, Heinrich	ssrq:person025025	Hasfurter, Heinrich	zurückgestellt	QSG 1425: vermutlich der Vater gleichen Namens (HLS-Person * um 1424)
+qsg:p5304630f	Hertenstein, Jakob	ssrq:person026572	Hertenstein, von, Jakob	gleich	Kandidat von qsg_print trägt dieselbe Id (hls:014150); Name, Zeit und Amt passen
+qsg:pd1ff2475	Hertenstein, Jakob	ssrq:person026572	Hertenstein, von, Jakob	gleich	Kandidat von qsg_print trägt dieselbe Id (hls:014150); Name, Zeit und Amt passen
+qsg:paf369a38	Hertenstein, Kaspar von	ssrq:person026579	Hertenstein, von, Kaspar	gleich	Kandidat von qsg_print trägt dieselbe Id (gnd:136194494); Name, Zeit und Amt passen
+qsg:p270f9a4a	Hug, Hans	kf:per003881	Hans Hug	zurückgestellt	QSG-Eintrag reicht bis 1549, HLS Hans Hug † 1534: mehrere Personen
+qsg:pff334ea7	Kramer, Ludwig	ssrq:person012130	Cramer, Ludwig	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p0fbcd4ba	Kündig, Peter	ssrq:person034815	Kündig, Peter	gleich	Kandidat von qsg_print trägt dieselbe Id (hls:014170); Name, Zeit und Amt passen
+qsg:p36f537ec	Küng, Ludwig	ssrq:person091649	Küng, Ludwig	gleich	Name, Zeit und Amt oder Ort passen
+qsg:pb5f9981e	Lütishofen, Petermann von	ssrq:person065839	von Lütishofen, Peterman	gleich	Kandidat von qsg_print trägt dieselbe Id (hls:014233); Name, Zeit und Amt passen
+qsg:p31b7adeb	Meggen, Jodocus von	sg:stadtasg-actors-1186	Meggen, Jost	gleich	Kandidat von qsg_print trägt dieselbe Id (gnd:1074371399); Name, Zeit und Amt passen
+qsg:p4a1e5cc0	Meggen, Niklaus	ssrq:person039774	Meggen, Niclaus von	gleich	Kandidat von qsg_print trägt dieselbe Id (hls:014239); Name, Zeit und Amt passen
+qsg:p761fb6ed	Meggen, Niklaus von	ssrq:person039774	Meggen, Niclaus von	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p51da8d41	Ritzi, Hans	sg:stadtasg-actors-667	Ritzi, Hans	gleich	Name, Zeit und Amt oder Ort passen
+qsg:pc5270d84	Ritzy, Niklaus	ssrq:person092866	Ritzi, Niklaus	gleich	Kandidat von qsg_print trägt dieselbe Id (hls:014475); Name, Zeit und Amt passen
+qsg:pf6a7228b	Russ, Hans	ssrq:person051170	Ruß, Hans	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p6437bab2	Russ, Melchior	ssrq:person051150	Russ, Melchior	zurückgestellt	SSRQ-Eintrag mischt Vater († 1493) und Sohn
+qsg:p6ff6b4c8	Schiffman, Růdolf	ssrq:person052957	Schiffmann, Rudolf	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p9c54ccf8	Seiler, Ludwig	qsg:p1f6ba714	Seiler, Ludwig	gleich	Kandidat von qsg_print trägt dieselbe Id (hls:014504); Name, Zeit und Amt passen
+qsg:pde6fd433	Tammann, Peter	ssrq:person093632	Tammann, Peter	zurückgestellt	QSG-Eintrag reicht bis 1518, Peter Tammann † um 1491
+qsg:p504d7256	Walker, Ulrich	ssrq:person061424	Walker, Ulrich	gleich	Kandidat von qsg_print trägt dieselbe Id (hls:014517); Name, Zeit und Amt passen
+qsg:p4aae1178	Zukäs, Peter	ssrq:person068226	Zukäs, Peter	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p97bac4e1	Cham, Rudolf	ssrq:person010220	Cham, Rudolf	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p1e4e4f0b	Fricker, Thüring	qsg:p11458020	Fricker, Thüring	gleich	Kandidat von qsg_print trägt dieselbe Id (gnd:104111887); Name, Zeit und Amt passen
+qsg:p66e2495f	Schilling, Diebold	ssrq:person013492	Schilling, Diebold	gleich	Kandidat von qsg_print trägt dieselbe Id (hls:014761); Name, Zeit und Amt passen
+qsg:p5e78d3e7	Arsent, Franz	ssrq:person5010060	Frantz Arsent	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p3b3b0b6b	Ellerbach, Burkhard von	ssrq:person015181	Ellerbach, Burchard von	gleich	Kandidat von qsg_print trägt dieselbe Id (hls:014981); Name, Zeit und Amt passen
+qsg:p0bcea4a2	Englisberg, Dietrich von	ssrq:person5013430	Dietrich von Englisberg	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p259c2f88	Falk, Peter von Freiburg	ssrq:person016438	Falck, Peter	zurückgestellt	Partner-Eintrag fasst mehrere Generationen zusammen (Jahre zu weit)
+qsg:p3c1a6620	Studer, Hans	ssrq:person058200	Studer, Hans	verschieden	QSG: Zürich, hörnener Rat; SSRQ: Schultheiss zu Murten (Freiburg)
+qsg:pe29dd2c7	Studer, Hans	ssrq:person058200	Studer, Hans	verschieden	QSG: Kaplan in Zürich; SSRQ: Schultheiss zu Murten
+qsg:pea7cdf71	Blaurer, Ambrosius	bullinger:P8055	Ambrosius Blarer	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p42cf8f01	Wolleb, Heinrich	qsg:p1054b5e6	Wolleb, Heinrich aus Ursern	gleich	Kandidat von qsg_print trägt dieselbe Id (gnd:138464510); Name, Zeit und Amt passen
+qsg:p47e3311e	Zumbrunnen, Johannes	ssrq:person090374	Zumbrunnen, Johannes	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p111ea839	Gassen, Walther in der	ssrq:person5000818	Walter In der Gass	gleich	Name, Zeit und Amt oder Ort passen
+qsg:pf6f1f0ef	Amerbach, Bonifaz	bullinger:P164	Bonifacius Amerbach	gleich	Kandidat von qsg_print trägt dieselbe Id (gnd:118502522); Name, Zeit und Amt passen
+qsg:pe91496f9	Diesbach, Wilhelm	qsg:pce3e3486	Diesbach, Wilh. von	gleich	Kandidat von qsg_print trägt dieselbe Id (gnd:13573746X); Name, Zeit und Amt passen
+qsg:p7ea94430	Matter, Heinrich	ssrq:person025684	Heinrich Matter	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p0ba368fa	Matsch, Gaudenz von	ssrq:person019616	Gaudenz von Matsch	gleich	Kandidat von qsg_print trägt dieselbe Id (gnd:119117681); Name, Zeit und Amt passen
+qsg:p6cb54985	Sax-Misox, Hans von	ssrq:person5000643	Johann Peter von Sax-Misox	gleich	Kandidat von qsg_print trägt dieselbe Id (gnd:139489584); Name, Zeit und Amt passen
+qsg:p1bfe1337	Travers, Augustin	ssrq:person060145	Travers, Augustinus	zurückgestellt	SSRQ 1563, HLS-Person * um 1560: Grossvater?
+qsg:paaafc758	Hertenstein, Peter	ssrq:person093656	Hertenstein, Peter	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p686af94a	Scharnachtal, Niklaus	qsg:p3e9e1c98	Scharnachtal, Niclaus	gleich	Kandidat von qsg_print trägt dieselbe Id (gnd:139597980); Name, Zeit und Amt passen
+qsg:p259d8296	Wabern, Petermann von	ssrq:person060986	Wabern, Petermann von	gleich	Kandidat von qsg_print trägt dieselbe Id (hls:017282); Name, Zeit und Amt passen
+qsg:pb226278a	Schübelbach, Hans	ssrq:person054334	Schübelbach, Hans	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p5198f09c	Tschudy, Hans	ssrq:person082728	Tschudi, Hans	zurückgestellt	mehrere Hans Tschudi in Glarus; Amt Vogt im Gaster nicht belegt
+qsg:pea575db8	Waldmann, Hans	bullinger:P6971	Hans Waldmann	gleich	Kandidat von qsg_print trägt dieselbe Id (gnd:118855344); Name, Zeit und Amt passen
+qsg:p852af295	Escher, Heinrich	ssrq:person088586	Escher, Heinrich	verschieden	SSRQ-Eintrag ist der Rittmeister und Landvogt 1746–1748, nicht Heinrich Escher (1626–1710)
+qsg:p852af295	Escher, Heinrich	ssrq:person088647	Escher, Heinrich	zurückgestellt	Landvogt von Kiburg 1675 nicht sicher Heinrich Escher vom Glas
+qsg:p3aad8538	Röist, Marcus	qsg:p9f11a38d	Röist, Marx	gleich	Kandidat von qsg_print trägt dieselbe Id (gnd:119806428); Name, Zeit und Amt passen
+qsg:pd23122a5	Röist, Marx	ssrq:person5013559	Marx Röist	gleich	Name, Zeit und Amt oder Ort passen
+qsg:pe1262c44	Roist, Marx	qsg:p9f11a38d	Röist, Marx	gleich	Kandidat von qsg_print trägt dieselbe Id (gnd:119806428); Name, Zeit und Amt passen
+qsg:pbdb6de91	Escher, Johann	ssrq:person073038	Escher, Johann	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p96b1f3d0	Escher, Rudolf	ssrq:person016013	Escher, Rudolf	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p96b1f3d0	Escher, Rudolf	ssrq:person094398	Escher, Rudolf	gleich	Name, Zeit und Amt oder Ort passen
+qsg:pb1b852dd	Göldli, Heinrich	sg:stadtasg-actors-1025	Göldli, Heinrich	gleich	Kandidat von qsg_print trägt dieselbe Id (gnd:137644787); Name, Zeit und Amt passen
+qsg:p791a4018	Haab, Johannes	ssrq:person023167	Hab, Hans	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p791a4018	Haab, Johannes	ssrq:person073412	Hab, Johannes	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:p7cd43486	Holtzhalb, Léonard	ssrq:person5007120	Leonhard Holzhalb	zurückgestellt	Partner-Eintrag fasst mehrere Generationen zusammen (Jahre zu weit)
+qsg:pd9dbce33	Maness, Felix	ssrq:person5013787	Felix Manesse	gleich	Name, Zeit und Amt oder Ort passen
+qsg:pb61c7fd2	Schwend, Heinrich	ssrq:person5000940	Heinrich Schwend	zurückgestellt	SSRQ reicht bis 1491, HLS Heinrich Schwend † 1470
+qsg:p8a5b8610	Schwend, Johann	ssrq:person5000739	Johannes Schwend	gleich	Kandidat von qsg_print trägt dieselbe Id (gnd:143202847); Name, Zeit und Amt passen
+qsg:pd83556c8	Schwend, Rudolf	ssrq:person094342	Schwend, Rudolf	gleich	Kandidat von qsg_print trägt dieselbe Id (hls:018105); Name, Zeit und Amt passen
+qsg:p37203212	Stüssi, Rudolf	qsg:pb52bbf42	Stüssi, Rudolf	gleich	Kandidat von qsg_print trägt dieselbe Id (gnd:138574332); Name, Zeit und Amt passen
+qsg:p9ed7ce1b	Vink, Johans	ssrq:person063512	Vink, Johannes	zurückgestellt	SSRQ 1412, HLS Johannes Vink † 1401/08
+qsg:p01932caa	Wyss, Mathias	ssrq:person063943	Wyss, Matthias	gleich	Kandidat von qsg_print trägt dieselbe Id (hls:018115); Name, Zeit und Amt passen
+qsg:p82ad0f29	Ammann, Ludwig	qsg:p9b486bde	Ammann, Ludwig von Zürich	gleich	Kandidat von qsg_print trägt dieselbe Id (hls:018118); Name, Zeit und Amt passen
+qsg:p713d2d63	Berger, Hans	ssrq:person004809	Berger, Hans	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:p4053e30d	Escher, Johann	ssrq:person090116	Escher, Johann	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p566560b7	Grebel, Jakob	ssrq:person021800	Grebel, Jacob	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p2a86ad72	Keller, Hans	ssrq:person087946	Keller, Hans	verschieden	QSG: Schaffhausen; SSRQ: Zürcher Pannerherr (HLS 018164)
+qsg:p543d050f	Schwarzmurer, Felix	ssrq:person054313	Schwarzmurer, Felix	gleich	Kandidat von qsg_print trägt dieselbe Id (hls:018188); Name, Zeit und Amt passen
+qsg:pb7723583	Spross, Hans Heinrich	ssrq:person056617	Sproß, Hans Heinrich	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p56f8f221	Stapfer, Heinrich	qsg:p355b88b4	Stapfer, Heinrich	gleich	Kandidat von qsg_print trägt dieselbe Id (hls:018196); Name, Zeit und Amt passen
+qsg:p355b88b4	Stapfer, Heinrich	ssrq:person5015488	Heinrich Stapfer	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p355b88b4	Stapfer, Heinrich	kf:per018044	Heinrich Stapfer	verschieden	KF: † vor 1456; QSG: Zunftmeister 1459–1489
+qsg:pbf5a69aa	Stapfer, Jakob	qsg:p115ac2fd	Stapfer, Jakob	gleich	Kandidat von qsg_print trägt dieselbe Id (gnd:1075553717); Name, Zeit und Amt passen
+qsg:pc26d35a6	Stapfer, Jakob	qsg:p115ac2fd	Stapfer, Jakob	gleich	Kandidat von qsg_print trägt dieselbe Id (gnd:1075553717); Name, Zeit und Amt passen
+qsg:pb25380e8	Asper, Hans	bullinger:P4213	Hans Asper	verschieden	QSG: Sakristan von Sitten; Bullinger: Maler Hans Asper in Zürich
+qsg:p5c122263	Werder, Urs	ssrq:person066346	Werder, Urs	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p8bc5470a	Hofmeister, Rud	ssrq:person027216	Hofmeister, Rudolf	zurückgestellt	Partner-Eintrag fasst mehrere Generationen zusammen (Jahre zu weit)
+qsg:pc94841db	Isenhut, Ulrich	ssrq:person078178	Eisenhut, Ulrich	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p5af4e6aa	Halden, Dietrich in der	sg:stadtasg-actors-902	Halden, Dietrich in der	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p7c02aa45	Reding, Ital	sg:stadtasg-actors-194	Reding, Ital	gleich	Name, Zeit und Amt oder Ort passen
+qsg:pbeb7d613	Schorno, Christoph	ssrq:person054060	Schorno, Christof	gleich	Kandidat von qsg_print trägt dieselbe Id (hls:019035); Name, Zeit und Amt passen
+qsg:pa347a86e	Schuler, Meinrad	ssrq:person054533	Schuler, Josef Meinrad	gleich	Kandidat von qsg_print trägt dieselbe Id (hls:019043); Name, Zeit und Amt passen
+qsg:p26892178	Stadler, Meinrad	ssrq:person5006843	Meinrat Stadler	gleich	Name, Zeit und Amt oder Ort passen
+qsg:pef994e20	Rot, Peter	thun:per-56482180	Peter Rot	zurückgestellt	QSG ohne Amt; Peter Rot von Basel nicht gesichert
+qsg:pee0b4628	Bubenberg, Heinrich von	ssrq:person007961	Bubenberg, Heinrich von	zurückgestellt	Partner-Eintrag fasst mehrere Generationen zusammen (Jahre zu weit)
+qsg:p4d802d86	Effinger, Kaspar	ssrq:person009793	Caspar Effinger	gleich	Name, Zeit und Amt oder Ort passen
+qsg:pc764c9e0	Zuben, Klaus von	ssrq:person068095	Zuben, Klaus von	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p989e480b	Raron, Petermann von	sg:stadtasg-actors-453	Raron, Petermann von	zurückgestellt	1420–1425: Petermann von Raron (* um 1405) oder sein Vater
+qsg:pc7be78ff	Raron, Petermann	sg:stadtasg-actors-453	Raron, Petermann von	zurückgestellt	QSG-Eintrag reicht bis 1513, Petermann von Raron † 1479
+qsg:pba5f7045	Raron, Peter	ssrq:person047903	Raron, von, Peter	zurückgestellt	QSG 1414, HLS Peter von Raron † 1413
+qsg:pa3df96af	Hildebrand (I. II. Jost, Bischof von Sitten)	ssrq:person049038	Riedmatten, Hildebrand	zurückgestellt	QSG-Eintrag fasst Hildebrand I. (Riedmatten) und II. (Jost) zusammen
+qsg:p80e430a3	Manz, Felix	bullinger:P5757	Felix Manz	zurückgestellt	«bacc. theol.» 1500–1518 passt nicht zum Täufer Felix Mantz (* um 1500)
+qsg:p7d89aebb	Diesbach, Ludwig von	sg:stadtasg-actors-958	Diesbach, Ludwig von	gleich	Kandidat von qsg_print trägt dieselbe Id (gnd:118817892); Name, Zeit und Amt passen
+qsg:p35558b94	Peier, Hans	ssrq:person045295	Peyer, Hans	verschieden	QSG: Luzern; SSRQ: Bürgermeister von Schaffhausen
+qsg:pd9f2addd	Vogelweider, Ludwig	sg:stadtasg-actors-986	Vogelweider, Ludwig	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p16c8f4cc	Merz, Lienhart	ssrq:person070418	Mertz, Lienhart	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p6c52fe3f	Gallati, Gaspard	ssrq:person019221	Gallati, Kaspar	zurückgestellt	Partner-Eintrag fasst mehrere Generationen zusammen (Jahre zu weit)
+qsg:p05abed34	Göldli, Kaspar	bullinger:P5094	Kaspar Göldli	gleich	Kandidat von qsg_print trägt dieselbe Id (gnd:136097014); Name, Zeit und Amt passen
+qsg:p81723459	Göldli, Kaspar	bullinger:P5094	Kaspar Göldli	gleich	Kandidat von qsg_print trägt dieselbe Id (gnd:136097014); Name, Zeit und Amt passen
+qsg:p91e92237	Göldli, Jörg	sg:stadtasg-actors-1159	Göldli, Georg	gleich	Kandidat von qsg_print trägt dieselbe Id (gnd:1089467796); Name, Zeit und Amt passen
+qsg:paa3788bf	Hertenstein, Hieronimms	ssrq:person026571	Hertenstein, von, Hieronymus	gleich	Kandidat von qsg_print trägt dieselbe Id (hls:023777); Name, Zeit und Amt passen
+qsg:p2ab1e0b7	Werdmüller, Thomas	ssrq:person5025985	Thomas Werdmüller	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p26de26c2	Salis, Bartholomæus von	bullinger:P21255	Bartholomäus von Salis	gleich	Kandidat von qsg_print trägt dieselbe Id (gnd:139621326); Name, Zeit und Amt passen
+qsg:p04e87eb3	Ziegler, Paul	qsg:p9ea64882	Ziegler, Paul	gleich	Kandidat von qsg_print trägt dieselbe Id (gnd:119532573); Name, Zeit und Amt passen
+qsg:pce3d81e1	Stocker, Jakob	ssrq:person103135	Stocker, Jakob	gleich	Kandidat von qsg_print trägt dieselbe Id (hls:026660); Name, Zeit und Amt passen
+qsg:pef352516	Stocker, Jakob	ssrq:person103135	Stocker, Jakob	gleich	Kandidat von qsg_print trägt dieselbe Id (hls:026660); Name, Zeit und Amt passen
+qsg:p443db4b6	Hasler, Heinrich	ssrq:person024995	Hasler, Heinrich	gleich	Kandidat von qsg_print trägt dieselbe Id (hls:026674); Name, Zeit und Amt passen
+qsg:p298a73b5	Steiner, Werner	ssrq:person057455	Steiner, Werner	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p2adf1ec3	Schürpf, Hans	ssrq:person054782	Schürpf, Hans	gleich	Name, Zeit und Amt oder Ort passen
+qsg:pc3fc97b5	Frankreich, Franz I	ssrq:person017852	Frankreich, Franz I.	gleich	Name, Zeit und Amt oder Ort passen
+qsg:pe0106fa2	Fabricius, Erasmus	ssrq:person5024641	Erasmus Fabricius Schmid	gleich	Name, Zeit und Amt oder Ort passen
+qsg:pc2f3553d	Frauenfeld, Dominicus	sg:stadtasg-actors-974	Frauenfeld, Dominikus	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p21f53e20	Göldli, Lazarus	qsg:p27c8dde7	Göldli, Lazarus	gleich	Kandidat von qsg_print trägt dieselbe Id (gnd:136096972); Name, Zeit und Amt passen
+qsg:p3b84c78e	Heudorf, Bilgeri von	sg:stadtasg-actors-359	Heudorf, Bilgeri von	zurückgestellt	1425: Bilgeri von Heudorf (* kurz nach 1400) oder sein Vater gleichen Namens
+qsg:p669aac7a	Nägeli, Rudolf	ssrq:person050701	Rudolf Nägeli	verschieden	QSG: Hauptmann, † 1522 (HLS 046115); SSRQ: Weibel 1531–1535
+qsg:pc203caef	Rordorf, Hartmann von	qsg:p0b8de36d	Rordorf, Hartmann	gleich	Kandidat von qsg_print trägt dieselbe Id (hls:046216); Name, Zeit und Amt passen
+qsg:p488133e1	May, Bartholomaeus	ssrq:person038056	May, Bartlome	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p1a6858c2	Vögeli, Kaspar	ssrq:person065145	Vögeli, Caspar	verschieden	QSG: 1515–1527 (HLS 048204); SSRQ: Seckelmeister 1569–1582
+qsg:p9955dada	Ringoltingen, Rudolf von	ssrq:person094264	Ringoltingen, Rudolf	zurückgestellt	Partner-Eintrag fasst mehrere Generationen zusammen (Jahre zu weit)
+qsg:p6dda168d	Graf, Michael	ssrq:person057127	Stebler, Michael	gleich	Kandidat von qsg_print trägt dieselbe Id (hls:048848); Name, Zeit und Amt passen
+qsg:p5b31e21b	Schöni, Thomas	ssrq:person094993	Schöni, Thomas	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p0125230c	Heinrich, Hans	ssrq:person016745	Federli, Hans Heinrich	verschieden	QSG: Hans Heinrich, Vogt zu Zwingen; SSRQ: Hans Heinrich Federli, Frauenfeld
+qsg:p02b5492e	Vögeli, Niklaus	ssrq:person5010080	Niclaus Vögeli	verschieden	QSG: Schaffhausen; SSRQ: Freiburg
+qsg:p02c0f0e4	Seedorf, Peter von	ssrq:person054952	Sedorf, Peter von	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p054decdc	Köchli, Jost	ssrq:person033867	Köchli, Jos	zurückgestellt	Partner-Eintrag fasst mehrere Generationen zusammen (Jahre zu weit)
+qsg:p0ceefdfe	Meyer, Hans	kf:per012146	Hans Meier	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:p0ceefdfe	Meyer, Hans	ssrq:person024347	Hans Meyer	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:p0e6f80a8	Zehnder, Hans	kf:per017178	Hans Zehnder	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:p0f3b0c77	Fruonz, Arnold	kf:per005757	Arnold Fruonz	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p0f6cca4c	Feer, Hans	ssrq:person016964	Fër, Hans	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p10da6f63	Scherer, Hans	ssrq:person5027598	Hans Scherer	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:p10da6f63	Scherer, Hans	ssrq:person070898	Scherer, Hans	verschieden	QSG: Uri; SSRQ: von Weiblingen
+qsg:p11e6debf	Stall, Hans Jakob	ssrq:person056941	Stall, Hans vom	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p124d8d5c	Archer, Anton	kf:per011285	Anton Archer	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p124d8d5c	Archer, Anton	ssrq:person002371	Archer, Anthoni	zurückgestellt	Partner-Eintrag fasst mehrere Generationen zusammen (Jahre zu weit)
+qsg:p15c42eb1	Österreich, Ferdinand	ssrq:person100077	Österreich, Ferdinand	zurückgestellt	Partner-Eintrag fasst mehrere Generationen zusammen (Jahre zu weit)
+qsg:p17af7538	Mannsberg, Burkhard von	ssrq:person072630	Burkhard von Mansberg	zurückgestellt	Partner-Eintrag fasst mehrere Generationen zusammen (Jahre zu weit)
+qsg:p193a452f	Lupfen, Hans von	kf:per007368	Hans von Lupfen	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p19f01865	Mont, Hans	ssrq:person087597	Mont, Hans	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p1a44603b	Stoss, Hans	ssrq:person5004108	Hans Stoss	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p1a7f1bc4	Mülinen, Kaspar	kf:per001725	Kaspar von Mülinen	gleich	Kandidat von qsg_print trägt dieselbe Id (ssrq:per001725); Name, Zeit und Amt passen
+qsg:p1a7f1bc4	Mülinen, Kaspar	ssrq:person091007	Mülinen, Kaspar	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p1acce992	Müller, Hans	kf:per013783	Hans Müller	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:p1acce992	Müller, Hans	ssrq:person5027547	Hans Müller	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:p1b4d05db	Heintzli, Hans	ssrq:person025867	Heinzli, Hans	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p1bc6ac76	Sen, Hans	kf:per016598	Hans Senn	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:p1bc6ac76	Sen, Hans	ssrq:person071057	Senn, Hans	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:p1ce97340	Habsburg, Rudolf IV	ssrq:person023295	Habsburg, Rudolf (IV)	zurückgestellt	Partner-Eintrag fasst mehrere Generationen zusammen (Jahre zu weit)
+qsg:p1e552649	Rey, Hans	ssrq:person102771	Rey, Hans	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:p1faef8a6	Hab, Heinrich	ssrq:person023110	Haab, Heinrich	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p1fc51fa0	Einsiedeln, Gerold von Hohensax	ssrq:person015079	Einsiedeln, Gerold von Hohensax	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p1fe4c61e	Falk, Peter	ssrq:person5028489	Peter Falk	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p1fe4c61e	Falk, Peter	ssrq:person016438	Falck, Peter	zurückgestellt	Partner-Eintrag fasst mehrere Generationen zusammen (Jahre zu weit)
+qsg:p201dd9b5	Zoller, Ulrich	kf:per017541	Ulrich Zoller	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:p208e0aa7	Schmid, Oswald	ssrq:person5012736	Oswald Schmid	zurückgestellt	zwei QSG-Einträge Oswald Schmid (Zunftmeister 1489, Vogt 1499): ob eine Person, offen
+qsg:p208e0aa7	Schmid, Oswald	ssrq:person5027603	Oswald Schmid	zurückgestellt	wie 214
+qsg:p20b530fe	Wiler, Kaspar	ssrq:person009813	Caspar Wiler	zurückgestellt	Tschachtlan im Obersimmental 1498: ob derselbe Kaspar Wiler, offen
+qsg:p20b530fe	Wiler, Kaspar	ssrq:person062962	Wiler, Caspar	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p20b530fe	Wiler, Kaspar	ssrq:person091097	Wyler, Kaspar	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p20ce9350	Wirz, Niklaus	ssrq:person063791	Wirtz, Niklaus	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:p213bde54	Fischer, Hans	kf:per016068	Hans Fischer	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:p213bde54	Fischer, Hans	kf:per016759	Hans Fischer	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:p21cb12f6	Werdmüller, Heinrich	ssrq:person066359	Werdmüller, Heinrich	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p22a985d5	Deutsches Reich, Wenzel	ssrq:person072818	Deutsches Reich, Wenzel	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p237cebb2	Baiern, Herzog Albrecht von	ssrq:person003149	Bayern, Albrecht	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p237cebb2	Baiern, Herzog Albrecht von	ssrq:person003154	Bayern, Herzog Albrecht von	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p23af8c0a	Brunner, Hans	ssrq:person5013333	Hans Brunner	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:p23af8c0a	Brunner, Hans	ssrq:person084553	Brunner, Hans	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:p240e9622	Straif, Hans	ssrq:person057944	Straiff, Hans	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p24941184	Grebel, Felix	ssrq:person086676	Grebel, Felix	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p25426c34	Graf, Hans	ssrq:person5004113	Hans Graf	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:p26223a21	Bayern, Herzog Georg von	ssrq:person003153	Bayern, Georg	zurückgestellt	QSG-Eintrag fasst Georg den Reichen und Georg, Bischof von Speyer, zusammen
+qsg:p270f9a4a	Hug, Hans	ssrq:person098599	Hug, Hans	zurückgestellt	QSG-Eintrag Hans Hug reicht bis 1549 (mehrere Personen)
+qsg:p270f9a4a	Hug, Hans	ssrq:person098602	Hug, Hans	zurückgestellt	QSG-Eintrag Hans Hug reicht bis 1549 (mehrere Personen)
+qsg:p270f9a4a	Hug, Hans	ssrq:person098610	Hug, Hans	zurückgestellt	wie 233
+qsg:p270f9a4a	Hug, Hans	ssrq:person098611	Hug, Hans	zurückgestellt	wie 233
+qsg:p270f9a4a	Hug, Hans	ssrq:person098612	Hug, Hans	zurückgestellt	wie 233
+qsg:p277176c9	Kaiser, Hans	ssrq:person5004891	Hans Kaiser	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:p2800c795	Miles, Albrecht	sg:stadtasg-actors-1026	Miles, Albrecht	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p2876c077	Helbling, Jakob	ssrq:person5010074	Jacob Helbling	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p28b65b4d	Mätzler, Anton	ssrq:person5015008	Anton Mätzler	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p292aa991	Hasfurt, Heinrich	ssrq:person073656	Haßfurt, Heinrich	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p2a1a98b4	Beringer, Hans	ssrq:person5027783	Hans Beringer	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:p2a86ad72	Keller, Hans	kf:per013695	Hans Keller	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:p2a881549	Pfister, Heinrich	ssrq:person5015391	Heinrich Pfister	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:p2c004fde	Landolt, Hans	ssrq:person102459	Landolt, Hans	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p2f110835	Schwarz, Ulrich	ssrq:person5004565	Ulrich Schwarz	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:p317e089e	Schitterberg, Heinrich	ssrq:person5024159	Heinrich Schiterberg	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p3496152f	Büttikon, Hans Thüring von	kf:per000904	Hans Thüring von Büttikon	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p351572e1	Lupffen, Graf von	turm:tb-f63d4996b8	Graff von Lupffen	zurückgestellt	welcher Graf von Lupfen, offen
+qsg:p353d5ac1	Goldenberg, Hans von	ssrq:person5027389	Hans von Goldenberg	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p38129902	Göltschi, Heinrich	ssrq:person073287	Göltschi, Heinrich	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p384c400f	Meyer, Rudolf	kf:per019274	Rudolf Meier	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:p391842a6	Schultheiss, Hans	ssrq:person035500	Hans Schultheiß	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:p391842a6	Schultheiss, Hans	ssrq:person075678	Schultheissz, Hans	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:p3bd77dfb	Landenberg, Ulrich von	ssrq:person5028770	Ulrich von Landenberg	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:p3cb7986c	Hetzell, Ludwig	ssrq:person091608	Hetzel, Ludwig	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p3cb7986c	Hetzell, Ludwig	ssrq:person026763	Hetzell, Ludwig	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p3fc2e294	Thoos, Oswald	ssrq:person5009178	Oswald Toss	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p3fe90a7d	Sulz, Alwig von	ssrq:person5014665	Alwig von Sulz	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p4104eb8b	Österreich, Rudolf IV	ssrq:person044446	Österreich, Rudolf IV	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p426f8d5f	Suter, Heinrich	kf:per012102	Heinrich Suter	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:p426f8d5f	Suter, Heinrich	ssrq:person073747	Heinrich Suter	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:p426f8d5f	Suter, Heinrich	ssrq:person103178	Suter, Heinrich	verschieden	QSG: Stäfa; SSRQ: Hofmeister zu Königsfelden
+qsg:p42d18c9a	Schneider, Peter	ssrq:person053701	Schneider, Peter	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:p445aee5c	Meier, Konrad	kf:per013898	Konrad Meier	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:p4473aabd	Müller, Heinrich	ssrq:person070468	Müller, Heinrich	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:p45a2c783	Scherer, Heinrich	ssrq:person102904	Scherer, Heinrich	verschieden	QSG: Zürich 1464; SSRQ: Richter zu Wil
+qsg:p485a08d5	Leemann, Rudolf	ssrq:person5014694	Rudolf Leemann	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:p496c8a11	Mettler, Gilg	ssrq:person5001106	Gilg Mettler	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p4a7ac6ee	Meyer, Peter	kf:per015327	Peter Meier	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:p4a951db2	Effinger, Hans	ssrq:person5006169	Hans Effinger	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p4f0e934a	Verneto, Amedeus de	ssrq:person066575	Verneto, Amedeus de	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p4fb9962e	Schweiger, Hans	ssrq:person024447	Hans Schweiger	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:p50b7f85e	Schindler, Bartholomäus	ssrq:person053076	Schindler, Bartholomäus	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p50e1d83d	Köchli, Jos	ssrq:person033867	Köchli, Jos	zurückgestellt	Partner-Eintrag fasst mehrere Generationen zusammen (Jahre zu weit)
+qsg:p51ab3a97	Diesbach, Niklaus von	kf:per011282	Niklaus von Diesbach	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p51ab3a97	Diesbach, Niklaus von	ssrq:person013548	Diesbach, Nicolaus von	zurückgestellt	Partner-Eintrag fasst mehrere Generationen zusammen (Jahre zu weit)
+qsg:p52f3e652	Fries, Johannes	ssrq:person018518	Frieß, Hans	zurückgestellt	Maler Hans Fries und Ratsherr Hans Fries in Freiburg: ob dieselbe Person, offen
+qsg:p53d8a53a	Tumb, Albrecht	sg:stadtasg-actors-45	Tumb (von Neuburg), Albrecht	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p55fa0cdd	Sigrist, Johannes	ssrq:person5027167	Johannes Sigrist	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:p56a348a4	Brunner, Hans	kf:per015711	Hans Brunner	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:p56f06193	Wirz, Heinrich	ssrq:person063778	Wirtz, Heinrich	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p5793e731	Zimmerman, Ulrich	kf:per016861	Ulrich Zimmermann	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:p5801ef0a	Techtermann, Jakob	ssrq:person5010087	Jacob Techtermann	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p58ccd2e5	Kutler, Hans	ssrq:person059650	Hans Kuttler	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p5975bbde	Brun, Rudolf	ssrq:person094308	Brun, Rudolf	verschieden	QSG: Bürgermeister (Rudolf Brun † 1360, erinnert); SSRQ: Graubünden 1482
+qsg:p5b92ea29	Achshalm, Peter	kf:per017044	Peter Achshalm	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p5b9676ec	Meier, Hans	kf:per012146	Hans Meier	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:p5b9676ec	Meier, Hans	kf:per013676	Hans Meier	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:p5b9676ec	Meier, Hans	ssrq:person5027482	Hans Meyer	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:p5b9676ec	Meier, Hans	ssrq:person024347	Hans Meyer	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:p5b9676ec	Meier, Hans	ssrq:person039917	Meyer, Hans	verschieden	QSG: Luzern; SSRQ: Bern
+qsg:p5c47778a	Schmid, Oswald	ssrq:person5012736	Oswald Schmid	zurückgestellt	wie 214
+qsg:p5c47778a	Schmid, Oswald	ssrq:person5027603	Oswald Schmid	zurückgestellt	wie 214
+qsg:p5c749216	Kriech, Hans	kf:per028738	Hans Kriech	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p5c8a9701	Fries, Hans	ssrq:person018518	Frieß, Hans	zurückgestellt	wie 278
+qsg:p5ccfb7aa	Martin, Jacob	ssrq:person098681	Jacob Martin	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:p5cf1b095	Wysshan, Lienhart	ssrq:person064073	Wißhan, Lienhart	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p5fa19c0f	Werdmüller, Heinrich	ssrq:person066359	Werdmüller, Heinrich	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p6096d34e	Stoss, Hans	ssrq:person5004108	Hans Stoss	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p60f18837	Schopfer, Peter	ssrq:person045782	Peter Schopfer	zurückgestellt	Partner-Eintrag fasst mehrere Generationen zusammen (Jahre zu weit)
+qsg:p60f18837	Schopfer, Peter	thun:per-437bd6d7	Peter Schopffer	zurückgestellt	Peter Schopfer: mehrere Träger in Bern
+qsg:p60f5e772	Bubenberg, Johann d. ältere	kf:per019689	Johann von Bubenberg	gleich	Kandidat von qsg_print trägt dieselbe Id (ssrq:per019689); Name, Zeit und Amt passen
+qsg:p61ab24d7	Savoyen, Amadeus V	ssrq:person052191	Savoyen, Amadeus V.	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p6437bab2	Russ, Melchior	ssrq:person074780	Melchior Ruß	zurückgestellt	SSRQ 1469: eher der Vater (Stadtschreiber), QSG meint den Chronisten
+qsg:p659439ca	Schmid, Ulrich	kf:per016743	Ulrich Schmid	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:p66226432	Murer, Jakob	ssrq:person5024260	Jakob Murer	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:p66226432	Murer, Jakob	ssrq:person089384	Murer, Jakob	verschieden	QSG: Schreiber in Zürich; SSRQ: Landmann in Weesen
+qsg:p68f89fd9	Landolt, Heinrich	ssrq:person070153	Landolt, Heinrich	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p696578a9	Krummenstoll, Hans	ssrq:person5010064	Hans Krummenstoll	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p696578a9	Krummenstoll, Hans	ssrq:person034623	Krummenstolln, Hans	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p696b830b	Ochsenbein, Hans	ssrq:person5013431	Hans Ochsenbein	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p6ee7069f	Huber, Klaus	ssrq:person073947	Hüber, Claus	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:p6f847245	Blüm, Hans	kf:per012036	Hans Blum	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:p6f847245	Blüm, Hans	kf:per017763	Hans Blum	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:p6f847245	Blüm, Hans	kf:per021112	Hans Blum	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:p6f8dac7e	Escher, Heinrich	ssrq:person5014348	Heinrich Escher	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:p6f8dac7e	Escher, Heinrich	ssrq:person101957	Escher, Heinrich	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:p713d2d63	Berger, Hans	kf:per024900	Hans Berger	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:p71fa4a26	Andacher, Melchior	ssrq:person001686	Andacher, Melchior	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p720a16fa	Scharnachtal, Hans Rudolf von	ssrq:person052512	Scharnachtal, Hans Rudolf	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p72c236db	Engelhard, Konrad	ssrq:person5013353	Konrad Engelhard	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:p73a317de	Diesbach, Niklaus von	turm:tb-abe125c199	Niclaus von Dießbach	zurückgestellt	Partner-Eintrag fasst mehrere Generationen zusammen (Jahre zu weit)
+qsg:p75db8902	Fürstenberg, Konrad von	kf:per013152	Konrad von Fürstenberg	zurückgestellt	mehrere Konrad von Fürstenberg
+qsg:p77df3e7d	Ulrich, Hans	ssrq:person5000703	Hans Ulrich von Hohenems	verschieden	QSG: Hans Ulrich (Vorname, Nachname); SSRQ: Hans Ulrich von Hohenems
+qsg:p79ce05e2	Österreich, Sigmund	ssrq:person044453	Österreich, Sigmund	zurückgestellt	Partner-Eintrag fasst mehrere Generationen zusammen (Jahre zu weit)
+qsg:p7acc0e93	Russ, Melchior	ssrq:person100521	Ruß, Melchior	verschieden	QSG: Melchior d. Ä., Stadtschreiber; SSRQ: Melchior d. J., Ritter
+qsg:p7ba265ae	Bonstetten, Andreas Roll von	sg:stadtasg-actors-923	Bonstetten, Andreas Roll von	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p7bfccbf6	Nötinger, Rudolph	ssrq:person074981	Nöttinger, Rudolf	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p7ca15558	Etterlin, Petermann	kf:per003668	Petermann Etterlin	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p7d1f2e06	Rys, Hans	ssrq:person049383	Ris, Hans	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:p7d89aebb	Diesbach, Ludwig von	kf:per012218	Ludwig von Diesbach	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p8130ef3b	Leman, Hans	ssrq:person102469	Leman, Hanns	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:p8130ef3b	Leman, Hans	ssrq:person102470	Leman, Hans	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:p81b7ccae	Landenberg, Hans von	ssrq:person035350	Landenberg, Hans von	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:p82ad0f29	Ammann, Ludwig	sg:stadtasg-actors-1074	Ammann, Ludwig	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p83034480	Bubenberg, Adrian von	ssrq:person000583	Adrian von Bubenberg	gleich	Kandidat von qsg_print trägt dieselbe Id (ssrq:per003153); Name, Zeit und Amt passen
+qsg:p83034480	Bubenberg, Adrian von	thun:per-70530ae1	Her Adryan von Bubenberg	zurückgestellt	Thun reicht bis 1490, Adrian I. † 1479
+qsg:p830c4076	Vogt, Berchtold	ssrq:person084718	Vogt, Berchtold	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p83259467	Palude, Johannes de	ssrq:person044877	Palude, Iohannes de	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:p85e0ddd4	Has, Hans	kf:per013949	Hans Hass	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:p85e0ddd4	Has, Hans	kf:per024718	Hans Haas	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:p86bd9111	Binder, Hans	sg:stadtasg-actors-954	Binder, Hans	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:p86bd9111	Binder, Hans	ssrq:person5027832	Hans Binder	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:p87ce7c21	Múller, Hans	kf:per011451	Hans Müller	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:p87ce7c21	Múller, Hans	kf:per011773	Hans Müller	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:p87ce7c21	Múller, Hans	kf:per011850	Hans Müller	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:p87ce7c21	Múller, Hans	kf:per017411	Hans Müller	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:p87ce7c21	Múller, Hans	ssrq:person099977	Müller, Hans	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:p89c706f9	Wuͤst, Hans	ssrq:person084318	Wüst, Hans	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:p89ffbfb8	Fleckenstein, Heinrich von	kf:per003882	Heinrich Fleckenstein	gleich	Kandidat von qsg_print trägt dieselbe Id (ssrq:per003882); Name, Zeit und Amt passen
+qsg:p8a4fd010	Űsikön, Rudolf	ssrq:person066769	Usikon, Rudolf	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p8a5b8610	Schwend, Johann	ssrq:person054937	Schwend, Johann	zurückgestellt	Partner-Eintrag fasst mehrere Generationen zusammen (Jahre zu weit)
+qsg:p8c86bbb6	Sulz, Hermann von	kf:per008304	Hermann von Sulz	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p8dd56899	Bramberg, Rudolf	ssrq:person077613	Bramberg, Rudolf	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p8e757a91	Schwarz, Hans	ssrq:person103022	Schwartz, Hans	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:p8f204e5a	Wabern, Peter von	ssrq:person069594	Peter von Walern	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p8f35688b	Giger, Hans	ssrq:person5005504	Hans Giger	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:p8f35688b	Giger, Hans	ssrq:person102063	Giger, Hans	verschieden	QSG: Luzern; SSRQ: von Strandenzzell
+qsg:p928935a7	Kriech, Günther	ssrq:person034527	Kriech, Günther	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p938c0661	Grebel, Felix	ssrq:person086676	Grebel, Felix	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p94c578c6	Widmer, Peter	kf:per011536	Peter Widmer	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:p97ce4174	Stocker, Hans	ssrq:person103134	Stocker, Hans	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p99d066c9	Fankhuser, Peter	ssrq:person016540	Fanckhuser, Peter	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p9baa9dc3	Zurkinden, Niklaus	kf:per012197	Niklaus Zurkinden	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p9baa9dc3	Zurkinden, Niklaus	ssrq:person068401	Zurkinden, Niclaus	zurückgestellt	Partner-Eintrag fasst mehrere Generationen zusammen (Jahre zu weit)
+qsg:p9bca4377	Georg, Jörg	ssrq:person019933	Georg, Jörg	verschieden	QSG: David Joris, Täufer; SSRQ: Abt von Roggenburg
+qsg:p9e9003a9	Aberli, Jakob	ssrq:person5014197	Jacob Aberli	gleich	Name, Zeit und Amt oder Ort passen
+qsg:p9f3ca466	Schindler, Hans	ssrq:person102915	Schindler, Hans	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:pa1552207	Kiburg, Rudolf	ssrq:person033091	Kiburg, Rudolf	zurückgestellt	Partner-Eintrag fasst mehrere Generationen zusammen (Jahre zu weit)
+qsg:pa33268f9	Spross, Balthasar	ssrq:person5015474	Balthasar Spross	gleich	Name, Zeit und Amt oder Ort passen
+qsg:pa52fdda7	Trinckler, Rudolf	ssrq:person094401	Trinkler, Rudolf	gleich	Name, Zeit und Amt oder Ort passen
+qsg:pa8869ec3	Widmer, Hans	ssrq:person071385	Widmer, Hans	gleich	Name, Zeit und Amt oder Ort passen
+qsg:pa8c005e5	Frauenfeld, Dominicus	sg:stadtasg-actors-974	Frauenfeld, Dominikus	gleich	Name, Zeit und Amt oder Ort passen
+qsg:pa9fc0dc6	Meyer, Jakob	ssrq:person5028117	Jakob Meyer	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:pab1b5b3d	Stolz, Hans	ssrq:person5005069	Hans Stulz	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:pabf135c1	Ammann, Hans	kf:per000869	Hans Ammann	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:pabf135c1	Ammann, Hans	ssrq:person023869	Hans Ammann	verschieden	QSG: Zürich, Vater des Ludwig Ammann; SSRQ: zu Brienz
+qsg:pac14c9c1	Sigrist, Hans	ssrq:person5028001	Hans Sigrist	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:pac7040b9	Forster, Ulrich	ssrq:person5014660	Ulrich Forster	gleich	Name, Zeit und Amt oder Ort passen
+qsg:pade366a9	Dietlin, Hans	ssrq:person013645	Dietlin, Hans	gleich	Name, Zeit und Amt oder Ort passen
+qsg:pae002ffb	Berner, Anton	ssrq:person004973	Berner, Anton	gleich	Name, Zeit und Amt oder Ort passen
+qsg:pafc55ec5	Österreich, Wilhelm	kf:per003283	Wilhelm von Habsburg-Österreich	gleich	Kandidat von qsg_print trägt dieselbe Id (ssrq:per003283); Name, Zeit und Amt passen
+qsg:pafc55ec5	Österreich, Wilhelm	ssrq:person044455	Österreich, Wilhelm	gleich	Name, Zeit und Amt oder Ort passen
+qsg:pafc55ec5	Österreich, Wilhelm	ssrq:person095319	Österreich, Wilhelm	gleich	Name, Zeit und Amt oder Ort passen
+qsg:pafc55ec5	Österreich, Wilhelm	ssrq:person095364	Ōsterreich, Wilhelm	gleich	Name, Zeit und Amt oder Ort passen
+qsg:paff72a20	Techtermann, Hans	ssrq:person5010038	Hans Techtermann	zurückgestellt	mehrere Hans Techtermann in Freiburg
+qsg:pb0ba18ef	Furer, Hans	ssrq:person087442	Fürer, Hans	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:pb190b600	Kiburg, Hartmann	ssrq:person088183	Kiburg, Hartman	zurückgestellt	Partner-Eintrag fasst mehrere Generationen zusammen (Jahre zu weit)
+qsg:pb1bcf64b	Wipf, Claus	ssrq:person5027658	Klaus Wipf	gleich	Name, Zeit und Amt oder Ort passen
+qsg:pb226278a	Schübelbach, Hans	kf:per000790	Hans Schübelbach	gleich	Name, Zeit und Amt oder Ort passen
+qsg:pb24395c2	Stoffeln, Peter von	kf:per012507	Peter von Stoffeln	gleich	Name, Zeit und Amt oder Ort passen
+qsg:pb2cc8cec	Supersaxo, Walter	ssrq:person5012516	Walter Supersaxo	gleich	Name, Zeit und Amt oder Ort passen
+qsg:pb2fb2903	Schútz, Hans	ssrq:person054825	Schütz, Hans	zurückgestellt	Partner-Eintrag fasst mehrere Generationen zusammen (Jahre zu weit)
+qsg:pb46a949e	Lombard, Nikolaus	ssrq:person036967	Lombard, Niclaus	gleich	Name, Zeit und Amt oder Ort passen
+qsg:pb4e47ed0	Fer, Peterman	kf:per017157	Petermann Feer	gleich	Name, Zeit und Amt oder Ort passen
+qsg:pb5bf6b4e	Guglemberg, Hans	ssrq:person5010090	Hans Guglemberg	gleich	Name, Zeit und Amt oder Ort passen
+qsg:pb6bf4fc3	Rietler, Wernher	ssrq:person5013429	Werner Riedter	gleich	Name, Zeit und Amt oder Ort passen
+qsg:pb7bd4866	Meier, Heinrich	kf:per012326	Heinrich Meier	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:pb7bd4866	Meier, Heinrich	kf:per023998	Heinrich Meier	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:pb7bd4866	Meier, Heinrich	kf:per024207	Heinrich Meier	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:pb992d400	Brennwald, Niklaus	kf:per005248	Niklaus Brennwald	gleich	Name, Zeit und Amt oder Ort passen
+qsg:pbbfb5385	Felder, Hans	ssrq:person5014351	Hans Felder	gleich	Name, Zeit und Amt oder Ort passen
+qsg:pbee20eba	Tschudi, Caspar	ssrq:person059685	Tschudy, Caspar	gleich	Name, Zeit und Amt oder Ort passen
+qsg:pbf5a69aa	Stapfer, Jakob	ssrq:person5024263	Jakob Stapfer	gleich	Name, Zeit und Amt oder Ort passen
+qsg:pbf6ff276	Landenberg, Hermann	ssrq:person099561	Landenberg, Hermann	gleich	Name, Zeit und Amt oder Ort passen
+qsg:pbfbf0cf3	Schopfer, Peter	kf:per027248	Peter Schopfer	zurückgestellt	Peter Schopfer: mehrere Träger in Bern
+qsg:pbfbf0cf3	Schopfer, Peter	thun:per-10905b16	Peter Schopfer	zurückgestellt	wie 407
+qsg:pc0ae6da4	Grebel, Hans	ssrq:person021794	Grebel, Hans	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:pc3844e69	Schiffli, Hans	kf:per000911	Hans Schiffli	gleich	Name, Zeit und Amt oder Ort passen
+qsg:pc5952ddd	Sutter, Hans	ssrq:person5009877	Hans Suter	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:pc5952ddd	Sutter, Hans	kf:per011964	Hans Suter	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:pc5952ddd	Sutter, Hans	kf:per028124	Hans Suter	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:pc7d423a8	Brun, Bruno	ssrq:person5013330	Brun Brun	gleich	Name, Zeit und Amt oder Ort passen
+qsg:pc85dc68c	Spross, Balthasar	ssrq:person5015474	Balthasar Spross	gleich	Name, Zeit und Amt oder Ort passen
+qsg:pc8be8d7a	Österreich, Leopold IV	ssrq:person102708	Österreich, Leopold IV	gleich	Name, Zeit und Amt oder Ort passen
+qsg:pc910ad3c	Effinger, Peter	ssrq:person014739	Effinger, Peter	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:pca01ae43	Hessi, Heinrich	ssrq:person026698	Hessy, Heinrich	gleich	Name, Zeit und Amt oder Ort passen
+qsg:pccfc3d8e	Fleckenstein, Heinrich	kf:per003882	Heinrich Fleckenstein	gleich	Kandidat von qsg_print trägt dieselbe Id (ssrq:per003882); Name, Zeit und Amt passen
+qsg:pccfc3d8e	Fleckenstein, Heinrich	ssrq:person025594	Heinrich Fleckenstein	gleich	Name, Zeit und Amt oder Ort passen
+qsg:pcd38f5d4	Wyler, Kaspar	ssrq:person009813	Caspar Wiler	zurückgestellt	wie 216
+qsg:pcd38f5d4	Wyler, Kaspar	ssrq:person062962	Wiler, Caspar	gleich	Name, Zeit und Amt oder Ort passen
+qsg:pcd38f5d4	Wyler, Kaspar	ssrq:person091097	Wyler, Kaspar	gleich	Name, Zeit und Amt oder Ort passen
+qsg:pcfaeaf4c	Sal, Jörg von	ssrq:person5026936	Jörg von Sal	gleich	Name, Zeit und Amt oder Ort passen
+qsg:pcfe78622	Sonneberg, Hans	ssrq:person056171	Sonneberg, Hans	gleich	Name, Zeit und Amt oder Ort passen
+qsg:pd07454f5	Jannella, Hans	ssrq:person084106	Jannella, Hans	gleich	Name, Zeit und Amt oder Ort passen
+qsg:pd16b71ea	Halter, Klaus	ssrq:person091172	Halter, Klaus	verschieden	QSG: Unterwalden; SSRQ: Fährmann von Sins
+qsg:pd251cdf1	Meyer, Üli	ssrq:person095493	Meier, Uli	verschieden	QSG: Affoltern bei Zürich; SSRQ: Bern
+qsg:pd40625f0	Suter, Hans	ssrq:person5009877	Hans Suter	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:pd40625f0	Suter, Hans	kf:per011964	Hans Suter	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:pd40625f0	Suter, Hans	kf:per028124	Hans Suter	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:pd40fbdac	Effinger, Heinrich	ssrq:person069051	Effinger, Heinrich	gleich	Name, Zeit und Amt oder Ort passen
+qsg:pd541f0e7	Egstetter, Hans	ssrq:person014947	Egstetter, Hans	gleich	Name, Zeit und Amt oder Ort passen
+qsg:pd61ef912	Kuster, Batt	ssrq:person035106	Kuster, Batt	gleich	Name, Zeit und Amt oder Ort passen
+qsg:pd9dbce33	Maness, Felix	ssrq:person038448	Maneß, Felix	gleich	Name, Zeit und Amt oder Ort passen
+qsg:pda65b321	Kramer, Heinrich	ssrq:person080124	Kramer, Heinrich	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:pde0f3d0e	Biegger, Hans	ssrq:person084344	Bieger, Hans	gleich	Name, Zeit und Amt oder Ort passen
+qsg:pde5b6853	Stocker, Benedikt	ssrq:person103131	Stocker, Benedikt	gleich	Name, Zeit und Amt oder Ort passen
+qsg:pdfa39251	Wanner, Hans	ssrq:person062309	Wanner Hanß	verschieden	QSG: Maschwanden; SSRQ: Utzenstorf
+qsg:pe181e30b	Tüfel, Rudolf	kf:per017874	Rudolf Tüfel	gleich	Name, Zeit und Amt oder Ort passen
+qsg:pe298b4a7	Schmid, Peter	ssrq:person5027604	Peter Schmid	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:pe298b4a7	Schmid, Peter	ssrq:person093812	Schmid, Petter	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:pe298b4a7	Schmid, Peter	ssrq:person102971	Schmid, Peter	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:pe2bc1b24	Meienberg, Hans	ssrq:person080600	Meyenberg, Hans	gleich	Name, Zeit und Amt oder Ort passen
+qsg:pe3270fe6	Gessler, Hermann	ssrq:person102057	Gessler, Hermann	zurückgestellt	Partner-Eintrag fasst mehrere Generationen zusammen (Jahre zu weit)
+qsg:pe4f55229	Huber, Peter	ssrq:person027772	Huber, Peter	verschieden	QSG: Baar; SSRQ: Prädikant zu Mühleberg
+qsg:pe5afbf3f	Wagner, Hans	ssrq:person084514	Wagner, Hans	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:pe5afbf3f	Wagner, Hans	ssrq:person103233	Wagner, Hans	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:pe6a33b8b	Marti, Ulrich	ssrq:person024043	Marti, Ulrich	gleich	Name, Zeit und Amt oder Ort passen
+qsg:pe6c3d78f	Marti, Fridli	ssrq:person080534	Marti, Fridli	zurückgestellt	Pfarrei Pfaffnau: ob derselbe Fridli Marti, offen
+qsg:pe74b4a88	Langenhart, Johans	ssrq:person035615	Langenhart, Johans	gleich	Name, Zeit und Amt oder Ort passen
+qsg:pe7b5afe8	Öri, Peter	ssrq:person081031	Ori, Peter	gleich	Name, Zeit und Amt oder Ort passen
+qsg:pe92e50e8	Egli, Heinrich	ssrq:person014852	Eggly, Heinrich	gleich	Name, Zeit und Amt oder Ort passen
+qsg:pe92e50e8	Egli, Heinrich	ssrq:person078142	Egli, Heinrich	gleich	Name, Zeit und Amt oder Ort passen
+qsg:pe95710dc	Müller, Hans	ssrq:person102641	Müller, Hans	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:pe95710dc	Müller, Hans	thun:per-7202d5d4	Hans Muller	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:pe95eb04a	Schneider, Ulrich	kf:per012145	Ulrich Schneider	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:pea013bbb	Reif, Wilhelm	ssrq:person5010056	Wilhelm Reyff	gleich	Name, Zeit und Amt oder Ort passen
+qsg:pea013bbb	Reif, Wilhelm	ssrq:person048401	Reiff, Wilhelm	gleich	Name, Zeit und Amt oder Ort passen
+qsg:peb61cc66	Bettmaringen, Altman von	ssrq:person001195	Altman von Bettmaringen	gleich	Name, Zeit und Amt oder Ort passen
+qsg:pebd2e88e	Eckel, Hermann	ssrq:person078115	Eckel, Hermann	gleich	Name, Zeit und Amt oder Ort passen
+qsg:pec236cef	Sal, Laurenz von	ssrq:person5026939	Laurenz von Sal	gleich	Name, Zeit und Amt oder Ort passen
+qsg:pecd76a28	Linder, Hans	kf:per016284	Hans Linder	gleich	Name, Zeit und Amt oder Ort passen
+qsg:pece2a847	Oleger, Heinrich	ssrq:person5005080	Heinrich Ölegger	gleich	Name, Zeit und Amt oder Ort passen
+qsg:ped132b4c	Tobig, Hans	ssrq:person5027784	Hans Tobig	gleich	Name, Zeit und Amt oder Ort passen
+qsg:ped422b88	Escher, Hans	ssrq:person088098	Escher, Hans	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:peda0ef10	Dittlinger, Ludwig	kf:per016433	Ludwig Dittlinger	gleich	Name, Zeit und Amt oder Ort passen
+qsg:pee899f2b	Stocker, Thomas	ssrq:person084693	Stocker, Thomas	gleich	Name, Zeit und Amt oder Ort passen
+qsg:peed4bb8d	Brun, Eberhard	ssrq:person086541	Brun, Eberhard	gleich	Name, Zeit und Amt oder Ort passen
+qsg:pefb0ccb3	Spoleto, Gentilis de	ssrq:person5015473	Gentilis de Spoleto	gleich	Name, Zeit und Amt oder Ort passen
+qsg:pf025aa1e	Widmer, Ulrich	ssrq:person101274	Widmer, Ulrich	gleich	Name, Zeit und Amt oder Ort passen
+qsg:pf1b1e8c8	Habsberg, Ulrich von	ssrq:person048752	Ulrich von Habsperg	gleich	Name, Zeit und Amt oder Ort passen
+qsg:pf1d8c16a	Bregenz, Graf Wilhelm von	ssrq:person5027487	Wilhelm von Montfort-Bregenz	gleich	Name, Zeit und Amt oder Ort passen
+qsg:pf3a7dc92	Michaelis, Johannes	ssrq:person040867	Michaelis, Johannes	gleich	Name, Zeit und Amt oder Ort passen
+qsg:pf3c2a755	Erlach, Diebold von	turm:tb-31375b31ba	Diebold von Erlach	zurückgestellt	mehrere Diebold von Erlach
+qsg:pf5d8d87c	Schmid, Hans	ssrq:person5015460	Hans Schmid	verschieden	QSG: Freiburg; SSRQ: Zürich
+qsg:pf797c4b1	Meier, Peter	ssrq:person5014701	Peter Meier	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:pf7f78259	Imhof, Hans	kf:per016093	Hans Imhof	gleich	Name, Zeit und Amt oder Ort passen
+qsg:pfabf3855	Sutter, Heinrich	kf:per011551	Heinrich Suter	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:pfb37859f	Österreich, Ernst	ssrq:person086657	Ōsterreich, Ernst	gleich	Name, Zeit und Amt oder Ort passen
+qsg:pfd669208	Lang, Jakob	ssrq:person5014981	Jakob Lang	zurückgestellt	häufiger Name, Ort oder Amt fehlt oder passt nicht sicher
+qsg:pfd9c5e16	Flachsland, Hans von	kf:per026995	Hans von Flachsland	gleich	Name, Zeit und Amt oder Ort passen
+qsg:pfecb8e6d	Bubendorf, Henman von	ssrq:person007992	Bübendorf, Henman von	gleich	Name, Zeit und Amt oder Ort passen

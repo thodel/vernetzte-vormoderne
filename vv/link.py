@@ -30,6 +30,7 @@ UNIQUE = ("hls", "gnd", "wikidata", "ssrq", "bullinger", "dodis", "geonames")
 JID_ORDER = ("hls", "gnd", "wikidata", "ssrq", "bullinger", "geonames")
 GRADES = ("sicher", "wahrscheinlich", "möglich", "Konflikt")
 BLOCK_MAX = 150          # a name block larger than this is too common to compare pairwise (counted, skipped)
+PAIRS = ROOT / "config" / "paare_geprueft.tsv"   # pairs read by hand (checked_pairs)
 YEAR_SLACK = 30          # years between two attestation spans that still fit one life
 
 
@@ -125,6 +126,26 @@ def blocked(records: dict, path=ROOT / "config" / "id_sperren.tsv") -> dict:
     return out
 
 
+def checked_pairs(records: dict, path=None) -> dict:
+    """Pairs read by hand: frozenset of two record ids -> (verdict, reason). «gleich» merges them, «verschieden»
+    drops their edge, «zurückgestellt» keeps the edge and says it was read. Both names have to agree, as in
+    id_sperren.tsv: record numbers of a regenerated register can move on to somebody else."""
+    out, path = {}, path or PAIRS
+    if not path.exists():
+        return out
+    with path.open() as fh:
+        for row in csv.DictReader(fh, delimiter="\t"):
+            ra, rb = records.get(row["record_a"]), records.get(row["record_b"])
+            if ra is None or rb is None:
+                continue
+            if ra["name"] != row["name_a"] or rb["name"] != row["name_b"]:
+                print(f"paare_geprueft.tsv: {row['record_a']} / {row['record_b']} heissen jetzt «{ra['name']}» / "
+                      f"«{rb['name']}»: Zeile prüfen")
+                continue
+            out[frozenset((row["record_a"], row["record_b"]))] = (row["urteil"], row["grund"])
+    return out
+
+
 def joint_ids(groups, records: dict) -> dict[tuple, str]:
     """One distinct joint id per group. A group takes its id from the first scheme of JID_ORDER it has, else
     from its first record. Two groups can hold the same value when a merge was refused (one HLS article, two
@@ -158,6 +179,7 @@ def build(kind: str = "persons") -> dict:
         for r in read_jsonl(NORM / s / f"{kind}.jsonl"):
             records[r["id"]] = r
     extra, stop = extra_ids(), blocked(records)
+    checked = checked_pairs(records) if kind == "persons" else {}
     for r in records.values():  # concordance ids: added to the record, with where they came from
         r["via"] = {}
         no = stop.get(r["id"], set())
@@ -189,6 +211,16 @@ def build(kind: str = "persons") -> dict:
         merge(rids, "sicher", key)
     for key, rids in conc.items():
         merge(own.get(key, [])[:1] + rids, "sicher (Konkordanz)", key)
+    for pair, (verdict, _why) in sorted(checked.items(), key=lambda p: sorted(p[0])):  # read by hand
+        if verdict == "gleich":
+            merge(sorted(pair), "sicher (von Hand)", ("hand", "paare_geprueft"))
+
+    def add_edge(a, b, grade, why):
+        verdict = checked.get(frozenset((a, b)), ("",))[0]
+        if verdict == "verschieden":
+            st["verschieden (von Hand)"] += 1
+            return
+        edges.append((a, b, grade, why + ("; zurückgestellt (von Hand)" if verdict == "zurückgestellt" else "")))
 
     # 2. proposals of a source (Thun): to whatever holds the proposed id, as an edge only
     holder = {k: rids[0] for k, rids in [*conc.items(), *own.items()]}
@@ -197,8 +229,8 @@ def build(kind: str = "persons") -> dict:
             for s, v in c["ids"].items():
                 other = holder.get((s, v))
                 if other and joint.find(other) != joint.find(rid):
-                    edges.append((rid, other, c["grade"] if c["grade"] in GRADES else "möglich",
-                                  f"{r['source']}-kandidat:{c.get('rule') or ''}:{s}:{v}"))
+                    add_edge(rid, other, c["grade"] if c["grade"] in GRADES else "möglich",
+                             f"{r['source']}-kandidat:{c.get('rule') or ''}:{s}:{v}")
                     st["kandidat " + c["grade"]] += 1
                     break
 
@@ -222,7 +254,7 @@ def build(kind: str = "persons") -> dict:
             seen.add((a, b))
             g = person_pair(ra, rb) if kind == "persons" else place_pair(ra, rb)
             if g:
-                edges.append((a, b, g[0], g[1]))
+                add_edge(a, b, g[0], g[1])
                 st[g[0]] += 1
 
     # joint entities

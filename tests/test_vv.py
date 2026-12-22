@@ -99,6 +99,36 @@ def test_candidates_are_edges_not_merges(world):
     assert any("kandidat" in e["evidence"] or e["grade"] == "möglich" for e in edges)
 
 
+def test_pairs_read_by_hand(world, monkeypatch):
+    """«gleich» merges, «verschieden» drops the edge, «zurückgestellt» keeps it and says so; a renamed record is
+    not touched."""
+    put, tmp = world
+    put("a", [person("a", "1", "Stapfer, Jakob", years=[1499, 1499]),
+              person("a", "2", "Studer, Hans", years=[1489, 1489]),
+              person("a", "3", "Meyer, Hans", years=[1510, 1510]),
+              person("a", "4", "Ritzi, Hans", years=[1466, 1466])])
+    put("b", [person("b", "1", "Jakob Stapfer", years=[1491, 1491]),
+              person("b", "2", "Hans Studer", years=[1485, 1490]),
+              person("b", "3", "Hans Meyer", years=[1514, 1514]),
+              person("b", "4", "Hans Ritzi", years=[1465, 1465])])
+    put("c", [])
+    p = tmp / "paare.tsv"
+    p.write_text("record_a\tname_a\trecord_b\tname_b\turteil\tgrund\n"
+                 "a:1\tStapfer, Jakob\tb:1\tJakob Stapfer\tgleich\tx\n"
+                 "a:2\tStuder, Hans\tb:2\tHans Studer\tverschieden\tx\n"
+                 "a:3\tMeyer, Hans\tb:3\tHans Meyer\tzurückgestellt\tx\n"
+                 "a:4\tRitzi, Hans (alt)\tb:4\tHans Ritzi\tgleich\tx\n")
+    monkeypatch.setattr(link, "PAIRS", p)
+    s = link.build("persons")
+    rows = [json.loads(x) for x in (tmp / "links" / "persons.jsonl").open()]
+    jid = {m: r["jid"] for r in rows for m in r["members"]}
+    assert jid["a:1"] == jid["b:1"] and s["steps"]["sicher (von Hand)"] == 1
+    assert jid["a:4"] != jid["b:4"], "the name in the table must still be the record's name"
+    edges = {frozenset((e["record_a"], e["record_b"])): e for e in csv.DictReader((tmp / "links" / "person_edges.csv").open())}
+    assert frozenset(("a:2", "b:2")) not in edges
+    assert "zurückgestellt" in edges[frozenset(("a:3", "b:3"))]["evidence"]
+
+
 def test_concordance_merges(world, monkeypatch):
     put, tmp = world
     put("a", [person("a", "1", "Johannes Aal", ids={"bullinger": "P1"})])

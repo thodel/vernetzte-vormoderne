@@ -90,3 +90,20 @@ HLS-Artikel, nicht an den Editionen selbst.
   bei denselben Personen und passten nach Amt oder Ort nicht. Die Einträge bleiben im Index, ohne die fremde HLS-Nummer.
 - **Richtige und offene:** `config/id_geprueft.tsv`. Sie werden nicht wieder gemeldet.
 - **Grenze der Prüfung:** Namensvettern mit passenden Jahren findet sie nicht. Dass es sie gibt, zeigen die 38.
+
+## Paare von Hand (`config/paare_geprueft.tsv`)
+
+Eine Zeile nennt zwei Datensätze mit ihren Namen, ein Urteil und den Grund. **gleich** führt sie zusammen
+(Schritt «sicher (von Hand)», nach den Ids und Konkordanzen). Ergäbe das zwei Werte desselben Schemas, wird es wie jede
+Zusammenführung abgelehnt. **verschieden** löscht ihre Kante. **zurückgestellt** lässt die Kante stehen und vermerkt im
+Beleg, dass das Paar gelesen ist. Stimmt ein Name nicht mehr, weil ein Register neu erzeugt wurde, gilt die Zeile nicht,
+und der Lauf meldet sie.
+
+**Durchsicht vom 22.12.2026:** die 484 Kanten «wahrscheinlich» zwischen QSG und den anderen Quellen. Beurteilt nach
+Amt, Ort und Jahren im Register und nach den Lebensdaten im HLS.
+
+| Urteil | Paare |
+|---|---|
+| gleich | 290 (zusammengeführt 287; abgelehnt 2, weil das SSRQ-Register selbst zwei Nummern führt: Hans Haab, Heinrich Stapfer; 1 schon verbunden) |
+| verschieden | 28 (anderer Ort oder anderes Amt, andere Generation) |
+| zurückgestellt | 166 (häufiger Name ohne Ort oder Amt; Partner-Eintrag fasst mehrere Generationen zusammen; Vater und Sohn gleichen Namens) |
