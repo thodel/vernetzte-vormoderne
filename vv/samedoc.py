@@ -4,28 +4,37 @@ A document stands in one edition in full and in another as a regest, a reference
 first, each pair from two sources:
 
   sicher          the editors call it the same piece (Druck, Regest, gleicher Text; links/verweise), or the same wording
-                  (vv.textlinks, `wortlaut`) and dated no more than a year apart
-  wahrscheinlich  the same day and content alike: cosine of the `inhalt` vectors at least SAME_DAY_COS
+                  (vv.textlinks, `wortlaut`) or the same archive signature (vv.signatures, `signatur`), each dated no
+                  more than a year apart
+  wahrscheinlich  the same day and content alike: cosine of the `inhalt` vectors at least SAME_DAY_COS; or the same
+                  signature where one edition gives several pieces under one number (`signatur-teil`)
   möglich         each the other's nearest by content from another source, cosine at least vv.docmap.SIMILAR, no more
                   than a year apart (on the map «gleiche Sache?»)
 
-A pair gets the highest grade it reaches and all its evidence. Documents are never merged. Archive signatures are not
-yet in the documents of all sources and give no evidence so far.
+A pair gets the highest grade it reaches and all its evidence. Documents are never merged. Signatures say where the
+piece lies only in the Quellenwerk, the SSRQ and Königsfelden (vv.signatures).
+
+  python -m vv.signatures     # first: -> data/cache/signatures.json
 
   python -m vv.samedoc        # -> links/same_documents.csv (ids and figures only)"""
 from __future__ import annotations
 
 import argparse
 import csv
+import json
+import re
 from collections import Counter, defaultdict
 from datetime import date
 
 from vv.common import LINKS
 from vv.docmap import NEAR_YEARS, matter
 from vv.neighbours import documents, explicit, whole
+from vv.signatures import OUT as SIGNATURES
 
 SAME_DAY_COS = .75      # same day: 24 of 30 read pairs above it were the same document (docs/dasselbe.md)
 FIELDS = ["a", "b", "stufe", "belege", "tage", "cos"]
+SHARED = 4              # a signature of more documents than this in one source is a fonds or a codex, not a piece
+PART = re.compile(r"\(a\)|^a\)\s")   # several pieces under one number: «(a) … (b) …», «a) … b) …»
 
 
 def days(a: dict, b: dict) -> int | None:
@@ -35,14 +44,21 @@ def days(a: dict, b: dict) -> int | None:
         return None
 
 
-def evidence(a: dict, b: dict, *, editors: bool, wortlaut: bool, cos: float | None, mutual: bool) -> list[str]:
-    """What speaks for the same document, as short names: herausgeber, wortlaut, tag, inhalt."""
+def several(d: dict) -> bool:
+    return bool(PART.search(" ".join(filter(None, (d.get("title"), d.get("regest"))))))
+
+
+def evidence(a: dict, b: dict, *, editors: bool, wortlaut: bool, cos: float | None, mutual: bool,
+             signature: bool = False) -> list[str]:
+    """What speaks for the same document, as short names: herausgeber, wortlaut, signatur(-teil), tag, inhalt."""
     out = []
     if editors:
         out.append("herausgeber")
     alike = a["year"] and b["year"] and abs(a["year"] - b["year"]) <= NEAR_YEARS
     if wortlaut and alike:
         out.append("wortlaut")
+    if signature and alike:
+        out.append("signatur-teil" if several(a) or several(b) else "signatur")
     if days(a, b) == 0 and cos is not None and cos >= SAME_DAY_COS:
         out.append("tag")
     if mutual:
@@ -51,11 +67,31 @@ def evidence(a: dict, b: dict, *, editors: bool, wortlaut: bool, cos: float | No
 
 
 def grade(found: list[str]) -> str | None:
-    if {"herausgeber", "wortlaut"} & set(found):
+    if {"herausgeber", "wortlaut", "signatur"} & set(found):
         return "sicher"
-    if "tag" in found:
+    if {"tag", "signatur-teil"} & set(found):
         return "wahrscheinlich"
     return "möglich" if found else None
+
+
+def shared_signature(ids: set[str]) -> set[tuple[str, str]]:
+    """Pairs from two sources with a signature in common that stands for a piece, not a fonds."""
+    if not SIGNATURES.exists():
+        print("no data/cache/signatures.json: run python -m vv.signatures")
+        return set()
+    holders = defaultdict(set)
+    for d, sigs in json.loads(SIGNATURES.read_text()).items():
+        if d in ids:
+            for s in sigs:
+                holders[s].add(d)
+    out = set()
+    for group in holders.values():
+        per = Counter(d.split(":")[0] for d in group)
+        if max(per.values()) > SHARED or len(per) < 2:
+            continue
+        group = sorted(group)
+        out |= {(a, b) for i, a in enumerate(group) for b in group[i + 1:] if a.split(":")[0] != b.split(":")[0]}
+    return out
 
 
 def pairs() -> list[dict]:
@@ -73,6 +109,7 @@ def pairs() -> list[dict]:
     def cos(a: str, b: str) -> float | None:
         return float(x[row[a]] @ x[row[b]]) if a in row and b in row else None
 
+    signature = shared_signature(set(info))
     same_day = set()
     by_day = defaultdict(list)
     for d in docs:
@@ -84,12 +121,12 @@ def pairs() -> list[dict]:
                 same_day.add(tuple(sorted((a, b))))
 
     out = []
-    for a, b in sorted(editors | wortlaut | mutual | same_day):
+    for a, b in sorted(editors | wortlaut | mutual | same_day | signature):
         if info[a]["source"] == info[b]["source"]:
             continue
         c = cos(a, b)
         found = evidence(info[a], info[b], editors=(a, b) in editors, wortlaut=(a, b) in wortlaut, cos=c,
-                         mutual=(a, b) in mutual)
+                         mutual=(a, b) in mutual, signature=(a, b) in signature)
         if g := grade(found):
             out.append({"a": a, "b": b, "stufe": g, "belege": " ".join(found), "tage": days(info[a], info[b]),
                         "cos": "" if c is None else f"{c:.3f}"})

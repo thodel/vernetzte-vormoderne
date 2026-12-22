@@ -1,6 +1,6 @@
 # Dasselbe Dokument in zwei Quellen
 
-Stand 18.12.2026. Code: `vv/samedoc.py`, Ausgabe: `links/same_documents.csv`, Issue
+Stand 22.12.2026. Code: `vv/samedoc.py` und `vv/signatures.py`, Ausgabe: `links/same_documents.csv`, Issue
 [#4](https://github.com/thodel/vernetzte-vormoderne/issues/4).
 
 Dieselbe Urkunde steht oft in einer Edition im Wortlaut und in einer anderen nur als Regest, als Referat oder in einer
@@ -14,6 +14,8 @@ nur Stichproben.
 |---|---|---|
 | sicher | `herausgeber` | Die Herausgeber nennen das Stück als Druck, Regest oder gleichen Text ([verweisnetz.md](verweisnetz.md)) |
 | sicher | `wortlaut` | gleicher Wortlaut ([textstellen.md](textstellen.md)) und höchstens ein Jahr auseinander |
+| sicher | `signatur` | gleiche Archivsignatur in den Angaben zur Überlieferung, höchstens ein Jahr auseinander (siehe unten) |
+| wahrscheinlich | `signatur-teil` | ebenso, aber eine Edition fasst unter ihrer Nummer mehrere Stücke zusammen («(a) … (b) …») |
 | wahrscheinlich | `tag` | gleiches Tagesdatum und ähnlicher Inhalt: Kosinus der `inhalt`-Vektoren mindestens 0,75 ([aehnlichkeit.md](aehnlichkeit.md)) |
 | möglich | `inhalt` | gegenseitig der nächste Nachbar aus der anderen Quelle, Kosinus mindestens 0,75, höchstens ein Jahr auseinander (auf der Karte «gleiche Sache?») |
 
@@ -22,9 +24,9 @@ die inhaltliche Nähe. Die Datei enthält nur Ids und Zahlen, keinen Text.
 
 ## Zahlen
 
-3 237 Paare: 2 052 sicher, 826 wahrscheinlich, 359 möglich. 490 der wahrscheinlichen Paare tragen nur den Beleg
+3 247 Paare: 2 071 sicher, 817 wahrscheinlich, 359 möglich. 481 der wahrscheinlichen Paare tragen nur den Beleg
 `tag`; davon verbinden die Herausgeber 84 mit einem blossen Verweis («vgl.») und der Textvergleich 36 mit einer gemeinsamen
-Textstelle (9 beides), die übrigen 379 hat bisher nichts verbunden.
+Textstelle (9 beides), die übrigen 370 hat bisher nichts verbunden.
 
 | Quellen | sicher | wahrscheinlich | möglich |
 |---|---|---|---|
@@ -32,18 +34,42 @@ Textstelle (9 beides), die übrigen 379 hat bisher nichts verbunden.
 | EA – SSRQ | 342 | 425 | 188 |
 | Quellenwerk – SSRQ | 414 | 74 | 30 |
 | EA – Quellenwerk | 158 | 106 | 8 |
-| Königsfelden – Quellenwerk | 15 | 61 | 2 |
+| Königsfelden – Quellenwerk | 34 | 52 | 2 |
 | QSG – SSRQ | 43 | 17 | 10 |
 | Königsfelden – SSRQ | 39 | 13 | 0 |
 | EA – QSG | 5 | 9 | 33 |
-| übrige | 30 | 4 | 55 |
+| übrige | 29 | 4 | 55 |
 
 ## Auf der Karte
 
 `vv.docmap site` liest die Liste und schreibt die Stufe in jede Linie der Dokumentkarte (`dokumente.html`). Die Auswahl
-«Linien: dasselbe Dokument, nach Stufe» färbt die 3 237 Paare nach Stufe; das Blatt eines Dokuments nennt bei jedem
-Gegenstück die Stufe. Die 379 Paare, die nichts sonst verbindet, bekommen eine eigene Art: «gleicher Tag (Vorschlag)»,
-mit der inhaltlichen Nähe. Die Tabelle unter der Karte zählt die Stufen je Quellenpaar.
+«Linien: dasselbe Dokument, nach Stufe» färbt die 3 247 Paare nach Stufe; das Blatt eines Dokuments nennt bei jedem
+Gegenstück die Stufe. Paare, die nichts sonst verbindet, bekommen eine eigene Art: 18 «gleiche Signatur», 370 «gleicher
+Tag (Vorschlag)», mit der inhaltlichen Nähe. Die Tabelle unter der Karte zählt die Stufen je Quellenpaar.
+
+## Archivsignaturen
+
+Wo ein Stück liegt, sagen nur drei Quellen, und zwar für jedes Stück: das Quellenwerk (die Überlieferung jeder Urkunde,
+2 156 Stücke mit Signatur), die SSRQ (der Abschnitt «Überlieferung / Beschreibung» der Druckseiten, 6 235) und
+Königsfelden (die Signatur ist der Titel, 1 557). Die EA nennen nur das Archiv («Staatsarchiv Bern.»), die QSG bei 56 von
+1 594 Briefen eine Signatur; sie liefern keinen Beleg.
+
+`vv.signatures` bringt Archiv und Signatur in eine Schreibweise: «Staats-A. Luzern» und «StALU», «Stifts-A. St. Gallen
+D. D. 1. E. 1.» und «StiASG, DD1 E1», «StAArgau: Königsfelden 763» und «StAAG U.17/0763» ergeben dasselbe. Es zählt
+nur eine Signatur mit Nummer; bei einem Codex (Codex, Band, Kopialbuch, Urbar, Ratsbüchlein …) nur mit Folio oder
+Seite; nichts in Klammern, denn dort verweisen die Herausgeber auf andere Stücke. Eine Signatur, die in einer Quelle
+mehr als vier Stücke tragen, steht für einen Bestand, nicht für ein Stück, und zählt nicht. Die Rohangaben sind Text
+und bleiben im lokalen Cache (`data/cache/signatures.json`, nicht im Repo).
+
+Messung (22.12.2026): 59 Paare aus zwei Quellen haben eine Signatur gemeinsam. Alle 59 gelesen: Jedes meint dasselbe
+Original. 14 davon sind ein Stück einer Sammelnummer des Quellenwerks (etwa QW I/2 Nr. 789 für Königsfelden 47, 48 und
+49), darum nur `signatur-teil`. Die Signatur hebt 19 Paare von wahrscheinlich auf sicher und bringt 10 neue, alle
+Königsfelden – Quellenwerk. Gelesen hat Claude, nicht Fachleute.
+
+Die Ausbeute ist klein, weil sich die Signaturen geändert haben: Von 27 Paaren, welche die Herausgeber verbinden und die
+auf beiden Seiten eine Signatur tragen, haben nur 5 dieselbe. Das Quellenwerk zitiert ältere Ordnungen («Staats-A.
+Luzern, Tr. 143, Nr. 9»), die SSRQ die heutigen («StALU URK 490/8726»); ohne Konkordanz der Archive wird nichts
+übersetzt. Treffer gibt es, wo die Ordnung geblieben ist: Königsfelden, Stiftsarchiv St. Gallen, Staatsarchiv Schwyz.
 
 ## Warum diese Schwellen
 
@@ -84,7 +110,8 @@ Königsfelden und in der SSRQ Aargau.
 
 ## Grenzen
 
-- **Archivsignaturen** stehen noch nicht in den Dokumenten aller Quellen und sind darum noch kein Beleg.
+- **Archivsignaturen** stehen nur im Quellenwerk, in den SSRQ und in Königsfelden; alte und neue Ordnungen eines Archivs
+  werden nicht ineinander übersetzt.
 - **Alter und neuer Stil:** Nur 2 bekannte Paare liegen 10 oder 11 Tage auseinander; die Umrechnung lohnt sich bisher
   nicht. Paare mit verschiedenem Datum findet nur `inhalt` oder der Wortlaut.
 - **Nebenurkunden** vom selben Tag (Bund und Zusatzbrief, Vertrag und Revers) gleichen sich im Inhalt und können als
@@ -95,6 +122,7 @@ Königsfelden und in der SSRQ Aargau.
 ## Betrieb
 
 ```bash
+python -m vv.signatures     # zuerst: Signaturen je Stück -> data/cache/signatures.json (nicht im Repo)
 python -m vv.samedoc        # -> links/same_documents.csv (auch `make samedoc`); braucht vv.embed inhalt und vv.docmap layout/place
 python -m vv.docmap site    # danach: Stufen und neue Linien auf die Karte
 ```

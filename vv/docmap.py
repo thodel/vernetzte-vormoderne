@@ -10,7 +10,8 @@ site/data/dok/ (numbers little-endian, documents always in the order of vv.neigh
   punkte.bin    6 bytes per document: source, kind, language, 0 (uint8 each), year (int16, 0 = none)
   <set>.bin     12 bytes per document: x, y (map), x, y, z (space), group (uint16 each; x = 65535: not on this map)
   linien.bin    12 bytes per link: a, b (uint32), kind (uint8, KINDS), share of the shorter text in % (uint8; for
-                «gleicher Tag» the cosine in %), 1 = the editors refer to it as well (uint8),
+                «gleicher Tag» the cosine in %, for «gleiche Signatur» 1 = one edition gives several pieces under
+                this number), 1 = the editors refer to it as well (uint8),
                 the same document by vv.samedoc (uint8, 1 + index in GRADES, 0 = not listed)
   n/<letter>.json  persons and places of the joint index that documents name:
                 [jid, label, years, "p"/"o", number of documents, sources]
@@ -50,8 +51,8 @@ CORE, PULL = .95, .6
 LIFT = 1.9          # a word names a group only if it is this much more frequent there
 #: kinds of lines, in the order of the site (docs/aehnlichkeit.md, «Arten der Linien»)
 KINDS = ("dasselbe Stück", "gleicher Text", "gleiche Textstelle", "Verweis der Herausgeber", "gleiche Sache?",
-         "gleicher Tag")
-SAME_PIECE, SAME_TEXT, PASSAGE, REFERENCE, MATTER, SAME_DAY = range(6)
+         "gleicher Tag", "gleiche Signatur")
+SAME_PIECE, SAME_TEXT, PASSAGE, REFERENCE, MATTER, SAME_DAY, SIGNATURE = range(7)
 SAME = LINKS / "same_documents.csv"   # vv.samedoc: the same document in two sources, by grade
 GRADES = ("sicher", "wahrscheinlich", "möglich")
 SIMILAR = .75       # gleiche Sache?: each the other's nearest from another source, cosine at least this,
@@ -244,7 +245,7 @@ def entities(no: dict[str, int]) -> dict:
 
 def same_documents(no: dict[str, int], said: set, lines: dict) -> dict[tuple[int, int], int]:
     """Grades of vv.samedoc for the pairs (1 + index in GRADES). A pair without a line yet gets one of its own
-    kind: the same day and content alike (the other evidence already draws a line)."""
+    kind: the same archive signature, else the same day and content alike (the other evidence already draws a line)."""
     if not SAME.exists():
         print("no links/same_documents.csv: run python -m vv.samedoc")
         return {}
@@ -255,9 +256,14 @@ def same_documents(no: dict[str, int], said: set, lines: dict) -> dict[tuple[int
         a, b = sorted((no[r["a"]], no[r["b"]]))
         out[a, b] = GRADES.index(r["stufe"]) + 1
         if (a, b) not in lines:
-            if "tag" not in r["belege"].split():
+            found = r["belege"].split()
+            editors = int(tuple(sorted((r["a"], r["b"]))) in said)
+            if {"signatur", "signatur-teil"} & set(found):
+                lines[a, b] = (SIGNATURE, int("signatur-teil" in found), editors)
+            elif "tag" in found:
+                lines[a, b] = (SAME_DAY, round(float(r["cos"]) * 100), editors)
+            else:
                 raise ValueError(f"{r['a']} {r['b']}: listed as {r['belege']} but without a line on the map")
-            lines[a, b] = (SAME_DAY, round(float(r["cos"]) * 100), int(tuple(sorted((r["a"], r["b"]))) in said))
     return out
 
 

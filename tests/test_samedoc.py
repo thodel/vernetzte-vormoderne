@@ -37,3 +37,15 @@ def test_nearest_by_content_alone_is_only_possible():
 def test_days_needs_two_full_dates():
     assert days(doc("1564-02-28"), doc("1564-02-29")) == 1
     assert days(doc(year=1564), doc("1564-02-29")) is None
+
+
+def test_the_same_signature_is_certain_and_a_part_of_several_pieces_only_probable():
+    a, b = doc(year=1310), doc(year=1310)
+    found = evidence(a, b, editors=False, wortlaut=False, cos=None, mutual=False, signature=True)
+    assert found == ["signatur"] and grade(found) == "sicher"
+    b["title"] = "a) Abt Heinrich und der Konvent von Einsiedeln tun kund"
+    found = evidence(a, b, editors=False, wortlaut=False, cos=None, mutual=False, signature=True)
+    assert found == ["signatur-teil"] and grade(found) == "wahrscheinlich"
+    b["title"] = "Herzog Leopold verpfändet (a) dem Bilgeri von Wagenberg"
+    assert evidence(a, b, editors=False, wortlaut=False, cos=None, mutual=False, signature=True) == ["signatur-teil"]
+    assert evidence(a, doc(year=1330), editors=False, wortlaut=False, cos=None, mutual=False, signature=True) == []

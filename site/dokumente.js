@@ -6,11 +6,11 @@ const FORM = { ssrq: 0, ea: 0, qw: 0, qsg: 0, kf: 2, sg: 3, thun: 3, bullinger: 
 const REIHE = ["#d21938", "#2f6ea5", "#0f9a78", "#c98a00", "#520a6a", "#e282e2", "#0a0a0a", "#9ae20a"], REST = "#9a9a9a";
 const JH = ["#c6dbe9", "#9fc3dc", "#74a7cd", "#4c88b8", "#2f6ea5", "#1c4f80", "#0c2f55", "#04162b"];   // ein Ton, hell bis dunkel
 const SPRACHE = { de: "Deutsch", la: "Latein", fr: "Französisch", it: "Italienisch", el: "Griechisch", "": "nicht bestimmt" };
-// Arten der Linien wie vv/docmap.py KINDS: dasselbe Stück, gleicher Text, gleiche Textstelle, Verweis der Herausgeber, gleiche Sache?, gleicher Tag;
+// Arten der Linien wie vv/docmap.py KINDS: dasselbe Stück, gleicher Text, gleiche Textstelle, Verweis der Herausgeber, gleiche Sache?, gleicher Tag, gleiche Signatur;
 // danach die Stufen von vv/samedoc.py (dasselbe Dokument: sicher, wahrscheinlich, möglich), wenn die Linien danach gewählt sind
-const LINIE = [[0.05, 0.05, 0.05], [0.25, 0.25, 0.4], [0.45, 0.45, 0.6], [0.65, 0.32, 0.02], [0.05, 0.5, 0.42], [0.18, 0.43, 0.65]];
+const LINIE = [[0.05, 0.05, 0.05], [0.25, 0.25, 0.4], [0.45, 0.45, 0.6], [0.65, 0.32, 0.02], [0.05, 0.5, 0.42], [0.18, 0.43, 0.65], [0.5, 0.18, 0.55]];
 const STUFE = [[0.05, 0.05, 0.05], [0.18, 0.43, 0.65], [0.05, 0.5, 0.42]];
-const BELEGT = [0, 1, 2, 3], VORSCHLAG = 4, TAG = 5;
+const BELEGT = [0, 1, 2, 3, 6], VORSCHLAG = 4, TAG = 5, SIGNATUR = 6;
 const hex = (c) => `#${c.map((v) => Math.round(v * 255).toString(16).padStart(2, "0")).join("")}`;
 const BASIS = { r: "Regest", t: "Titel", ta: "Titel und Textanfang", a: "Textanfang" };
 const rgb = (h) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16));
@@ -280,6 +280,7 @@ async function docPage() {
       const dasselbe = f[4] ? `Dasselbe Dokument: ${S.grades[f[4] - 1]} (maschinell). ` : "";
       if (f[1] === 3) return dasselbe + ARTEN[3];
       if (f[1] === VORSCHLAG) return `${dasselbe}${ARTEN[4]} Vorschlag: gegenseitig am ähnlichsten und gleich datiert, nicht geprüft${auch}`;
+      if (f[1] === SIGNATUR) return `${dasselbe}Gleiche Archivsignatur in den Angaben zur Überlieferung${f[2] ? "; die eine Edition fasst unter ihrer Nummer mehrere Stücke zusammen" : ""}${auch}`;
       if (f[1] === TAG) return `${dasselbe}Gleiches Tagesdatum, inhaltlich ähnlich (Kosinus 0,${String(f[2]).padStart(2, "0")}), nicht geprüft${auch}`;
       return `${dasselbe}${ARTEN[f[1]]}, ${f[2] < 1 ? "unter 1" : f[2]} % des kürzeren Texts gleich${auch}`;
     };
