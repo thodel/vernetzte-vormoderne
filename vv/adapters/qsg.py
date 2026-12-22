@@ -22,6 +22,9 @@ from ..texts import by_class, cut, guess_lang, html_text, iso_date, main_of
 SITE = "https://thodel.github.io/qsg_print_pages/"
 #: Stapfer's correspondence 1789–1842 and the French relations with the Helvetic Republic 1798–1803
 SKIP = {"QSG_AF_11", "QSG_AF_12", "QSG_AF_19"}
+#: the editors' apparatus, no documents: Paul Schweizer's introduction and the table of values of Bd. 15/2 (registers
+#: are left out by their kind)
+APPARATUS = {("QSG_AF_15_2", "D"), ("QSG_AF_15_2", "W")}
 
 #: «Schaffhausen, Abt Sigfrid», «Basel, Bischöfe von»: filed under a place by the print, but people
 PEOPLE = re.compile(r"(?:^|,\s*)(?:Erzb|B)isch[oö]fe?\b|,\s*(?:König|Kaiser"
@@ -115,9 +118,10 @@ def documents():
     vols = list(json.loads(re.search(r"VOLS\s*=\s*(\{.*?\})\s*[;<]", page, re.S).group(1)))
     rows = {}
     for v, key, no, date, year, at, title, regest, kind in json.loads(one("qsg", "s/stuecke.json")):
-        # Abt. IV (Barth's bibliography) lists titles of books, no documents
-        if vols[v] not in SKIP and not vols[v].startswith("QSG_NF_IV_"):
-            rows[f"v/{vols[v]}/d/{key}.html"] = (vols[v], key, no, date, year, at, title, regest, kind)
+        # Abt. IV (Barth's bibliography) lists titles of books, no documents; nor are registers and apparatus
+        if vols[v] in SKIP or vols[v].startswith("QSG_NF_IV_") or kind == "Register" or (vols[v], key) in APPARATUS:
+            continue
+        rows[f"v/{vols[v]}/d/{key}.html"] = (vols[v], key, no, date, year, at, title, regest, kind)
     for path, data in files("qsg", "v/*/d/*.html"):
         if path not in rows:
             continue

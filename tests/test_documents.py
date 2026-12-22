@@ -101,7 +101,9 @@ def test_nothing_protected_is_listed():
     free = {"QSG_NF_I_1", "QSG_NF_I_2", "QSG_NF_II_1", "QSG_NF_II_2", "QSG_NF_III_5", "QSG_NF_III_6"}   # qsg_print#4
     assert all(v.startswith("QSG_AF_") or v in free for v in q), "no protected volume of the Neue Folge"
     assert free <= q
-    assert "QSG_AF_15_2" in q                                         # Glättli † 1946, qsg_print#3
+    # Bd. 15/2 is free (Glättli † 1946, qsg_print#3), but holds only apparatus: in the register, not among documents
+    assert "QSG_AF_15_2" not in q
+    assert any("QSG_AF_15_2" in json.loads(x)["extra"]["volumes"] for x in (NORM / "qsg" / "persons.jsonl").open())
     assert not q & {"QSG_AF_11", "QSG_AF_12", "QSG_AF_19"}
     for x in (NORM / "bullinger" / "documents.jsonl").open():
         assert json.loads(x)["regest"] is None, "Bullinger Digital: no regest and no text"

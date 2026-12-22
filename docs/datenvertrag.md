@@ -60,7 +60,7 @@ Rückvermerke. Im Quellenwerk stehen die Worte der Bearbeiter kursiv; sie zähle
 | EA | 12 840 | 11 890 | |
 | Bullinger | 12 330 | 11 677 | reine Verweise und Hinweise des Korpus |
 | Turmbücher | 8 689 | 8 689 | Register, Titelseiten und leere Einträge |
-| QSG, Alte Folge | 5 424 | 4 725 | Bd. 11, 12 und 19 (nach 1798), Bd. 15/2 (geschützt) |
+| QSG, Alte Folge | 5 424 | 4 725 | Bd. 11, 12 und 19 (nach 1798); Register und Apparat (Bd. 15/2 enthält nur Einleitung, Register und Wertangaben); Abt. IV der Neuen Folge (Bibliographie) |
 | Quellenwerk | 5 060 | 4 862 | Einleitungen, Übersetzungen, Verzeichnisse |
 | St. Galler Missiven | 4 089 | 4 049 | |
 | Thuner Missiven | 2 549 | 2 545 | |
