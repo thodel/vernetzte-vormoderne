@@ -6,7 +6,7 @@ Every source says it in its own way; only what the source itself assigns is used
   kf         persName/placeName @ref in the documents (per…, loc…)
   sg         persName/orgName/placeName @ref in the letters; in the letters read by machine the tags are a model's
   thun       the automatic register: letters of each entry
-  turm       the automatic register: entries of each person
+  turm       the automatic registers: entries of each person and place
   bullinger  persName/placeName @ref in the letters: correspondents and persons named in the text
   qsg        the printed registers give pages: a page counts for the piece on it; if more pieces share the page, for
              those whose text has the entry's first word
@@ -72,6 +72,10 @@ def turm(add) -> None:
     for rid, p in json.loads((RAW / "turm" / "register" / "personen_register.json").read_text())["persons"].items():
         for entry in p.get("entries") or []:
             add(f"turm:{rid}", f"turm:{entry}")
+    orte = json.loads((RAW / "turm" / "register" / "orte.json").read_text())
+    for entry, a, b in orte["entries"]:
+        for i in {*a, *b}:
+            add(f"turm:{orte['places'][i]['id'].replace(':', '-')}", f"turm:{entry}")
 
 
 def qsg(add) -> None:

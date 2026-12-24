@@ -23,8 +23,8 @@ Plan, Entscheide und offene Fragen: [PLAN.md](PLAN.md). Weitere Dokumentation:
   ([thun-missiven-data](https://dhbern.github.io/thun-missiven-data/)).
 - **Bullinger Digital:** Briefwechsel Heinrich Bullingers 1523–1575
   ([bullinger-korpus-tei](https://github.com/bullinger-digital/bullinger-korpus-tei)).
-- **Berner Turmbücher:** Personen aus den Einträgen mit Ground Truth oder einer Lesung von Claude Fable
-  (StABE B IX 422–509), automatisch erzeugt und ungeprüft
+- **Berner Turmbücher:** Personen und Orte aus allen Einträgen (StABE B IX 422–509), maschinell gelesen und
+  erkannt, ungeprüft
   ([turmbuecher-data](https://dhbern.github.io/turmbuecher-data/#/register/personen)).
 - **Quellen zur Schweizer Geschichte (QSG):** Register der Alten Folge 1877–1906, neu gelesen und
   zusammengeführt ([qsg_print](https://thodel.github.io/qsg_print_pages/)). Ohne die Bände zur Helvetik und
