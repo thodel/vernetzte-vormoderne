@@ -197,6 +197,7 @@ bullinger-l1664,ssrq-place5000778,bullinger:l1664,ssrq:place5000778,möglich,nam
 bullinger-l1671,qsg-p7db902f3,bullinger:l1671,qsg:p7db902f3,wahrscheinlich,name+0.2 km
 bullinger-l1674,ssrq-place030911,bullinger:l1674,ssrq:place030911,möglich,name
 bullinger-l1675,hls-001608,bullinger:l1675,qsg:pe477fd3a,wahrscheinlich,name+1.8 km
+bullinger-l1675,turm-gg25-3961,bullinger:l1675,turm:gg25-3961,wahrscheinlich,name+1.1 km
 bullinger-l1681,qsg-n19172a10,bullinger:l1681,qsg:n19172a10,wahrscheinlich,name+0.3 km
 bullinger-l1681,qsg-pfb4d7fed,bullinger:l1681,qsg:pfb4d7fed,möglich,name
 bullinger-l1681,ssrq-place017714,bullinger:l1681,ssrq:place017714,möglich,name
@@ -543,7 +544,6 @@ bullinger-l3278,ssrq-place032789,bullinger:l3278,ssrq:place032789,möglich,name
 bullinger-l3290,qsg-n0b29b35f,bullinger:l3290,qsg:n0b29b35f,wahrscheinlich,name+0.3 km
 bullinger-l3290,qsg-n51f0258c,bullinger:l3290,qsg:n51f0258c,wahrscheinlich,name+0.3 km
 bullinger-l3290,ssrq-place028969,bullinger:l3290,ssrq:place028969,wahrscheinlich,name+0.3 km
-bullinger-l3290,turm-gg25-3987,bullinger:l3290,turm:gg25-3987,wahrscheinlich,name+0.6 km
 bullinger-l3305,ssrq-place007574,bullinger:l3305,ssrq:place007574,möglich,name
 bullinger-l3305,ssrq-place007676,bullinger:l3305,ssrq:place007676,möglich,name
 bullinger-l3305,ssrq-place007805,bullinger:l3305,ssrq:place007805,möglich,name
@@ -1430,7 +1430,6 @@ geonames-2658449,hls-000553,bullinger:l1114,ssrq:place027663,wahrscheinlich,name
 geonames-2658449,turm-gg25-957,bullinger:l1114,turm:gg25-957,möglich,name+5 km
 geonames-2658455,hls-001883,bullinger:l1337,qsg:p3e1e9e0d,wahrscheinlich,name+0.6 km
 geonames-2658455,ssrq-place5013090,bullinger:l1337,ssrq:place5013090,möglich,name
-geonames-2658455,turm-gg25-4506,bullinger:l1337,turm:gg25-4506,wahrscheinlich,name+0.5 km
 geonames-2658457,hls-001631,bullinger:l497,kf:loc009761,wahrscheinlich,name+0.0 km
 geonames-2658457,ssrq-place027603,bullinger:l497,ssrq:place027603,wahrscheinlich,name+0.3 km
 geonames-2658457,turm-gg25-4012,bullinger:l497,turm:gg25-4012,wahrscheinlich,name+0.6 km
@@ -1606,7 +1605,6 @@ geonames-2658793,ssrq-place037987,bullinger:l1003,ssrq:place037987,möglich,name
 geonames-2658793,ssrq-place5000010,bullinger:l1003,ssrq:place5000010,möglich,name
 geonames-2658793,ssrq-place5000011,bullinger:l1003,ssrq:place5000011,möglich,name
 geonames-2658793,ssrq-place5000925,bullinger:l1003,ssrq:place5000925,möglich,name
-geonames-2658793,turm-gg25-3296,bullinger:l1003,turm:gg25-3296,wahrscheinlich,name+0.8 km
 geonames-2658807,hls-001386,bullinger:l482,ssrq:place036904,wahrscheinlich,name+0.2 km
 geonames-2658816,hls-001337,bullinger:l480,sg:stadtasg-places-116,wahrscheinlich,name+0.0 km
 geonames-2658816,ssrq-place026724,bullinger:l480,ssrq:place026724,wahrscheinlich,name+0.5 km
@@ -1707,7 +1705,6 @@ geonames-2658982,ssrq-place023400,bullinger:l3780,ssrq:place023400,möglich,name
 geonames-2658982,ssrq-place036412,bullinger:l3780,ssrq:place036412,möglich,name
 geonames-2658982,turm-gg25-2096,bullinger:l3780,turm:gg25-2096,wahrscheinlich,name+0.4 km
 geonames-2658985,hls-001860,bullinger:l2593,qsg:pd4f98c76,wahrscheinlich,name+1.7 km
-geonames-2658985,turm-gg25-4436,bullinger:l2593,turm:gg25-4436,wahrscheinlich,name+1.4 km
 geonames-2658989,hls-002606,bullinger:l424,qsg:pdde4865b,wahrscheinlich,name+0.3 km
 geonames-2658989,hls-007586,bullinger:l424,ssrq:place036403,wahrscheinlich,name+0.6 km
 geonames-2658989,turm-gg25-5861,bullinger:l424,turm:gg25-5861,möglich,name+4 km
@@ -2175,7 +2172,6 @@ geonames-2660108,qsg-n74da103b,bullinger:l1134,qsg:n74da103b,möglich,name
 geonames-2660108,qsg-nac205ce1,bullinger:l1134,qsg:nac205ce1,möglich,name
 geonames-2660108,ssrq-place5010946,bullinger:l1134,ssrq:place5010946,möglich,name
 geonames-2660108,ssrq-place5010963,bullinger:l1134,ssrq:place5010963,möglich,name
-geonames-2660108,turm-gg25-4671,bullinger:l1134,turm:gg25-4671,wahrscheinlich,name+1.1 km
 geonames-2660115,hls-000250,bullinger:l1108,qsg:p2f1d49a5,wahrscheinlich,name+0.4 km
 geonames-2660115,ssrq-place014840,bullinger:l1108,ssrq:place014840,wahrscheinlich,name+0.4 km
 geonames-2660115,turm-gg25-413,bullinger:l1108,turm:gg25-413,wahrscheinlich,name+0.9 km
@@ -2657,7 +2653,6 @@ geonames-2661228,hls-000788,bullinger:l90,qsg:pc12e8141,wahrscheinlich,name+0.4 
 geonames-2661228,ssrq-place004907,bullinger:l90,ssrq:place004907,möglich,name
 geonames-2661228,ssrq-place004948,bullinger:l90,ssrq:place004948,wahrscheinlich,name+0.4 km
 geonames-2661228,ssrq-place5012091,bullinger:l90,ssrq:place5012091,möglich,name
-geonames-2661228,turm-gg25-1702,bullinger:l90,turm:gg25-1702,wahrscheinlich,name+2.4 km
 geonames-2661313,hls-000634,bullinger:l2683,qsg:p6eefaa63,wahrscheinlich,name+0.2 km
 geonames-2661313,ssrq-place004540,bullinger:l2683,ssrq:place004540,wahrscheinlich,name+0.2 km
 geonames-2661313,thun-pl-9760f597,bullinger:l2683,thun:pl-9760f597,wahrscheinlich,name+0.2 km
@@ -2697,7 +2692,6 @@ geonames-2661359,ssrq-place004094,bullinger:l70,ssrq:place004094,möglich,name
 geonames-2661359,ssrq-place033698,bullinger:l70,ssrq:place033698,wahrscheinlich,name+0.3 km
 geonames-2661359,ssrq-place5008653,bullinger:l70,ssrq:place5008653,wahrscheinlich,name+0.3 km
 geonames-2661359,ssrq-place5008654,bullinger:l70,ssrq:place5008654,möglich,name
-geonames-2661359,turm-gg25-112,bullinger:l70,turm:gg25-112,wahrscheinlich,name+1.0 km
 geonames-2661374,hls-001688,bullinger:l69,kf:loc000195,wahrscheinlich,name+0.6 km
 geonames-2661374,qsg-p5688d292,bullinger:l69,qsg:p5688d292,möglich,name
 geonames-2661374,qsg-p7dd70619,bullinger:l69,qsg:p7dd70619,möglich,name
@@ -2758,6 +2752,7 @@ geonames-2661496,ssrq-place022754,bullinger:l978,ssrq:place022754,möglich,name
 geonames-2661496,ssrq-place022773,bullinger:l978,ssrq:place022773,möglich,name
 geonames-2661496,ssrq-place5009829,bullinger:l978,ssrq:place5009829,möglich,name
 geonames-2661496,ssrq-place5010384,bullinger:l978,ssrq:place5010384,möglich,name
+geonames-2661496,turm-gg25-242,bullinger:l978,turm:gg25-242,wahrscheinlich,name+0.4 km
 geonames-2661499,hls-001193,bullinger:l3234,qsg:p8fb214b0,wahrscheinlich,name+0.8 km
 geonames-2661511,turm-gg25-5425,bullinger:l3487,turm:gg25-5425,wahrscheinlich,name+2.0 km
 geonames-2661518,ssrq-place002696,bullinger:l2141,ssrq:place002696,möglich,name
@@ -2922,7 +2917,6 @@ geonames-2661772,qsg-n362453ac,bullinger:l1712,qsg:n362453ac,wahrscheinlich,name
 geonames-2661776,hls-000716,bullinger:l3316,qsg:p0ba4255a,wahrscheinlich,name+0.7 km
 geonames-2661776,ssrq-place5006060,bullinger:l3316,ssrq:place5006060,wahrscheinlich,name+0.7 km
 geonames-2661776,ssrq-place5006061,bullinger:l3316,ssrq:place5006061,möglich,name
-geonames-2661776,turm-gg25-1341,bullinger:l3316,turm:gg25-1341,wahrscheinlich,name+2.2 km
 geonames-2661780,qsg-p012b8c6a,bullinger:l7,qsg:p012b8c6a,möglich,name
 geonames-2661780,qsg-pa973886e,bullinger:l7,qsg:pa973886e,möglich,name
 geonames-2661780,ssrq-place000619,bullinger:l7,ssrq:place000619,wahrscheinlich,name+0.4 km
@@ -4768,7 +4762,6 @@ geonames-8505043,hls-002013,bullinger:l78,qsg:p7dbbda9e,wahrscheinlich,name+0.2 
 geonames-8505043,qsg-nf9097591,bullinger:l78,qsg:nf9097591,wahrscheinlich,name+0.2 km
 geonames-8505043,ssrq-place004584,bullinger:l78,ssrq:place004584,möglich,name
 geonames-8505043,ssrq-place004585,bullinger:l78,ssrq:place004585,wahrscheinlich,name+0.2 km
-geonames-8505043,turm-gg25-4921,bullinger:l78,turm:gg25-4921,wahrscheinlich,name+3.0 km
 geonames-8505047,hls-001379,bullinger:l3193,qsg:pb4e34e0e,wahrscheinlich,name+0.5 km
 geonames-8505047,qsg-pf6da3f3d,bullinger:l3193,qsg:pf6da3f3d,möglich,name
 geonames-8505047,ssrq-place036961,bullinger:l3193,ssrq:place036961,möglich,name
@@ -5161,7 +5154,7 @@ gnd-4089892-1,qsg-p8dc1f20f,qsg:p8dc1f20f,sg:stadtasg-places-380,möglich,name
 gnd-4089892-1,ssrq-place003516,sg:stadtasg-places-380,ssrq:place003516,möglich,name
 gnd-4089892-1,ssrq-place5013069,sg:stadtasg-places-380,ssrq:place5013069,möglich,name
 gnd-4090925-6,ssrq-place006250,qsg:n7126ad7e,ssrq:place006250,möglich,name
-gnd-4090925-6,ssrq-place5007806,qsg:n7126ad7e,ssrq:place5007806,möglich,name
+gnd-4090925-6,ssrq-place5007806,qsg:pb6eecf95,ssrq:place5007806,möglich,name
 gnd-4096297-0,ssrq-place013558,sg:stadtasg-places-152,ssrq:place013558,möglich,name
 gnd-4096297-0,ssrq-place5005755,sg:stadtasg-places-152,ssrq:place5005755,möglich,name
 gnd-4100026-2,hls-006633,qsg:p0277e7fa,sg:stadtasg-places-146,möglich,name
@@ -5470,6 +5463,7 @@ hls-000040,ssrq-place5010407,qsg:p068705ff,ssrq:place5010407,wahrscheinlich,name
 hls-000040,ssrq-place5010513,qsg:p068705ff,ssrq:place5010513,wahrscheinlich,name+2.7 km
 hls-000040,thun-pl-f87d7035,ssrq:place007236,thun:pl-f87d7035,möglich,name
 hls-000040,turm-gg25-1084,ssrq:place007236,turm:gg25-1084,möglich,name
+hls-000040,turm-gg25-242,ssrq:place007236,turm:gg25-242,möglich,name
 hls-000040,turm-gg25-52,qsg:p068705ff,turm:gg25-52,wahrscheinlich,name+0.4 km
 hls-000041,hls-001792,qsg:p0acb099b,ssrq:place036054,möglich,name
 hls-000041,hls-008368,qsg:p0acb099b,ssrq:place023793,möglich,name
@@ -5583,7 +5577,6 @@ hls-000084,ssrq-place004094,qsg:p405cbce9,ssrq:place004094,möglich,name
 hls-000084,ssrq-place033698,qsg:p405cbce9,ssrq:place033698,wahrscheinlich,name+0.0 km
 hls-000084,ssrq-place5008653,qsg:p405cbce9,ssrq:place5008653,wahrscheinlich,name+0.0 km
 hls-000084,ssrq-place5008654,qsg:p405cbce9,ssrq:place5008654,möglich,name
-hls-000084,turm-gg25-112,qsg:p405cbce9,turm:gg25-112,wahrscheinlich,name+1.1 km
 hls-000086,ssrq-place008405,qsg:p7b66c1c0,ssrq:place008405,möglich,name
 hls-000086,ssrq-place034216,qsg:p7b66c1c0,ssrq:place034216,möglich,name
 hls-000086,ssrq-place5010428,qsg:p7b66c1c0,ssrq:place5010428,wahrscheinlich,name+0.0 km
@@ -5618,7 +5611,6 @@ hls-000093,ssrq-place5011571,qsg:p5641560d,ssrq:place5011571,möglich,name
 hls-000093,turm-gg25-121,qsg:p5641560d,turm:gg25-121,wahrscheinlich,name+1.0 km
 hls-000094,ssrq-place5010351,qsg:p0ed3d15c,ssrq:place5010351,wahrscheinlich,name+0.0 km
 hls-000094,thun-pl-5f9790a9,thun:pl-5f9790a9,ssrq:place000216,wahrscheinlich,thun-kandidat:name:hls:000094
-hls-000094,turm-gg25-131,qsg:p0ed3d15c,turm:gg25-131,wahrscheinlich,name+0.4 km
 hls-000095,ssrq-place012301,qsg:pde343b5f,ssrq:place012301,möglich,name
 hls-000095,ssrq-place5011151,qsg:pde343b5f,ssrq:place5011151,wahrscheinlich,name+0.0 km
 hls-000096,ssrq-place012809,qsg:p59d08134,ssrq:place012809,wahrscheinlich,name+0.0 km
@@ -5633,7 +5625,6 @@ hls-000101,ssrq-place022678,qsg:p345b756a,ssrq:place022678,möglich,name
 hls-000101,turm-gg25-138,qsg:p345b756a,turm:gg25-138,wahrscheinlich,name+1.6 km
 hls-000102,ssrq-place023739,qsg:pc28a5556,ssrq:place023739,möglich,name
 hls-000102,ssrq-place5008713,qsg:pc28a5556,ssrq:place5008713,wahrscheinlich,name+0.0 km
-hls-000102,turm-gg25-139,qsg:pc28a5556,turm:gg25-139,wahrscheinlich,name+0.6 km
 hls-000104,ssrq-place5010373,qsg:p7eb2bec1,ssrq:place5010373,wahrscheinlich,name+0.0 km
 hls-000104,ssrq-place5010510,qsg:p7eb2bec1,ssrq:place5010510,wahrscheinlich,name+0.0 km
 hls-000104,turm-gg25-141,qsg:p7eb2bec1,turm:gg25-141,wahrscheinlich,name+0.9 km
@@ -5958,6 +5949,7 @@ hls-000192,thun-pl-da451479,thun:pl-da451479,qsg:pe71143dc,möglich,thun-kandida
 hls-000192,turm-gg25-329,qsg:pe71143dc,turm:gg25-329,wahrscheinlich,name+1.4 km
 hls-000194,qsg-n1ed281ad,qsg:n1ed281ad,ssrq:place016571,wahrscheinlich,qsg-kandidat:qsg_print:hls:000194
 hls-000195,turm-gg25-332,qsg:p798afac4,turm:gg25-332,wahrscheinlich,name+0.9 km
+hls-000199,turm-gg25-336,ssrq:place022431,turm:gg25-336,wahrscheinlich,name+0.7 km
 hls-000200,ssrq-place012451,qsg:pff8aee4f,ssrq:place012451,möglich,name
 hls-000200,ssrq-place023088,qsg:pff8aee4f,ssrq:place023088,wahrscheinlich,name+0.0 km
 hls-000200,turm-gg25-337,qsg:pff8aee4f,turm:gg25-337,wahrscheinlich,name+1.0 km
@@ -6223,8 +6215,10 @@ hls-000410,qsg-n22f47669,qsg:n22f47669,qsg:p21542117,wahrscheinlich,qsg-kandidat
 hls-000412,turm-gazetteer-Ort Malleray (BE) - Valbirse,ssrq:place017070,turm:gazetteer-Ort Malleray (BE) - Valbirse,wahrscheinlich,name+0.0 km
 hls-000414,qsg-n5b7d0631,qsg:n5b7d0631,ssrq:place018278,wahrscheinlich,qsg-kandidat:qsg_print:hls:000414
 hls-000426,turm-gg25-713,ssrq:place027901,turm:gg25-713,wahrscheinlich,name+1.7 km
+hls-000429,turm-gazetteer-Ort Diesse (BE) - Plateau de Diesse,ssrq:place006524,turm:gazetteer-Ort Diesse (BE) - Plateau de Diesse,wahrscheinlich,name+0.3 km
 hls-000430,turm-gazetteer-Ort Lamboing (BE) - Plateau de Diesse,ssrq:place015364,turm:gazetteer-Ort Lamboing (BE) - Plateau de Diesse,wahrscheinlich,name+0.2 km
 hls-000434,thun-pl-58c6e6dc,thun:pl-58c6e6dc,ssrq:place000263,wahrscheinlich,thun-kandidat:name:hls:000434
+hls-000434,turm-gazetteer-Ort Ägerten (FR) - Tafers,ssrq:place000263,turm:gazetteer-Ort Ägerten (FR) - Tafers,möglich,name
 hls-000436,qsg-p5688d292,kf:loc013863,qsg:p5688d292,möglich,name
 hls-000436,qsg-p7dd70619,kf:loc013863,qsg:p7dd70619,möglich,name
 hls-000436,qsg-p9f3c0dc5,kf:loc013863,qsg:p9f3c0dc5,möglich,name
@@ -6275,6 +6269,7 @@ hls-000466,ssrq-place030975,qsg:p503fcfa7,ssrq:place030975,wahrscheinlich,name+0
 hls-000466,thun-pl-27299abf,thun:pl-27299abf,qsg:p503fcfa7,möglich,thun-kandidat:name:hls:000466
 hls-000466,thun-pl-71d34782,thun:pl-71d34782,qsg:p503fcfa7,wahrscheinlich,thun-kandidat:name:hls:000466
 hls-000466,turm-gg25-769,qsg:p503fcfa7,turm:gg25-769,wahrscheinlich,name+1.6 km
+hls-000467,turm-gazetteer-Ort Gadmen (BE) - Innertkirchen,ssrq:place009239,turm:gazetteer-Ort Gadmen (BE) - Innertkirchen,wahrscheinlich,name+1.5 km
 hls-000468,turm-gg25-782,qsg:p277ae21c,turm:gg25-782,möglich,name+5 km
 hls-000469,turm-gg25-783,ssrq:place011551,turm:gg25-783,wahrscheinlich,name+1.7 km
 hls-000471,qsg-pac0cfc03,qsg:pac0cfc03,ssrq:place017563,wahrscheinlich,qsg-kandidat:qsg_print:hls:000471
@@ -6528,7 +6523,6 @@ hls-000592,thun-pl-3b32965d,thun:pl-3b32965d,qsg:pe7a7a218,möglich,thun-kandida
 hls-000592,thun-pl-6800e715,thun:pl-6800e715,qsg:pe7a7a218,möglich,thun-kandidat:name:hls:000592
 hls-000595,ssrq-place007447,qsg:p4323a801,ssrq:place007447,wahrscheinlich,name+0.0 km
 hls-000595,thun-pl-15ae85a6,thun:pl-15ae85a6,ssrq:place007449,möglich,thun-kandidat:name:hls:000595
-hls-000595,turm-gg25-1024,qsg:p4323a801,turm:gg25-1024,wahrscheinlich,name+1.3 km
 hls-000597,ssrq-place006383,qsg:p577835aa,ssrq:place006383,möglich,name
 hls-000597,ssrq-place007867,qsg:p577835aa,ssrq:place007867,wahrscheinlich,name+0.0 km
 hls-000599,ssrq-place012006,qsg:p1f9b9121,ssrq:place012006,möglich,name
@@ -6747,7 +6741,6 @@ hls-000673,ssrq-place035436,qsg:p6f4316de,ssrq:place035436,möglich,name
 hls-000673,thun-pl-10dd22c4,thun:pl-10dd22c4,qsg:p6f4316de,möglich,thun-kandidat:name:hls:000673
 hls-000674,thun-pl-110464df,thun:pl-110464df,ssrq:place016821,wahrscheinlich,thun-kandidat:name:hls:000674
 hls-000674,turm-gg25-1135,qsg:p829af5cf,turm:gg25-1135,wahrscheinlich,name+1.4 km
-hls-000675,turm-gg25-1136,qsg:p8346be9a,turm:gg25-1136,wahrscheinlich,name+1.9 km
 hls-000676,ssrq-place035891,qsg:p951d1df9,ssrq:place035891,wahrscheinlich,name+0.0 km
 hls-000678,turm-gg25-1139,qsg:p1cad787e,turm:gg25-1139,wahrscheinlich,name+0.8 km
 hls-000679,turm-gg25-1140,qsg:p695a70aa,turm:gg25-1140,wahrscheinlich,name+2.1 km
@@ -6794,7 +6787,6 @@ hls-000713,ssrq-place034262,qsg:pacd57c40,ssrq:place034262,wahrscheinlich,name+0
 hls-000713,turm-gg25-1322,qsg:pacd57c40,turm:gg25-1322,wahrscheinlich,name+0.9 km
 hls-000716,ssrq-place5006060,qsg:p0ba4255a,ssrq:place5006060,wahrscheinlich,name+0.0 km
 hls-000716,ssrq-place5006061,qsg:p0ba4255a,ssrq:place5006061,möglich,name
-hls-000716,turm-gg25-1341,qsg:p0ba4255a,turm:gg25-1341,wahrscheinlich,name+2.3 km
 hls-000719,ssrq-loc012302,kf:loc012302,ssrq:place035396,möglich,name
 hls-000719,thun-pl-a066ee4a,thun:pl-a066ee4a,ssrq:place015308,wahrscheinlich,thun-kandidat:name:hls:000719
 hls-000719,turm-gg25-1344,ssrq:place035396,turm:gg25-1344,wahrscheinlich,name+0.7 km
@@ -6906,14 +6898,13 @@ hls-000787,turm-gg25-1701,qsg:n0026d4c1,turm:gg25-1701,wahrscheinlich,name+1.0 k
 hls-000788,ssrq-place004907,qsg:pc12e8141,ssrq:place004907,möglich,name
 hls-000788,ssrq-place004948,qsg:pc12e8141,ssrq:place004948,wahrscheinlich,name+0.0 km
 hls-000788,ssrq-place5012091,qsg:pc12e8141,ssrq:place5012091,möglich,name
-hls-000788,turm-gg25-1702,qsg:pc12e8141,turm:gg25-1702,wahrscheinlich,name+2.5 km
 hls-000789,ssrq-place011922,qsg:p45a8f762,ssrq:place011922,wahrscheinlich,name+0.0 km
 hls-000789,ssrq-place013017,qsg:p45a8f762,ssrq:place013017,möglich,name
 hls-000789,thun-pl-b8910003,thun:pl-b8910003,qsg:p6c7a1ce6,möglich,thun-kandidat:name:hls:000789
 hls-000790,ssrq-place004312,qsg:p05a7a081,ssrq:place004312,möglich,name
 hls-000790,ssrq-place035725,qsg:p05a7a081,ssrq:place035725,wahrscheinlich,name+0.0 km
 hls-000791,ssrq-place012242,qsg:p89d66c85,ssrq:place012242,möglich,name
-hls-000792,ssrq-place000258,qsg:paee32609,ssrq:place000258,möglich,name
+hls-000792,ssrq-place000258,qsg:n08a72a47,ssrq:place000258,möglich,name
 hls-000792,ssrq-place011527,qsg:paee32609,ssrq:place011527,möglich,name
 hls-000792,ssrq-place011546,qsg:paee32609,ssrq:place011546,möglich,name
 hls-000792,ssrq-place011550,qsg:paee32609,ssrq:place011550,möglich,name
@@ -6962,22 +6953,22 @@ hls-000931,hls-015151,qsg:p5ecb2f20,ssrq:place001128,wahrscheinlich,name+0.7 km
 hls-000931,ssrq-place5006232,qsg:p5ecb2f20,ssrq:place5006232,möglich,name
 hls-000936,qsg-nfbaa243d,qsg:nfbaa243d,ssrq:place033603,wahrscheinlich,qsg-kandidat:qsg_print:hls:000936
 hls-000953,qsg-p51d33744,qsg:p51d33744,kf:loc001060,wahrscheinlich,qsg-kandidat:qsg_print:hls:000953
-hls-000953,ssrq-place008798,kf:loc001060,ssrq:place008798,möglich,name
+hls-000953,ssrq-place008798,qsg:p55498278,ssrq:place008798,möglich,name
 hls-000953,ssrq-place008805,qsg:p55498278,ssrq:place008805,möglich,name
 hls-000953,ssrq-place008810,qsg:p55498278,ssrq:place008810,möglich,name
 hls-000953,ssrq-place008813,qsg:p55498278,ssrq:place008813,wahrscheinlich,name+0.0 km
 hls-000953,ssrq-place008877,qsg:p55498278,ssrq:place008877,möglich,name
-hls-000953,ssrq-place008881,kf:loc001060,ssrq:place008881,wahrscheinlich,name+0.3 km
+hls-000953,ssrq-place008881,qsg:p55498278,ssrq:place008881,wahrscheinlich,name+0.0 km
 hls-000953,ssrq-place008885,qsg:p55498278,ssrq:place008885,möglich,name
 hls-000953,ssrq-place008888,qsg:p55498278,ssrq:place008888,möglich,name
 hls-000953,ssrq-place008892,qsg:p55498278,ssrq:place008892,möglich,name
 hls-000953,ssrq-place034272,qsg:p55498278,ssrq:place034272,möglich,name
-hls-000953,ssrq-place5000284,kf:loc001060,ssrq:place5000284,möglich,name
-hls-000953,ssrq-place5001060,kf:loc001060,ssrq:place5001060,möglich,name
+hls-000953,ssrq-place5000284,qsg:p55498278,ssrq:place5000284,möglich,name
+hls-000953,ssrq-place5001060,qsg:p55498278,ssrq:place5001060,möglich,name
 hls-000953,thun-pl-32b93f0c,thun:pl-32b93f0c,kf:loc001060,wahrscheinlich,thun-kandidat:name:hls:000953
 hls-000953,thun-pl-3c63a72e,thun:pl-3c63a72e,kf:loc001060,möglich,thun-kandidat:name:hls:000953
 hls-000953,"turm-gazetteer-Friburg (FR) - Fribourg,Düdingen,Tafers,Givisiez,Granges-Paccot,Villars-sur-Glâne",qsg:p55498278,"turm:gazetteer-Friburg (FR) - Fribourg,Düdingen,Tafers,Givisiez,Granges-Paccot,Villars-sur-Glâne",wahrscheinlich,name+0.8 km
-hls-000953,turm-gg25-2196,kf:loc001060,turm:gg25-2196,wahrscheinlich,name+0.8 km
+hls-000953,turm-gg25-2196,qsg:p55498278,turm:gg25-2196,wahrscheinlich,name+1.0 km
 hls-000979,ssrq-place028826,qsg:p306c4615,ssrq:place028826,möglich,name
 hls-000979,ssrq-place5007928,qsg:p306c4615,ssrq:place5007928,wahrscheinlich,name+0.0 km
 hls-000979,turm-gg25-2226,qsg:p306c4615,turm:gg25-2226,wahrscheinlich,name+1.6 km
@@ -7100,22 +7091,23 @@ hls-001170,ssrq-place025262,kf:loc007754,ssrq:place025262,wahrscheinlich,name+0.
 hls-001170,turm-gg25-2583,kf:loc007754,turm:gg25-2583,wahrscheinlich,name+0.8 km
 hls-001172,ssrq-place029894,qsg:pd8bec997,ssrq:place029894,möglich,name
 hls-001174,qsg-pb7031122,kf:loc000738,qsg:pb7031122,möglich,name
-hls-001174,ssrq-place026255,qsg:p20e8b338,ssrq:place026255,wahrscheinlich,name+0.0 km
+hls-001174,ssrq-place026255,kf:loc000738,ssrq:place026255,wahrscheinlich,name+0.0 km
 hls-001174,ssrq-place026262,kf:loc000738,ssrq:place026262,möglich,name
 hls-001174,ssrq-place026263,qsg:p20e8b338,ssrq:place026263,möglich,name
 hls-001174,ssrq-place026266,kf:loc000738,ssrq:place026266,möglich,name
 hls-001174,ssrq-place026274,kf:loc000738,ssrq:place026274,wahrscheinlich,name+0.0 km
 hls-001174,ssrq-place030354,kf:loc000738,ssrq:place030354,möglich,name
 hls-001174,ssrq-place5000157,qsg:p20e8b338,ssrq:place5000157,möglich,name
-hls-001174,ssrq-place5000737,qsg:p20e8b338,ssrq:place5000737,möglich,name
-hls-001174,ssrq-place5000738,qsg:p20e8b338,ssrq:place5000738,möglich,name
+hls-001174,ssrq-place5000737,kf:loc000738,ssrq:place5000737,möglich,name
+hls-001174,ssrq-place5000738,kf:loc000738,ssrq:place5000738,möglich,name
 hls-001174,thun-pl-004085e4,qsg:p20e8b338,thun:pl-004085e4,wahrscheinlich,name+0.0 km
 hls-001174,thun-pl-1b9012ee,thun:pl-1b9012ee,kf:loc000738,wahrscheinlich,thun-kandidat:name:hls:001174
 hls-001174,thun-pl-a64229e2,thun:pl-a64229e2,kf:loc000738,möglich,thun-kandidat:name:hls:001174
 hls-001174,thun-pl-a72f872a,thun:pl-a72f872a,kf:loc000738,möglich,thun-kandidat:name:hls:001174
 hls-001174,thun-pl-a8a0a932,qsg:p20e8b338,thun:pl-a8a0a932,wahrscheinlich,name+0.0 km
+hls-001174,turm-gazetteer-Ort Loon (BE) - Utzenstorf,qsg:p20e8b338,turm:gazetteer-Ort Loon (BE) - Utzenstorf,möglich,name+11 km
 hls-001174,"turm-gazetteer-Soloturn (SO) - Biberist,Rüttenen,Langendorf,Feldbrunnen-St. Niklaus,Bellach,Solothurn,Zuchwil",kf:loc000738,"turm:gazetteer-Soloturn (SO) - Biberist,Rüttenen,Langendorf,Feldbrunnen-St. Niklaus,Bellach,Solothurn,Zuchwil",wahrscheinlich,name+0.3 km
-hls-001174,turm-gg25-2601,qsg:p20e8b338,turm:gg25-2601,wahrscheinlich,name+0.6 km
+hls-001174,turm-gg25-2601,kf:loc000738,turm:gg25-2601,wahrscheinlich,name+0.6 km
 hls-001181,thun-pl-46de00af,thun:pl-46de00af,ssrq:place010642,möglich,thun-kandidat:name:hls:001181
 hls-001188,thun-pl-11bda544,thun:pl-11bda544,qsg:pdfcdf359,möglich,thun-kandidat:name:hls:001188
 hls-001188,turm-gg25-2703,qsg:pdfcdf359,turm:gg25-2703,wahrscheinlich,name+0.3 km
@@ -7178,7 +7170,7 @@ hls-001280,turm-gg25-2938,ssrq:place023545,turm:gg25-2938,wahrscheinlich,name+1.
 hls-001280,wikidata-Q141710978,qsg:pe73a3328,ssrq:place023557,möglich,name+15 km
 hls-001281,hls-007388,kf:loc000701,sg:stadtasg-places-185,wahrscheinlich,name+1.4 km
 hls-001281,ssrq-place000474,qsg:p63da3c35,ssrq:place000474,möglich,name
-hls-001281,ssrq-place024667,kf:loc000701,ssrq:place024667,wahrscheinlich,name+0.1 km
+hls-001281,ssrq-place024667,qsg:p63da3c35,ssrq:place024667,wahrscheinlich,name+0.0 km
 hls-001281,ssrq-place024669,kf:loc000701,ssrq:place024669,möglich,name
 hls-001281,ssrq-place024670,qsg:p63da3c35,ssrq:place024670,möglich,name
 hls-001281,ssrq-place024676,qsg:p63da3c35,ssrq:place024676,wahrscheinlich,name+0.0 km
@@ -7217,7 +7209,7 @@ hls-001298,ssrq-place032203,sg:stadtasg-places-419,ssrq:place032203,möglich,nam
 hls-001298,turm-gg25-3006,qsg:p91d53e11,turm:gg25-3006,wahrscheinlich,name+2.5 km
 hls-001300,thun-pl-a699ad0b,ssrq:place004263,thun:pl-a699ad0b,wahrscheinlich,name+0.0 km
 hls-001301,ssrq-place009268,sg:stadtasg-places-420,ssrq:place009268,wahrscheinlich,name+0.2 km
-hls-001303,qsg-p1291ddf2,qsg:p1291ddf2,ssrq:place028281,möglich,name
+hls-001303,qsg-p1291ddf2,qsg:p1291ddf2,sg:stadtasg-places-219,möglich,name
 hls-001303,ssrq-place5012765,sg:stadtasg-places-219,ssrq:place5012765,möglich,name
 hls-001303,thun-pl-b0aac872,ssrq:place028281,thun:pl-b0aac872,wahrscheinlich,name+0.0 km
 hls-001304,qsg-p2026a691,qsg:p2026a691,ssrq:place028960,möglich,name
@@ -7349,13 +7341,13 @@ hls-001354,ssrq-place035718,qsg:pdbee4476,ssrq:place035718,möglich,name
 hls-001354,ssrq-place5000005,qsg:pdbee4476,ssrq:place5000005,möglich,name
 hls-001354,ssrq-place5006194,qsg:pdbee4476,ssrq:place5006194,möglich,name
 hls-001355,qsg-p04a16009,qsg:p04a16009,sg:stadtasg-places-356,möglich,name
-hls-001355,qsg-p2dd1ba0d,qsg:p2dd1ba0d,ssrq:place020888,möglich,name
+hls-001355,qsg-p2dd1ba0d,qsg:p2dd1ba0d,sg:stadtasg-places-356,möglich,name
 hls-001355,ssrq-place020889,sg:stadtasg-places-356,ssrq:place020889,möglich,name
 hls-001355,ssrq-place5000001,qsg:pa75cbaca,ssrq:place5000001,möglich,name
 hls-001356,ssrq-place022037,qsg:p52112e66,ssrq:place022037,möglich,name
 hls-001356,ssrq-place022038,qsg:p52112e66,ssrq:place022038,möglich,name
 hls-001357,qsg-n1453cb38,qsg:n1453cb38,sg:stadtasg-places-202,möglich,name
-hls-001357,ssrq-place024478,qsg:n28689596,ssrq:place024478,wahrscheinlich,name+0.0 km
+hls-001357,ssrq-place024478,qsg:nb6ff5f86,ssrq:place024478,wahrscheinlich,name+0.0 km
 hls-001357,ssrq-place024480,qsg:n28689596,ssrq:place024480,möglich,name
 hls-001357,ssrq-place024483,sg:stadtasg-places-202,ssrq:place024483,möglich,name
 hls-001357,ssrq-place024484,qsg:nf598077b,ssrq:place024484,möglich,name
@@ -7364,7 +7356,6 @@ hls-001357,ssrq-place5000010,qsg:nb6ff5f86,ssrq:place5000010,möglich,name
 hls-001357,ssrq-place5000011,qsg:n0f323fca,ssrq:place5000011,möglich,name
 hls-001357,ssrq-place5000120,qsg:nf598077b,ssrq:place5000120,möglich,name
 hls-001357,ssrq-place5000925,qsg:nb6ff5f86,ssrq:place5000925,möglich,name
-hls-001357,turm-gg25-3296,qsg:n0f323fca,turm:gg25-3296,wahrscheinlich,name+1.0 km
 hls-001359,qsg-pb229721e,qsg:pb229721e,qsg:p2e4bd418,wahrscheinlich,qsg-kandidat:qsg_print:hls:001359
 hls-001359,ssrq-place029486,qsg:p2e4bd418,ssrq:place029486,möglich,name
 hls-001359,ssrq-place029685,qsg:p2e4bd418,ssrq:place029685,wahrscheinlich,name+0.0 km
@@ -7458,7 +7449,7 @@ hls-001404,ssrq-place033124,qsg:p23a73a0f,ssrq:place033124,möglich,name
 hls-001404,ssrq-place033125,qsg:p23a73a0f,ssrq:place033125,möglich,name
 hls-001407,qsg-p019b12e4,qsg:p019b12e4,sg:stadtasg-places-66,möglich,name
 hls-001407,qsg-p41605d5b,qsg:p41605d5b,sg:stadtasg-places-66,möglich,name
-hls-001407,qsg-p5c0abd8a,qsg:p5c0abd8a,ssrq:place010295,möglich,name
+hls-001407,qsg-p5c0abd8a,qsg:p5c0abd8a,sg:stadtasg-places-66,möglich,name
 hls-001407,qsg-p8b9ccd62,qsg:p8b9ccd62,sg:stadtasg-places-66,möglich,name
 hls-001407,ssrq-place034474,qsg:p9632cda7,ssrq:place034474,möglich,name
 hls-001408,qsg-p6024bb96,qsg:p6024bb96,sg:stadtasg-places-160,möglich,name
@@ -7586,6 +7577,7 @@ hls-001607,hls-011163,qsg:p240ca349,ssrq:place031021,wahrscheinlich,name+1.5 km
 hls-001607,ssrq-place017047,qsg:p240ca349,ssrq:place017047,wahrscheinlich,name+0.0 km
 hls-001607,ssrq-place017048,qsg:p240ca349,ssrq:place017048,wahrscheinlich,name+0.0 km
 hls-001607,ssrq-place5000518,qsg:p240ca349,ssrq:place5000518,möglich,name
+hls-001608,turm-gg25-3961,qsg:pe477fd3a,turm:gg25-3961,wahrscheinlich,name+0.7 km
 hls-001609,ssrq-place021695,qsg:p540c7371,ssrq:place021695,möglich,name
 hls-001609,ssrq-place024889,qsg:p540c7371,ssrq:place024889,wahrscheinlich,name+0.0 km
 hls-001610,qsg-p7e7fde33,qsg:p7e7fde33,ssrq:place008129,wahrscheinlich,qsg-kandidat:qsg_print:hls:001610
@@ -7599,16 +7591,16 @@ hls-001620,hls-006600,qsg:p8128d69b,ssrq:place018330,möglich,name+7 km
 hls-001620,qsg-p4929511f,bullinger:l2,qsg:p4929511f,möglich,name
 hls-001620,ssrq-loc009853,kf:loc009853,qsg:p8128d69b,möglich,name+4 km
 hls-001620,ssrq-loc010187,bullinger:l2,kf:loc010187,möglich,name
-hls-001620,ssrq-place000038,bullinger:l2,ssrq:place000038,wahrscheinlich,name+0.0 km
+hls-001620,ssrq-place000038,qsg:p8128d69b,ssrq:place000038,wahrscheinlich,name+0.0 km
 hls-001620,ssrq-place000039,sg:stadtasg-places-51,ssrq:place000039,möglich,name
 hls-001620,ssrq-place000041,bullinger:l2,ssrq:place000041,möglich,name
 hls-001620,ssrq-place000042,qsg:p8128d69b,ssrq:place000042,möglich,name
 hls-001620,ssrq-place000044,qsg:p8128d69b,ssrq:place000044,möglich,name
-hls-001620,ssrq-place001078,bullinger:l2,ssrq:place001078,möglich,name
+hls-001620,ssrq-place001078,qsg:p8128d69b,ssrq:place001078,möglich,name
 hls-001620,ssrq-place001079,qsg:p8128d69b,ssrq:place001079,möglich,name
-hls-001620,ssrq-place001085,bullinger:l2,ssrq:place001085,möglich,name
+hls-001620,ssrq-place001085,qsg:p8128d69b,ssrq:place001085,möglich,name
 hls-001620,ssrq-place001086,qsg:p8128d69b,ssrq:place001086,möglich,name
-hls-001620,ssrq-place001087,bullinger:l2,ssrq:place001087,möglich,name
+hls-001620,ssrq-place001087,qsg:p8128d69b,ssrq:place001087,möglich,name
 hls-001620,ssrq-place001224,qsg:p8128d69b,ssrq:place001224,möglich,name
 hls-001620,ssrq-place007641,qsg:p8128d69b,ssrq:place007641,möglich,name
 hls-001620,ssrq-place033151,qsg:p8128d69b,ssrq:place033151,möglich,name
@@ -7755,7 +7747,7 @@ hls-001665,ssrq-place007131,qsg:p604e0886,ssrq:place007131,wahrscheinlich,name+0
 hls-001665,ssrq-place007132,kf:loc011904,ssrq:place007132,möglich,name
 hls-001665,ssrq-place034005,qsg:p604e0886,ssrq:place034005,möglich,name
 hls-001665,turm-gg25-4066,kf:loc011904,turm:gg25-4066,wahrscheinlich,name+0.2 km
-hls-001667,ssrq-place011260,qsg:p13fdf203,ssrq:place011260,wahrscheinlich,name+0.0 km
+hls-001667,ssrq-place011260,kf:loc011738,ssrq:place011260,wahrscheinlich,name+0.1 km
 hls-001667,ssrq-place034653,qsg:p13fdf203,ssrq:place034653,wahrscheinlich,name+0.0 km
 hls-001669,ssrq-place012162,kf:loc000401,ssrq:place012162,wahrscheinlich,name+0.6 km
 hls-001670,ssrq-place013645,qsg:p610154c9,ssrq:place013645,wahrscheinlich,name+0.0 km
@@ -7782,7 +7774,7 @@ hls-001684,ssrq-place009477,kf:loc013011,ssrq:place009477,möglich,name
 hls-001684,thun-pl-7f072af9,thun:pl-7f072af9,kf:loc013011,möglich,thun-kandidat:name:hls:001684
 hls-001684,turm-gg25-4091,kf:loc013011,turm:gg25-4091,wahrscheinlich,name+0.8 km
 hls-001685,hls-001758,kf:loc008682,qsg:p7978adc6,wahrscheinlich,name+1.9 km
-hls-001685,ssrq-place033551,qsg:p7978adc6,ssrq:place033551,möglich,name
+hls-001685,ssrq-place033551,kf:loc008681,ssrq:place033551,möglich,name
 hls-001685,ssrq-place033687,qsg:p7978adc6,ssrq:place033687,möglich,name
 hls-001685,ssrq-place5006196,qsg:p7978adc6,ssrq:place5006196,möglich,name
 hls-001685,thun-pl-863dd12c,thun:pl-863dd12c,ssrq:place002894,möglich,thun-kandidat:name:hls:001685
@@ -8075,7 +8067,7 @@ hls-001791,qsg-n241d6cc8,kf:loc000944,qsg:n241d6cc8,möglich,name
 hls-001791,qsg-n35f5727e,kf:loc000944,qsg:n35f5727e,möglich,name
 hls-001791,qsg-p388b7f40,kf:loc000944,qsg:p388b7f40,möglich,name
 hls-001791,ssrq-place018739,qsg:p47552afb,ssrq:place018739,möglich,name
-hls-001791,ssrq-place018765,kf:loc000944,ssrq:place018765,wahrscheinlich,name+0.2 km
+hls-001791,ssrq-place018765,qsg:p47552afb,ssrq:place018765,wahrscheinlich,name+0.0 km
 hls-001791,ssrq-place018778,kf:loc000944,ssrq:place018778,wahrscheinlich,name+0.2 km
 hls-001791,ssrq-place033144,qsg:p47552afb,ssrq:place033144,möglich,name
 hls-001791,thun-pl-1d28a8e0,thun:pl-1d28a8e0,kf:loc000944,möglich,thun-kandidat:name:hls:001791
@@ -8160,10 +8152,10 @@ hls-001825,turm-gg25-4286,qsg:p29e79a70,turm:gg25-4286,wahrscheinlich,name+1.2 k
 hls-001827,thun-pl-2f012881,thun:pl-2f012881,ssrq:place030765,möglich,thun-kandidat:name:hls:001827
 hls-001827,thun-pl-85f328e1,thun:pl-85f328e1,ssrq:place030765,möglich,thun-kandidat:name:hls:001827
 hls-001828,qsg-p62562018,kf:loc000857,qsg:p62562018,möglich,name
-hls-001828,ssrq-place032825,kf:loc000857,ssrq:place032825,wahrscheinlich,name+0.1 km
+hls-001828,ssrq-place032825,qsg:p10b5c728,ssrq:place032825,wahrscheinlich,name+0.0 km
 hls-001828,ssrq-place032832,qsg:p10b5c728,ssrq:place032832,möglich,name
 hls-001828,ssrq-place037857,qsg:p10b5c728,ssrq:place037857,wahrscheinlich,name+0.0 km
-hls-001828,ssrq-place037858,kf:loc000857,ssrq:place037858,möglich,name
+hls-001828,ssrq-place037858,qsg:p10b5c728,ssrq:place037858,möglich,name
 hls-001828,ssrq-place5000857,kf:loc000857,ssrq:place5000857,möglich,name
 hls-001828,thun-pl-1078e7b5,thun:pl-1078e7b5,kf:loc000857,möglich,thun-kandidat:name:hls:001828
 hls-001828,thun-pl-913f09b5,thun:pl-913f09b5,kf:loc000857,wahrscheinlich,thun-kandidat:name:hls:001828
@@ -8204,6 +8196,7 @@ hls-001851,ssrq-place001748,qsg:pecbf4068,ssrq:place001748,wahrscheinlich,name+0
 hls-001851,ssrq-place033101,qsg:pecbf4068,ssrq:place033101,wahrscheinlich,name+0.1 km
 hls-001851,ssrq-place5000959,qsg:pecbf4068,ssrq:place5000959,wahrscheinlich,name+0.1 km
 hls-001851,thun-pl-9f0f7746,thun:pl-9f0f7746,kf:loc000959,wahrscheinlich,thun-kandidat:name:hls:001851
+hls-001851,turm-gazetteer-Ort Bad Zurzach (AG) - Zurzach,kf:loc000959,turm:gazetteer-Ort Bad Zurzach (AG) - Zurzach,wahrscheinlich,name+0.1 km
 hls-001851,turm-gg25-4324,qsg:pecbf4068,turm:gg25-4324,wahrscheinlich,name+1.1 km
 hls-001852,qsg-nd95afa08,qsg:nd95afa08,sg:stadtasg-places-5,wahrscheinlich,qsg-kandidat:qsg_print:hls:001852
 hls-001852,ssrq-place001110,qsg:p8d3067fc,ssrq:place001110,wahrscheinlich,name+0.0 km
@@ -8233,7 +8226,6 @@ hls-001858,qsg-paeddd5ff,qsg:paeddd5ff,ssrq:place014328,möglich,name
 hls-001859,ssrq-place012451,sg:stadtasg-places-138,ssrq:place012451,möglich,name
 hls-001859,ssrq-place036400,sg:stadtasg-places-138,ssrq:place036400,wahrscheinlich,name+0.1 km
 hls-001860,ssrq-place036407,sg:stadtasg-places-237,ssrq:place036407,möglich,name
-hls-001860,turm-gg25-4436,qsg:pd4f98c76,turm:gg25-4436,wahrscheinlich,name+0.3 km
 hls-001863,ssrq-place032418,sg:stadtasg-places-159,ssrq:place032418,möglich,name
 hls-001865,hls-012008,qsg:pdc8caaae,ssrq:place025061,wahrscheinlich,name+1.0 km
 hls-001865,ssrq-place002927,qsg:pdc8caaae,ssrq:place002927,wahrscheinlich,name+0.0 km
@@ -8259,7 +8251,6 @@ hls-001882,qsg-pb0d9af1f,qsg:pb0d9af1f,ssrq:place022760,möglich,name
 hls-001882,qsg-pd5888a3d,qsg:pd5888a3d,ssrq:place022760,wahrscheinlich,qsg-kandidat:qsg_print:hls:001882
 hls-001882,qsg-pf9699c08,qsg:pf9699c08,ssrq:place022760,möglich,name
 hls-001883,ssrq-place5013090,qsg:p3e1e9e0d,ssrq:place5013090,möglich,name
-hls-001883,turm-gg25-4506,qsg:p3e1e9e0d,turm:gg25-4506,wahrscheinlich,name+0.5 km
 hls-001891,hls-003164,kf:loc010222,ssrq:place006528,wahrscheinlich,name+0.6 km
 hls-001891,ssrq-place006530,sg:stadtasg-places-23,ssrq:place006530,möglich,name
 hls-001891,ssrq-place006619,kf:loc010222,ssrq:place006619,wahrscheinlich,name+0.6 km
@@ -8299,7 +8290,6 @@ hls-001932,qsg-nac205ce1,qsg:nac205ce1,sg:stadtasg-places-255,möglich,name
 hls-001932,ssrq-place014975,sg:stadtasg-places-255,ssrq:place014975,möglich,name
 hls-001932,ssrq-place5010946,qsg:p0b266ea7,ssrq:place5010946,möglich,name
 hls-001932,ssrq-place5010963,qsg:p0b266ea7,ssrq:place5010963,möglich,name
-hls-001932,turm-gg25-4671,qsg:p0b266ea7,turm:gg25-4671,wahrscheinlich,name+0.6 km
 hls-001935,qsg-pd2ad4f4d,qsg:pd2ad4f4d,ssrq:place015605,möglich,name
 hls-001935,qsg-pd791b4cf,qsg:pd791b4cf,ssrq:place015605,möglich,name
 hls-001935,qsg-pd7996fcf,qsg:pd7996fcf,ssrq:place015605,möglich,name
@@ -8400,7 +8390,6 @@ hls-002008,ssrq-place5007920,qsg:p82e080e5,ssrq:place5007920,möglich,name
 hls-002013,qsg-nf9097591,qsg:nf9097591,qsg:p7dbbda9e,wahrscheinlich,qsg-kandidat:qsg_print:hls:002013
 hls-002013,ssrq-place004584,qsg:p7dbbda9e,ssrq:place004584,möglich,name
 hls-002013,ssrq-place004585,qsg:p7dbbda9e,ssrq:place004585,wahrscheinlich,name+0.0 km
-hls-002013,turm-gg25-4921,qsg:p7dbbda9e,turm:gg25-4921,wahrscheinlich,name+3.0 km
 hls-002016,qsg-p22b6d5db,qsg:p22b6d5db,ssrq:place015400,möglich,name
 hls-002017,qsg-p1109d716,qsg:p1109d716,ssrq:place035734,wahrscheinlich,qsg-kandidat:qsg_print:hls:002017
 hls-002017,qsg-p22ad8fce,qsg:p22ad8fce,ssrq:place035734,möglich,name
@@ -8480,6 +8469,7 @@ hls-002313,ssrq-place005950,qsg:pb9726f8a,ssrq:place005950,möglich,name
 hls-002313,ssrq-place005953,qsg:pb9726f8a,ssrq:place005953,wahrscheinlich,name+0.0 km
 hls-002313,ssrq-place5008068,qsg:pb9726f8a,ssrq:place5008068,möglich,name
 hls-002313,turm-gg25-5456,qsg:pb9726f8a,turm:gg25-5456,wahrscheinlich,name+1.1 km
+hls-002314,turm-gazetteer-Ort Donatyre (VD) - Avenches,ssrq:place006681,turm:gazetteer-Ort Donatyre (VD) - Avenches,möglich,name
 hls-002327,ssrq-place5008182,qsg:p51e9c9d4,ssrq:place5008182,wahrscheinlich,name+0.0 km
 hls-002327,turm-gg25-5477,qsg:p51e9c9d4,turm:gg25-5477,wahrscheinlich,name+1.2 km
 hls-002332,ssrq-place033998,qsg:p58c27ec8,ssrq:place033998,wahrscheinlich,name+0.0 km
@@ -8512,7 +8502,7 @@ hls-002400,ssrq-place024149,qsg:p5eebb153,ssrq:place024149,wahrscheinlich,name+0
 hls-002400,ssrq-place5009065,qsg:p5eebb153,ssrq:place5009065,möglich,name
 hls-002400,turm-gg25-5568,qsg:p5eebb153,turm:gg25-5568,wahrscheinlich,name+0.2 km
 hls-002405,turm-gg25-5583,ssrq:place005749,turm:gg25-5583,wahrscheinlich,name+1.4 km
-hls-002408,hls-007576,kf:loc007885,ssrq:place016547,möglich,name
+hls-002408,hls-007576,qsg:pd23b9106,ssrq:place016547,möglich,name
 hls-002408,qsg-n4a33c387,qsg:n4a33c387,kf:loc007885,wahrscheinlich,qsg-kandidat:qsg_print:hls:002408
 hls-002408,qsg-p327f98eb,kf:loc007885,qsg:p327f98eb,möglich,name
 hls-002408,ssrq-place015785,qsg:pd23b9106,ssrq:place015785,möglich,name
@@ -8587,6 +8577,7 @@ hls-002620,ssrq-place5008023,qsg:p380c94bd,ssrq:place5008023,möglich,name+5 km
 hls-002620,ssrq-place5008099,qsg:p380c94bd,ssrq:place5008099,wahrscheinlich,name+0.0 km
 hls-002620,turm-gg25-5890,qsg:p380c94bd,turm:gg25-5890,möglich,name+3 km
 hls-002626,qsg-n4c1b7c44,qsg:n4c1b7c44,ssrq:place004996,wahrscheinlich,qsg-kandidat:qsg_print:hls:002626
+hls-002626,turm-gg25-5905,ssrq:place004996,turm:gg25-5905,wahrscheinlich,name+0.3 km
 hls-002633,turm-gg25-5912,ssrq:place006358,turm:gg25-5912,möglich,name
 hls-002634,qsg-n106311a2,qsg:n106311a2,ssrq:place005720,wahrscheinlich,qsg-kandidat:qsg_print:hls:002634
 hls-002640,turm-gazetteer-Ort Mathod (VD) - Mathod,ssrq:place017366,turm:gazetteer-Ort Mathod (VD) - Mathod,möglich,name
@@ -8701,7 +8692,7 @@ hls-002822,ssrq-place032704,qsg:p7a9966ef,ssrq:place032704,wahrscheinlich,name+0
 hls-002853,ssrq-place019014,qsg:n882b776e,ssrq:place019014,möglich,name
 hls-002853,ssrq-place019094,qsg:n882b776e,ssrq:place019094,möglich,name
 hls-002853,ssrq-place019146,qsg:n882b776e,ssrq:place019146,möglich,name
-hls-002853,ssrq-place019147,qsg:n4a643288,ssrq:place019147,möglich,name
+hls-002853,ssrq-place019147,qsg:n275f950d,ssrq:place019147,möglich,name
 hls-002853,ssrq-place019152,qsg:n275f950d,ssrq:place019152,möglich,name
 hls-002853,ssrq-place019154,qsg:n4a643288,ssrq:place019154,möglich,name
 hls-002853,ssrq-place019694,qsg:n4a643288,ssrq:place019694,möglich,name
@@ -8709,11 +8700,12 @@ hls-002853,ssrq-place035902,qsg:n275f950d,ssrq:place035902,wahrscheinlich,name+0
 hls-002853,ssrq-place5007786,qsg:n882b776e,ssrq:place5007786,wahrscheinlich,name+0.0 km
 hls-002853,ssrq-place5010850,qsg:n882b776e,ssrq:place5010850,möglich,name
 hls-002853,ssrq-place5013176,qsg:n4a643288,ssrq:place5013176,möglich,name
-hls-002853,thun-pl-229a1836,qsg:n4a643288,thun:pl-229a1836,möglich,name+11 km
+hls-002853,thun-pl-229a1836,qsg:n275f950d,thun:pl-229a1836,möglich,name+11 km
 hls-002853,turm-gg25-6458,qsg:n882b776e,turm:gg25-6458,möglich,name+4 km
 hls-002881,turm-gazetteer-Ort Travers (NE) - Val-de-Travers,ssrq:place028803,turm:gazetteer-Ort Travers (NE) - Val-de-Travers,möglich,name
 hls-002885,hls-002903,qsg:pd89b100b,ssrq:place001614,möglich,name+12 km
 hls-002885,turm-gg25-6621,ssrq:place001614,turm:gg25-6621,möglich,name+12 km
+hls-002889,turm-gg25-6607,ssrq:place002549,turm:gg25-6607,wahrscheinlich,name+0.2 km
 hls-002903,ssrq-place002550,qsg:pd89b100b,ssrq:place002550,möglich,name
 hls-002903,ssrq-place004982,qsg:pd89b100b,ssrq:place004982,möglich,name
 hls-002903,ssrq-place005546,qsg:pd89b100b,ssrq:place005546,möglich,name
@@ -9127,7 +9119,7 @@ hls-006642,qsg-n3d2ffc7f,kf:loc000916,qsg:n3d2ffc7f,möglich,name
 hls-006642,ssrq-place5000916,kf:loc000916,ssrq:place5000916,möglich,name
 hls-006642,thun-pl-2a96136c,thun:pl-2a96136c,ssrq:place025345,wahrscheinlich,thun-kandidat:name:hls:006642
 hls-006642,thun-pl-e2f89d67,ssrq:place025345,thun:pl-e2f89d67,wahrscheinlich,name+0.0 km
-hls-006642,wikidata-Q11812551,qsg:n6748958f,ssrq:place025345,möglich,name
+hls-006642,wikidata-Q11812551,kf:loc000916,qsg:n071a6366,möglich,name
 hls-006645,qsg-n4bae2091,qsg:n4bae2091,ssrq:place037194,wahrscheinlich,qsg-kandidat:qsg_print:hls:006645
 hls-006645,qsg-p7c3f676c,qsg:p7c3f676c,ssrq:place037194,wahrscheinlich,qsg-kandidat:qsg_print:hls:006645
 hls-006646,ssrq-loc007440,qsg:pe993537a,sg:stadtasg-places-188,wahrscheinlich,name+0.3 km
@@ -9216,7 +9208,6 @@ hls-007046,thun-pl-c8d4c292,thun:pl-c8d4c292,kf:loc000008,wahrscheinlich,thun-ka
 hls-007046,thun-pl-ea979074,qsg:pad5b0eee,thun:pl-ea979074,möglich,name
 hls-007046,thun-pl-f3bb7268,thun:pl-f3bb7268,kf:loc000008,möglich,thun-kandidat:name:hls:007046
 hls-007046,thun-pl-ff227f3c,thun:pl-ff227f3c,kf:loc000008,möglich,thun-kandidat:name:hls:007046
-hls-007046,turm-gg25-4671,qsg:pad5b0eee,turm:gg25-4671,wahrscheinlich,name+2.5 km
 hls-007048,qsg-p4d69c8ac,qsg:p4d69c8ac,qsg:pc88a174b,wahrscheinlich,qsg-kandidat:qsg_print:hls:007048
 hls-007048,qsg-p9cbadc4a,qsg:p9cbadc4a,qsg:pc88a174b,wahrscheinlich,qsg-kandidat:qsg_print:hls:007048
 hls-007048,ssrq-place006349,qsg:pc88a174b,ssrq:place006349,wahrscheinlich,name+0.0 km
@@ -9225,7 +9216,7 @@ hls-007049,qsg-p97d41964,qsg:p97d41964,ssrq:place006657,wahrscheinlich,qsg-kandi
 hls-007049,qsg-pbea9d8ea,qsg:pbea9d8ea,ssrq:place006657,möglich,name
 hls-007050,qsg-p4ea2257d,qsg:p4ea2257d,ssrq:place006674,wahrscheinlich,qsg-kandidat:qsg_print:hls:007050
 hls-007055,ssrq-place008267,qsg:pd1cd81e7,ssrq:place008267,möglich,name
-hls-007055,ssrq-place5000061,qsg:pb7d0ca07,ssrq:place5000061,möglich,name
+hls-007055,ssrq-place5000061,qsg:pd1cd81e7,ssrq:place5000061,möglich,name
 hls-007055,thun-pl-5f9af7e5,thun:pl-5f9af7e5,ssrq:place008264,wahrscheinlich,thun-kandidat:name:hls:007055
 hls-007056,qsg-p27c21389,qsg:p27c21389,ssrq:place020961,wahrscheinlich,qsg-kandidat:qsg_print:hls:007056
 hls-007056,ssrq-place027263,qsg:p2aebcdc0,ssrq:place027263,möglich,name
@@ -9238,7 +9229,7 @@ hls-007064,qsg-nfff0b3d8,qsg:nfff0b3d8,ssrq:place026303,wahrscheinlich,qsg-kandi
 hls-007064,qsg-p8c266ffa,qsg:p8c266ffa,ssrq:place026303,wahrscheinlich,qsg-kandidat:qsg_print:hls:007064
 hls-007066,hls-007827,qsg:nb9f5e4ac,ssrq:place011708,möglich,name
 hls-007066,qsg-p8a067349,qsg:p8a067349,sg:stadtasg-places-304,möglich,name
-hls-007066,ssrq-place011694,qsg:nb9f5e4ac,ssrq:place011694,möglich,name
+hls-007066,ssrq-place011694,qsg:n989a09f3,ssrq:place011694,möglich,name
 hls-007066,ssrq-place011695,qsg:nb9f5e4ac,ssrq:place011695,möglich,name
 hls-007066,ssrq-place5009836,qsg:nb9f5e4ac,ssrq:place5009836,möglich,name
 hls-007067,qsg-nf8606308,qsg:nf8606308,ssrq:place012269,wahrscheinlich,qsg-kandidat:qsg_print:hls:007067
@@ -9460,7 +9451,7 @@ hls-007374,ssrq-place5006039,kf:loc000326,ssrq:place5006039,möglich,name
 hls-007374,ssrq-place5008742,kf:loc000326,ssrq:place5008742,möglich,name
 hls-007374,ssrq-place5010985,kf:loc000326,ssrq:place5010985,möglich,name
 hls-007374,thun-pl-24219e94,thun:pl-24219e94,kf:loc000326,wahrscheinlich,thun-kandidat:name:hls:007374
-hls-007374,turm-gg25-1632,qsg:pee41f187,turm:gg25-1632,möglich,name
+hls-007374,turm-gg25-1632,kf:loc000326,turm:gg25-1632,möglich,name
 hls-007380,qsg-p465a63ea,qsg:p465a63ea,ssrq:place004364,möglich,name
 hls-007380,qsg-pcbf7de5f,qsg:pcbf7de5f,ssrq:place004364,möglich,name
 hls-007381,ssrq-place033054,kf:loc000066,ssrq:place033054,möglich,name
@@ -9674,11 +9665,11 @@ hls-007478,ssrq-place002112,kf:loc000161,ssrq:place002112,möglich,name
 hls-007478,ssrq-place002114,qsg:p4a6ed2f7,ssrq:place002114,möglich,name
 hls-007478,ssrq-place002115,qsg:p4a6ed2f7,ssrq:place002115,wahrscheinlich,name+0.0 km
 hls-007478,ssrq-place002116,kf:loc000161,ssrq:place002116,möglich,name
-hls-007478,ssrq-place5000161,qsg:p4a6ed2f7,ssrq:place5000161,möglich,name
+hls-007478,ssrq-place5000161,kf:loc000161,ssrq:place5000161,möglich,name
 hls-007478,ssrq-place5005866,kf:loc000161,ssrq:place5005866,möglich,name
 hls-007478,ssrq-place5008438,kf:loc000161,ssrq:place5008438,wahrscheinlich,name+1.1 km
 hls-007478,thun-pl-de420fa4,kf:loc000161,thun:pl-de420fa4,wahrscheinlich,name+1.1 km
-hls-007478,turm-gg25-2701,qsg:p4a6ed2f7,turm:gg25-2701,wahrscheinlich,name+0.4 km
+hls-007478,turm-gg25-2701,kf:loc000161,turm:gg25-2701,wahrscheinlich,name+1.3 km
 hls-007481,qsg-p671ac703,qsg:p671ac703,ssrq:place029888,möglich,name
 hls-007482,ssrq-place004382,qsg:p6eebd47f,ssrq:place004382,möglich,name
 hls-007482,ssrq-place004545,qsg:p6eebd47f,ssrq:place004545,möglich,name
@@ -9741,7 +9732,7 @@ hls-007624,qsg-p7a8443b9,qsg:p7a8443b9,ssrq:place029559,möglich,name
 hls-007624,turm-gazetteer-Ort Valangin (NE) - Neuchâtel,ssrq:place029559,turm:gazetteer-Ort Valangin (NE) - Neuchâtel,möglich,name
 hls-007626,qsg-nffceab62,qsg:nffceab62,ssrq:place034257,wahrscheinlich,qsg-kandidat:qsg_print:hls:007626
 hls-007642,sg-stadtasg-places-199,qsg:n2c887f77,sg:stadtasg-places-199,möglich,name
-hls-007642,ssrq-place028628,qsg:nc545fc16,ssrq:place028628,möglich,name
+hls-007642,ssrq-place028628,qsg:n2c887f77,ssrq:place028628,möglich,name
 hls-007642,ssrq-place028629,qsg:n2c887f77,ssrq:place028629,möglich,name
 hls-007642,ssrq-place028630,qsg:n2c887f77,ssrq:place028630,möglich,name
 hls-007642,ssrq-place037172,qsg:n2c887f77,ssrq:place037172,möglich,name
@@ -9836,6 +9827,7 @@ hls-007832,qsg-pb26e6a4f,qsg:pb26e6a4f,ssrq:place022343,möglich,name
 hls-007832,thun-pl-bde0c497,thun:pl-bde0c497,ssrq:place022343,wahrscheinlich,thun-kandidat:name:hls:007832
 hls-007834,qsg-pa8edac69,qsg:pa8edac69,ssrq:place030318,wahrscheinlich,name+0.1 km
 hls-007838,qsg-p7e0b6333,qsg:p7e0b6333,ssrq:place014208,wahrscheinlich,qsg-kandidat:qsg_print:hls:007838
+hls-007892,turm-gg25-242,ssrq:place002171,turm:gg25-242,wahrscheinlich,name+0.3 km
 hls-007893,qsg-p4a87ab6f,qsg:p4a87ab6f,ssrq:place003349,möglich,name
 hls-007893,turm-gg25-3,ssrq:place003349,turm:gg25-3,wahrscheinlich,name+0.5 km
 hls-007894,qsg-p1a4c42b9,qsg:p1a4c42b9,ssrq:place019727,möglich,name
@@ -9973,7 +9965,7 @@ hls-008298,ssrq-place018765,qsg:p05093484,ssrq:place018765,möglich,name
 hls-008298,ssrq-place033259,qsg:p05093484,ssrq:place033259,möglich,name
 hls-008298,ssrq-place037266,qsg:pf6245522,ssrq:place037266,möglich,name
 hls-008298,ssrq-place037267,qsg:pf6245522,ssrq:place037267,möglich,name
-hls-008298,ssrq-place5010516,qsg:p05093484,ssrq:place5010516,möglich,name
+hls-008298,ssrq-place5010516,qsg:p1133504f,ssrq:place5010516,möglich,name
 hls-008309,turm-gazetteer-Ort Alchenflüh (BE) - Rüdtligen-Alchenflüh,ssrq:place000425,turm:gazetteer-Ort Alchenflüh (BE) - Rüdtligen-Alchenflüh,wahrscheinlich,name+0.0 km
 hls-008311,qsg-p8c85412d,qsg:p8c85412d,ssrq:place033401,möglich,name
 hls-008311,thun-pl-6816293b,thun:pl-6816293b,ssrq:place033401,möglich,thun-kandidat:name:hls:008311
@@ -10058,7 +10050,6 @@ hls-008373,turm-gazetteer-Ort Weissenburg (BE) - Därstetten,ssrq:place031263,tu
 hls-008374,qsg-pefb70e31,qsg:pefb70e31,ssrq:place031587,möglich,name
 hls-008374,thun-pl-43144ce7,thun:pl-43144ce7,ssrq:place031587,möglich,thun-kandidat:name:hls:008374
 hls-008374,thun-pl-ea322eb3,thun:pl-ea322eb3,ssrq:place031587,wahrscheinlich,thun-kandidat:name:hls:008374
-hls-008374,turm-gazetteer-Ort Wengen (BE) - Lauterbrunnen,ssrq:place031587,turm:gazetteer-Ort Wengen (BE) - Lauterbrunnen,wahrscheinlich,name+0.1 km
 hls-008378,qsg-p31f8e026,qsg:p31f8e026,ssrq:place020537,möglich,name
 hls-008378,turm-gazetteer-Quartierteil Ouchy (VD) - Lausanne,ssrq:place020537,turm:gazetteer-Quartierteil Ouchy (VD) - Lausanne,wahrscheinlich,name+0.4 km
 hls-008394,qsg-p917100f6,qsg:p917100f6,qsg:p07841830,wahrscheinlich,qsg-kandidat:qsg_print:hls:008394
@@ -10066,7 +10057,7 @@ hls-008394,ssrq-place009282,qsg:p07841830,ssrq:place009282,möglich,name
 hls-008394,ssrq-place009313,qsg:p07841830,ssrq:place009313,möglich,name
 hls-008394,thun-pl-8c7eaf27,thun:pl-8c7eaf27,qsg:p07841830,möglich,thun-kandidat:name:hls:008394
 hls-008414,turm-gg25-6155,ssrq:place024085,turm:gg25-6155,wahrscheinlich,name+1.5 km
-hls-008418,hls-047667,qsg:n38c1f558,ssrq:place022246,möglich,name
+hls-008418,hls-047667,qsg:ne80be547,ssrq:place022246,möglich,name
 hls-008437,thun-pl-42053acb,thun:pl-42053acb,ssrq:place003581,wahrscheinlich,thun-kandidat:name:hls:008437
 hls-008437,turm-gazetteer-Ort Brandis (BE) - Lützelflüh,qsg:pd6032fd0,turm:gazetteer-Ort Brandis (BE) - Lützelflüh,wahrscheinlich,name+0.1 km
 hls-008440,qsg-p43f7a5ae,qsg:p43f7a5ae,ssrq:place008939,möglich,name
@@ -10258,7 +10249,7 @@ hls-008747,ssrq-place000072,qsg:pb322dbb6,ssrq:place000072,möglich,name
 hls-008747,ssrq-place001069,qsg:pb322dbb6,ssrq:place001069,möglich,name
 hls-008747,ssrq-place001071,qsg:pb322dbb6,ssrq:place001071,möglich,name
 hls-008747,ssrq-place001118,qsg:pb322dbb6,ssrq:place001118,möglich,name
-hls-008747,ssrq-place001120,kf:loc009226,ssrq:place001120,möglich,name
+hls-008747,ssrq-place001120,qsg:pb322dbb6,ssrq:place001120,möglich,name
 hls-008747,ssrq-place001149,qsg:pb322dbb6,ssrq:place001149,möglich,name
 hls-008747,ssrq-place027250,qsg:pb322dbb6,ssrq:place027250,möglich,name
 hls-008747,ssrq-place033304,qsg:pb322dbb6,ssrq:place033304,möglich,name
@@ -10278,7 +10269,7 @@ hls-008757,qsg-pf6940721,qsg:pf6940721,ssrq:place032382,möglich,name
 hls-008757,ssrq-place5010886,kf:loc011455,ssrq:place5010886,möglich,name
 hls-008761,qsg-p263976e0,qsg:p263976e0,ssrq:place016304,möglich,name
 hls-008761,ssrq-place016221,qsg:p70a4af3c,ssrq:place016221,möglich,name
-hls-008761,ssrq-place5000075,qsg:p70a4af3c,ssrq:place5000075,möglich,name
+hls-008761,ssrq-place5000075,kf:loc000075,ssrq:place5000075,möglich,name+9 km
 hls-008761,ssrq-place5000450,qsg:p70a4af3c,ssrq:place5000450,möglich,name
 hls-008761,ssrq-place5000490,qsg:p70a4af3c,ssrq:place5000490,möglich,name
 hls-008761,ssrq-place5010547,qsg:p70a4af3c,ssrq:place5010547,möglich,name
@@ -10597,12 +10588,12 @@ hls-024619,turm-gg25-404,ssrq:place001642,turm:gg25-404,möglich,name
 hls-026413,ssrq-place000365,qsg:nca7a3137,ssrq:place000365,möglich,name
 hls-026413,ssrq-place5000153,qsg:nca7a3137,ssrq:place5000153,möglich,name
 hls-026840,ssrq-loc013889,kf:loc013889,qsg:p5ae1e1c3,möglich,name
-hls-026840,ssrq-place004327,qsg:p5ae1e1c3,ssrq:place004327,möglich,name
+hls-026840,ssrq-place004327,qsg:pea06a700,ssrq:place004327,möglich,name
 hls-026840,ssrq-place005366,qsg:pea06a700,ssrq:place005366,möglich,name
 hls-026840,ssrq-place005368,qsg:pea06a700,ssrq:place005368,möglich,name
 hls-026840,ssrq-place006048,qsg:pea06a700,ssrq:place006048,möglich,name
 hls-026840,ssrq-place010492,qsg:pea06a700,ssrq:place010492,möglich,name
-hls-026840,ssrq-place010501,qsg:p5ae1e1c3,ssrq:place010501,möglich,name
+hls-026840,ssrq-place010501,qsg:pea06a700,ssrq:place010501,möglich,name
 hls-026840,ssrq-place010659,qsg:pea06a700,ssrq:place010659,möglich,name
 hls-026840,ssrq-place015193,qsg:pea06a700,ssrq:place015193,möglich,name
 hls-026840,ssrq-place033744,qsg:p5ae1e1c3,ssrq:place033744,möglich,name
@@ -10745,7 +10736,6 @@ qsg-n0a876a5c,ssrq-place013681,qsg:n0a876a5c,ssrq:place013681,möglich,name
 qsg-n0a876a5c,ssrq-place013701,qsg:n0a876a5c,ssrq:place013701,wahrscheinlich,name+0.0 km
 qsg-n0b29b35f,ssrq-place028969,qsg:n0b29b35f,ssrq:place028969,wahrscheinlich,name+0.0 km
 qsg-n0b29b35f,ssrq-place028975,qsg:n0b29b35f,ssrq:place028975,wahrscheinlich,name+0.0 km
-qsg-n0b29b35f,turm-gg25-3987,qsg:n0b29b35f,turm:gg25-3987,wahrscheinlich,name+0.9 km
 qsg-n0b5d88c5,ssrq-place013341,qsg:n0b5d88c5,ssrq:place013341,wahrscheinlich,name+0.0 km
 qsg-n0d608fd8,sg-stadtasg-places-199,qsg:n0d608fd8,sg:stadtasg-places-199,möglich,name
 qsg-n0d608fd8,ssrq-place027946,qsg:n0d608fd8,ssrq:place027946,möglich,name
@@ -10789,7 +10779,6 @@ qsg-n1453cb38,ssrq-place037987,qsg:n1453cb38,ssrq:place037987,möglich,name
 qsg-n1453cb38,ssrq-place5000010,qsg:n1453cb38,ssrq:place5000010,möglich,name
 qsg-n1453cb38,ssrq-place5000011,qsg:n1453cb38,ssrq:place5000011,möglich,name
 qsg-n1453cb38,ssrq-place5000925,qsg:n1453cb38,ssrq:place5000925,möglich,name
-qsg-n1453cb38,turm-gg25-3296,qsg:n1453cb38,turm:gg25-3296,möglich,name
 qsg-n16201bc9,ssrq-place008696,qsg:n16201bc9,ssrq:place008696,möglich,name
 qsg-n1643bd9e,ssrq-place004322,qsg:n1643bd9e,ssrq:place004322,möglich,name
 qsg-n1643bd9e,ssrq-place004324,qsg:n1643bd9e,ssrq:place004324,möglich,name
@@ -10948,6 +10937,7 @@ qsg-n4a33c387,ssrq-place5007887,qsg:n4a33c387,ssrq:place5007887,möglich,name
 qsg-n4a33c387,turm-gg25-5586,qsg:n4a33c387,turm:gg25-5586,wahrscheinlich,name+0.7 km
 qsg-n4c1b7c44,ssrq-place5009052,qsg:n4c1b7c44,ssrq:place5009052,wahrscheinlich,name+0.0 km
 qsg-n4c1b7c44,ssrq-place5009053,qsg:n4c1b7c44,ssrq:place5009053,möglich,name
+qsg-n4c1b7c44,turm-gg25-5905,qsg:n4c1b7c44,turm:gg25-5905,wahrscheinlich,name+0.3 km
 qsg-n4ce21cf2,ssrq-place010427,qsg:n4ce21cf2,ssrq:place010427,möglich,name
 qsg-n4ce21cf2,ssrq-place010435,qsg:n4ce21cf2,ssrq:place010435,wahrscheinlich,name+0.0 km
 qsg-n4ce21cf2,ssrq-place5008005,qsg:n4ce21cf2,ssrq:place5008005,möglich,name
@@ -10957,7 +10947,6 @@ qsg-n4ed50d16,ssrq-place035279,qsg:n4ed50d16,ssrq:place035279,wahrscheinlich,nam
 qsg-n51a50348,ssrq-place020697,qsg:n51a50348,ssrq:place020697,wahrscheinlich,name+0.0 km
 qsg-n51a50348,ssrq-place5009002,qsg:n51a50348,ssrq:place5009002,möglich,name
 qsg-n51f0258c,ssrq-place028969,qsg:n51f0258c,ssrq:place028969,wahrscheinlich,name+0.0 km
-qsg-n51f0258c,turm-gg25-3987,qsg:n51f0258c,turm:gg25-3987,wahrscheinlich,name+0.9 km
 qsg-n54d142a3,ssrq-place006897,qsg:n54d142a3,ssrq:place006897,möglich,name
 qsg-n54d142a3,thun-pl-d4955323,qsg:n54d142a3,thun:pl-d4955323,möglich,name
 qsg-n56f81bb9,ssrq-place025857,qsg:n56f81bb9,ssrq:place025857,wahrscheinlich,name+0.0 km
@@ -11028,7 +11017,6 @@ qsg-n7125fa5f,ssrq-place037030,qsg:n7125fa5f,ssrq:place037030,möglich,name
 qsg-n7373a23c,ssrq-place5006590,qsg:n7373a23c,ssrq:place5006590,möglich,name
 qsg-n74da103b,ssrq-place5010946,qsg:n74da103b,ssrq:place5010946,möglich,name
 qsg-n74da103b,ssrq-place5010963,qsg:n74da103b,ssrq:place5010963,möglich,name
-qsg-n74da103b,turm-gg25-4671,qsg:n74da103b,turm:gg25-4671,möglich,name
 qsg-n75722f43,ssrq-place033506,qsg:n75722f43,ssrq:place033506,wahrscheinlich,name+0.0 km
 qsg-n7649868e,ssrq-place004827,qsg:n7649868e,ssrq:place004827,möglich,name
 qsg-n78033e6f,ssrq-place006683,qsg:n78033e6f,ssrq:place006683,möglich,name
@@ -11036,6 +11024,7 @@ qsg-n78843e75,ssrq-place5007924,qsg:n78843e75,ssrq:place5007924,wahrscheinlich,n
 qsg-n78843e75,turm-gazetteer-Ort Ulmiz (FR) - Gurmels,qsg:n78843e75,turm:gazetteer-Ort Ulmiz (FR) - Gurmels,wahrscheinlich,name+0.0 km
 qsg-n7b2d76e9,ssrq-place005757,qsg:n7b2d76e9,ssrq:place005757,wahrscheinlich,name+0.0 km
 qsg-n7b2d76e9,ssrq-place5007624,qsg:n7b2d76e9,ssrq:place5007624,wahrscheinlich,name+0.0 km
+qsg-n7b2d76e9,turm-gg25-2250,qsg:n7b2d76e9,turm:gg25-2250,wahrscheinlich,name+0.6 km
 qsg-n7b38d3ab,ssrq-place016312,qsg:n7b38d3ab,ssrq:place016312,möglich,name
 qsg-n7b38d3ab,ssrq-place020032,qsg:n7b38d3ab,ssrq:place020032,möglich,name
 qsg-n7bdad03d,ssrq-place023312,qsg:n7bdad03d,ssrq:place023312,möglich,name
@@ -11155,7 +11144,6 @@ qsg-nab7c546a,ssrq-place029544,qsg:nab7c546a,ssrq:place029544,möglich,name
 qsg-nabd1e585,ssrq-place018714,qsg:nabd1e585,ssrq:place018714,möglich,name
 qsg-nac205ce1,ssrq-place5010946,qsg:nac205ce1,ssrq:place5010946,möglich,name
 qsg-nac205ce1,ssrq-place5010963,qsg:nac205ce1,ssrq:place5010963,möglich,name
-qsg-nac205ce1,turm-gg25-4671,qsg:nac205ce1,turm:gg25-4671,möglich,name
 qsg-nadb22a00,ssrq-place007519,qsg:nadb22a00,ssrq:place007519,möglich,name
 qsg-nadb22a00,ssrq-place019881,qsg:nadb22a00,ssrq:place019881,möglich,name
 qsg-nadb22a00,ssrq-place027839,qsg:nadb22a00,ssrq:place027839,möglich,name
@@ -11348,7 +11336,6 @@ qsg-nf8340fc5,ssrq-place034280,qsg:nf8340fc5,ssrq:place034280,wahrscheinlich,nam
 qsg-nf8cb9b81,ssrq-place001018,qsg:nf8cb9b81,ssrq:place001018,möglich,name
 qsg-nf9097591,ssrq-place004584,qsg:nf9097591,ssrq:place004584,möglich,name
 qsg-nf9097591,ssrq-place004585,qsg:nf9097591,ssrq:place004585,wahrscheinlich,name+0.0 km
-qsg-nf9097591,turm-gg25-4921,qsg:nf9097591,turm:gg25-4921,wahrscheinlich,name+3.0 km
 qsg-nfa7ff555,ssrq-place002604,qsg:nfa7ff555,ssrq:place002604,wahrscheinlich,name+0.0 km
 qsg-nfa7ff555,ssrq-place5008464,qsg:nfa7ff555,ssrq:place5008464,möglich,name
 qsg-nfc8ecbf6,ssrq-place010272,qsg:nfc8ecbf6,ssrq:place010272,wahrscheinlich,name+0.0 km
@@ -11900,6 +11887,7 @@ qsg-p15087643,turm-gg25-1129,qsg:p15087643,turm:gg25-1129,möglich,name
 qsg-p1514f55b,ssrq-place033733,qsg:p1514f55b,ssrq:place033733,möglich,name
 qsg-p153a83c9,ssrq-place011233,qsg:p153a83c9,ssrq:place011233,möglich,name
 qsg-p153a83c9,ssrq-place034651,qsg:p153a83c9,ssrq:place034651,möglich,name
+qsg-p153a83c9,turm-gazetteer-Ort Hagen (BE) - Grossaffoltern,qsg:p153a83c9,turm:gazetteer-Ort Hagen (BE) - Grossaffoltern,möglich,name
 qsg-p154f1a2d,ssrq-place032771,qsg:p154f1a2d,ssrq:place032771,möglich,name
 qsg-p154f1a2d,ssrq-place5011569,qsg:p154f1a2d,ssrq:place5011569,möglich,name
 qsg-p15691a59,ssrq-place026069,qsg:p15691a59,ssrq:place026069,möglich,name
@@ -13089,7 +13077,6 @@ qsg-p4416051f,ssrq-place5010685,qsg:p4416051f,ssrq:place5010685,möglich,name
 qsg-p441690a6,ssrq-place031441,qsg:p441690a6,ssrq:place031441,möglich,name
 qsg-p441690a6,ssrq-place037613,qsg:p441690a6,ssrq:place037613,möglich,name
 qsg-p441fc013,ssrq-place027156,qsg:p441fc013,ssrq:place027156,möglich,name
-qsg-p441fc013,turm-gazetteer-Ort Steinberg (BE) - Rüderswil,qsg:p441fc013,turm:gazetteer-Ort Steinberg (BE) - Rüderswil,möglich,name
 qsg-p44267af6,ssrq-place030817,qsg:p44267af6,ssrq:place030817,möglich,name
 qsg-p44267af6,ssrq-place030915,qsg:p44267af6,ssrq:place030915,möglich,name
 qsg-p44267af6,ssrq-place030921,qsg:p44267af6,ssrq:place030921,möglich,name
@@ -13669,7 +13656,6 @@ qsg-p5cae842e,ssrq-place010971,qsg:p5cae842e,ssrq:place010971,möglich,name
 qsg-p5cb97548,ssrq-place009337,qsg:p5cb97548,ssrq:place009337,möglich,name
 qsg-p5cb97548,ssrq-place010311,qsg:p5cb97548,ssrq:place010311,möglich,name
 qsg-p5cb97548,ssrq-place5008328,qsg:p5cb97548,ssrq:place5008328,möglich,name
-qsg-p5d30c46d,turm-gazetteer-Quartierteil Gübel (FR) - Tafers,qsg:p5d30c46d,turm:gazetteer-Quartierteil Gübel (FR) - Tafers,möglich,name
 qsg-p5d6a9d55,ssrq-place036665,qsg:p5d6a9d55,ssrq:place036665,möglich,name
 qsg-p5d8da51d,ssrq-place002321,qsg:p5d8da51d,ssrq:place002321,möglich,name
 qsg-p5d8da51d,ssrq-place002322,qsg:p5d8da51d,ssrq:place002322,wahrscheinlich,name+0.0 km
@@ -14155,6 +14141,7 @@ qsg-p728e01a3,ssrq-place012874,qsg:p728e01a3,ssrq:place012874,möglich,name
 qsg-p728e01a3,ssrq-place034933,qsg:p728e01a3,ssrq:place034933,möglich,name
 qsg-p7298ce7d,ssrq-place017253,qsg:p7298ce7d,ssrq:place017253,möglich,name
 qsg-p7298ce7d,ssrq-place5008034,qsg:p7298ce7d,ssrq:place5008034,wahrscheinlich,name+0.0 km
+qsg-p7298ce7d,turm-gg25-2206,qsg:p7298ce7d,turm:gg25-2206,wahrscheinlich,name+1.6 km
 qsg-p72e31cf5,ssrq-place023255,qsg:p72e31cf5,ssrq:place023255,möglich,name
 qsg-p73111eec,ssrq-place006136,qsg:p73111eec,ssrq:place006136,möglich,name
 qsg-p73111eec,ssrq-place006137,qsg:p73111eec,ssrq:place006137,möglich,name
@@ -16478,7 +16465,6 @@ qsg-pd51f39ac,ssrq-place5013004,qsg:pd51f39ac,ssrq:place5013004,möglich,name
 qsg-pd51f39ac,turm-gg25-5938,qsg:pd51f39ac,turm:gg25-5938,möglich,name
 qsg-pd537b999,ssrq-place5008756,qsg:pd537b999,ssrq:place5008756,möglich,name
 qsg-pd5663b5e,ssrq-place007647,qsg:pd5663b5e,ssrq:place007647,möglich,name
-qsg-pd56b3c75,turm-gg25-4172,qsg:pd56b3c75,turm:gg25-4172,wahrscheinlich,name+0.0 km
 qsg-pd5888a3d,ssrq-place022699,qsg:pd5888a3d,ssrq:place022699,möglich,name
 qsg-pd5888a3d,ssrq-place022786,qsg:pd5888a3d,ssrq:place022786,möglich,name
 qsg-pd5888a3d,ssrq-place036344,qsg:pd5888a3d,ssrq:place036344,möglich,name
@@ -17097,7 +17083,6 @@ qsg-pef3aa5d1,ssrq-place016934,qsg:pef3aa5d1,ssrq:place016934,möglich,name
 qsg-pef790e8c,ssrq-loc012798,kf:loc012798,qsg:pef790e8c,möglich,name
 qsg-pef8c5598,ssrq-place5006590,qsg:pef8c5598,ssrq:place5006590,möglich,name
 qsg-pefb70e31,thun-pl-ea322eb3,qsg:pefb70e31,thun:pl-ea322eb3,möglich,name
-qsg-pefb70e31,turm-gazetteer-Ort Wengen (BE) - Lauterbrunnen,qsg:pefb70e31,turm:gazetteer-Ort Wengen (BE) - Lauterbrunnen,möglich,name
 qsg-pefe7d3df,ssrq-place020201,qsg:pefe7d3df,ssrq:place020201,möglich,name
 qsg-pefee3bb9,ssrq-place003810,qsg:pefee3bb9,ssrq:place003810,möglich,name
 qsg-peff8083f,turm-gazetteer-Ort Marschlins (GR) - Landquart,qsg:peff8083f,turm:gazetteer-Ort Marschlins (GR) - Landquart,möglich,name
@@ -18289,7 +18274,6 @@ ssrq-loc013989,ssrq-place004298,kf:loc013989,ssrq:place004298,möglich,name
 ssrq-loc013989,ssrq-place5009310,kf:loc013989,ssrq:place5009310,möglich,name
 ssrq-loc013989,turm-gazetteer-Ort Boll (BE) - Vechigen,kf:loc013989,turm:gazetteer-Ort Boll (BE) - Vechigen,möglich,name
 ssrq-loc014011,ssrq-place011125,kf:loc014011,ssrq:place011125,möglich,name
-ssrq-loc014011,turm-gazetteer-Ort Gütsch (BE) - Wald (BE),kf:loc014011,turm:gazetteer-Ort Gütsch (BE) - Wald (BE),möglich,name
 ssrq-loc014014,ssrq-place012397,kf:loc014014,ssrq:place012397,möglich,name
 ssrq-loc014023,ssrq-place010082,kf:loc014023,ssrq:place010082,möglich,name
 ssrq-loc014025,ssrq-place003998,kf:loc014025,ssrq:place003998,möglich,name
@@ -18334,6 +18318,7 @@ ssrq-loc016285,ssrq-place000706,sg:stadtasg-places-195,ssrq:place000706,wahrsche
 ssrq-place000015,wikidata-Q62158,qsg:pe5aac6fa,ssrq:place000015,möglich,name
 ssrq-place000016,wikidata-Q62158,qsg:pe5aac6fa,ssrq:place000016,möglich,name
 ssrq-place000023,wikidata-Q62158,qsg:pe5aac6fa,ssrq:place000023,möglich,name
+ssrq-place000033,turm-gg25-5401,ssrq:place000033,turm:gg25-5401,möglich,name
 ssrq-place000038,thun-pl-74655921,ssrq:place000038,thun:pl-74655921,wahrscheinlich,name+0.0 km
 ssrq-place000038,turm-gg25-4001,ssrq:place000038,turm:gg25-4001,wahrscheinlich,name+0.2 km
 ssrq-place000039,thun-pl-b80afda2,ssrq:place000039,thun:pl-b80afda2,möglich,name
@@ -18361,12 +18346,13 @@ ssrq-place000232,turm-gg25-951,ssrq:place000232,turm:gg25-951,möglich,name
 ssrq-place000303,thun-pl-7ad21dba,ssrq:place000303,thun:pl-7ad21dba,möglich,name
 ssrq-place000303,turm-gg25-4021,ssrq:place000303,turm:gg25-4021,möglich,name
 ssrq-place000329,turm-gg25-5401,ssrq:place000329,turm:gg25-5401,wahrscheinlich,name+0.4 km
+ssrq-place000359,turm-gg25-5401,ssrq:place000359,turm:gg25-5401,möglich,name
 ssrq-place000403,thun-pl-2e6a264e,ssrq:place000403,thun:pl-2e6a264e,möglich,name
 ssrq-place000403,wikidata-Q15298,qsg:p66d887e4,ssrq:place000403,möglich,name
 ssrq-place000415,turm-gg25-5422,ssrq:place000415,turm:gg25-5422,möglich,name
 ssrq-place000430,turm-gg25-402,ssrq:place000430,turm:gg25-402,wahrscheinlich,name+0.1 km
+ssrq-place000438,turm-gg25-5401,ssrq:place000438,turm:gg25-5401,möglich,name
 ssrq-place000448,turm-gazetteer-Ort Alfermée (BE) - Twann-Tüscherz,ssrq:place000448,turm:gazetteer-Ort Alfermée (BE) - Twann-Tüscherz,möglich,name
-ssrq-place000465,turm-gazetteer-Ort Allenberg (BE) - Oberdiessbach,ssrq:place000465,turm:gazetteer-Ort Allenberg (BE) - Oberdiessbach,möglich,name
 ssrq-place000467,turm-gazetteer-Ort Allenlüften (BE) - Mühleberg,ssrq:place000467,turm:gazetteer-Ort Allenlüften (BE) - Mühleberg,möglich,name
 ssrq-place000470,turm-gazetteer-Ort Allenwil (BE) - Schüpfen,ssrq:place000470,turm:gazetteer-Ort Allenwil (BE) - Schüpfen,möglich,name
 ssrq-place000477,wikidata-Q169276,qsg:pb7823d1e,ssrq:place000477,möglich,name
@@ -18444,6 +18430,7 @@ ssrq-place001700,turm-gazetteer-Ort Bächli (BE) - Riggisberg,ssrq:place001700,t
 ssrq-place001708,thun-pl-d76b4d0e,ssrq:place001708,thun:pl-d76b4d0e,möglich,name
 ssrq-place001727,turm-gazetteer-Ort Bachthalen (AG) - Oftringen,ssrq:place001727,turm:gazetteer-Ort Bachthalen (AG) - Oftringen,möglich,name
 ssrq-place001748,thun-pl-9f0f7746,ssrq:place001748,thun:pl-9f0f7746,wahrscheinlich,name+0.1 km
+ssrq-place001748,turm-gazetteer-Ort Bad Zurzach (AG) - Zurzach,ssrq:place001748,turm:gazetteer-Ort Bad Zurzach (AG) - Zurzach,wahrscheinlich,name+0.1 km
 ssrq-place001748,turm-gg25-4324,ssrq:place001748,turm:gg25-4324,wahrscheinlich,name+1.0 km
 ssrq-place001751,thun-pl-7ad21dba,ssrq:place001751,thun:pl-7ad21dba,wahrscheinlich,name+0.9 km
 ssrq-place001751,turm-gg25-4021,ssrq:place001751,turm:gg25-4021,wahrscheinlich,name+1.2 km
@@ -18456,7 +18443,6 @@ ssrq-place001854,thun-pl-de420fa4,ssrq:place001854,thun:pl-de420fa4,wahrscheinli
 ssrq-place001854,turm-gg25-2701,ssrq:place001854,turm:gg25-2701,wahrscheinlich,name+0.4 km
 ssrq-place001886,thun-pl-83115126,ssrq:place001886,thun:pl-83115126,möglich,name
 ssrq-place001909,thun-pl-6fee964f,ssrq:place001909,thun:pl-6fee964f,möglich,name
-ssrq-place001917,turm-gazetteer-Ort Balsingen (FR) - Wünnewil-Flamatt,ssrq:place001917,turm:gazetteer-Ort Balsingen (FR) - Wünnewil-Flamatt,möglich,name
 ssrq-place001922,thun-pl-7fec83d7,ssrq:place001922,thun:pl-7fec83d7,möglich,name
 ssrq-place001922,turm-gg25-2422,ssrq:place001922,turm:gg25-2422,möglich,name
 ssrq-place001927,wikidata-Q22699231,qsg:p9d835905,ssrq:place001927,wahrscheinlich,name+0.0 km
@@ -18481,7 +18467,6 @@ ssrq-place002199,thun-pl-3f03333d,ssrq:place002199,thun:pl-3f03333d,möglich,nam
 ssrq-place002200,thun-pl-181abccb,ssrq:place002200,thun:pl-181abccb,möglich,name
 ssrq-place002210,turm-gg25-5746,ssrq:place002210,turm:gg25-5746,wahrscheinlich,name+0.4 km
 ssrq-place002273,turm-gg25-5704,ssrq:place002273,turm:gg25-5704,wahrscheinlich,name+1.5 km
-ssrq-place002307,turm-gg25-371,ssrq:place002307,turm:gg25-371,möglich,name
 ssrq-place002316,turm-gazetteer-Ort Beitenwil (BE) - Rubigen,ssrq:place002316,turm:gazetteer-Ort Beitenwil (BE) - Rubigen,möglich,name
 ssrq-place002320,turm-gg25-2175,ssrq:place002320,turm:gg25-2175,wahrscheinlich,name+0.2 km
 ssrq-place002328,turm-gg25-2542,ssrq:place002328,turm:gg25-2542,wahrscheinlich,name+0.6 km
@@ -18541,6 +18526,7 @@ ssrq-place002799,wikidata-Q141838719,qsg:p4e793bd8,ssrq:place002799,möglich,nam
 ssrq-place002855,wikidata-Q141781517,qsg:p38932dd8,ssrq:place002855,möglich,name
 ssrq-place002877,wikidata-Q22701846,qsg:p5b07c684,ssrq:place002877,wahrscheinlich,name+0.0 km
 ssrq-place002888,wikidata-Q110618930,qsg:p2c0e0473,ssrq:place002888,möglich,name
+ssrq-place002889,turm-gg25-242,ssrq:place002889,turm:gg25-242,wahrscheinlich,name+0.3 km
 ssrq-place002890,turm-gg25-4024,ssrq:place002890,turm:gg25-4024,wahrscheinlich,name+1.8 km
 ssrq-place002906,thun-pl-e4025700,ssrq:place002906,thun:pl-e4025700,möglich,name
 ssrq-place002906,turm-gg25-4132,ssrq:place002906,turm:gg25-4132,möglich,name
@@ -18603,7 +18589,6 @@ ssrq-place004052,turm-gg25-6800,ssrq:place004052,turm:gg25-6800,wahrscheinlich,n
 ssrq-place004069,turm-gg25-491,ssrq:place004069,turm:gg25-491,wahrscheinlich,name+0.2 km
 ssrq-place004083,turm-gazetteer-Quartierteil Bubenberg (BE) - Köniz,ssrq:place004083,turm:gazetteer-Quartierteil Bubenberg (BE) - Köniz,möglich,name+5 km
 ssrq-place004085,turm-gg25-2823,ssrq:place004085,turm:gg25-2823,wahrscheinlich,name+0.7 km
-ssrq-place004094,turm-gg25-112,ssrq:place004094,turm:gg25-112,möglich,name
 ssrq-place004109,wikidata-Q110618930,qsg:p2c0e0473,ssrq:place004109,möglich,name
 ssrq-place004128,thun-pl-58c6e6dc,ssrq:place004128,thun:pl-58c6e6dc,möglich,name
 ssrq-place004158,turm-gg25-2961,ssrq:place004158,turm:gg25-2961,möglich,name
@@ -18651,9 +18636,7 @@ ssrq-place004545,turm-gg25-383,ssrq:place004545,turm:gg25-383,möglich,name
 ssrq-place004572,wikidata-Q464548,qsg:p3d6a5067,ssrq:place004572,möglich,name
 ssrq-place004579,turm-gg25-5624,ssrq:place004579,turm:gg25-5624,wahrscheinlich,name+0.3 km
 ssrq-place004580,turm-gg25-5624,ssrq:place004580,turm:gg25-5624,wahrscheinlich,name+0.3 km
-ssrq-place004584,turm-gg25-4921,ssrq:place004584,turm:gg25-4921,möglich,name
 ssrq-place004584,wikidata-Q21039476,qsg:p445033e2,ssrq:place004584,möglich,name
-ssrq-place004585,turm-gg25-4921,ssrq:place004585,turm:gg25-4921,wahrscheinlich,name+3.0 km
 ssrq-place004588,turm-gg25-325,ssrq:place004588,turm:gg25-325,wahrscheinlich,name+0.2 km
 ssrq-place004589,turm-gg25-325,ssrq:place004589,turm:gg25-325,wahrscheinlich,name+0.2 km
 ssrq-place004594,turm-gg25-382,ssrq:place004594,turm:gg25-382,wahrscheinlich,name+0.4 km
@@ -18665,8 +18648,6 @@ ssrq-place004770,turm-gg25-2580,ssrq:place004770,turm:gg25-2580,möglich,name
 ssrq-place004770,wikidata-Q141780396,qsg:p828d2a0c,ssrq:place004770,möglich,name
 ssrq-place004851,wikidata-Q217196,qsg:n73db24f4,ssrq:place004851,möglich,name
 ssrq-place004883,turm-gg25-3661,ssrq:place004883,turm:gg25-3661,wahrscheinlich,name+1.7 km
-ssrq-place004907,turm-gg25-1702,ssrq:place004907,turm:gg25-1702,möglich,name
-ssrq-place004948,turm-gg25-1702,ssrq:place004948,turm:gg25-1702,wahrscheinlich,name+2.5 km
 ssrq-place004953,thun-pl-5f0c89db,ssrq:place004953,thun:pl-5f0c89db,möglich,name
 ssrq-place004956,thun-pl-5f0c89db,ssrq:place004956,thun:pl-5f0c89db,möglich,name
 ssrq-place004960,turm-gg25-5904,ssrq:place004960,turm:gg25-5904,wahrscheinlich,name+0.8 km
@@ -18701,6 +18682,7 @@ ssrq-place005678,turm-gg25-2262,ssrq:place005678,turm:gg25-2262,möglich,name
 ssrq-place005700,turm-gg25-6619,ssrq:place005700,turm:gg25-6619,möglich,name
 ssrq-place005741,turm-gg25-5713,ssrq:place005741,turm:gg25-5713,wahrscheinlich,name+2.2 km
 ssrq-place005742,turm-gg25-2186,ssrq:place005742,turm:gg25-2186,wahrscheinlich,name+0.6 km
+ssrq-place005757,turm-gg25-2250,ssrq:place005757,turm:gg25-2250,wahrscheinlich,name+0.6 km
 ssrq-place005766,turm-gg25-434,ssrq:place005766,turm:gg25-434,möglich,name
 ssrq-place005767,turm-gg25-434,ssrq:place005767,turm:gg25-434,wahrscheinlich,name+0.8 km
 ssrq-place005816,turm-gg25-5516,ssrq:place005816,turm:gg25-5516,möglich,name
@@ -18719,6 +18701,7 @@ ssrq-place006019,thun-pl-c1a2a723,ssrq:place006019,thun:pl-c1a2a723,wahrscheinli
 ssrq-place006019,turm-gg25-3901,ssrq:place006019,turm:gg25-3901,wahrscheinlich,name+2.4 km
 ssrq-place006149,turm-gazetteer-Ort Dampfwil (BE) - Seedorf (BE),ssrq:place006149,turm:gazetteer-Ort Dampfwil (BE) - Seedorf (BE),möglich,name
 ssrq-place006153,wikidata-Q141781214,qsg:pbdedfb73,ssrq:place006153,wahrscheinlich,name+0.0 km
+ssrq-place006181,turm-gg25-575,ssrq:place006181,turm:gg25-575,möglich,name
 ssrq-place006187,turm-gg25-761,ssrq:place006187,turm:gg25-761,möglich,name
 ssrq-place006188,turm-gg25-761,ssrq:place006188,turm:gg25-761,wahrscheinlich,name+1.4 km
 ssrq-place006332,wikidata-Q1183296,qsg:p823bc97b,ssrq:place006332,wahrscheinlich,name+0.0 km
@@ -18765,6 +18748,7 @@ ssrq-place007084,thun-pl-58c6e6dc,ssrq:place007084,thun:pl-58c6e6dc,möglich,nam
 ssrq-place007085,thun-pl-58c6e6dc,ssrq:place007085,thun:pl-58c6e6dc,möglich,name
 ssrq-place007088,wikidata-Q141852243,qsg:p7e20fd0a,ssrq:place007088,möglich,name
 ssrq-place007089,turm-gg25-192,ssrq:place007089,turm:gg25-192,möglich,name
+ssrq-place007089,turm-gg25-242,ssrq:place007089,turm:gg25-242,möglich,name
 ssrq-place007090,turm-gg25-192,ssrq:place007090,turm:gg25-192,möglich,name
 ssrq-place007097,turm-gg25-192,ssrq:place007097,turm:gg25-192,möglich,name
 ssrq-place007103,turm-gg25-192,ssrq:place007103,turm:gg25-192,möglich,name
@@ -18777,6 +18761,7 @@ ssrq-place007132,turm-gg25-901,ssrq:place007132,turm:gg25-901,möglich,name
 ssrq-place007165,wikidata-Q141833312,qsg:p8456a35d,ssrq:place007165,möglich,name
 ssrq-place007175,turm-gg25-55,ssrq:place007175,turm:gg25-55,möglich,name
 ssrq-place007242,turm-gg25-3,ssrq:place007242,turm:gg25-3,möglich,name
+ssrq-place007266,turm-gg25-242,ssrq:place007266,turm:gg25-242,möglich,name
 ssrq-place007293,turm-gg25-243,ssrq:place007293,turm:gg25-243,wahrscheinlich,name+1.2 km
 ssrq-place007306,thun-pl-64053e7e,ssrq:place007306,thun:pl-64053e7e,möglich,name
 ssrq-place007384,turm-gg25-294,ssrq:place007384,turm:gg25-294,möglich,name
@@ -18784,7 +18769,6 @@ ssrq-place007386,turm-gg25-294,ssrq:place007386,turm:gg25-294,möglich,name
 ssrq-place007397,wikidata-Q844979,qsg:pbd93f5d7,ssrq:place007397,möglich,name
 ssrq-place007420,thun-pl-2e3b5e00,ssrq:place007420,thun:pl-2e3b5e00,möglich,name
 ssrq-place007429,thun-pl-8bd76b97,ssrq:place007429,thun:pl-8bd76b97,möglich,name
-ssrq-place007447,turm-gg25-1024,ssrq:place007447,turm:gg25-1024,wahrscheinlich,name+1.3 km
 ssrq-place007472,thun-pl-6ebacf25,ssrq:place007472,thun:pl-6ebacf25,wahrscheinlich,name+0.0 km
 ssrq-place007508,turm-gg25-4305,ssrq:place007508,turm:gg25-4305,wahrscheinlich,name+0.7 km
 ssrq-place007559,turm-gazetteer-Ort Enggistein (BE) - Worb,ssrq:place007559,turm:gazetteer-Ort Enggistein (BE) - Worb,möglich,name
@@ -18943,11 +18927,9 @@ ssrq-place009958,turm-gg25-2294,ssrq:place009958,turm:gg25-2294,möglich,name
 ssrq-place009972,wikidata-Q141838719,qsg:p4e793bd8,ssrq:place009972,möglich,name
 ssrq-place010008,turm-gazetteer-Ort Gysenstein (BE) - Konolfingen,ssrq:place010008,turm:gazetteer-Ort Gysenstein (BE) - Konolfingen,wahrscheinlich,name+0.1 km
 ssrq-place010039,thun-pl-24219e94,ssrq:place010039,thun:pl-24219e94,möglich,name
-ssrq-place010039,turm-gg25-1632,ssrq:place010039,turm:gg25-1632,möglich,name
 ssrq-place010044,thun-pl-24219e94,ssrq:place010044,thun:pl-24219e94,möglich,name+6 km
 ssrq-place010044,turm-gg25-1632,ssrq:place010044,turm:gg25-1632,möglich,name+7 km
 ssrq-place010046,thun-pl-24219e94,ssrq:place010046,thun:pl-24219e94,möglich,name+6 km
-ssrq-place010046,turm-gg25-1632,ssrq:place010046,turm:gg25-1632,möglich,name+7 km
 ssrq-place010048,thun-pl-24219e94,ssrq:place010048,thun:pl-24219e94,möglich,name
 ssrq-place010048,thun-pl-399b90b2,ssrq:place010048,thun:pl-399b90b2,möglich,name
 ssrq-place010048,turm-gg25-1632,ssrq:place010048,turm:gg25-1632,möglich,name
@@ -19004,6 +18986,7 @@ ssrq-place011150,wikidata-Q99764637,sg:stadtasg-places-321,ssrq:place011150,mög
 ssrq-place011169,turm-gg25-243,ssrq:place011169,turm:gg25-243,wahrscheinlich,name+1.2 km
 ssrq-place011218,turm-gazetteer-Ort Haag (SO) - Selzach,ssrq:place011218,turm:gazetteer-Ort Haag (SO) - Selzach,möglich,name
 ssrq-place011218,wikidata-Q99764637,sg:stadtasg-places-321,ssrq:place011218,möglich,name
+ssrq-place011233,turm-gazetteer-Ort Hagen (BE) - Grossaffoltern,ssrq:place011233,turm:gazetteer-Ort Hagen (BE) - Grossaffoltern,möglich,name
 ssrq-place011249,wikidata-Q141838719,qsg:p4e793bd8,ssrq:place011249,möglich,name
 ssrq-place011339,turm-gg25-2971,ssrq:place011339,turm:gg25-2971,wahrscheinlich,name+1.5 km
 ssrq-place011358,thun-pl-3e6ff3d1,ssrq:place011358,thun:pl-3e6ff3d1,möglich,name
@@ -19017,6 +19000,7 @@ ssrq-place011527,turm-gg25-406,ssrq:place011527,turm:gg25-406,möglich,name
 ssrq-place011527,wikidata-Q56254054,qsg:p02c20a59,ssrq:place011527,möglich,name
 ssrq-place011528,thun-pl-ca63f564,ssrq:place011528,thun:pl-ca63f564,wahrscheinlich,name+0.9 km
 ssrq-place011528,turm-gg25-406,ssrq:place011528,turm:gg25-406,wahrscheinlich,name+1.8 km
+ssrq-place011541,turm-gg25-242,ssrq:place011541,turm:gg25-242,möglich,name
 ssrq-place011545,thun-pl-ee95b6a5,ssrq:place011545,thun:pl-ee95b6a5,möglich,name
 ssrq-place011545,wikidata-Q56254054,qsg:p02c20a59,ssrq:place011545,möglich,name
 ssrq-place011546,thun-pl-ca63f564,ssrq:place011546,thun:pl-ca63f564,möglich,name
@@ -19068,6 +19052,7 @@ ssrq-place012174,turm-gg25-929,ssrq:place012174,turm:gg25-929,wahrscheinlich,nam
 ssrq-place012186,wikidata-Q141838719,qsg:p4e793bd8,ssrq:place012186,möglich,name
 ssrq-place012187,turm-gg25-409,ssrq:place012187,turm:gg25-409,wahrscheinlich,name+0.7 km
 ssrq-place012253,wikidata-Q141838719,qsg:p4e793bd8,ssrq:place012253,möglich,name
+ssrq-place012273,turm-gazetteer-Ort Hirsbrunnen (BE) - Wynigen,ssrq:place012273,turm:gazetteer-Ort Hirsbrunnen (BE) - Wynigen,möglich,name
 ssrq-place012292,wikidata-Q141833312,qsg:p8456a35d,ssrq:place012292,möglich,name
 ssrq-place012413,turm-gazetteer-Ort Hochstalden (BE) - Trub,ssrq:place012413,turm:gazetteer-Ort Hochstalden (BE) - Trub,möglich,name
 ssrq-place012415,turm-gg25-608,ssrq:place012415,turm:gg25-608,möglich,name
@@ -19135,10 +19120,13 @@ ssrq-place013241,thun-pl-35c49253,ssrq:place013241,thun:pl-35c49253,möglich,nam
 ssrq-place013241,thun-pl-aa3dfef4,ssrq:place013241,thun:pl-aa3dfef4,möglich,name
 ssrq-place013241,thun-pl-df4f86ec,ssrq:place013241,thun:pl-df4f86ec,möglich,name
 ssrq-place013241,turm-gg25-6621,ssrq:place013241,turm:gg25-6621,möglich,name
+ssrq-place013257,turm-gazetteer-Ort Jerisberg (BE) - Ferenbalm,ssrq:place013257,turm:gazetteer-Ort Jerisberg (BE) - Ferenbalm,möglich,name
 ssrq-place013261,wikidata-Q1218,qsg:p85cfa1ff,ssrq:place013261,möglich,name
 ssrq-place013268,turm-gazetteer-Ort Jetzikofen (BE) - Kirchlindach,ssrq:place013268,turm:gazetteer-Ort Jetzikofen (BE) - Kirchlindach,wahrscheinlich,name+0.8 km
+ssrq-place013273,turm-gg25-5938,ssrq:place013273,turm:gg25-5938,möglich,name
 ssrq-place013276,turm-gg25-541,ssrq:place013276,turm:gg25-541,wahrscheinlich,name+0.3 km
 ssrq-place013281,turm-gg25-541,ssrq:place013281,turm:gg25-541,möglich,name
+ssrq-place013294,turm-gazetteer-Ort Lenk im Simmental (BE) - Lenk,ssrq:place013294,turm:gazetteer-Ort Lenk im Simmental (BE) - Lenk,möglich,name
 ssrq-place013333,turm-gazetteer-Quartierteil Ilfis (BE) - Langnau im Emmental,ssrq:place013333,turm:gazetteer-Quartierteil Ilfis (BE) - Langnau im Emmental,möglich,name
 ssrq-place013344,turm-gazetteer-Ort Illiswil (BE) - Wohlen bei Bern,ssrq:place013344,turm:gazetteer-Ort Illiswil (BE) - Wohlen bei Bern,möglich,name
 ssrq-place013367,wikidata-Q141787570,qsg:pd82b1ff8,ssrq:place013367,wahrscheinlich,name+0.0 km
@@ -19151,7 +19139,6 @@ ssrq-place013567,thun-pl-faba9439,ssrq:place013567,thun:pl-faba9439,möglich,nam
 ssrq-place013573,turm-gazetteer-Quartier Inselspital (BE) - Bern,ssrq:place013573,turm:gazetteer-Quartier Inselspital (BE) - Bern,möglich,name
 ssrq-place013589,thun-pl-8069da94,ssrq:place013589,thun:pl-8069da94,wahrscheinlich,name+0.0 km
 ssrq-place013589,thun-pl-b2f12799,ssrq:place013589,thun:pl-b2f12799,möglich,name
-ssrq-place013589,turm-gg25-581,ssrq:place013589,turm:gg25-581,wahrscheinlich,name+1.1 km
 ssrq-place013706,turm-gg25-739,ssrq:place013706,turm:gg25-739,wahrscheinlich,name+0.2 km
 ssrq-place013732,thun-pl-faba9439,ssrq:place013732,thun:pl-faba9439,möglich,name
 ssrq-place013751,wikidata-Q141781467,qsg:p833816e7,ssrq:place013751,möglich,name
@@ -19233,7 +19220,6 @@ ssrq-place014924,thun-pl-60c105b6,ssrq:place014924,thun:pl-60c105b6,wahrscheinli
 ssrq-place014924,turm-gg25-414,ssrq:place014924,turm:gg25-414,wahrscheinlich,name+0.3 km
 ssrq-place014951,wikidata-Q897235,qsg:p54be705c,ssrq:place014951,möglich,name
 ssrq-place014958,wikidata-Q816607,qsg:p5dd017cd,ssrq:place014958,möglich,name
-ssrq-place015026,turm-gazetteer-Quartierteil Kritz (BE) - Hofstetten bei Brienz,ssrq:place015026,turm:gazetteer-Quartierteil Kritz (BE) - Hofstetten bei Brienz,möglich,name
 ssrq-place015026,wikidata-Q816607,qsg:p5dd017cd,ssrq:place015026,möglich,name
 ssrq-place015043,turm-gazetteer-Ort Kröschenbrunnen (BE) - Trub,ssrq:place015043,turm:gazetteer-Ort Kröschenbrunnen (BE) - Trub,möglich,name
 ssrq-place015052,wikidata-Q56273291,qsg:pc157509b,ssrq:place015052,möglich,name
@@ -19287,7 +19273,6 @@ ssrq-place015847,thun-pl-a573b540,ssrq:place015847,thun:pl-a573b540,möglich,nam
 ssrq-place015926,thun-pl-2b10b77d,ssrq:place015926,thun:pl-2b10b77d,wahrscheinlich,name+0.0 km
 ssrq-place015926,turm-gg25-585,ssrq:place015926,turm:gg25-585,wahrscheinlich,name+1.4 km
 ssrq-place015934,turm-gg25-5407,ssrq:place015934,turm:gg25-5407,möglich,name
-ssrq-place015964,turm-gazetteer-Quartierteil Lengg (BE) - Diemtigen,ssrq:place015964,turm:gazetteer-Quartierteil Lengg (BE) - Diemtigen,möglich,name
 ssrq-place015970,turm-gg25-387,ssrq:place015970,turm:gg25-387,wahrscheinlich,name+0.3 km
 ssrq-place015976,turm-gg25-4683,ssrq:place015976,turm:gg25-4683,möglich,name
 ssrq-place015978,turm-gg25-792,ssrq:place015978,turm:gg25-792,wahrscheinlich,name+2.6 km
@@ -19336,7 +19321,6 @@ ssrq-place016736,turm-gg25-1405,ssrq:place016736,turm:gg25-1405,wahrscheinlich,n
 ssrq-place016760,turm-gazetteer-Quartierteil Lupfen (LU) - Reiden,ssrq:place016760,turm:gazetteer-Quartierteil Lupfen (LU) - Reiden,möglich,name
 ssrq-place016779,turm-gg25-497,ssrq:place016779,turm:gg25-497,wahrscheinlich,name+2.6 km
 ssrq-place016788,turm-gazetteer-Ort Lüsslingen (SO) - Lüsslingen-Nennigkofen,ssrq:place016788,turm:gazetteer-Ort Lüsslingen (SO) - Lüsslingen-Nennigkofen,wahrscheinlich,name+0.2 km
-ssrq-place016812,turm-gazetteer-Ort Luternau (LU) - Buttisholz,ssrq:place016812,turm:gazetteer-Ort Luternau (LU) - Buttisholz,wahrscheinlich,name+0.2 km
 ssrq-place016812,wikidata-Q141781439,qsg:p699ededb,ssrq:place016812,wahrscheinlich,name+0.0 km
 ssrq-place016827,turm-gazetteer-Ort Lütiwil (BE) - Arni (BE),ssrq:place016827,turm:gazetteer-Ort Lütiwil (BE) - Arni (BE),möglich,name
 ssrq-place016844,turm-gg25-5606,ssrq:place016844,turm:gg25-5606,möglich,name+5 km
@@ -19360,6 +19344,7 @@ ssrq-place017193,turm-gg25-3253,ssrq:place017193,turm:gg25-3253,möglich,name
 ssrq-place017193,wikidata-Q1892378,qsg:p042a9ee8,ssrq:place017193,möglich,name
 ssrq-place017220,wikidata-Q573239,qsg:pb98f1c7e,ssrq:place017220,wahrscheinlich,name+0.0 km
 ssrq-place017222,wikidata-Q573239,qsg:pb98f1c7e,ssrq:place017222,möglich,name
+ssrq-place017253,turm-gg25-2206,ssrq:place017253,turm:gg25-2206,möglich,name
 ssrq-place017266,thun-pl-2616e042,ssrq:place017266,thun:pl-2616e042,möglich,name
 ssrq-place017280,turm-gazetteer-Quartier Marzili (BE) - Bern,ssrq:place017280,turm:gazetteer-Quartier Marzili (BE) - Bern,möglich,name
 ssrq-place017322,turm-gazetteer-Quartier Marzili (BE) - Bern,ssrq:place017322,turm:gazetteer-Quartier Marzili (BE) - Bern,möglich,name
@@ -19375,6 +19360,7 @@ ssrq-place017517,turm-gazetteer-Quartierteil Rieden (BE) - Oberried am Brienzers
 ssrq-place017529,turm-gazetteer-Ort Mehlsecken (LU) - Reiden,ssrq:place017529,turm:gazetteer-Ort Mehlsecken (LU) - Reiden,wahrscheinlich,name+1.7 km
 ssrq-place017541,turm-gg25-307,ssrq:place017541,turm:gg25-307,wahrscheinlich,name+0.9 km
 ssrq-place017546,turm-gg25-156,ssrq:place017546,turm:gg25-156,wahrscheinlich,name+1.3 km
+ssrq-place017556,turm-gg25-390,ssrq:place017556,turm:gg25-390,wahrscheinlich,name+0.5 km
 ssrq-place017562,turm-gg25-6630,ssrq:place017562,turm:gg25-6630,wahrscheinlich,name+0.2 km
 ssrq-place017590,turm-gg25-333,ssrq:place017590,turm:gg25-333,wahrscheinlich,name+0.7 km
 ssrq-place017620,thun-pl-97cd580e,ssrq:place017620,thun:pl-97cd580e,wahrscheinlich,name+0.0 km
@@ -19450,6 +19436,7 @@ ssrq-place018455,thun-pl-39a23f13,ssrq:place018455,thun:pl-39a23f13,möglich,nam
 ssrq-place018455,turm-gazetteer-Quartierteil Müli (FR) - Plaffeien,ssrq:place018455,turm:gazetteer-Quartierteil Müli (FR) - Plaffeien,möglich,name
 ssrq-place018480,thun-pl-66a24d13,ssrq:place018480,thun:pl-66a24d13,möglich,name
 ssrq-place018484,thun-pl-66a24d13,ssrq:place018484,thun:pl-66a24d13,möglich,name
+ssrq-place018491,turm-gazetteer-Ort Mülital (BE) - Aarberg,ssrq:place018491,turm:gazetteer-Ort Mülital (BE) - Aarberg,möglich,name
 ssrq-place018531,turm-gazetteer-Quartierteil Mullen (BE) - Tschugg,ssrq:place018531,turm:gazetteer-Quartierteil Mullen (BE) - Tschugg,möglich,name
 ssrq-place018531,wikidata-Q529127,qsg:p144c2e27,ssrq:place018531,möglich,name
 ssrq-place018572,turm-gazetteer-Quartierteil Mumenthal (BE) - Aarwangen,ssrq:place018572,turm:gazetteer-Quartierteil Mumenthal (BE) - Aarwangen,möglich,name
@@ -19527,10 +19514,12 @@ ssrq-place019622,turm-gazetteer-Ort Nüchtern (BE) - Affoltern im Emmental,ssrq:
 ssrq-place019649,wikidata-Q141709964,qsg:pf9141344,ssrq:place019649,wahrscheinlich,name+0.0 km
 ssrq-place019658,thun-pl-051ea4e3,ssrq:place019658,thun:pl-051ea4e3,wahrscheinlich,name+0.6 km
 ssrq-place019658,wikidata-Q169276,qsg:pb7823d1e,ssrq:place019658,möglich,name
+ssrq-place019666,turm-gg25-5724,ssrq:place019666,turm:gg25-5724,möglich,name
 ssrq-place019669,wikidata-Q141781819,qsg:p63755c99,ssrq:place019669,möglich,name
 ssrq-place019694,thun-pl-229a1836,ssrq:place019694,thun:pl-229a1836,möglich,name
 ssrq-place019694,turm-gg25-6458,ssrq:place019694,turm:gg25-6458,möglich,name
 ssrq-place019694,wikidata-Q509783,qsg:pc3d1d0e8,ssrq:place019694,möglich,name
+ssrq-place019701,turm-gg25-242,ssrq:place019701,turm:gg25-242,wahrscheinlich,name+0.3 km
 ssrq-place019706,turm-gg25-5414,ssrq:place019706,turm:gg25-5414,möglich,name
 ssrq-place019706,turm-gg25-723,ssrq:place019706,turm:gg25-723,möglich,name
 ssrq-place019716,wikidata-Q700907,qsg:pa1fbb686,ssrq:place019716,wahrscheinlich,name+0.0 km
@@ -19574,7 +19563,7 @@ ssrq-place020082,turm-gazetteer-Quartierteil Oberstein (BE) - Meiringen,ssrq:pla
 ssrq-place020103,thun-pl-ca31c665,ssrq:place020103,thun:pl-ca31c665,wahrscheinlich,name+0.0 km
 ssrq-place020103,turm-gg25-992,ssrq:place020103,turm:gg25-992,wahrscheinlich,name+0.9 km
 ssrq-place020108,thun-pl-74a487a1,ssrq:place020108,thun:pl-74a487a1,möglich,name
-ssrq-place020108,wikidata-Q140910280,qsg:p5836905e,ssrq:place020108,möglich,name
+ssrq-place020108,wikidata-Q140910280,qsg:pb467ca6e,ssrq:place020108,möglich,name
 ssrq-place020164,thun-pl-7ca70a9f,ssrq:place020164,thun:pl-7ca70a9f,möglich,name
 ssrq-place020183,turm-gg25-4280,ssrq:place020183,turm:gg25-4280,wahrscheinlich,name+1.1 km
 ssrq-place020231,turm-gg25-5409,ssrq:place020231,turm:gg25-5409,wahrscheinlich,name+3.0 km
@@ -19665,8 +19654,10 @@ ssrq-place022699,wikidata-Q141798196,qsg:p2b94492f,ssrq:place022699,möglich,nam
 ssrq-place022714,turm-gazetteer-Ort Riedbach (BE) - Bern,ssrq:place022714,turm:gazetteer-Ort Riedbach (BE) - Bern,möglich,name
 ssrq-place022733,turm-gazetteer-Ort Riederen (AG) - Gontenschwil,ssrq:place022733,turm:gazetteer-Ort Riederen (AG) - Gontenschwil,möglich,name
 ssrq-place022739,turm-gazetteer-Ort Riederen (AG) - Gontenschwil,ssrq:place022739,turm:gazetteer-Ort Riederen (AG) - Gontenschwil,möglich,name
+ssrq-place022754,turm-gg25-242,ssrq:place022754,turm:gg25-242,möglich,name
 ssrq-place022754,turm-gg25-3,ssrq:place022754,turm:gg25-3,möglich,name
 ssrq-place022755,turm-gg25-243,ssrq:place022755,turm:gg25-243,möglich,name
+ssrq-place022773,turm-gg25-242,ssrq:place022773,turm:gg25-242,möglich,name
 ssrq-place022773,turm-gg25-243,ssrq:place022773,turm:gg25-243,möglich,name
 ssrq-place022781,thun-pl-fb2034b4,ssrq:place022781,thun:pl-fb2034b4,wahrscheinlich,name+1.8 km
 ssrq-place022786,wikidata-Q141798196,qsg:p2b94492f,ssrq:place022786,möglich,name
@@ -19712,7 +19703,6 @@ ssrq-place023614,turm-gazetteer-Ort Rüegsbach (BE) - Rüegsau,ssrq:place023614,
 ssrq-place023655,turm-gazetteer-Ort Rümligen (BE) - Riggisberg,ssrq:place023655,turm:gazetteer-Ort Rümligen (BE) - Riggisberg,möglich,name
 ssrq-place023655,turm-gg25-2859,ssrq:place023655,turm:gg25-2859,möglich,name
 ssrq-place023722,turm-gg25-4206,ssrq:place023722,turm:gg25-4206,wahrscheinlich,name+0.5 km
-ssrq-place023739,turm-gg25-139,ssrq:place023739,turm:gg25-139,möglich,name
 ssrq-place023762,turm-gg25-6621,ssrq:place023762,turm:gg25-6621,möglich,name
 ssrq-place023826,thun-pl-58f7987e,ssrq:place023826,thun:pl-58f7987e,möglich,name
 ssrq-place023826,turm-gg25-3256,ssrq:place023826,turm:gg25-3256,möglich,name
@@ -19745,7 +19735,6 @@ ssrq-place024356,thun-pl-493165e3,ssrq:place024356,thun:pl-493165e3,möglich,nam
 ssrq-place024356,turm-gg25-843,ssrq:place024356,turm:gg25-843,möglich,name
 ssrq-place024378,wikidata-Q145008,qsg:p19b772d4,ssrq:place024378,wahrscheinlich,name+0.0 km
 ssrq-place024382,thun-pl-8c7eaf27,ssrq:place024382,thun:pl-8c7eaf27,möglich,name
-ssrq-place024478,turm-gg25-3296,ssrq:place024478,turm:gg25-3296,wahrscheinlich,name+1.0 km
 ssrq-place024486,thun-pl-493165e3,ssrq:place024486,thun:pl-493165e3,möglich,name
 ssrq-place024486,turm-gg25-843,ssrq:place024486,turm:gg25-843,möglich,name
 ssrq-place024488,thun-pl-493165e3,ssrq:place024488,thun:pl-493165e3,möglich,name
@@ -20044,7 +20033,6 @@ ssrq-place028862,wikidata-Q3138,qsg:pd26010da,ssrq:place028862,möglich,name
 ssrq-place028872,turm-gg25-2500,ssrq:place028872,turm:gg25-2500,wahrscheinlich,name+1.0 km
 ssrq-place028921,wikidata-Q678231,qsg:p6f404aac,ssrq:place028921,möglich,name
 ssrq-place028963,turm-gazetteer-Quartier Altstetten (ZH) - Zürich,ssrq:place028963,turm:gazetteer-Quartier Altstetten (ZH) - Zürich,wahrscheinlich,name+0.4 km
-ssrq-place028969,turm-gg25-3987,ssrq:place028969,turm:gg25-3987,wahrscheinlich,name+0.9 km
 ssrq-place029026,turm-gazetteer-Ort Tschachen (BE) - Oberbalm,ssrq:place029026,turm:gazetteer-Ort Tschachen (BE) - Oberbalm,möglich,name
 ssrq-place029031,turm-gazetteer-Ort Schalunen (BE) - Fraubrunnen,ssrq:place029031,turm:gazetteer-Ort Schalunen (BE) - Fraubrunnen,möglich,name
 ssrq-place029100,turm-gg25-501,ssrq:place029100,turm:gg25-501,wahrscheinlich,name+0.0 km
@@ -20090,7 +20078,7 @@ ssrq-place029664,wikidata-Q141838719,qsg:p4e793bd8,ssrq:place029664,möglich,nam
 ssrq-place029680,turm-gazetteer-Ort Valangin (NE) - Neuchâtel,ssrq:place029680,turm:gazetteer-Ort Valangin (NE) - Neuchâtel,wahrscheinlich,name+0.5 km
 ssrq-place029685,turm-gg25-3298,ssrq:place029685,turm:gg25-3298,wahrscheinlich,name+2.5 km
 ssrq-place029686,turm-gg25-3298,ssrq:place029686,turm:gg25-3298,möglich,name
-ssrq-place029702,wikidata-Q259980,qsg:p67e0a338,ssrq:place029702,möglich,name
+ssrq-place029702,wikidata-Q259980,qsg:nb99e4fb0,ssrq:place029702,möglich,name
 ssrq-place029718,turm-gg25-626,ssrq:place029718,turm:gg25-626,wahrscheinlich,name+1.5 km
 ssrq-place029720,turm-gg25-626,ssrq:place029720,turm:gg25-626,möglich,name
 ssrq-place029756,thun-pl-638d57b3,ssrq:place029756,thun:pl-638d57b3,möglich,name
@@ -20134,10 +20122,10 @@ ssrq-place030354,turm-gg25-2601,ssrq:place030354,turm:gg25-2601,möglich,name
 ssrq-place030356,turm-gg25-1147,ssrq:place030356,turm:gg25-1147,möglich,name
 ssrq-place030439,wikidata-Q141822932,qsg:pf6ad0088,ssrq:place030439,möglich,name
 ssrq-place030552,turm-gg25-995,ssrq:place030552,turm:gg25-995,wahrscheinlich,name+0.5 km
+ssrq-place030590,turm-gazetteer-Quartierteil Weyergut (BE) - Köniz,ssrq:place030590,turm:gazetteer-Quartierteil Weyergut (BE) - Köniz,möglich,name
 ssrq-place030593,turm-gazetteer-Quartier Weyermannshaus (BE) - Bern,ssrq:place030593,turm:gazetteer-Quartier Weyermannshaus (BE) - Bern,möglich,name
 ssrq-place030610,thun-pl-6461be4f,ssrq:place030610,thun:pl-6461be4f,möglich,name
 ssrq-place030610,wikidata-Q843561,qsg:pb26ad5b0,ssrq:place030610,möglich,name
-ssrq-place030636,turm-gg25-5451,ssrq:place030636,turm:gg25-5451,möglich,name
 ssrq-place030650,turm-gazetteer-Ort Wiggen (LU) - Escholzmatt-Marbach,ssrq:place030650,turm:gazetteer-Ort Wiggen (LU) - Escholzmatt-Marbach,wahrscheinlich,name+0.1 km
 ssrq-place030763,wikidata-Q140910280,qsg:pb467ca6e,ssrq:place030763,möglich,name
 ssrq-place030766,wikidata-Q140910280,qsg:pb467ca6e,ssrq:place030766,möglich,name
@@ -20281,6 +20269,7 @@ ssrq-place032753,thun-pl-7b2902c0,ssrq:place032753,thun:pl-7b2902c0,möglich,nam
 ssrq-place032756,wikidata-Q141838719,qsg:p4e793bd8,ssrq:place032756,möglich,name
 ssrq-place032761,thun-pl-7b2902c0,ssrq:place032761,thun:pl-7b2902c0,möglich,name
 ssrq-place032773,turm-gazetteer-Ort Zimlisberg (BE) - Rapperswil (BE),ssrq:place032773,turm:gazetteer-Ort Zimlisberg (BE) - Rapperswil (BE),möglich,name
+ssrq-place032777,turm-gazetteer-Ort Zimmerberg (BE) - Oberburg,ssrq:place032777,turm:gazetteer-Ort Zimmerberg (BE) - Oberburg,möglich,name
 ssrq-place032825,thun-pl-913f09b5,ssrq:place032825,thun:pl-913f09b5,wahrscheinlich,name+0.0 km
 ssrq-place032825,turm-gg25-4289,ssrq:place032825,turm:gg25-4289,wahrscheinlich,name+0.9 km
 ssrq-place032841,turm-gg25-361,ssrq:place032841,turm:gg25-361,wahrscheinlich,name+0.6 km
@@ -20354,7 +20343,6 @@ ssrq-place033642,turm-gg25-353,ssrq:place033642,turm:gg25-353,möglich,name
 ssrq-place033677,thun-pl-44d5394f,ssrq:place033677,thun:pl-44d5394f,möglich,name+9 km
 ssrq-place033677,turm-gg25-4095,ssrq:place033677,turm:gg25-4095,möglich,name+6 km
 ssrq-place033687,turm-gg25-4193,ssrq:place033687,turm:gg25-4193,möglich,name
-ssrq-place033698,turm-gg25-112,ssrq:place033698,turm:gg25-112,wahrscheinlich,name+1.1 km
 ssrq-place033701,turm-gg25-2961,ssrq:place033701,turm:gg25-2961,möglich,name
 ssrq-place033702,turm-gg25-2961,ssrq:place033702,turm:gg25-2961,möglich,name
 ssrq-place033703,turm-gg25-2961,ssrq:place033703,turm:gg25-2961,möglich,name
@@ -20414,13 +20402,13 @@ ssrq-place034390,thun-pl-35c49253,ssrq:place034390,thun:pl-35c49253,möglich,nam
 ssrq-place034390,turm-gg25-6621,ssrq:place034390,turm:gg25-6621,möglich,name
 ssrq-place034435,turm-gg25-5428,ssrq:place034435,turm:gg25-5428,wahrscheinlich,name+1.4 km
 ssrq-place034450,thun-pl-24219e94,ssrq:place034450,thun:pl-24219e94,möglich,name+6 km
-ssrq-place034450,turm-gg25-1632,ssrq:place034450,turm:gg25-1632,möglich,name+7 km
 ssrq-place034475,thun-pl-f054b81d,ssrq:place034475,thun:pl-f054b81d,möglich,name
 ssrq-place034519,thun-pl-8ff538eb,ssrq:place034519,thun:pl-8ff538eb,möglich,name
 ssrq-place034519,turm-gg25-2546,ssrq:place034519,turm:gg25-2546,möglich,name
 ssrq-place034520,thun-pl-8ff538eb,ssrq:place034520,thun:pl-8ff538eb,möglich,name
 ssrq-place034520,turm-gg25-2546,ssrq:place034520,turm:gg25-2546,möglich,name
 ssrq-place034532,thun-pl-ffe1e88c,ssrq:place034532,thun:pl-ffe1e88c,möglich,name
+ssrq-place034651,turm-gazetteer-Ort Hagen (BE) - Grossaffoltern,ssrq:place034651,turm:gazetteer-Ort Hagen (BE) - Grossaffoltern,möglich,name
 ssrq-place034698,thun-pl-ee95b6a5,ssrq:place034698,thun:pl-ee95b6a5,möglich,name
 ssrq-place034698,wikidata-Q56254054,qsg:p02c20a59,ssrq:place034698,möglich,name
 ssrq-place034699,thun-pl-ee95b6a5,ssrq:place034699,thun:pl-ee95b6a5,möglich,name
@@ -20431,6 +20419,7 @@ ssrq-place034714,thun-pl-a7bee61b,ssrq:place034714,thun:pl-a7bee61b,möglich,nam
 ssrq-place034739,thun-pl-609cb782,ssrq:place034739,thun:pl-609cb782,möglich,name
 ssrq-place034739,thun-pl-8e11154b,ssrq:place034739,thun:pl-8e11154b,möglich,name
 ssrq-place034739,turm-gg25-928,ssrq:place034739,turm:gg25-928,möglich,name
+ssrq-place034835,turm-gazetteer-Ort Hirseren (BE) - Amsoldingen,ssrq:place034835,turm:gazetteer-Ort Hirseren (BE) - Amsoldingen,möglich,name
 ssrq-place034871,wikidata-Q109622943,qsg:p06bb3fb4,ssrq:place034871,möglich,name
 ssrq-place034879,wikidata-Q141838719,qsg:p4e793bd8,ssrq:place034879,möglich,name
 ssrq-place034910,wikidata-Q141838719,qsg:p4e793bd8,ssrq:place034910,möglich,name
@@ -20513,7 +20502,7 @@ ssrq-place035948,turm-gg25-4072,ssrq:place035948,turm:gg25-4072,möglich,name
 ssrq-place035949,turm-gg25-4072,ssrq:place035949,turm:gg25-4072,möglich,name
 ssrq-place035977,thun-pl-d04cd39c,ssrq:place035977,thun:pl-d04cd39c,möglich,name
 ssrq-place036041,thun-pl-b0011c17,ssrq:place036041,thun:pl-b0011c17,möglich,name
-ssrq-place036060,wikidata-Q140910280,qsg:p5836905e,ssrq:place036060,möglich,name+15 km
+ssrq-place036060,wikidata-Q140910280,qsg:pb467ca6e,ssrq:place036060,möglich,name+15 km
 ssrq-place036061,thun-pl-74a487a1,ssrq:place036061,thun:pl-74a487a1,möglich,name
 ssrq-place036061,wikidata-Q140910280,qsg:pb467ca6e,ssrq:place036061,möglich,name
 ssrq-place036078,turm-gg25-4280,ssrq:place036078,turm:gg25-4280,möglich,name
@@ -20590,9 +20579,6 @@ ssrq-place036900,turm-gg25-3236,ssrq:place036900,turm:gg25-3236,möglich,name
 ssrq-place036921,thun-pl-8c7eaf27,ssrq:place036921,thun:pl-8c7eaf27,möglich,name
 ssrq-place036941,wikidata-Q24037761,qsg:pc02844cb,ssrq:place036941,möglich,name
 ssrq-place036951,thun-pl-d884884a,ssrq:place036951,thun:pl-d884884a,wahrscheinlich,name+0.0 km
-ssrq-place036955,turm-gazetteer-Ort Stegen (BE) - Bern,ssrq:place036955,turm:gazetteer-Ort Stegen (BE) - Bern,möglich,name
-ssrq-place036956,turm-gazetteer-Ort Stegen (BE) - Bern,ssrq:place036956,turm:gazetteer-Ort Stegen (BE) - Bern,möglich,name
-ssrq-place036957,turm-gazetteer-Ort Stegen (BE) - Bern,ssrq:place036957,turm:gazetteer-Ort Stegen (BE) - Bern,möglich,name
 ssrq-place036957,wikidata-Q141838719,qsg:p4e793bd8,ssrq:place036957,möglich,name
 ssrq-place036961,thun-pl-3172d90a,ssrq:place036961,thun:pl-3172d90a,möglich,name
 ssrq-place036961,turm-gg25-4260,ssrq:place036961,turm:gg25-4260,möglich,name
@@ -20684,7 +20670,6 @@ ssrq-place037932,thun-pl-63d47b36,ssrq:place037932,thun:pl-63d47b36,wahrscheinli
 ssrq-place037932,turm-gg25-261,ssrq:place037932,turm:gg25-261,wahrscheinlich,name+1.1 km
 ssrq-place037963,wikidata-Q141838719,qsg:p4e793bd8,ssrq:place037963,möglich,name
 ssrq-place037979,thun-pl-86dd0986,ssrq:place037979,thun:pl-86dd0986,möglich,name
-ssrq-place037987,turm-gg25-3296,ssrq:place037987,turm:gg25-3296,möglich,name
 ssrq-place037989,thun-pl-2fcf7653,ssrq:place037989,thun:pl-2fcf7653,möglich,name
 ssrq-place037989,thun-pl-6048583b,ssrq:place037989,thun:pl-6048583b,möglich,name
 ssrq-place037989,thun-pl-7d672422,ssrq:place037989,thun:pl-7d672422,möglich,name
@@ -20697,8 +20682,6 @@ ssrq-place5000007,thun-pl-c1a2a723,ssrq:place5000007,thun:pl-c1a2a723,möglich,n
 ssrq-place5000007,turm-gg25-3901,ssrq:place5000007,turm:gg25-3901,möglich,name
 ssrq-place5000008,thun-pl-c8d4c292,ssrq:place5000008,thun:pl-c8d4c292,möglich,name
 ssrq-place5000009,thun-pl-bd7fb4c9,ssrq:place5000009,thun:pl-bd7fb4c9,möglich,name
-ssrq-place5000010,turm-gg25-3296,ssrq:place5000010,turm:gg25-3296,möglich,name
-ssrq-place5000011,turm-gg25-3296,ssrq:place5000011,turm:gg25-3296,möglich,name
 ssrq-place5000014,thun-pl-eaf14a01,ssrq:place5000014,thun:pl-eaf14a01,möglich,name
 ssrq-place5000015,wikidata-Q141781517,qsg:p38932dd8,ssrq:place5000015,möglich,name
 ssrq-place5000016,thun-pl-8c7eaf27,ssrq:place5000016,thun:pl-8c7eaf27,möglich,name
@@ -20838,7 +20821,7 @@ ssrq-place5000810,thun-pl-8c7eaf27,ssrq:place5000810,thun:pl-8c7eaf27,möglich,n
 ssrq-place5000810,turm-gg25-3203,ssrq:place5000810,turm:gg25-3203,möglich,name
 ssrq-place5000822,thun-pl-c1a2a723,ssrq:place5000822,thun:pl-c1a2a723,möglich,name
 ssrq-place5000822,turm-gg25-3901,ssrq:place5000822,turm:gg25-3901,möglich,name
-ssrq-place5000831,wikidata-Q259980,qsg:p67e0a338,ssrq:place5000831,möglich,name
+ssrq-place5000831,wikidata-Q259980,qsg:nb99e4fb0,ssrq:place5000831,möglich,name
 ssrq-place5000833,thun-pl-e966b03b,ssrq:place5000833,thun:pl-e966b03b,möglich,name
 ssrq-place5000840,thun-pl-e4025700,ssrq:place5000840,thun:pl-e4025700,möglich,name
 ssrq-place5000840,wikidata-Q140910280,qsg:pb467ca6e,ssrq:place5000840,möglich,name
@@ -20851,11 +20834,10 @@ ssrq-place5000915,thun-pl-a2f9ab46,ssrq:place5000915,thun:pl-a2f9ab46,möglich,n
 ssrq-place5000915,wikidata-Q501798,qsg:pf30e271b,ssrq:place5000915,möglich,name
 ssrq-place5000916,thun-pl-2a96136c,ssrq:place5000916,thun:pl-2a96136c,möglich,name
 ssrq-place5000916,thun-pl-e2f89d67,ssrq:place5000916,thun:pl-e2f89d67,möglich,name
-ssrq-place5000916,wikidata-Q11812551,qsg:n6748958f,ssrq:place5000916,möglich,name
+ssrq-place5000916,wikidata-Q11812551,qsg:n071a6366,ssrq:place5000916,möglich,name
 ssrq-place5000923,thun-pl-c8d4c292,ssrq:place5000923,thun:pl-c8d4c292,möglich,name
 ssrq-place5000924,thun-pl-c8d4c292,ssrq:place5000924,thun:pl-c8d4c292,möglich,name
 ssrq-place5000925,thun-pl-ee63361e,ssrq:place5000925,thun:pl-ee63361e,möglich,name
-ssrq-place5000925,turm-gg25-3296,ssrq:place5000925,turm:gg25-3296,möglich,name
 ssrq-place5000939,thun-pl-143f8d24,ssrq:place5000939,thun:pl-143f8d24,möglich,name
 ssrq-place5000954,turm-gg25-4080,ssrq:place5000954,turm:gg25-4080,möglich,name
 ssrq-place5000956,thun-pl-3ef296e8,ssrq:place5000956,thun:pl-3ef296e8,möglich,name
@@ -20942,8 +20924,6 @@ ssrq-place5006035,turm-gg25-4003,ssrq:place5006035,turm:gg25-4003,möglich,name
 ssrq-place5006039,thun-pl-24219e94,ssrq:place5006039,thun:pl-24219e94,möglich,name
 ssrq-place5006039,turm-gg25-1632,ssrq:place5006039,turm:gg25-1632,möglich,name
 ssrq-place5006039,turm-gg25-4003,ssrq:place5006039,turm:gg25-4003,möglich,name
-ssrq-place5006060,turm-gg25-1341,ssrq:place5006060,turm:gg25-1341,wahrscheinlich,name+2.3 km
-ssrq-place5006061,turm-gg25-1341,ssrq:place5006061,turm:gg25-1341,möglich,name
 ssrq-place5006078,turm-gg25-6292,ssrq:place5006078,turm:gg25-6292,möglich,name
 ssrq-place5006081,thun-pl-505ce844,ssrq:place5006081,thun:pl-505ce844,möglich,name
 ssrq-place5006081,turm-gg25-770,ssrq:place5006081,turm:gg25-770,möglich,name
@@ -21006,6 +20986,7 @@ ssrq-place5007606,turm-gazetteer-Ort Cheyres (FR) - Cheyres-Châbles,ssrq:place5
 ssrq-place5007609,turm-gg25-2054,ssrq:place5007609,turm:gg25-2054,möglich,name
 ssrq-place5007610,turm-gg25-5822,ssrq:place5007610,turm:gg25-5822,möglich,name
 ssrq-place5007618,turm-gg25-5938,ssrq:place5007618,turm:gg25-5938,möglich,name
+ssrq-place5007624,turm-gg25-2250,ssrq:place5007624,turm:gg25-2250,wahrscheinlich,name+0.6 km
 ssrq-place5007626,turm-gg25-2294,ssrq:place5007626,turm:gg25-2294,wahrscheinlich,name+1.6 km
 ssrq-place5007630,turm-gg25-2306,ssrq:place5007630,turm:gg25-2306,wahrscheinlich,name+2.5 km
 ssrq-place5007646,thun-pl-35c49253,ssrq:place5007646,thun:pl-35c49253,möglich,name
@@ -21073,6 +21054,7 @@ ssrq-place5007923,turm-gazetteer-Ort Wallenbuch (FR) - Gurmels,ssrq:place5007923
 ssrq-place5007924,turm-gazetteer-Ort Ulmiz (FR) - Gurmels,ssrq:place5007924,turm:gazetteer-Ort Ulmiz (FR) - Gurmels,wahrscheinlich,name+0.0 km
 ssrq-place5007928,turm-gg25-2226,ssrq:place5007928,turm:gg25-2226,wahrscheinlich,name+1.6 km
 ssrq-place5007949,turm-gg25-5606,ssrq:place5007949,turm:gg25-5606,möglich,name
+ssrq-place5007953,turm-gazetteer-Ort Donatyre (VD) - Avenches,ssrq:place5007953,turm:gazetteer-Ort Donatyre (VD) - Avenches,wahrscheinlich,name+1.0 km
 ssrq-place5007957,turm-gg25-5821,ssrq:place5007957,turm:gg25-5821,wahrscheinlich,name+0.1 km
 ssrq-place5007961,turm-gg25-669,ssrq:place5007961,turm:gg25-669,möglich,name+11 km
 ssrq-place5007974,wikidata-Q56273292,qsg:pab6869b5,ssrq:place5007974,möglich,name
@@ -21089,6 +21071,7 @@ ssrq-place5008005,turm-gg25-5561,ssrq:place5008005,turm:gg25-5561,möglich,name
 ssrq-place5008011,turm-gg25-2097,ssrq:place5008011,turm:gg25-2097,möglich,name
 ssrq-place5008023,turm-gg25-5890,ssrq:place5008023,turm:gg25-5890,möglich,name+8 km
 ssrq-place5008024,turm-gg25-2546,ssrq:place5008024,turm:gg25-2546,möglich,name
+ssrq-place5008034,turm-gg25-2206,ssrq:place5008034,turm:gg25-2206,wahrscheinlich,name+1.6 km
 ssrq-place5008045,wikidata-Q141782620,qsg:p2ed33ac2,ssrq:place5008045,wahrscheinlich,name+0.0 km
 ssrq-place5008048,turm-gg25-2129,ssrq:place5008048,turm:gg25-2129,möglich,name
 ssrq-place5008049,turm-gg25-2129,ssrq:place5008049,turm:gg25-2129,wahrscheinlich,name+2.4 km
@@ -21110,8 +21093,8 @@ ssrq-place5008181,turm-gazetteer-Ort Blonay (VD) - Blonay - Saint-Légier,ssrq:p
 ssrq-place5008182,turm-gg25-5477,ssrq:place5008182,turm:gg25-5477,wahrscheinlich,name+1.2 km
 ssrq-place5008184,turm-gg25-5724,ssrq:place5008184,turm:gg25-5724,möglich,name
 ssrq-place5008185,turm-gg25-5401,ssrq:place5008185,turm:gg25-5401,möglich,name
-ssrq-place5008190,turm-gazetteer-Quartierteil Copet (VD) - Vevey,ssrq:place5008190,turm:gazetteer-Quartierteil Copet (VD) - Vevey,möglich,name
 ssrq-place5008190,turm-gg25-5712,ssrq:place5008190,turm:gg25-5712,möglich,name
+ssrq-place5008191,turm-gg25-5401,ssrq:place5008191,turm:gg25-5401,möglich,name
 ssrq-place5008199,thun-pl-fb2034b4,ssrq:place5008199,thun:pl-fb2034b4,möglich,name
 ssrq-place5008209,thun-pl-8193d621,ssrq:place5008209,thun:pl-8193d621,möglich,name
 ssrq-place5008218,thun-pl-dad64cc6,ssrq:place5008218,thun:pl-dad64cc6,möglich,name
@@ -21163,8 +21146,6 @@ ssrq-place5008646,turm-gg25-2029,ssrq:place5008646,turm:gg25-2029,möglich,name
 ssrq-place5008648,thun-pl-ffe1e88c,ssrq:place5008648,thun:pl-ffe1e88c,wahrscheinlich,name+2.7 km
 ssrq-place5008648,turm-gg25-195,ssrq:place5008648,turm:gg25-195,wahrscheinlich,name+0.9 km
 ssrq-place5008650,turm-gg25-195,ssrq:place5008650,turm:gg25-195,möglich,name
-ssrq-place5008653,turm-gg25-112,ssrq:place5008653,turm:gg25-112,wahrscheinlich,name+1.1 km
-ssrq-place5008654,turm-gg25-112,ssrq:place5008654,turm:gg25-112,möglich,name
 ssrq-place5008655,wikidata-Q148123,qsg:p0aef74b6,ssrq:place5008655,möglich,name
 ssrq-place5008656,wikidata-Q148123,qsg:p0aef74b6,ssrq:place5008656,möglich,name
 ssrq-place5008661,thun-pl-4c942095,ssrq:place5008661,thun:pl-4c942095,möglich,name
@@ -21180,7 +21161,6 @@ ssrq-place5008708,turm-gg25-153,ssrq:place5008708,turm:gg25-153,wahrscheinlich,n
 ssrq-place5008711,thun-pl-e5c97b79,ssrq:place5008711,thun:pl-e5c97b79,möglich,name
 ssrq-place5008711,turm-gg25-1331,ssrq:place5008711,turm:gg25-1331,möglich,name
 ssrq-place5008711,turm-gg25-154,ssrq:place5008711,turm:gg25-154,möglich,name
-ssrq-place5008713,turm-gg25-139,ssrq:place5008713,turm:gg25-139,wahrscheinlich,name+0.6 km
 ssrq-place5008718,thun-pl-ffe1e88c,ssrq:place5008718,thun:pl-ffe1e88c,möglich,name
 ssrq-place5008719,thun-pl-ffe1e88c,ssrq:place5008719,thun:pl-ffe1e88c,möglich,name
 ssrq-place5008723,turm-gg25-192,ssrq:place5008723,turm:gg25-192,möglich,name
@@ -21200,6 +21180,7 @@ ssrq-place5008816,wikidata-Q22701850,qsg:p10095bff,ssrq:place5008816,wahrscheinl
 ssrq-place5008817,wikidata-Q7877470,qsg:pc937abd2,ssrq:place5008817,wahrscheinlich,name+0.0 km
 ssrq-place5008821,turm-gazetteer-Ort Brent (VD) - Montreux,ssrq:place5008821,turm:gazetteer-Ort Brent (VD) - Montreux,möglich,name
 ssrq-place5008827,turm-gg25-2787,ssrq:place5008827,turm:gg25-2787,möglich,name
+ssrq-place5008839,turm-gazetteer-Ort Mülital (BE) - Aarberg,ssrq:place5008839,turm:gazetteer-Ort Mülital (BE) - Aarberg,möglich,name
 ssrq-place5008840,thun-pl-e4025700,ssrq:place5008840,thun:pl-e4025700,möglich,name
 ssrq-place5008840,wikidata-Q140910280,qsg:pb467ca6e,ssrq:place5008840,möglich,name
 ssrq-place5008843,turm-gazetteer-Ort Jungholz (LU) - Menznau,ssrq:place5008843,turm:gazetteer-Ort Jungholz (LU) - Menznau,möglich,name
@@ -21229,8 +21210,9 @@ ssrq-place5008897,turm-gg25-4081,ssrq:place5008897,turm:gg25-4081,möglich,name
 ssrq-place5008897,wikidata-Q141780343,qsg:p56c08841,ssrq:place5008897,möglich,name
 ssrq-place5008959,wikidata-Q141781517,qsg:p38932dd8,ssrq:place5008959,möglich,name
 ssrq-place5008997,thun-pl-0968286e,ssrq:place5008997,thun:pl-0968286e,möglich,name
-ssrq-place5009005,turm-gazetteer-Quartierteil Copet (VD) - Vevey,ssrq:place5009005,turm:gazetteer-Quartierteil Copet (VD) - Vevey,möglich,name
 ssrq-place5009005,turm-gg25-5712,ssrq:place5009005,turm:gg25-5712,möglich,name
+ssrq-place5009052,turm-gg25-5905,ssrq:place5009052,turm:gg25-5905,wahrscheinlich,name+0.3 km
+ssrq-place5009053,turm-gg25-5905,ssrq:place5009053,turm:gg25-5905,möglich,name
 ssrq-place5009065,turm-gg25-5568,ssrq:place5009065,turm:gg25-5568,möglich,name
 ssrq-place5009096,thun-pl-eaf14a01,ssrq:place5009096,thun:pl-eaf14a01,möglich,name
 ssrq-place5009131,turm-gg25-6217,ssrq:place5009131,turm:gg25-6217,möglich,name
@@ -21249,6 +21231,7 @@ ssrq-place5009768,turm-gazetteer-Quartier Höngg (ZH) - Zürich,ssrq:place500976
 ssrq-place5009823,turm-gazetteer-Ort Lentigny (FR) - La Brillaz,ssrq:place5009823,turm:gazetteer-Ort Lentigny (FR) - La Brillaz,wahrscheinlich,name+0.2 km
 ssrq-place5009828,turm-gazetteer-Quartier Altstetten (ZH) - Zürich,ssrq:place5009828,turm:gazetteer-Quartier Altstetten (ZH) - Zürich,möglich,name
 ssrq-place5009828,turm-gg25-3251,ssrq:place5009828,turm:gg25-3251,möglich,name
+ssrq-place5009829,turm-gg25-242,ssrq:place5009829,turm:gg25-242,möglich,name
 ssrq-place5009829,turm-gg25-4024,ssrq:place5009829,turm:gg25-4024,möglich,name
 ssrq-place5009830,turm-gg25-3,ssrq:place5009830,turm:gg25-3,möglich,name
 ssrq-place5009831,turm-gg25-53,ssrq:place5009831,turm:gg25-53,möglich,name
@@ -21268,7 +21251,6 @@ ssrq-place5010284,thun-pl-65bafe7b,ssrq:place5010284,thun:pl-65bafe7b,möglich,n
 ssrq-place5010284,turm-gg25-6293,ssrq:place5010284,turm:gg25-6293,möglich,name
 ssrq-place5010320,turm-gg25-2546,ssrq:place5010320,turm:gg25-2546,möglich,name
 ssrq-place5010351,thun-pl-5f9790a9,ssrq:place5010351,thun:pl-5f9790a9,wahrscheinlich,name+0.1 km
-ssrq-place5010351,turm-gg25-131,ssrq:place5010351,turm:gg25-131,wahrscheinlich,name+0.4 km
 ssrq-place5010352,turm-gazetteer-Ort Esch (LU) - Altishofen,ssrq:place5010352,turm:gazetteer-Ort Esch (LU) - Altishofen,möglich,name
 ssrq-place5010352,wikidata-Q13696,qsg:pc66afd2d,ssrq:place5010352,möglich,name
 ssrq-place5010355,thun-pl-2e6a264e,ssrq:place5010355,thun:pl-2e6a264e,möglich,name
@@ -21278,6 +21260,7 @@ ssrq-place5010368,thun-pl-7ad21dba,ssrq:place5010368,thun:pl-7ad21dba,möglich,n
 ssrq-place5010368,turm-gg25-4021,ssrq:place5010368,turm:gg25-4021,möglich,name
 ssrq-place5010373,turm-gg25-141,ssrq:place5010373,turm:gg25-141,wahrscheinlich,name+0.9 km
 ssrq-place5010379,turm-gg25-52,ssrq:place5010379,turm:gg25-52,wahrscheinlich,name+0.4 km
+ssrq-place5010384,turm-gg25-242,ssrq:place5010384,turm:gg25-242,möglich,name
 ssrq-place5010388,thun-pl-881ff3b6,ssrq:place5010388,thun:pl-881ff3b6,möglich,name
 ssrq-place5010397,turm-gg25-53,ssrq:place5010397,turm:gg25-53,möglich,name
 ssrq-place5010398,wikidata-Q141781517,qsg:p38932dd8,ssrq:place5010398,möglich,name
@@ -21309,9 +21292,10 @@ ssrq-place5010518,thun-pl-7b2902c0,ssrq:place5010518,thun:pl-7b2902c0,möglich,n
 ssrq-place5010524,thun-pl-35c3c6ca,ssrq:place5010524,thun:pl-35c3c6ca,möglich,name
 ssrq-place5010529,thun-pl-efb9661a,ssrq:place5010529,thun:pl-efb9661a,möglich,name
 ssrq-place5010529,turm-gg25-176,ssrq:place5010529,turm:gg25-176,möglich,name
+ssrq-place5010557,turm-gazetteer-Ort Oschwand (BE) - Ochlenberg,ssrq:place5010557,turm:gazetteer-Ort Oschwand (BE) - Ochlenberg,möglich,name
 ssrq-place5010559,wikidata-Q141838719,qsg:p4e793bd8,ssrq:place5010559,möglich,name
 ssrq-place5010575,thun-pl-74a487a1,ssrq:place5010575,thun:pl-74a487a1,möglich,name
-ssrq-place5010575,wikidata-Q140910280,qsg:p5836905e,ssrq:place5010575,möglich,name
+ssrq-place5010575,wikidata-Q140910280,qsg:pb467ca6e,ssrq:place5010575,möglich,name
 ssrq-place5010604,turm-gg25-6800,ssrq:place5010604,turm:gg25-6800,wahrscheinlich,name+1.2 km
 ssrq-place5010609,turm-gg25-6136,ssrq:place5010609,turm:gg25-6136,möglich,name
 ssrq-place5010619,turm-gg25-5583,ssrq:place5010619,turm:gg25-5583,möglich,name
@@ -21339,7 +21323,6 @@ ssrq-place5010819,wikidata-Q141787459,qsg:p3c2f0a73,ssrq:place5010819,möglich,n
 ssrq-place5010819,wikidata-Q141829640,qsg:p94d3aa09,ssrq:place5010819,möglich,name
 ssrq-place5010835,turm-gg25-305,ssrq:place5010835,turm:gg25-305,möglich,name
 ssrq-place5010844,turm-gg25-2265,ssrq:place5010844,turm:gg25-2265,wahrscheinlich,name+0.3 km
-ssrq-place5010845,turm-gg25-2275,ssrq:place5010845,turm:gg25-2275,möglich,name
 ssrq-place5010848,thun-pl-e4f9e5a4,ssrq:place5010848,thun:pl-e4f9e5a4,möglich,name
 ssrq-place5010850,turm-gg25-6458,ssrq:place5010850,turm:gg25-6458,möglich,name
 ssrq-place5010866,thun-pl-ca31c665,ssrq:place5010866,thun:pl-ca31c665,möglich,name
@@ -21352,9 +21335,7 @@ ssrq-place5010892,turm-gg25-261,ssrq:place5010892,turm:gg25-261,möglich,name
 ssrq-place5010892,wikidata-Q141829863,qsg:pf2c30054,ssrq:place5010892,möglich,name
 ssrq-place5010912,turm-gg25-5539,ssrq:place5010912,turm:gg25-5539,möglich,name
 ssrq-place5010923,turm-gg25-158,ssrq:place5010923,turm:gg25-158,wahrscheinlich,name+1.1 km
-ssrq-place5010946,turm-gg25-4671,ssrq:place5010946,turm:gg25-4671,möglich,name
 ssrq-place5010962,thun-pl-4a4dd905,ssrq:place5010962,thun:pl-4a4dd905,möglich,name
-ssrq-place5010963,turm-gg25-4671,ssrq:place5010963,turm:gg25-4671,möglich,name
 ssrq-place5010971,thun-pl-b80afda2,ssrq:place5010971,thun:pl-b80afda2,möglich,name
 ssrq-place5010984,thun-pl-2e3b5e00,ssrq:place5010984,thun:pl-2e3b5e00,möglich,name
 ssrq-place5010985,thun-pl-24219e94,ssrq:place5010985,thun:pl-24219e94,möglich,name
@@ -21363,6 +21344,7 @@ ssrq-place5011098,turm-gg25-2152,ssrq:place5011098,turm:gg25-2152,möglich,name
 ssrq-place5011098,wikidata-Q22421,qsg:p61d6ddb0,ssrq:place5011098,möglich,name
 ssrq-place5011106,turm-gazetteer-Ort Chernex (VD) - Montreux,ssrq:place5011106,turm:gazetteer-Ort Chernex (VD) - Montreux,möglich,name
 ssrq-place5011112,turm-gg25-5805,ssrq:place5011112,turm:gg25-5805,möglich,name
+ssrq-place5011120,turm-gazetteer-Ortsteil Chardonney (VD) - Jorat-Menthue,ssrq:place5011120,turm:gazetteer-Ortsteil Chardonney (VD) - Jorat-Menthue,möglich,name
 ssrq-place5011138,turm-gg25-437,ssrq:place5011138,turm:gg25-437,möglich,name
 ssrq-place5011152,turm-gg25-247,ssrq:place5011152,turm:gg25-247,möglich,name
 ssrq-place5011153,turm-gg25-243,ssrq:place5011153,turm:gg25-243,möglich,name
@@ -21380,7 +21362,6 @@ ssrq-place5011244,turm-gg25-4003,ssrq:place5011244,turm:gg25-4003,möglich,name
 ssrq-place5011248,turm-gg25-92,ssrq:place5011248,turm:gg25-92,möglich,name
 ssrq-place5011250,thun-pl-e4025700,ssrq:place5011250,thun:pl-e4025700,möglich,name
 ssrq-place5011562,turm-gazetteer-Ort Furen (BE) - Meiringen,ssrq:place5011562,turm:gazetteer-Ort Furen (BE) - Meiringen,möglich,name
-ssrq-place5011567,turm-gazetteer-Ort Stegen (BE) - Bern,ssrq:place5011567,turm:gazetteer-Ort Stegen (BE) - Bern,möglich,name
 ssrq-place5011571,turm-gg25-121,ssrq:place5011571,turm:gg25-121,möglich,name
 ssrq-place5011571,wikidata-Q141781311,qsg:pd663794f,ssrq:place5011571,möglich,name
 ssrq-place5011573,thun-pl-257bce49,ssrq:place5011573,thun:pl-257bce49,möglich,name
@@ -21393,7 +21374,6 @@ ssrq-place5011728,turm-gazetteer-Ort Sottens (VD) - Jorat-Menthue,ssrq:place5011
 ssrq-place5012029,wikidata-Q22699231,qsg:p9d835905,ssrq:place5012029,möglich,name
 ssrq-place5012085,wikidata-Q141853047,qsg:pc308aa89,ssrq:place5012085,möglich,name
 ssrq-place5012088,wikidata-Q464548,qsg:p3d6a5067,ssrq:place5012088,möglich,name
-ssrq-place5012091,turm-gg25-1702,ssrq:place5012091,turm:gg25-1702,möglich,name
 ssrq-place5012105,turm-gazetteer-Ort Galmiz (FR) - Murten,ssrq:place5012105,turm:gazetteer-Ort Galmiz (FR) - Murten,möglich,name
 ssrq-place5012230,thun-pl-a77018e2,ssrq:place5012230,thun:pl-a77018e2,möglich,name
 ssrq-place5012230,wikidata-Q141798196,qsg:p2b94492f,ssrq:place5012230,möglich,name
@@ -21417,7 +21397,6 @@ ssrq-place5013008,thun-pl-7daf3c10,ssrq:place5013008,thun:pl-7daf3c10,möglich,n
 ssrq-place5013066,turm-gazetteer-Ort Esch (LU) - Altishofen,ssrq:place5013066,turm:gazetteer-Ort Esch (LU) - Altishofen,möglich,name
 ssrq-place5013066,turm-gazetteer-Ort Äsch (BE) - Trachselwald,ssrq:place5013066,turm:gazetteer-Ort Äsch (BE) - Trachselwald,möglich,name
 ssrq-place5013066,wikidata-Q13696,qsg:pc66afd2d,ssrq:place5013066,möglich,name
-ssrq-place5013090,turm-gg25-4506,ssrq:place5013090,turm:gg25-4506,möglich,name
 ssrq-place5013090,wikidata-Q83190,qsg:pa7ab0b49,ssrq:place5013090,möglich,name
 ssrq-place5013101,turm-gg25-116,ssrq:place5013101,turm:gg25-116,möglich,name
 ssrq-place5013113,wikidata-Q1524,qsg:p3041793a,ssrq:place5013113,möglich,name
@@ -21509,7 +21488,6 @@ thun-pl-58c6e6dc,turm-gg25-731,thun:pl-58c6e6dc,turm:gg25-731,wahrscheinlich,nam
 thun-pl-5903cb2b,turm-gg25-385,thun:pl-5903cb2b,turm:gg25-385,wahrscheinlich,name+0.3 km
 thun-pl-5a8c21fc,turm-gazetteer-Ort Frienisberg (BE) - Seedorf (BE),thun:pl-5a8c21fc,turm:gazetteer-Ort Frienisberg (BE) - Seedorf (BE),wahrscheinlich,name+0.1 km
 thun-pl-5d9980fc,turm-gg25-329,thun:pl-5d9980fc,turm:gg25-329,wahrscheinlich,name+1.4 km
-thun-pl-5f9790a9,turm-gg25-131,thun:pl-5f9790a9,turm:gg25-131,wahrscheinlich,name+0.4 km
 thun-pl-6048583b,turm-gg25-1372,thun:pl-6048583b,turm:gg25-1372,wahrscheinlich,name+0.6 km
 thun-pl-60645847,turm-gg25-6199,thun:pl-60645847,turm:gg25-6199,möglich,name+4 km
 thun-pl-619721e3,turm-gg25-1407,thun:pl-619721e3,turm:gg25-1407,möglich,name+5 km
@@ -21532,7 +21510,6 @@ thun-pl-7bc9f079,turm-gg25-1151,thun:pl-7bc9f079,turm:gg25-1151,wahrscheinlich,n
 thun-pl-7e9b5cb2,turm-gg25-580,thun:pl-7e9b5cb2,turm:gg25-580,wahrscheinlich,name+1.2 km
 thun-pl-7f072af9,turm-gazetteer-Ort Hauenstein (SO) - Hauenstein-Ifenthal,thun:pl-7f072af9,turm:gazetteer-Ort Hauenstein (SO) - Hauenstein-Ifenthal,möglich,name+9 km
 thun-pl-7fec83d7,turm-gg25-2422,thun:pl-7fec83d7,turm:gg25-2422,wahrscheinlich,name+1.1 km
-thun-pl-8069da94,turm-gg25-581,thun:pl-8069da94,turm:gg25-581,wahrscheinlich,name+1.1 km
 thun-pl-817550d2,turm-gg25-667,thun:pl-817550d2,turm:gg25-667,wahrscheinlich,name+1.8 km
 thun-pl-84f23769,wikidata-Q1199,qsg:n369a45fb,thun:pl-84f23769,möglich,name
 thun-pl-8b06e554,turm-gg25-404,thun:pl-8b06e554,turm:gg25-404,wahrscheinlich,name+0.7 km
@@ -21561,7 +21538,6 @@ thun-pl-a9756047,turm-gg25-866,thun:pl-a9756047,turm:gg25-866,wahrscheinlich,nam
 thun-pl-ab30280a,turm-gg25-1104,thun:pl-ab30280a,turm:gg25-1104,wahrscheinlich,name+1.2 km
 thun-pl-ac85a6e3,turm-gg25-572,thun:pl-ac85a6e3,turm:gg25-572,wahrscheinlich,name+2.2 km
 thun-pl-b109d390,turm-gg25-861,thun:pl-b109d390,turm:gg25-861,wahrscheinlich,name+1.1 km
-thun-pl-b2f12799,turm-gg25-581,thun:pl-b2f12799,turm:gg25-581,möglich,name
 thun-pl-b429b5a0,wikidata-Q141843470,qsg:nea13bb67,thun:pl-b429b5a0,möglich,name
 thun-pl-b574edb1,turm-gg25-4201,thun:pl-b574edb1,turm:gg25-4201,wahrscheinlich,name+1.0 km
 thun-pl-b90c903b,turm-gg25-921,thun:pl-b90c903b,turm:gg25-921,wahrscheinlich,name+0.4 km
@@ -21584,7 +21560,6 @@ thun-pl-e4816efc,turm-gg25-581,thun:pl-e4816efc,turm:gg25-581,wahrscheinlich,nam
 thun-pl-e4c55a30,turm-gazetteer-Ort Aetingen (SO) - Buchegg,thun:pl-e4c55a30,turm:gazetteer-Ort Aetingen (SO) - Buchegg,wahrscheinlich,name+0.0 km
 thun-pl-e5c97b79,turm-gg25-1331,thun:pl-e5c97b79,turm:gg25-1331,wahrscheinlich,name+0.7 km
 thun-pl-e8c2dc24,turm-gg25-929,thun:pl-e8c2dc24,turm:gg25-929,wahrscheinlich,name+0.2 km
-thun-pl-ea322eb3,turm-gazetteer-Ort Wengen (BE) - Lauterbrunnen,thun:pl-ea322eb3,turm:gazetteer-Ort Wengen (BE) - Lauterbrunnen,wahrscheinlich,name+0.1 km
 thun-pl-eb184c60,turm-gg25-2939,thun:pl-eb184c60,turm:gg25-2939,möglich,name+6 km
 thun-pl-ecdcf1f6,turm-gg25-954,thun:pl-ecdcf1f6,turm:gg25-954,wahrscheinlich,name+0.4 km
 thun-pl-ed2036e9,turm-gg25-948,thun:pl-ed2036e9,turm:gg25-948,wahrscheinlich,name+1.5 km
@@ -21603,6 +21578,5 @@ thun-pl-fd0f97d1,turm-gg25-904,thun:pl-fd0f97d1,turm:gg25-904,wahrscheinlich,nam
 thun-pl-fde74603,turm-gg25-908,thun:pl-fde74603,turm:gg25-908,wahrscheinlich,name+0.8 km
 turm-gazetteer-Ort Esch (LU) - Altishofen,wikidata-Q13696,qsg:pc66afd2d,turm:gazetteer-Ort Esch (LU) - Altishofen,möglich,name
 turm-gazetteer-Ort Esslingen (ZH) - Egg,wikidata-Q687918,qsg:pbd01a882,turm:gazetteer-Ort Esslingen (ZH) - Egg,wahrscheinlich,name+0.3 km
-turm-gazetteer-Ort Luternau (LU) - Buttisholz,wikidata-Q141781439,qsg:p699ededb,turm:gazetteer-Ort Luternau (LU) - Buttisholz,wahrscheinlich,name+0.2 km
 turm-gg25-121,wikidata-Q141781311,qsg:pd663794f,turm:gg25-121,möglich,name+9 km
 turm-gg25-5566,wikidata-Q101081,qsg:n17330188,turm:gg25-5566,möglich,name

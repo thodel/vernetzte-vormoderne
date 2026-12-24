@@ -85,7 +85,7 @@ Rückvermerke. Im Quellenwerk stehen die Worte der Bearbeiter kursiv; sie zähle
 | SG Missiven | Commit | `person.xml` | `place.xml` | SSRQ, histhub (über Metagrid) |
 | Thun Missiven | Commit | automatisch erzeugtes Register | ja, automatisch | nur «sicher» als Id; Rest `cands` |
 | Bullinger | Commit | `persons.xml` | `localities.xml` | GND, HLS, Bullinger `P…`; Briefe (CMIF) über die GND |
-| Berner Turmbücher | Commit | `register/personen_register.json` (automatisch, nur `match_forms`; Personen nur mit Vornamenformen fehlen); seit 24.12.2026 aus allen Einträgen, rund zwei Drittel nur aus der Namenerkennung (Name, Jahr, selten Herkunft) | `register/orte.json`: Koordinaten über die swisstopo-Suche nach dem Namen | keine; nur Kanten |
+| Berner Turmbücher | Commit | `register/personen_register.json` (automatisch, nur `match_forms`; Personen nur mit Vornamenformen fehlen); seit 24.12.2026 aus allen Einträgen, aus der Erschliessung nach der besten Lesung (Rolle, Herkunft, Beruf) und der Namenerkennung (nur Name, selten Herkunft) | `register/orte.json`: Koordinaten über die swisstopo-Suche nach dem Namen | keine; nur Kanten |
 | EA, Quellenwerk | Commit | vorerst nur Dokumente | – | – |
 | QSG, Alte Folge | Commit | `g/register.json` der Seite (ohne Verweise, Familien, Bd. 11, 12, 19) | ja, Koordinaten der verknüpften Orte | automatisch verknüpft: nur «sicher» als Id (HLS, GND, Wikidata, `per…` über Königsfelden); Rest `cands` |
 
