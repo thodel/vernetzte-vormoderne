@@ -16,8 +16,9 @@ site/data/dok/ (numbers little-endian, documents always in the order of vv.neigh
                 what the shared wording is by vv.arten (uint8, 1 + index in ARTEN, 0 = no shared wording), 3 × 0
   n/<letter>.json  persons and places of the joint index that documents name:
                 [jid, label, years, "p"/"o", number of documents, sources]
-  e/<xx>.json   {jid: [label, "p"/"o", [numbers of the documents]]}, xx = the first two hex digits of sha1(jid), as
-                on the person pages
+  e/<xx>.json   {jid: [label, "p"/"o", [numbers of the documents], distinct documents]}, xx = the first two hex digits
+                of sha1(jid), as on the person pages; distinct: the same document in several editions counts once
+                (vv.samedoc «sicher»)
   t/<n>.json    CHUNK documents each: [title, place, date, url without the common beginning, basis, [near …]]"""
 from __future__ import annotations
 
@@ -216,9 +217,28 @@ def matter(no: dict[str, int], docs: list[dict]) -> list[tuple[int, int]]:
     return out
 
 
+def one_document(no: dict[str, int]) -> list[int]:
+    """For every document the first number of its group: documents vv.samedoc calls «sicher» the same are one."""
+    head = list(range(len(no)))
+
+    def root(i: int) -> int:
+        while head[i] != i:
+            head[i] = head[head[i]]
+            i = head[i]
+        return i
+
+    if SAME.exists():
+        for r in csv.DictReader(SAME.open()):
+            if r["stufe"] == "sicher" and r["a"] in no and r["b"] in no:
+                a, b = sorted((root(no[r["a"]]), root(no[r["b"]])))
+                head[b] = a
+    return [root(i) for i in range(len(head))]
+
+
 def entities(no: dict[str, int]) -> dict:
     """Persons and places of the joint index with the documents that name them (vv.mentions) -> n/, e/."""
     named = json.loads(MENTIONS.read_text())
+    group = one_document(no)
     lists, chunks = defaultdict(list), defaultdict(dict)
     count, seen = Counter(), set()
     for kind, short in (("persons", "p"), ("places", "o")):
@@ -230,7 +250,8 @@ def entities(no: dict[str, int]) -> dict:
             if key in seen:
                 raise ValueError(f"{kind}: jid {key} twice in links/{kind}.jsonl (vv.link gives each entity its own)")
             seen.add(key)
-            chunks[hashlib.sha1(key.encode()).hexdigest()[:2]][key] = [j["label"], short, got]
+            chunks[hashlib.sha1(key.encode()).hexdigest()[:2]][key] = [j["label"], short, got,
+                                                                       len({group[i] for i in got})]
             letter = fold(j["label"])[:1]
             lists[letter if letter.isalpha() else "_"].append([key, j["label"], j.get("years"), short, len(got),
                                                                 j["sources"]])

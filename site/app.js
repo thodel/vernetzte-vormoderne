@@ -122,8 +122,9 @@ async function personPage() {
   // Nennen Register Dokumente der Dokumentkarte? (site/data/dok/e, vv/docmap.py entities)
   json(`data/dok/e/${await sha1hex2(jid)}.json`).then((e) => {
     if (!e[jid]) return;
-    const n = e[jid][2].length, el = $("#aufkarte");
-    el.innerHTML = `<a href="dokumente.html#e=${encodeURIComponent(jid)}">${n === 1 ? "Das Dokument" : `Die ${n.toLocaleString("de-CH")} Dokumente`}, ${n === 1 ? "das" : "die"} diese Person ${n === 1 ? "nennt" : "nennen"}, auf der Karte aller Dokumente</a>`;
+    const n = e[jid][2].length, eins = e[jid][3] ?? n, el = $("#aufkarte");
+    const doppelt = n - eins ? ` <span class="small">(${eins.toLocaleString("de-CH")} verschiedene: ${(n - eins).toLocaleString("de-CH")} ${n - eins === 1 ? "steht" : "stehen"} als dasselbe Dokument auch in einer anderen Edition, maschinell bestimmt)</span>` : "";
+    el.innerHTML = `<a href="dokumente.html#e=${encodeURIComponent(jid)}">${n === 1 ? "Das Dokument" : `Die ${n.toLocaleString("de-CH")} Dokumente`}, ${n === 1 ? "das" : "die"} diese Person ${n === 1 ? "nennt" : "nennen"}, auf der Karte aller Dokumente</a>${doppelt}`;
     el.hidden = false;
   }).catch(() => {});
 }

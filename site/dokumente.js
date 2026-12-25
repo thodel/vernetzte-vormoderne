@@ -402,11 +402,11 @@ async function docPage() {
     if (!jid) { nennt = genannt = null; wer.value = ""; $("#dwer").hidden = true; filtere(); setzeHash(); return; }
     const teil = await hole(`${DOK}e/${await sha1hex2(jid)}.json${V}`), e = teil[jid];
     if (!e) { $("#dwer").hidden = false; $("#dwername").textContent = "Für diesen Eintrag des Index nennt kein Register ein Dokument der Karte."; return; }
-    const [name, art, nr] = e;
+    const [name, art, nr, eins] = e;
     nennt = new Uint8Array(N); for (const i of nr) nennt[i] = 1;
     genannt = [jid, name, art]; wer.value = name;
     $("#dwer").hidden = false;
-    $("#dwername").innerHTML = `${art === "p" ? "Person" : "Ort"}: <a href="${art === "p" ? `person.html#${encodeURIComponent(jid)}` : "karte.html"}">${esc(name)}</a>, in ${num(nr.length)} Dokumenten genannt`;
+    $("#dwername").innerHTML = `${art === "p" ? "Person" : "Ort"}: <a href="${art === "p" ? `person.html#${encodeURIComponent(jid)}` : "karte.html"}">${esc(name)}</a>, in ${num(nr.length)} Dokumenten genannt${eins < nr.length ? ` (${num(eins)} verschiedene: ${num(nr.length - eins)} ${nr.length - eins === 1 ? "steht" : "stehen"} als dasselbe Dokument auch in einer anderen Edition)` : ""}`;
     filtere(); setzeHash();
   }
   function setzeHash() { if (gewaehlt < 0) history.replaceState(null, "", genannt ? `#e=${encodeURIComponent(genannt[0])}` : location.pathname + location.search); }

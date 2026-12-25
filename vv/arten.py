@@ -6,7 +6,11 @@ The edges of vv.textlinks say only that two texts share wording. The kind comes 
   Formel                        little of the match is rare (OWN, OWN_SAME), and its longest passage is short
                                 (FORMULA_WORDS): titles, dating and clauses of papal and royal charters
   gleicher Text, gleiche Zeit   `wortlaut`, dated no more than NEAR_YEARS apart, of like length: across two sources
-                                mostly the same piece, sometimes a parallel charter (docs/arten.md)
+                                mostly the same piece (docs/arten.md)
+  Parallelstück im selben Band  as «gleicher Text, gleiche Zeit», but both in the same volume of one edition (a source
+                                without volumes counts as one): a charter or letter issued alike to several parties,
+                                several engrossments, a letter and its enclosure. The editors call none of 420 such
+                                pairs the same piece, but 84 pairs in two volumes or two editions
   ganz in einem längeren Text   `wortlaut`, the shorter text not half as long as the longer one, at any date: a letter
                                 in an Abschied, an entry in an Urbar or Kopialbuch, an insert, several pieces under one
                                 number
@@ -17,7 +21,7 @@ The edges of vv.textlinks say only that two texts share wording. The kind comes 
   Datum fehlt                   one of the two has no year
 
 Only figures: the kind of every edge is computed from links/document_edges.csv and the documents when the site is built.
-Persons and places are not used yet: the joint index names the parties only for some sources."""
+Persons and places are not used: the joint index names the parties only for some sources; the volume says more."""
 from __future__ import annotations
 
 NEAR_YEARS = 1          # as vv.docmap: a year apart is the same time (old and new style, dating by the editors)
@@ -28,8 +32,14 @@ OWN_SAME = .3           # for `wortlaut` less than this (a short piece copied of
 FORMULA_WORDS = 60      # and the longest passage shorter than this many words
 
 ARTEN = ("gleicher Text, gleiche Zeit", "ganz in einem längeren Text", "gleicher Text, andere Zeit",
-         "gemeinsame Stelle, gleiche Zeit", "gemeinsame Stelle, andere Zeit", "Formel", "Datum fehlt")
-SAME_TIME, INSIDE, OTHER_TIME, PASSAGE_SAME_TIME, PASSAGE_OTHER_TIME, FORMULA, NO_DATE = range(len(ARTEN))
+         "gemeinsame Stelle, gleiche Zeit", "gemeinsame Stelle, andere Zeit", "Formel", "Datum fehlt",
+         "Parallelstück im selben Band")       # appended: site/data/dok/linien.bin stores 1 + the index
+SAME_TIME, INSIDE, OTHER_TIME, PASSAGE_SAME_TIME, PASSAGE_OTHER_TIME, FORMULA, NO_DATE, PARALLEL = range(len(ARTEN))
+
+
+def volume(d: dict) -> tuple[str, str]:
+    """(source, volume); sources without volumes (Königsfelden, the letters, the Turmbücher) are one."""
+    return d.get("source", ""), (d.get("extra") or {}).get("volume", "")
 
 
 def art(edge: dict, a: dict, b: dict) -> int:
@@ -44,5 +54,7 @@ def art(edge: dict, a: dict, b: dict) -> int:
         return NO_DATE
     near = abs(a["year"] - b["year"]) <= NEAR_YEARS
     if edge["grade"] == "wortlaut":
-        return SAME_TIME if near else OTHER_TIME
+        if not near:
+            return OTHER_TIME
+        return PARALLEL if volume(a) == volume(b) else SAME_TIME
     return PASSAGE_SAME_TIME if near else PASSAGE_OTHER_TIME

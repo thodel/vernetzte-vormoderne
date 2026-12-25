@@ -79,7 +79,10 @@ der bekannten Paare steht unter den ersten zehn Nachbarn ([docs/aehnlichkeit.md]
 bisher unverbunden, alle auf der Karte nach Stufe ([docs/dasselbe.md](docs/dasselbe.md)). Filter nach Person
 und Ort aus den Registern und sieben Arten der Linien sind gebaut. Was der gemeinsame Text ist (#6: dasselbe Stück, ganz in einem
 längeren Text, Erneuerung, übernommene Stelle, Formel), steht bei jedem Gegenstück; 15 Paare je Art gelesen
-([docs/arten.md](docs/arten.md)). Offen: Prüfung je Sprache, Parallelurkunden über die Empfänger, Daten der Thuner Missiven.
+([docs/arten.md](docs/arten.md)). Für die Rückverweise in die Editionen (#8) liegt je Quelle eine Datei mit den Gegenstücken
+bereit ([docs/gegenstuecke.md](docs/gegenstuecke.md)); den Kasten baut jede Edition selbst. Gleicher Text zur gleichen Zeit im selben Band
+heisst seit 25.12. «Parallelstück im selben Band». Offen: Prüfung je Sprache, Parallelstücke in zwei Bänden über die
+Empfänger, Daten der Thuner Missiven.
 
 **M6 — Verweisnetz.** ✔ ausdrückliche Verweise, 17.12.2026: 94 956 zwischen SSRQ, QW, EA, QSG, weiteren Werken und
 Zeitschriften, mit Filtern auf `verweise.html`. Die impliziten Verweise gehören zu M5. Offen: von Hand ausgezählte Genauigkeit der
