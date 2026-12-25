@@ -41,9 +41,9 @@ Stand der ersten Läufe:
 **M2 — Prüfstichprobe.** Je Stufe und Quellpaar 50 Kanten von Hand prüfen. Daraus folgt, ob
 «wahrscheinlich» bei Namen + Jahren + Ort zu einer Zusammenführung werden darf.
 
-**Stand 22.12.2026 (QSG, 484 Kanten «wahrscheinlich» von Hand gelesen):** 290 gleich, 28 verschieden, 166 nicht zu
-entscheiden. Damit darf «wahrscheinlich» nicht von selbst zusammenführen: jede sechzehnte Kante ist falsch, jede dritte
-offen. Die Urteile stehen in `config/paare_geprueft.tsv` und wirken beim nächsten Lauf (docs/verknuepfung.md).
+**Stand 25.12.2026 (QSG, 489 Kanten «wahrscheinlich» von Hand gelesen und nachgeprüft):** 279 gleich, 32 verschieden,
+178 nicht zu entscheiden. Damit darf «wahrscheinlich» nicht von selbst zusammenführen: jede fünfzehnte Kante ist falsch,
+jede dritte offen. Die Urteile stehen in `config/paare_geprueft.tsv` und wirken beim nächsten Lauf (docs/verknuepfung.md).
 
 **M3 — Biografien.** Personen mit eigenem HLS-Artikel. Vor jeder Veröffentlichung werden 50 Texte gegen die
 Artikel gelesen. **Stand 17.12.2026: noch nicht bestanden.** Erste Probe: 17 von 50 Texten mit falschen Angaben; die 23

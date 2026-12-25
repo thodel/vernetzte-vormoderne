@@ -99,11 +99,19 @@ Zusammenführung abgelehnt. **verschieden** löscht ihre Kante. **zurückgestell
 Beleg, dass das Paar gelesen ist. Stimmt ein Name nicht mehr, weil ein Register neu erzeugt wurde, gilt die Zeile nicht,
 und der Lauf meldet sie.
 
-**Durchsicht vom 22.12.2026:** die 484 Kanten «wahrscheinlich» zwischen QSG und den anderen Quellen. Beurteilt nach
-Amt, Ort und Jahren im Register und nach den Lebensdaten im HLS.
+**Durchsicht vom 22.12.2026, nachgeprüft am 25.12.2026:** die 484 Kanten «wahrscheinlich» zwischen QSG und den anderen
+Quellen, dazu 7 neue zu den Turmbüchern (zwei Zeilen fielen weg, weil deren Einträge neu erzeugt wurden).
 
 | Urteil | Paare |
 |---|---|
-| gleich | 290 (zusammengeführt 287; abgelehnt 2, weil das SSRQ-Register selbst zwei Nummern führt: Hans Haab, Heinrich Stapfer; 1 schon verbunden) |
-| verschieden | 28 (anderer Ort oder anderes Amt, andere Generation) |
-| zurückgestellt | 166 (häufiger Name ohne Ort oder Amt; Partner-Eintrag fasst mehrere Generationen zusammen; Vater und Sohn gleichen Namens) |
+| gleich | 279 |
+| verschieden | 32 (anderer Ort oder anderes Amt, andere Generation) |
+| zurückgestellt | 178 (häufiger Name ohne Ort oder Amt; Partner-Eintrag fasst mehrere Generationen zusammen; Vater und Sohn gleichen Namens) |
+
+- **Nachprüfung:** Beim ersten Durchgang stand «Name, Zeit und Amt oder Ort passen» auch bei Paaren, deren Registereintrag
+  weder Amt noch Ort nennt. Diese Paare wurden an den Stücken selbst gelesen, die übrigen «gleich» an Registernotiz,
+  Partnerquelle oder HLS-Lebensdaten. Elf fielen weg: vier sind verschieden, sieben zurückgestellt.
+- **Falsch waren:** Hans Imhof (Uri / Waldshut), Hans Tobig (Kaplan zu Pfäffikon / Rat in Winterthur), Johannes von
+  Ringgenberg (Graubünden / Berner Oberland), Hans von Sax-Misox (Vater des Pflegers Barnabas / Johann Peter).
+- **Lehre:** Eine gemeinsame Id zählt nicht, wenn sie auf einer Seite selbst nur ein Vorschlag ist (Ringgenberg, Sax).
+- Zwei «gleich» werden abgelehnt, weil das SSRQ-Register selbst zwei Nummern führt: Hans Haab, Heinrich Stapfer.

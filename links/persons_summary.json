@@ -1,22 +1,22 @@
 {
  "records": 155724,
- "joint": 154087,
- "joint_several_sources": 795,
+ "joint": 154098,
+ "joint_several_sources": 784,
  "edges": {
-  "möglich": 22535,
+  "möglich": 22545,
   "Konflikt": 13,
-  "wahrscheinlich": 846
+  "wahrscheinlich": 853
  },
  "steps": {
   "sicher": 1239,
   "Konflikt": 38,
   "sicher (Konkordanz)": 111,
-  "sicher (von Hand)": 287,
+  "sicher (von Hand)": 276,
   "kandidat möglich": 171,
-  "kandidat wahrscheinlich": 66,
-  "verschieden (von Hand)": 29,
+  "kandidat wahrscheinlich": 68,
+  "verschieden (von Hand)": 33,
   "möglich": 23701,
-  "wahrscheinlich": 832,
+  "wahrscheinlich": 841,
   "Block zu gross (übersprungen)": 1
  }
 }
