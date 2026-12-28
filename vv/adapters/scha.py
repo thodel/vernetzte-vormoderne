@@ -20,14 +20,17 @@ SCHEMES = ("hls", "ssrq", "gnd", "wikidata")
 def _split(links: list) -> tuple[dict, list]:
     ids, rest = {}, []
     for c in links or []:
+        if c.get("fam"):        # the HLS article on the family is not the person
+            continue
         cid = {s: norm_id(s, str(v)) for s, v in (c.get("ids") or {}).items() if s in SCHEMES}
         cid = {k: v for k, v in cid.items() if v}
-        if not cid or c["grade"] == "familie":
-            continue
-        if c["grade"] == "sicher" and not ids:
+        if c["grade"] == "sicher" and cid and not ids:
             ids = cid
-        else:
-            rest.append({"ids": cid, "grade": c["grade"], "rule": "opus-5.6", "label": c.get("label")})
+        elif cid or c.get("rec"):
+            # «sicher» without an authority id stays an edge: a model's judgement alone merges nobody
+            rest.append({"ids": cid, "grade": "wahrscheinlich" if c["grade"] == "sicher" else c["grade"],
+                         "rule": "opus-5.6", "label": c.get("label"),
+                         **({"record": c["rec"], "record_name": c["recname"]} if c.get("rec") else {})})
     return ids, rest
 
 
