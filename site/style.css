@@ -53,6 +53,7 @@
   --bullinger: var(--cat-pers); --bullinger-pale: var(--cat-pers-pale);
   --turm: var(--cat-pers-dk);  --turm-pale: #e3d3d4;
   --qsg: var(--cat-source-dk); --qsg-pale: #e6dccb;
+  --scha: #5b6b2f;  --scha-pale: #e3e8d2;
   --multi: var(--heading);
 
   --font-head:  "Barlow Condensed", "Arial Narrow", Helvetica, sans-serif;
@@ -131,6 +132,7 @@ input[type=search]:focus { outline: 2px solid var(--link); outline-offset: 1px; 
 .chip.bullinger { background: var(--bullinger-pale); border-left-color: var(--bullinger); }
 .chip.turm { background: var(--turm-pale); border-left-color: var(--turm); }
 .chip.qsg { background: var(--qsg-pale); border-left-color: var(--qsg); }
+.chip.scha { background: var(--scha-pale); border-left-color: var(--scha); }
 
 /* ── Sicherheitsstufen wie die Verknüpfungsstufen von vernetzte-schweiz ── */
 .grade { display: inline-block; font: 600 .74rem/1.5 var(--font-nav); padding: 0 7px; border-radius: 3px; white-space: nowrap; }

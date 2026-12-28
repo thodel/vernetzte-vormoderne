@@ -21,8 +21,10 @@ LINKS = ROOT / "links"               # edges and the joint index (in git)
 SITE = ROOT / "site"
 
 UA = "vernetzte-vormoderne/0.1 (research project, DH Bern; cached, gentle)"
-SOURCES = ("ssrq", "kf", "sg", "thun", "bullinger", "turm", "qsg")
-DOC_SOURCES = (*SOURCES, "ea", "qw")  # these two deliver documents only, their registers come later
+SOURCES = ("ssrq", "kf", "sg", "thun", "bullinger", "turm", "qsg", "scha")
+# ea and qw deliver documents only, their registers come later; scha delivers its register only, its entries come with
+# the next computation of the document map
+DOC_SOURCES = (*(s for s in SOURCES if s != "scha"), "ea", "qw")
 KINDS = ("Urkunde", "Satzung", "Rechtsquelle", "Abschied", "Herrschaftsartikel", "Beilage", "Brief", "Akte", "Verhör",
          "Urteil", "Urfehde", "Urbar", "Rechnung", "Chronik", "Darstellung", "Andere")
 TEXT_KINDS = ("wortlaut", "referat", "nur regest")  # None: the source prints or holds no text

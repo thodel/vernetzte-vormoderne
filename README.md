@@ -29,6 +29,9 @@ Plan, Entscheide und offene Fragen: [PLAN.md](PLAN.md). Weitere Dokumentation:
 - **Quellen zur Schweizer Geschichte (QSG):** Register der Alten Folge 1877–1906, neu gelesen und
   zusammengeführt ([qsg_print](https://thodel.github.io/qsg_print_pages/)). Ohne die Bände zur Helvetik und
   zum 19. Jahrhundert (11, 12, 19); Bd. 15/2 nur mit seinem Register, denn der Band enthält keine Dokumente.
+- **Schuldenbuch Scharnachtal:** Personen und Orte aus den Heften DQ 336 und DQ 337 des Staatsarchivs Bern, um
+  1416–1428, maschinell gelesen und erschlossen, ungeprüft
+  ([scharnachtal-schuldenbuch](https://dhbern.github.io/scharnachtal-schuldenbuch/)).
 - **Eidgenössische Abschiede (EA)** 1245–1798 ([ea_print](https://thodel.github.io/ea_print_pages/)) und
   **Quellenwerk zur Entstehung der Schweizerischen Eidgenossenschaft (QW)**
   ([qw_print](https://thodel.github.io/qw_print_pages/)): vorerst nur die Dokumente, noch keine Personen und Orte.
