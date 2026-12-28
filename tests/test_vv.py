@@ -99,6 +99,39 @@ def test_candidates_are_edges_not_merges(world):
     assert any("kandidat" in e["evidence"] or e["grade"] == "möglich" for e in edges)
 
 
+def test_candidate_naming_a_record_is_an_edge_if_the_name_agrees(world):
+    put, tmp = world
+    put("a", [person("a", "1", "Diesbach, Niclaus"), person("a", "2", "Somebody Else")])
+    put("b", [person("b", "1", "Clawss von Diessbach", cands=[
+        {"ids": {}, "grade": "wahrscheinlich", "rule": "m", "record": "a:1", "record_name": "Diesbach, Niclaus"},
+        {"ids": {}, "grade": "wahrscheinlich", "rule": "m", "record": "a:2", "record_name": "Diesbach, Hans"}])])
+    put("c", [])
+    link.build("persons")
+    assert len((tmp / "links" / "persons.jsonl").read_text().splitlines()) == 3, "nobody is merged"
+    edges = list(csv.DictReader((tmp / "links" / "person_edges.csv").open()))
+    assert [({e["record_a"], e["record_b"]}, e["grade"]) for e in edges] == [({"a:1", "b:1"}, "wahrscheinlich")]
+
+
+def test_scharnachtal_links_never_merge_without_an_authority_id():
+    from vv.adapters import scha
+    rec = {"rec": "thun:1", "recname": "Franz"}
+    ids, cands = scha._split([{"grade": "sicher", "ids": {}, **rec},
+                              {"grade": "möglich", "fam": True, "ids": {"hls": "020050"}}])
+    assert not ids and [(c["grade"], c["record"]) for c in cands] == [("wahrscheinlich", "thun:1")]
+
+
+def test_a_new_pin_fetches_the_files_again(tmp_path, monkeypatch):
+    from vv import fetch
+    calls = []
+    monkeypatch.setattr(fetch, "RAW", tmp_path)
+    monkeypatch.setattr(fetch, "get", lambda url, **kw: calls.append(url) or url.encode())
+    old, new = {"repo": "x/y", "files": ["r.json"], "commit": "a" * 40}, {"repo": "x/y", "files": ["r.json"], "commit": "b" * 40}
+    for cfg in (old, old, new):
+        fetch.fetch_github("s", cfg)
+    assert len(calls) == 2, "same pin: kept; new pin: fetched"
+    assert "b" * 40 in (tmp_path / "s" / "r.json").read_text()
+
+
 def test_pairs_read_by_hand(world, monkeypatch):
     """«gleich» merges, «verschieden» drops the edge, «zurückgestellt» keeps it and says so; a renamed record is
     not touched."""

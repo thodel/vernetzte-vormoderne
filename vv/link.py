@@ -282,6 +282,15 @@ def build(kind: str = "persons") -> dict:
     holder = {k: rids[0] for k, rids in [*conc.items(), *own.items()]}
     for rid, r in records.items():
         for c in r.get("cands") or []:
+            if c.get("record"):     # a proposal that names the record itself; the name has to agree, as in checked_pairs
+                other = c["record"]
+                if other not in records or records[other]["name"] != c["record_name"]:
+                    print(f"Vorschlag von {rid}: {other} «{c['record_name']}» gibt es so nicht mehr")
+                elif joint.find(other) != joint.find(rid):
+                    add_edge(rid, other, c["grade"] if c["grade"] in GRADES else "möglich",
+                             f"{r['source']}-kandidat:{c.get('rule') or ''}:{other}")
+                    st["kandidat " + c["grade"]] += 1
+                continue
             for s, v in c["ids"].items():
                 other = holder.get((s, v))
                 if other and joint.find(other) != joint.find(rid):

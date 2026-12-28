@@ -36,6 +36,9 @@ Plan, Entscheide und offene Fragen: [PLAN.md](PLAN.md). Weitere Dokumentation:
 - **Zürcher Stillstandsprotokolle** des 17. Jahrhunderts, Texte vom Staatsarchiv des Kantons Zürich
   ([opendata.swiss](https://opendata.swiss/de/dataset/zurcher-stillstandsprotokolle-des-17-jahrhunderts), CC BY-SA 4.0),
   Personen und Orte maschinell erkannt, ungeprüft ([stillstandsprotokolle](https://thodel.github.io/stillstandsprotokolle/)).
+- **Schuldenbuch Scharnachtal:** Personen und Orte aus den Heften DQ 336 und DQ 337 des Staatsarchivs Bern, um
+  1416–1428, maschinell gelesen und erschlossen, ungeprüft
+  ([scharnachtal-schuldenbuch](https://dhbern.github.io/scharnachtal-schuldenbuch/)).
 - **Eidgenössische Abschiede (EA)** 1245–1798 ([ea_print](https://thodel.github.io/ea_print_pages/)) und
   **Quellenwerk zur Entstehung der Schweizerischen Eidgenossenschaft (QW)**
   ([qw_print](https://thodel.github.io/qw_print_pages/)): vorerst nur die Dokumente, noch keine Personen und Orte.

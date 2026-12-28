@@ -16,7 +16,7 @@ Jede Quelle wird von ihrem Adapter (`vv/adapters/<quelle>.py`) in dieselbe Form 
 | `occupation`, `note` | Beruf/Amt; Beschreibung im Register |
 | `places` | Orte bzw. Kantone, mit denen die Belege verbunden sind |
 | `ids` | Normdaten und geteilte Ids: `hls`, `gnd`, `wikidata`, `ssrq` (`per…`), `bullinger`, `histhub`, `dodis`, `viaf` |
-| `cands` | nur Vorschläge (Thun): `[{ids, grade, rule, label}]`, nie Ids |
+| `cands` | nur Vorschläge (Thun, Schuldenbuch): `[{ids, grade, rule, label}]`, nie Ids; das Schuldenbuch nennt statt einer Nummer auch den Datensatz selbst (`record`, `record_name`: der Name muss stimmen) |
 | `docs` | Zahl der Dokumente/Briefe, in denen die Person vorkommt (soweit die Quelle sie liefert) |
 | `url` | Seite der Person im Quellprojekt |
 
@@ -94,6 +94,7 @@ Rückvermerke. Im Quellenwerk stehen die Worte der Bearbeiter kursiv; sie zähle
 | Berner Turmbücher | Commit | `register/personen_register.json` (automatisch, nur `match_forms`; Personen nur mit Vornamenformen fehlen); seit 24.12.2026 aus allen Einträgen, aus der Erschliessung nach der besten Lesung (Rolle, Herkunft, Beruf) und der Namenerkennung (nur Name, selten Herkunft) | `register/orte.json`: Koordinaten über die swisstopo-Suche nach dem Namen | keine; nur Kanten |
 | Zürcher Ehedaten | Zenodo 10.5281/zenodo.11191059 | nur Eheleute mit Normdaten-Id ([ehedaten.md](ehedaten.md)) | – | HLS, GND |
 | Zürcher Stillstandsprotokolle | Commit | `data/personen.json` (Namenerkennung mit Claude Opus 5.6 und eigenem Modell; ein Eintrag ist ein Name in einer Gemeinde) | `data/orte.json`, Koordinaten über die swisstopo-Suche | keine; nur Kanten |
+| Schuldenbuch Scharnachtal | Commit | `data/register.json` (automatisch, ohne Gruppen) | ja; Koordinaten nur, wo die Bestimmung sicher ist | nur «sicher» als Id; Rest `cands` |
 | EA, Quellenwerk | Commit | vorerst nur Dokumente | – | – |
 | QSG, Alte Folge | Commit | `g/register.json` der Seite (ohne Verweise, Familien, Bd. 11, 12, 19) | ja, Koordinaten der verknüpften Orte | automatisch verknüpft: nur «sicher» als Id (HLS, GND, Wikidata, `per…` über Königsfelden); Rest `cands` |
 

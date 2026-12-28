@@ -38,14 +38,16 @@ def resolve(repo: str, ref: str) -> str:
 def fetch_github(name: str, cfg: dict) -> str:
     sha = resolve(cfg["repo"], cfg["commit"])
     dst = RAW / name
+    stamp = dst / "COMMIT"
+    same = stamp.exists() and stamp.read_text().strip() == sha  # files of another commit are fetched again
     for pat in cfg["files"]:
         for path in expand(pat, cfg["repo"], sha):
             out = dst / path
-            if out.exists():
+            if same and out.exists():
                 continue
             out.parent.mkdir(parents=True, exist_ok=True)
             out.write_bytes(get(f"https://raw.githubusercontent.com/{cfg['repo']}/{sha}/{path}", pause=0.2))
-    (dst / "COMMIT").write_text(sha + "\n")
+    stamp.write_text(sha + "\n")
     return sha
 
 

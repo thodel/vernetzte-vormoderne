@@ -117,6 +117,15 @@ files = ["data/personen.json", "data/orte.json", "data/orte_geo.json", "data/ehe
 [still.documents]
 paths = ["data/docs.jsonl"]
 
+[scha]
+title = "Schuldenbuch Scharnachtal, 1416–1428 (Staatsarchiv Bern, DQ 336 und DQ 337)"
+short = "Schuldenbuch Scharnachtal"
+repo = "DHBern/scharnachtal-schuldenbuch"
+commit = "8c6e17096b4da6659a852536c38f8fcf0218c0e5"
+site = "https://dhbern.github.io/scharnachtal-schuldenbuch/"
+license = "CC BY-SA 4.0 (Texte und Daten); Register und Verknüpfungen automatisch erzeugt"
+files = ["data/register.json"]
+
 # EA und Quellenwerk liefern vorerst nur ihre Dokumente, keine Register (entschieden am 17.12.2026).
 [ea]
 title = "Amtliche Sammlung der älteren Eidgenössischen Abschiede 1245–1798 (neu gelesen)"

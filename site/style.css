@@ -55,6 +55,7 @@
   --qsg: var(--cat-source-dk); --qsg-pale: #e6dccb;
   --still: #2f5d50; --still-pale: #d6e4de;
   --ehe: #7a6a1f; --ehe-pale: #ece7cf;
+  --scha: #5b6b2f;  --scha-pale: #e3e8d2;
   --multi: var(--heading);
 
   --font-head:  "Barlow Condensed", "Arial Narrow", Helvetica, sans-serif;
@@ -135,6 +136,7 @@ input[type=search]:focus { outline: 2px solid var(--link); outline-offset: 1px; 
 .chip.still { background: var(--still-pale); border-left-color: var(--still); }
 .chip.ehe { background: var(--ehe-pale); border-left-color: var(--ehe); }
 .chip.qsg { background: var(--qsg-pale); border-left-color: var(--qsg); }
+.chip.scha { background: var(--scha-pale); border-left-color: var(--scha); }
 
 /* ── Sicherheitsstufen wie die Verknüpfungsstufen von vernetzte-schweiz ── */
 .grade { display: inline-block; font: 600 .74rem/1.5 var(--font-nav); padding: 0 7px; border-radius: 3px; white-space: nowrap; }

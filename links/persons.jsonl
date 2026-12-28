@@ -18348,6 +18348,457 @@
 {"ids": {}, "jid": "qsg-pfff05103", "label": "Rahn, Hans Heinrich", "members": ["qsg:pfff05103"], "sources": ["qsg"], "years": [1336, 1336]}
 {"ids": {}, "jid": "qsg-pfff4812b", "label": "Münch, Niklaus", "members": ["qsg:pfff4812b"], "sources": ["qsg"], "years": [1456, 1489]}
 {"ids": {}, "jid": "qsg-pfffe30df", "label": "Funk, Hans", "members": ["qsg:pfffe30df"], "sources": ["qsg"], "years": null}
+{"ids": {}, "jid": "scha-p01a145a7", "label": "Bischoff (Ammann)", "members": ["scha:p01a145a7"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p01a28b9b", "label": "Trisgruber, Hans", "members": ["scha:p01a28b9b"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p01bdc384", "label": "Schalch, Sohn des", "members": ["scha:p01bdc384"], "sources": ["scha"], "years": [1426, 1426]}
+{"ids": {}, "jid": "scha-p021e091a", "label": "Oenstringen, die von", "members": ["scha:p021e091a"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p027f2603", "label": "Leng, Ruf", "members": ["scha:p027f2603"], "sources": ["scha"], "years": [1428, 1428]}
+{"ids": {}, "jid": "scha-p04eb4031", "label": "Mettenholz", "members": ["scha:p04eb4031"], "sources": ["scha"], "years": [1427, 1427]}
+{"ids": {}, "jid": "scha-p04fd30e9", "label": "Gredi", "members": ["scha:p04fd30e9"], "sources": ["scha"], "years": [1425, 1428]}
+{"ids": {}, "jid": "scha-p050f7986", "label": "Anna", "members": ["scha:p050f7986"], "sources": ["scha"], "years": [1422, 1427]}
+{"ids": {}, "jid": "scha-p0510fe97", "label": "Gebur, Hensli", "members": ["scha:p0510fe97"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p0568b849", "label": "Sutter (Fischer)", "members": ["scha:p0568b849"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p0570e623", "label": "Metzger, Hensli", "members": ["scha:p0570e623"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p0577ef7a", "label": "Tuffbach", "members": ["scha:p0577ef7a"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p05a8fb46", "label": "Bremgarter, Peter, Magd des", "members": ["scha:p05a8fb46"], "sources": ["scha"], "years": [1427, 1427]}
+{"ids": {}, "jid": "scha-p0690d346", "label": "Ulm, Ulrich von", "members": ["scha:p0690d346"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p069224f5", "label": "Scharnachtal, Franz von", "members": ["scha:p069224f5"], "sources": ["scha"], "years": [1427, 1427]}
+{"ids": {}, "jid": "scha-p082c7534", "label": "Agten, Enz", "members": ["scha:p082c7534"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p0865d503", "label": "Gruber", "members": ["scha:p0865d503"], "sources": ["scha"], "years": [1427, 1427]}
+{"ids": {}, "jid": "scha-p095cd957", "label": "Rorer", "members": ["scha:p095cd957"], "sources": ["scha"], "years": [1426, 1427]}
+{"ids": {}, "jid": "scha-p09bc7a6b", "label": "Durrer, Heini", "members": ["scha:p09bc7a6b"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p0adff74f", "label": "Hanes, Welti", "members": ["scha:p0adff74f"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p0be84673", "label": "Weber, Clewi", "members": ["scha:p0be84673"], "sources": ["scha"], "years": [1422, 1422]}
+{"ids": {}, "jid": "scha-p0c07d11b", "label": "Ruby, Hensli", "members": ["scha:p0c07d11b"], "sources": ["scha"], "years": [1426, 1426]}
+{"ids": {}, "jid": "scha-p0cdd8c69", "label": "Kandermatter, Kuoni", "members": ["scha:p0cdd8c69"], "sources": ["scha"], "years": [1427, 1428]}
+{"ids": {}, "jid": "scha-p0fb0e7cb", "label": "Wilderswil, Schuhmacher von", "members": ["scha:p0fb0e7cb"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p0fe5f436", "label": "Niklaus, Herr (Bremgarter)", "members": ["scha:p0fe5f436"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p101fd1e1", "label": "Weltis, Kleiwi", "members": ["scha:p101fd1e1"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p115bebae", "label": "Fügelli", "members": ["scha:p115bebae"], "sources": ["scha"], "years": [1427, 1427]}
+{"ids": {}, "jid": "scha-p12ddb35d", "label": "Jost (Schuhmacher)", "members": ["scha:p12ddb35d"], "sources": ["scha"], "years": [1428, 1428]}
+{"ids": {}, "jid": "scha-p133a47a8", "label": "Spiler, Hennman", "members": ["scha:p133a47a8"], "sources": ["scha"], "years": [1426, 1426]}
+{"ids": {}, "jid": "scha-p1388362b", "label": "Hegen", "members": ["scha:p1388362b"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p13bfc43f", "label": "Vötz, der Junge", "members": ["scha:p13bfc43f"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p141dfab8", "label": "Smidi, Ulli der", "members": ["scha:p141dfab8"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p149ad300", "label": "Schlucher, Peter, Frau des", "members": ["scha:p149ad300"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p151678f1", "label": "Gruber, Heini", "members": ["scha:p151678f1"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p154c482a", "label": "Tegk, Peter", "members": ["scha:p154c482a"], "sources": ["scha"], "years": [1427, 1427]}
+{"ids": {}, "jid": "scha-p1554b3b9", "label": "Grindelwald, N. von", "members": ["scha:p1554b3b9"], "sources": ["scha"], "years": [1427, 1427]}
+{"ids": {}, "jid": "scha-p1665fce6", "label": "Hanas, Claus", "members": ["scha:p1665fce6"], "sources": ["scha"], "years": [1426, 1427]}
+{"ids": {}, "jid": "scha-p16ce213d", "label": "Bremgarter (Metzger)", "members": ["scha:p16ce213d"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p16dcc8d1", "label": "Imer (Schuhmacher)", "members": ["scha:p16dcc8d1"], "sources": ["scha"], "years": [1426, 1427]}
+{"ids": {}, "jid": "scha-p17fa7482", "label": "Bogkess, Imer", "members": ["scha:p17fa7482"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p190a156f", "label": "Schiffmann in Bern", "members": ["scha:p190a156f"], "sources": ["scha"], "years": [1426, 1426]}
+{"ids": {}, "jid": "scha-p1968ab15", "label": "Matter, Heini", "members": ["scha:p1968ab15"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p1989771d", "label": "Thomi im Ghei, Sohn des", "members": ["scha:p1989771d"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p1b40390e", "label": "Interlaken, Kellner zu", "members": ["scha:p1b40390e"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p1b72c108", "label": "Lor, Hentz von, Frau des", "members": ["scha:p1b72c108"], "sources": ["scha"], "years": [1427, 1427]}
+{"ids": {}, "jid": "scha-p1c844c66", "label": "Eler, Hensli", "members": ["scha:p1c844c66"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p1c97937b", "label": "Staphen, Tristan zer", "members": ["scha:p1c97937b"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p1d6fbe7a", "label": "Ber, Stefan", "members": ["scha:p1d6fbe7a"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p1dfbb28c", "label": "Rachalter, Heini", "members": ["scha:p1dfbb28c"], "sources": ["scha"], "years": [1426, 1426]}
+{"ids": {}, "jid": "scha-p1e3e77b8", "label": "Schorrin", "members": ["scha:p1e3e77b8"], "sources": ["scha"], "years": [1425, 1425]}
+{"ids": {}, "jid": "scha-p1e8a352b", "label": "Zulhalter, Matthias", "members": ["scha:p1e8a352b"], "sources": ["scha"], "years": [1423, 1426]}
+{"ids": {}, "jid": "scha-p1fd218c6", "label": "Raron, von", "members": ["scha:p1fd218c6"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p203123ab", "label": "Klogk", "members": ["scha:p203123ab"], "sources": ["scha"], "years": [1425, 1425]}
+{"ids": {}, "jid": "scha-p20bb537d", "label": "Spiez, Schultheiss von", "members": ["scha:p20bb537d"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p21eeab9e", "label": "Sunggi, Hans", "members": ["scha:p21eeab9e"], "sources": ["scha"], "years": [1425, 1428]}
+{"ids": {}, "jid": "scha-p2234144a", "label": "Riff", "members": ["scha:p2234144a"], "sources": ["scha"], "years": [1426, 1426]}
+{"ids": {}, "jid": "scha-p22eda4ac", "label": "Schengki zu Unspunnen", "members": ["scha:p22eda4ac"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p22f7f551", "label": "Stoller", "members": ["scha:p22f7f551"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p23bcf12a", "label": "Knebel", "members": ["scha:p23bcf12a"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p23eea27d", "label": "Thun, Sinner zu", "members": ["scha:p23eea27d"], "sources": ["scha"], "years": [1421, 1421]}
+{"ids": {}, "jid": "scha-p23f3cad8", "label": "Rachalter, Ruf", "members": ["scha:p23f3cad8"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p2484a391", "label": "Rachalter, Ruf, Frau des", "members": ["scha:p2484a391"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p24e5012c", "label": "Wissen, Hensli", "members": ["scha:p24e5012c"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p259b4827", "label": "Wal", "members": ["scha:p259b4827"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p25c224f1", "label": "Lor, Hentz von", "members": ["scha:p25c224f1"], "sources": ["scha"], "years": [1428, 1428]}
+{"ids": {}, "jid": "scha-p26ec0385", "label": "Sutter", "members": ["scha:p26ec0385"], "sources": ["scha"], "years": [1426, 1427]}
+{"ids": {}, "jid": "scha-p2755767c", "label": "Küster", "members": ["scha:p2755767c"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p2771590a", "label": "Friburger (Söfftingen)", "members": ["scha:p2771590a"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p279e68fc", "label": "Lampart, Willi", "members": ["scha:p279e68fc"], "sources": ["scha"], "years": [1426, 1426]}
+{"ids": {}, "jid": "scha-p282c4daa", "label": "Allmen, Hensli von", "members": ["scha:p282c4daa"], "sources": ["scha"], "years": [1425, 1425]}
+{"ids": {}, "jid": "scha-p2a49e8cc", "label": "Parisi", "members": ["scha:p2a49e8cc"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p2aa845d2", "label": "Rupp, Ulli", "members": ["scha:p2aa845d2"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p2aacab6c", "label": "Haldi", "members": ["scha:p2aacab6c"], "sources": ["scha"], "years": [1427, 1427]}
+{"ids": {}, "jid": "scha-p2b5bbe0e", "label": "Underbach, Peter", "members": ["scha:p2b5bbe0e"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p2d9ffce9", "label": "Gassner, Hensli", "members": ["scha:p2d9ffce9"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p2de102ee", "label": "Zipper, Frau des", "members": ["scha:p2de102ee"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p2ed189e6", "label": "Halten, Anton von", "members": ["scha:p2ed189e6"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p2edab72b", "label": "Roll, Arsias von", "members": ["scha:p2edab72b"], "sources": ["scha"], "years": [1424, 1424]}
+{"ids": {}, "jid": "scha-p2fe09580", "label": "Stogk", "members": ["scha:p2fe09580"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p30eb0777", "label": "Töyber", "members": ["scha:p30eb0777"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p317fc55b", "label": "Wally[...], Martin", "members": ["scha:p317fc55b"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p31cef7f5", "label": "Jonast", "members": ["scha:p31cef7f5"], "sources": ["scha"], "years": [1426, 1427]}
+{"ids": {}, "jid": "scha-p32095caa", "label": "Zender, Ulli", "members": ["scha:p32095caa"], "sources": ["scha"], "years": [1427, 1427]}
+{"ids": {}, "jid": "scha-p3225189e", "label": "Burren, Kuno von", "members": ["scha:p3225189e"], "sources": ["scha"], "years": [1426, 1427]}
+{"ids": {}, "jid": "scha-p322ddc86", "label": "Bennenwil", "members": ["scha:p322ddc86"], "sources": ["scha"], "years": [1427, 1427]}
+{"ids": {}, "jid": "scha-p32796d0e", "label": "Rieder, Henli", "members": ["scha:p32796d0e"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p32d5f153", "label": "Spiess, Hans", "members": ["scha:p32d5f153"], "sources": ["scha"], "years": [1425, 1426]}
+{"ids": {}, "jid": "scha-p335f3922", "label": "Jordan", "members": ["scha:p335f3922"], "sources": ["scha"], "years": [1427, 1427]}
+{"ids": {}, "jid": "scha-p33a168a2", "label": "Vötz, der Alte", "members": ["scha:p33a168a2"], "sources": ["scha"], "years": [1427, 1427]}
+{"ids": {}, "jid": "scha-p355104bf", "label": "Flüe, zer", "members": ["scha:p355104bf"], "sources": ["scha"], "years": [1428, 1428]}
+{"ids": {}, "jid": "scha-p35ec2720", "label": "Schwab (Knecht)", "members": ["scha:p35ec2720"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p36884f05", "label": "Rorbach, Hensli", "members": ["scha:p36884f05"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p38244869", "label": "Sultzmann", "members": ["scha:p38244869"], "sources": ["scha"], "years": [1426, 1427]}
+{"ids": {}, "jid": "scha-p3849d811", "label": "Am Stutz", "members": ["scha:p3849d811"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p387fa613", "label": "Karbli", "members": ["scha:p387fa613"], "sources": ["scha"], "years": [1426, 1426]}
+{"ids": {}, "jid": "scha-p38849c75", "label": "Schlatti", "members": ["scha:p38849c75"], "sources": ["scha"], "years": [1426, 1426]}
+{"ids": {}, "jid": "scha-p3a0a4ddc", "label": "Bern, Schultheissin von", "members": ["scha:p3a0a4ddc"], "sources": ["scha"], "years": [1427, 1427]}
+{"ids": {}, "jid": "scha-p3a13168b", "label": "Hafner, Clewi", "members": ["scha:p3a13168b"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p3a23ee30", "label": "Ringold", "members": ["scha:p3a23ee30"], "sources": ["scha"], "years": [1426, 1426]}
+{"ids": {}, "jid": "scha-p3b0e1e7d", "label": "Hagg, Frau des", "members": ["scha:p3b0e1e7d"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p3becd95f", "label": "Spiess, Hans, Frau des", "members": ["scha:p3becd95f"], "sources": ["scha"], "years": [1426, 1427]}
+{"ids": {}, "jid": "scha-p3cd50fd9", "label": "Bind, Dietschi", "members": ["scha:p3cd50fd9"], "sources": ["scha"], "years": [1425, 1427]}
+{"ids": {}, "jid": "scha-p3d34f56f", "label": "Sunggi, Frau", "members": ["scha:p3d34f56f"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p3da89a5f", "label": "Büler (Thun)", "members": ["scha:p3da89a5f"], "sources": ["scha"], "years": [1426, 1426]}
+{"ids": {}, "jid": "scha-p3db6f4dc", "label": "Überlinger", "members": ["scha:p3db6f4dc"], "sources": ["scha"], "years": [1425, 1427]}
+{"ids": {}, "jid": "scha-p3dbdc634", "label": "Sittinger, Heini", "members": ["scha:p3dbdc634"], "sources": ["scha"], "years": [1426, 1428]}
+{"ids": {}, "jid": "scha-p3e2daa0e", "label": "Büler (Thun), Frau des", "members": ["scha:p3e2daa0e"], "sources": ["scha"], "years": [1426, 1426]}
+{"ids": {}, "jid": "scha-p3e74e1fb", "label": "Primo", "members": ["scha:p3e74e1fb"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p3f4c8f35", "label": "Krauchtal, P. von", "members": ["scha:p3f4c8f35"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p3fba1657", "label": "Bach, von (im Kloster)", "members": ["scha:p3fba1657"], "sources": ["scha"], "years": [1425, 1425]}
+{"ids": {}, "jid": "scha-p4178a13d", "label": "Kustos in Bern", "members": ["scha:p4178a13d"], "sources": ["scha"], "years": [1427, 1427]}
+{"ids": {}, "jid": "scha-p420183f6", "label": "Staphen, Ulli zer", "members": ["scha:p420183f6"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p4231b6a9", "label": "Hamer", "members": ["scha:p4231b6a9"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p423ccf3c", "label": "Bisen, Hans Ulrich", "members": ["scha:p423ccf3c"], "sources": ["scha"], "years": [1427, 1427]}
+{"ids": {}, "jid": "scha-p441d0869", "label": "Jakob (Haferschuld)", "members": ["scha:p441d0869"], "sources": ["scha"], "years": [1426, 1426]}
+{"ids": {}, "jid": "scha-p44372fea", "label": "Scharnachtal, Bruder des Schreibers", "members": ["scha:p44372fea"], "sources": ["scha"], "years": [1425, 1427]}
+{"ids": {}, "jid": "scha-p476c87ee", "label": "Kurtz", "members": ["scha:p476c87ee"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p499e6edd", "label": "Tüler", "members": ["scha:p499e6edd"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p49d4e648", "label": "Scherer", "members": ["scha:p49d4e648"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p4a034740", "label": "Heinrich (Metzger)", "members": ["scha:p4a034740"], "sources": ["scha"], "years": [1426, 1426]}
+{"ids": {}, "jid": "scha-p4a93b29d", "label": "Balmerin, Mann der", "members": ["scha:p4a93b29d"], "sources": ["scha"], "years": [1427, 1427]}
+{"ids": {}, "jid": "scha-p4ab1cab7", "label": "Ritzhart, Heini", "members": ["scha:p4ab1cab7"], "sources": ["scha"], "years": [1426, 1426]}
+{"ids": {}, "jid": "scha-p4b04cbbf", "label": "Metz, Hensli", "members": ["scha:p4b04cbbf"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p4b1b53f2", "label": "Diebold Spirer, Frau des", "members": ["scha:p4b1b53f2"], "sources": ["scha"], "years": [1427, 1427]}
+{"ids": {}, "jid": "scha-p4b25c20c", "label": "Löbli, Berschi", "members": ["scha:p4b25c20c"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p4c337108", "label": "Rönn, Berschi", "members": ["scha:p4c337108"], "sources": ["scha"], "years": [1424, 1426]}
+{"ids": {}, "jid": "scha-p4d2a6bbe", "label": "Oswald, Hensli", "members": ["scha:p4d2a6bbe"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p4d3844f7", "label": "Erlach, Hans von", "members": ["scha:p4d3844f7"], "sources": ["scha"], "years": [1426, 1426]}
+{"ids": {}, "jid": "scha-p4d4b80d1", "label": "Sterchi", "members": ["scha:p4d4b80d1"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p4dc09481", "label": "Marcher, Janni", "members": ["scha:p4dc09481"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p4dd2d454", "label": "Lewer, Gilian", "members": ["scha:p4dd2d454"], "sources": ["scha"], "years": [1426, 1426]}
+{"ids": {}, "jid": "scha-p4dfef49c", "label": "Müller ab Gimmelwald", "members": ["scha:p4dfef49c"], "sources": ["scha"], "years": [1428, 1428]}
+{"ids": {}, "jid": "scha-p4f57a457", "label": "Tüdinger, Enz", "members": ["scha:p4f57a457"], "sources": ["scha"], "years": [1422, 1427]}
+{"ids": {}, "jid": "scha-p4f8435d4", "label": "Halten, Peter von", "members": ["scha:p4f8435d4"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p4fb62083", "label": "Nugker, Heinzmann", "members": ["scha:p4fb62083"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p50a1eb5e", "label": "Gsteig, Kirchherr von", "members": ["scha:p50a1eb5e"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p50add21f", "label": "Wüst, Heini", "members": ["scha:p50add21f"], "sources": ["scha"], "years": [1427, 1427]}
+{"ids": {}, "jid": "scha-p50cb4883", "label": "Mey", "members": ["scha:p50cb4883"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p510c8b9f", "label": "Unterseen, Metzger von", "members": ["scha:p510c8b9f"], "sources": ["scha"], "years": [1428, 1428]}
+{"ids": {}, "jid": "scha-p514aeba8", "label": "Murer, Michel", "members": ["scha:p514aeba8"], "sources": ["scha"], "years": [1420, 1420]}
+{"ids": {}, "jid": "scha-p5256b100", "label": "Tüler, Vater des", "members": ["scha:p5256b100"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p5322c8de", "label": "Dietschi", "members": ["scha:p5322c8de"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p53557725", "label": "Füchsli, älterer Knabe des", "members": ["scha:p53557725"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p535deb81", "label": "Spiess, Hans, Schwägerin des", "members": ["scha:p535deb81"], "sources": ["scha"], "years": [1427, 1427]}
+{"ids": {}, "jid": "scha-p537c6119", "label": "Vilgi", "members": ["scha:p537c6119"], "sources": ["scha"], "years": [1426, 1426]}
+{"ids": {}, "jid": "scha-p542c4af2", "label": "Schuler", "members": ["scha:p542c4af2"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p5486a8e9", "label": "Schilling, Hensli", "members": ["scha:p5486a8e9"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p549499e1", "label": "Bircher", "members": ["scha:p549499e1"], "sources": ["scha"], "years": [1426, 1426]}
+{"ids": {}, "jid": "scha-p56172a1e", "label": "Gigerli", "members": ["scha:p56172a1e"], "sources": ["scha"], "years": [1426, 1426]}
+{"ids": {}, "jid": "scha-p5718a0e1", "label": "Schragkman", "members": ["scha:p5718a0e1"], "sources": ["scha"], "years": [1425, 1425]}
+{"ids": {}, "jid": "scha-p573fbbfa", "label": "Friburger (Apotheker)", "members": ["scha:p573fbbfa"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p57b65aa4", "label": "Schilling (Zender)", "members": ["scha:p57b65aa4"], "sources": ["scha"], "years": [1426, 1427]}
+{"ids": {}, "jid": "scha-p57c6be69", "label": "Schopfer", "members": ["scha:p57c6be69"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p57dd1159", "label": "Brunne, Jost", "members": ["scha:p57dd1159"], "sources": ["scha"], "years": [1426, 1426]}
+{"ids": {}, "jid": "scha-p59156531", "label": "Weger (Heu)", "members": ["scha:p59156531"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p59393e76", "label": "Loeuw, Clewi", "members": ["scha:p59393e76"], "sources": ["scha"], "years": [1416, 1426]}
+{"ids": {}, "jid": "scha-p594b189a", "label": "Tegk, Heini", "members": ["scha:p594b189a"], "sources": ["scha"], "years": [1423, 1423]}
+{"ids": {}, "jid": "scha-p59537cb9", "label": "Hilterfingen, Kirchherr von, Knecht des", "members": ["scha:p59537cb9"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p59cebd1d", "label": "Künitz, Hans von", "members": ["scha:p59cebd1d"], "sources": ["scha"], "years": [1426, 1427]}
+{"ids": {}, "jid": "scha-p5af4005c", "label": "Flüe, Hensli zer", "members": ["scha:p5af4005c"], "sources": ["scha"], "years": [1426, 1426]}
+{"ids": {}, "jid": "scha-p5b34e3fd", "label": "Berschi", "members": ["scha:p5b34e3fd"], "sources": ["scha"], "years": [1426, 1426]}
+{"ids": {}, "jid": "scha-p5b9626c5", "label": "Bern, Schultheiss von", "members": ["scha:p5b9626c5"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p5bdab61c", "label": "Stogk, N.", "members": ["scha:p5bdab61c"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p5c0bf277", "label": "Guot Wernli", "members": ["scha:p5c0bf277"], "sources": ["scha"], "years": [1425, 1425]}
+{"ids": {}, "jid": "scha-p5c940933", "label": "Anseltingen, Gred von", "members": ["scha:p5c940933"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p5cc35576", "label": "Murzer, Claus", "members": ["scha:p5cc35576"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p5d948417", "label": "Fuschi", "members": ["scha:p5d948417"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p5dcee3a1", "label": "Ammann von Oberhofen", "members": ["scha:p5dcee3a1"], "sources": ["scha"], "years": [1427, 1427]}
+{"ids": {}, "jid": "scha-p5ed079b7", "label": "Scharnachtal, Schwester des Schreibers", "members": ["scha:p5ed079b7"], "sources": ["scha"], "years": [1426, 1426]}
+{"ids": {}, "jid": "scha-p6050f910", "label": "Huser (Hilterfingen)", "members": ["scha:p6050f910"], "sources": ["scha"], "years": [1426, 1428]}
+{"ids": {}, "jid": "scha-p60538ef9", "label": "Geisseller, Jenni", "members": ["scha:p60538ef9"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p61846dd3", "label": "Schilling (Oberhofen)", "members": ["scha:p61846dd3"], "sources": ["scha"], "years": [1426, 1427]}
+{"ids": {}, "jid": "scha-p61ab1094", "label": "Unspunnen, Weibel (Bau)", "members": ["scha:p61ab1094"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p6201c4a3", "label": "Kleinch, Erhart", "members": ["scha:p6201c4a3"], "sources": ["scha"], "years": [1425, 1427]}
+{"ids": {}, "jid": "scha-p626b5e9a", "label": "Wolhusen, Johannes von", "members": ["scha:p626b5e9a"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p62f94a80", "label": "Poss, Peter", "members": ["scha:p62f94a80"], "sources": ["scha"], "years": [1423, 1427]}
+{"ids": {}, "jid": "scha-p63ab67d5", "label": "Vischer, Heini", "members": ["scha:p63ab67d5"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p63f5935f", "label": "Schilling von Blumenberg", "members": ["scha:p63f5935f"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p65667316", "label": "Andreas von Strassburg", "members": ["scha:p65667316"], "sources": ["scha"], "years": [1426, 1426]}
+{"ids": {}, "jid": "scha-p669e2bac", "label": "Barfüsser, Guardian der", "members": ["scha:p669e2bac"], "sources": ["scha"], "years": [1427, 1427]}
+{"ids": {}, "jid": "scha-p66e1b1ec", "label": "Hamerli", "members": ["scha:p66e1b1ec"], "sources": ["scha"], "years": [1426, 1427]}
+{"ids": {}, "jid": "scha-p66e3f9b6", "label": "Distelzwang, Gesellschaft zum", "members": ["scha:p66e3f9b6"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p674ae328", "label": "Spreng", "members": ["scha:p674ae328"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p675a4b15", "label": "Totzi", "members": ["scha:p675a4b15"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p676fc54c", "label": "Heinrich (Binderlohn)", "members": ["scha:p676fc54c"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p6797acab", "label": "Schiffmann", "members": ["scha:p6797acab"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p679893d3", "label": "Tor, Hensli zem", "members": ["scha:p679893d3"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p68b3096c", "label": "Jonast, Kunzmann", "members": ["scha:p68b3096c"], "sources": ["scha"], "years": [1425, 1425]}
+{"ids": {}, "jid": "scha-p6904cc43", "label": "Hermann, Hensli", "members": ["scha:p6904cc43"], "sources": ["scha"], "years": [1426, 1427]}
+{"ids": {}, "jid": "scha-p69891f5e", "label": "Brabandin", "members": ["scha:p69891f5e"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p69ecd15b", "label": "Mülinen, von, der Junge", "members": ["scha:p69ecd15b"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p6b61ef27", "label": "Strün, Ruf", "members": ["scha:p6b61ef27"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p6c1df91d", "label": "Schilling (Bauauslagen)", "members": ["scha:p6c1df91d"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p6cff24d5", "label": "Wilberg", "members": ["scha:p6cff24d5"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p6d467335", "label": "Stugki", "members": ["scha:p6d467335"], "sources": ["scha"], "years": [1426, 1426]}
+{"ids": {}, "jid": "scha-p6d931dcc", "label": "Saner", "members": ["scha:p6d931dcc"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p6e0a4742", "label": "Allmen, Ulli von", "members": ["scha:p6e0a4742"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p6e3e7b09", "label": "Blum", "members": ["scha:p6e3e7b09"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p6f46896c", "label": "Früger, Jaggi", "members": ["scha:p6f46896c"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p7025d656", "label": "Torman, Hans", "members": ["scha:p7025d656"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p705fca98", "label": "Apothekerin", "members": ["scha:p705fca98"], "sources": ["scha"], "years": [1426, 1427]}
+{"ids": {}, "jid": "scha-p70619e6b", "label": "Wattenwil, Heini von", "members": ["scha:p70619e6b"], "sources": ["scha"], "years": [1427, 1427]}
+{"ids": {}, "jid": "scha-p70e050a4", "label": "Barfüsser", "members": ["scha:p70e050a4"], "sources": ["scha"], "years": [1425, 1427]}
+{"ids": {}, "jid": "scha-p710da5b8", "label": "Hagk, Ulli", "members": ["scha:p710da5b8"], "sources": ["scha"], "years": [1426, 1426]}
+{"ids": {}, "jid": "scha-p72bf3bdb", "label": "Wattenwil, Claus von", "members": ["scha:p72bf3bdb"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p72e1d1fa", "label": "Büchner", "members": ["scha:p72e1d1fa"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p73f6a1d3", "label": "Tüler, Frau des", "members": ["scha:p73f6a1d3"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p7417d5a9", "label": "Bischoff", "members": ["scha:p7417d5a9"], "sources": ["scha"], "years": [1426, 1426]}
+{"ids": {}, "jid": "scha-p7605a8e0", "label": "Schilling (Bussen)", "members": ["scha:p7605a8e0"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p76898fa3", "label": "Bremgarter, Peter", "members": ["scha:p76898fa3"], "sources": ["scha"], "years": [1420, 1427]}
+{"ids": {}, "jid": "scha-p77022ceb", "label": "Schwanden, von", "members": ["scha:p77022ceb"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p77e9a579", "label": "Schliffer, Konradin", "members": ["scha:p77e9a579"], "sources": ["scha"], "years": [1427, 1427]}
+{"ids": {}, "jid": "scha-p78593783", "label": "Griers, Peter von", "members": ["scha:p78593783"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p796509ec", "label": "Ruby, Ottli", "members": ["scha:p796509ec"], "sources": ["scha"], "years": [1426, 1426]}
+{"ids": {}, "jid": "scha-p79cd74f7", "label": "Ziegler, Burkhard", "members": ["scha:p79cd74f7"], "sources": ["scha"], "years": [1420, 1420]}
+{"ids": {}, "jid": "scha-p7a28ee67", "label": "Tenler, Peter", "members": ["scha:p7a28ee67"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p7b4e919e", "label": "Ebinger, Simon", "members": ["scha:p7b4e919e"], "sources": ["scha"], "years": [1421, 1422]}
+{"ids": {}, "jid": "scha-p7b529b88", "label": "Weber, Clewi, Knecht des", "members": ["scha:p7b529b88"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p7b8903a6", "label": "Söfftingen, Anton von, Mutter des", "members": ["scha:p7b8903a6"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p7bbc7c8d", "label": "Scheidolfin", "members": ["scha:p7bbc7c8d"], "sources": ["scha"], "years": [1427, 1427]}
+{"ids": {}, "jid": "scha-p7bc28f52", "label": "Lusser", "members": ["scha:p7bc28f52"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p7bdd9cbf", "label": "Konrad", "members": ["scha:p7bdd9cbf"], "sources": ["scha"], "years": [1426, 1428]}
+{"ids": {}, "jid": "scha-p7d3fbe97", "label": "Schwertfeger", "members": ["scha:p7d3fbe97"], "sources": ["scha"], "years": [1427, 1427]}
+{"ids": {}, "jid": "scha-p7df560bd", "label": "Fritzmann (Schlosser)", "members": ["scha:p7df560bd"], "sources": ["scha"], "years": [1426, 1426]}
+{"ids": {}, "jid": "scha-p7e3d7fd9", "label": "Tracht, Hans", "members": ["scha:p7e3d7fd9"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p7e423947", "label": "Jakob (bei Bischoff)", "members": ["scha:p7e423947"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p7e76efba", "label": "Buttenhart, Jakob, Frau des", "members": ["scha:p7e76efba"], "sources": ["scha"], "years": [1425, 1426]}
+{"ids": {}, "jid": "scha-p7eb7611c", "label": "Frischi", "members": ["scha:p7eb7611c"], "sources": ["scha"], "years": [1428, 1428]}
+{"ids": {}, "jid": "scha-p7f26515a", "label": "Saxeten, N. von", "members": ["scha:p7f26515a"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p7f5661a2", "label": "Johanniter", "members": ["scha:p7f5661a2"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p7f6aa933", "label": "Kuttler, Hensli", "members": ["scha:p7f6aa933"], "sources": ["scha"], "years": [1426, 1427]}
+{"ids": {}, "jid": "scha-p7f9a0408", "label": "Buocher, Lienhart", "members": ["scha:p7f9a0408"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p7ff289cd", "label": "Schwiegermutter des Schreibers", "members": ["scha:p7ff289cd"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p8115042b", "label": "Herdmacher, Hensli", "members": ["scha:p8115042b"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p81ab33ab", "label": "Phanders, Heini", "members": ["scha:p81ab33ab"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p829cd5ee", "label": "Schilling, Kuno, Frau des", "members": ["scha:p829cd5ee"], "sources": ["scha"], "years": [1427, 1427]}
+{"ids": {}, "jid": "scha-p84ce3725", "label": "Lombarde in Bern", "members": ["scha:p84ce3725"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p851bec89", "label": "Dorner", "members": ["scha:p851bec89"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p85508f27", "label": "Stultz", "members": ["scha:p85508f27"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p856ccb3e", "label": "Stogk, Hensli", "members": ["scha:p856ccb3e"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p85f5099d", "label": "Müller am Watt, Sohn des", "members": ["scha:p85f5099d"], "sources": ["scha"], "years": [1427, 1427]}
+{"ids": {}, "jid": "scha-p8605819d", "label": "Wernli von Zürich", "members": ["scha:p8605819d"], "sources": ["scha"], "years": [1426, 1427]}
+{"ids": {}, "jid": "scha-p869fba84", "label": "Scharnachtal, Vater des Schreibers", "members": ["scha:p869fba84"], "sources": ["scha"], "years": [1416, 1416]}
+{"ids": {}, "jid": "scha-p873eac90", "label": "Zug, Knecht von", "members": ["scha:p873eac90"], "sources": ["scha"], "years": [1427, 1427]}
+{"ids": {}, "jid": "scha-p876d808d", "label": "Zipper", "members": ["scha:p876d808d"], "sources": ["scha"], "years": [1426, 1427]}
+{"ids": {}, "jid": "scha-p8772686a", "label": "Luggarter", "members": ["scha:p8772686a"], "sources": ["scha"], "years": [1426, 1426]}
+{"ids": {}, "jid": "scha-p8794a347", "label": "Kysers, Jost", "members": ["scha:p8794a347"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p87ce49eb", "label": "Sibental, N. von", "members": ["scha:p87ce49eb"], "sources": ["scha"], "years": [1425, 1425]}
+{"ids": {}, "jid": "scha-p89c40ebc", "label": "Luzern, Hans von", "members": ["scha:p89c40ebc"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p89cddeb1", "label": "Hilterfingen, Kirchherr von", "members": ["scha:p89cddeb1"], "sources": ["scha"], "years": [1426, 1427]}
+{"ids": {}, "jid": "scha-p8bf65ea9", "label": "Scherpin", "members": ["scha:p8bf65ea9"], "sources": ["scha"], "years": [1426, 1426]}
+{"ids": {}, "jid": "scha-p8c1046a3", "label": "Jakob (Bletze)", "members": ["scha:p8c1046a3"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p8cae9672", "label": "Krassi", "members": ["scha:p8cae9672"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p8d9596fe", "label": "Güder, Heini", "members": ["scha:p8d9596fe"], "sources": ["scha"], "years": [1428, 1428]}
+{"ids": {}, "jid": "scha-p8ee1f850", "label": "Schlucher, Peter", "members": ["scha:p8ee1f850"], "sources": ["scha"], "years": [1427, 1428]}
+{"ids": {}, "jid": "scha-p8ef0e469", "label": "Diebold Spirer", "members": ["scha:p8ef0e469"], "sources": ["scha"], "years": [1426, 1427]}
+{"ids": {}, "jid": "scha-p8f2b7d6a", "label": "Gredi, Pflegeperson der", "members": ["scha:p8f2b7d6a"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p8f81e93e", "label": "Ritzhart, Ulli", "members": ["scha:p8f81e93e"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p90cb1818", "label": "Gerung", "members": ["scha:p90cb1818"], "sources": ["scha"], "years": [1428, 1428]}
+{"ids": {}, "jid": "scha-p91ecfb6c", "label": "Mülinen, von, der Alte", "members": ["scha:p91ecfb6c"], "sources": ["scha"], "years": [1426, 1426]}
+{"ids": {}, "jid": "scha-p9217e646", "label": "Büler, Ulli", "members": ["scha:p9217e646"], "sources": ["scha"], "years": [1426, 1427]}
+{"ids": {}, "jid": "scha-p93c9cc50", "label": "Matter, H., Frau des", "members": ["scha:p93c9cc50"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p940501c7", "label": "Zing, Berschi", "members": ["scha:p940501c7"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p94d6ed05", "label": "Bogkess, Martin", "members": ["scha:p94d6ed05"], "sources": ["scha"], "years": [1426, 1427]}
+{"ids": {}, "jid": "scha-p956ccace", "label": "Beder", "members": ["scha:p956ccace"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p9660ac5d", "label": "Base des Schreibers", "members": ["scha:p9660ac5d"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p96629dcf", "label": "Rachalter, Claus", "members": ["scha:p96629dcf"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p99ff0ef8", "label": "Risenstein, Wirt auf", "members": ["scha:p99ff0ef8"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p9a2403d0", "label": "Wittina", "members": ["scha:p9a2403d0"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p9ab64ac9", "label": "Gerber", "members": ["scha:p9ab64ac9"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p9ad81776", "label": "Gisenstein", "members": ["scha:p9ad81776"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p9af2a786", "label": "Anseltingen, Enz von", "members": ["scha:p9af2a786"], "sources": ["scha"], "years": [1426, 1426]}
+{"ids": {}, "jid": "scha-p9b4056cd", "label": "Gruberin", "members": ["scha:p9b4056cd"], "sources": ["scha"], "years": [1426, 1428]}
+{"ids": {}, "jid": "scha-p9ca2a6ab", "label": "March, Heini", "members": ["scha:p9ca2a6ab"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p9d2d412d", "label": "Lang", "members": ["scha:p9d2d412d"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p9e7c1295", "label": "Belp, Kirchherr von", "members": ["scha:p9e7c1295"], "sources": ["scha"], "years": [1427, 1427]}
+{"ids": {}, "jid": "scha-p9eeb11d5", "label": "Hofen, Kunzmann in", "members": ["scha:p9eeb11d5"], "sources": ["scha"], "years": [1424, 1427]}
+{"ids": {}, "jid": "scha-p9efadc82", "label": "Huber", "members": ["scha:p9efadc82"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-p9f295cd4", "label": "Ramser", "members": ["scha:p9f295cd4"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-pa033c5bc", "label": "Krattigen, Wernli von", "members": ["scha:pa033c5bc"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-pa0ea1bcb", "label": "Stalder, Peter", "members": ["scha:pa0ea1bcb"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-pa188b745", "label": "Huser (Unspunnen)", "members": ["scha:pa188b745"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-pa2d2b074", "label": "Gloggner", "members": ["scha:pa2d2b074"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-pa340bec3", "label": "Grindelwald, Wirt zu", "members": ["scha:pa340bec3"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-pa3ab2013", "label": "Diesbach (Tiessbach)", "members": ["scha:pa3ab2013"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-pa40a7287", "label": "Albrecht, Bruder", "members": ["scha:pa40a7287"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-pa4583578", "label": "Scharnachtal, Heinzmann von", "members": ["scha:pa4583578"], "sources": ["scha"], "years": [1427, 1427]}
+{"ids": {}, "jid": "scha-pa50e22c0", "label": "Heinrich (Oberhofen)", "members": ["scha:pa50e22c0"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-pa5b8bdf6", "label": "Kupferschmid, Heini", "members": ["scha:pa5b8bdf6"], "sources": ["scha"], "years": [1426, 1426]}
+{"ids": {}, "jid": "scha-pa5e6a98a", "label": "Gruben", "members": ["scha:pa5e6a98a"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-pa741011e", "label": "Allmen, Konrad von", "members": ["scha:pa741011e"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-pa7ba3e07", "label": "Niessen, Peter", "members": ["scha:pa7ba3e07"], "sources": ["scha"], "years": [1428, 1428]}
+{"ids": {}, "jid": "scha-pa8c58aaf", "label": "Schilling, Kuno", "members": ["scha:pa8c58aaf"], "sources": ["scha"], "years": [1416, 1428]}
+{"ids": {}, "jid": "scha-pa8ec2bd9", "label": "Weber, Heini", "members": ["scha:pa8ec2bd9"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-pa9595968", "label": "Matterin", "members": ["scha:pa9595968"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-pa999bd2d", "label": "Bern, Hans von", "members": ["scha:pa999bd2d"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-pa9b2243a", "label": "Walliser (Taglöhner)", "members": ["scha:pa9b2243a"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-paa883686", "label": "Unspunnen, Weibel (Söfftingen)", "members": ["scha:paa883686"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-paaa688eb", "label": "Bruchli", "members": ["scha:paaa688eb"], "sources": ["scha"], "years": [1427, 1427]}
+{"ids": {}, "jid": "scha-paac7a715", "label": "Tringkler", "members": ["scha:paac7a715"], "sources": ["scha"], "years": [1425, 1425]}
+{"ids": {}, "jid": "scha-pabfc0b41", "label": "Bind, Frau", "members": ["scha:pabfc0b41"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-pad1731fb", "label": "Seiler, Peter", "members": ["scha:pad1731fb"], "sources": ["scha"], "years": [1426, 1428]}
+{"ids": {}, "jid": "scha-paec0813d", "label": "Knecht des Schreibers (Wilderswil)", "members": ["scha:paec0813d"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-paf4c7913", "label": "Gugenbühl", "members": ["scha:paf4c7913"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-pb00100f3", "label": "Ritzhart, Michel", "members": ["scha:pb00100f3"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-pb001d4ae", "label": "Zender, Merch", "members": ["scha:pb001d4ae"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-pb06a684d", "label": "Sunchsin", "members": ["scha:pb06a684d"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-pb0fbef3c", "label": "Vingerlin, Heini", "members": ["scha:pb0fbef3c"], "sources": ["scha"], "years": [1428, 1428]}
+{"ids": {}, "jid": "scha-pb15f46f7", "label": "Wattenwil, von", "members": ["scha:pb15f46f7"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-pb1645c81", "label": "Braut", "members": ["scha:pb1645c81"], "sources": ["scha"], "years": [1427, 1427]}
+{"ids": {}, "jid": "scha-pb321eeee", "label": "Mortau, Propst von", "members": ["scha:pb321eeee"], "sources": ["scha"], "years": [1426, 1426]}
+{"ids": {}, "jid": "scha-pb4238afd", "label": "Interlaken, Kornherr zu", "members": ["scha:pb4238afd"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-pb450a5dd", "label": "Burrer, Peter", "members": ["scha:pb450a5dd"], "sources": ["scha"], "years": [1529, 1529]}
+{"ids": {}, "jid": "scha-pb463e02f", "label": "Fuchs (Schlosser)", "members": ["scha:pb463e02f"], "sources": ["scha"], "years": [1420, 1420]}
+{"ids": {}, "jid": "scha-pb4b70188", "label": "Rorbach", "members": ["scha:pb4b70188"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-pb4de12ef", "label": "Sweby", "members": ["scha:pb4de12ef"], "sources": ["scha"], "years": [1427, 1427]}
+{"ids": {}, "jid": "scha-pb6229fbe", "label": "Enneli", "members": ["scha:pb6229fbe"], "sources": ["scha"], "years": [1426, 1426]}
+{"ids": {}, "jid": "scha-pb6272da8", "label": "Ber, Hensli", "members": ["scha:pb6272da8"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-pb6387a1d", "label": "Ziegler, Peter", "members": ["scha:pb6387a1d"], "sources": ["scha"], "years": [1425, 1427]}
+{"ids": {}, "jid": "scha-pb75cadf4", "label": "Züsler", "members": ["scha:pb75cadf4"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-pb799436a", "label": "Schüppach", "members": ["scha:pb799436a"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-pb7dfeea0", "label": "Briener", "members": ["scha:pb7dfeea0"], "sources": ["scha"], "years": [1425, 1426]}
+{"ids": {}, "jid": "scha-pb8b5f3b4", "label": "Uttendorf, Niklaus", "members": ["scha:pb8b5f3b4"], "sources": ["scha"], "years": [1427, 1427]}
+{"ids": {}, "jid": "scha-pb9400bd1", "label": "Ettinger, Hensli", "members": ["scha:pb9400bd1"], "sources": ["scha"], "years": [1425, 1427]}
+{"ids": {}, "jid": "scha-pb996e2a3", "label": "Horwer", "members": ["scha:pb996e2a3"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-pbb35b864", "label": "Goldschmid, Rüdi", "members": ["scha:pbb35b864"], "sources": ["scha"], "years": [1427, 1427]}
+{"ids": {}, "jid": "scha-pbb43c3cc", "label": "Thöni, Hans", "members": ["scha:pbb43c3cc"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-pbbfebc11", "label": "Dietrich (Steinmetz)", "members": ["scha:pbbfebc11"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-pbc641961", "label": "Lengsingen, Matthias von", "members": ["scha:pbc641961"], "sources": ["scha"], "years": [1425, 1425]}
+{"ids": {}, "jid": "scha-pbc71bcd7", "label": "Apotheker", "members": ["scha:pbc71bcd7"], "sources": ["scha"], "years": [1427, 1427]}
+{"ids": {}, "jid": "scha-pbc8dfb78", "label": "Bach, Otto von", "members": ["scha:pbc8dfb78"], "sources": ["scha"], "years": [1426, 1426]}
+{"ids": {}, "jid": "scha-pbd08db6c", "label": "Allmen, von", "members": ["scha:pbd08db6c"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-pbd4ffb18", "label": "Weniser", "members": ["scha:pbd4ffb18"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-pbd6529ab", "label": "Ebinger, Simon, Frau des", "members": ["scha:pbd6529ab"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-pbd8242ec", "label": "Goldschmied zu Freiburg", "members": ["scha:pbd8242ec"], "sources": ["scha"], "years": [1426, 1426]}
+{"ids": {}, "jid": "scha-pbf705c2d", "label": "Niklaus, Herr (Unspunnen)", "members": ["scha:pbf705c2d"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-pc070d471", "label": "Fülizand", "members": ["scha:pc070d471"], "sources": ["scha"], "years": [1427, 1427]}
+{"ids": {}, "jid": "scha-pc0e39ae4", "label": "Matthäus, Meister", "members": ["scha:pc0e39ae4"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-pc0e751f5", "label": "Schwendimann", "members": ["scha:pc0e751f5"], "sources": ["scha"], "years": [1427, 1427]}
+{"ids": {}, "jid": "scha-pc211075e", "label": "Knecht des Schreibers (Bruchli)", "members": ["scha:pc211075e"], "sources": ["scha"], "years": [1427, 1427]}
+{"ids": {}, "jid": "scha-pc27c8acd", "label": "Glatthar", "members": ["scha:pc27c8acd"], "sources": ["scha"], "years": [1427, 1428]}
+{"ids": {}, "jid": "scha-pc389cadb", "label": "Hegket", "members": ["scha:pc389cadb"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-pc427d8bf", "label": "Wüst, Heini, Frau des", "members": ["scha:pc427d8bf"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-pc5b17856", "label": "Tedlingen, N. von", "members": ["scha:pc5b17856"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-pc5b23b33", "label": "Erlach, Anton von, Mutter des", "members": ["scha:pc5b23b33"], "sources": ["scha"], "years": [1417, 1417]}
+{"ids": {}, "jid": "scha-pc5b80a2f", "label": "Löli", "members": ["scha:pc5b80a2f"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-pc5f19444", "label": "Balmer, Hans, Knabe des", "members": ["scha:pc5f19444"], "sources": ["scha"], "years": [1427, 1427]}
+{"ids": {}, "jid": "scha-pc62b3540", "label": "Bedersitter, Anton", "members": ["scha:pc62b3540"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-pc632360e", "label": "Furter", "members": ["scha:pc632360e"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-pc63f40bb", "label": "Öttli, Tschan", "members": ["scha:pc63f40bb"], "sources": ["scha"], "years": [1426, 1426]}
+{"ids": {}, "jid": "scha-pc6406da4", "label": "Ziegler, Hans", "members": ["scha:pc6406da4"], "sources": ["scha"], "years": [1416, 1416]}
+{"ids": {}, "jid": "scha-pc6c92b31", "label": "Matter, Enz", "members": ["scha:pc6c92b31"], "sources": ["scha"], "years": [1427, 1427]}
+{"ids": {}, "jid": "scha-pc784b75a", "label": "Heinrich", "members": ["scha:pc784b75a"], "sources": ["scha"], "years": [1425, 1425]}
+{"ids": {}, "jid": "scha-pc7a4ee90", "label": "Kuttler, Hensli, Frau des", "members": ["scha:pc7a4ee90"], "sources": ["scha"], "years": [1426, 1426]}
+{"ids": {}, "jid": "scha-pc994fdbd", "label": "Lönbach", "members": ["scha:pc994fdbd"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-pca51e1c3", "label": "Mülibatter, der Junge", "members": ["scha:pca51e1c3"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-pcbaca4da", "label": "Storch", "members": ["scha:pcbaca4da"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-pcc92802d", "label": "Burkart, Frau", "members": ["scha:pcc92802d"], "sources": ["scha"], "years": [1427, 1427]}
+{"ids": {}, "jid": "scha-pcd8e3d01", "label": "Söfftingen, Anton von", "members": ["scha:pcd8e3d01"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-pcdda3006", "label": "Kienholz, Ulli", "members": ["scha:pcdda3006"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-pcffc1997", "label": "Schwab, Heinrich", "members": ["scha:pcffc1997"], "sources": ["scha"], "years": [1426, 1427]}
+{"ids": {}, "jid": "scha-pd1c3fa47", "label": "Zender, Hensli", "members": ["scha:pd1c3fa47"], "sources": ["scha"], "years": [1425, 1427]}
+{"ids": {}, "jid": "scha-pd268a363", "label": "Rüwer", "members": ["scha:pd268a363"], "sources": ["scha"], "years": [1425, 1425]}
+{"ids": {}, "jid": "scha-pd2ef31b5", "label": "Henmann", "members": ["scha:pd2ef31b5"], "sources": ["scha"], "years": [1427, 1427]}
+{"ids": {}, "jid": "scha-pd32a7fc6", "label": "Kennlibuch", "members": ["scha:pd32a7fc6"], "sources": ["scha"], "years": [1425, 1427]}
+{"ids": {}, "jid": "scha-pd3738027", "label": "Bremgarter, Peter, Vater des", "members": ["scha:pd3738027"], "sources": ["scha"], "years": [1421, 1426]}
+{"ids": {}, "jid": "scha-pd3aa4c7e", "label": "Ulli", "members": ["scha:pd3aa4c7e"], "sources": ["scha"], "years": [1426, 1426]}
+{"ids": {}, "jid": "scha-pd45a56ed", "label": "Kech, Geselle des", "members": ["scha:pd45a56ed"], "sources": ["scha"], "years": [1427, 1427]}
+{"ids": {}, "jid": "scha-pd45b5436", "label": "Wentschatz, Bernhard", "members": ["scha:pd45b5436"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-pd4631905", "label": "Belp, Sohn des von", "members": ["scha:pd4631905"], "sources": ["scha"], "years": [1427, 1427]}
+{"ids": {}, "jid": "scha-pd47e863d", "label": "Sibenlist", "members": ["scha:pd47e863d"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-pd4ae5f0b", "label": "Dorner, Kind des", "members": ["scha:pd4ae5f0b"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-pd5c63375", "label": "Zender, Hensli, Frau des", "members": ["scha:pd5c63375"], "sources": ["scha"], "years": [1425, 1426]}
+{"ids": {}, "jid": "scha-pd69a43e9", "label": "Balmerin", "members": ["scha:pd69a43e9"], "sources": ["scha"], "years": [1427, 1427]}
+{"ids": {}, "jid": "scha-pd6a714db", "label": "Fröschi", "members": ["scha:pd6a714db"], "sources": ["scha"], "years": [1418, 1428]}
+{"ids": {}, "jid": "scha-pd6b77a84", "label": "Lengsingen, Gerung von", "members": ["scha:pd6b77a84"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-pd6c69c50", "label": "Gotte des Schreibers", "members": ["scha:pd6c69c50"], "sources": ["scha"], "years": [1427, 1427]}
+{"ids": {}, "jid": "scha-pd7a01eb5", "label": "Jordis, Hensli", "members": ["scha:pd7a01eb5"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-pd83dc048", "label": "Zimmermann, Hensli", "members": ["scha:pd83dc048"], "sources": ["scha"], "years": [1427, 1427]}
+{"ids": {}, "jid": "scha-pd8ee3484", "label": "Harder", "members": ["scha:pd8ee3484"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-pdac3abf1", "label": "Tal, Ulli im", "members": ["scha:pdac3abf1"], "sources": ["scha"], "years": [1428, 1428]}
+{"ids": {}, "jid": "scha-pdb974bae", "label": "Tistel", "members": ["scha:pdb974bae"], "sources": ["scha"], "years": [1423, 1423]}
+{"ids": {}, "jid": "scha-pdbe7c4bc", "label": "Ort, Hans von", "members": ["scha:pdbe7c4bc"], "sources": ["scha"], "years": [1428, 1428]}
+{"ids": {}, "jid": "scha-pdc3c04cc", "label": "Unterseen, N. von", "members": ["scha:pdc3c04cc"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-pdc4f65a8", "label": "Koneninger", "members": ["scha:pdc4f65a8"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-pdd2153e8", "label": "Dietrich (Unspunnen)", "members": ["scha:pdd2153e8"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-pde0340c8", "label": "Matthias (Tuchkauf)", "members": ["scha:pde0340c8"], "sources": ["scha"], "years": [1425, 1426]}
+{"ids": {}, "jid": "scha-pde32b34b", "label": "Diesbach, Claus von", "members": ["scha:pde32b34b"], "sources": ["scha"], "years": [1427, 1427]}
+{"ids": {}, "jid": "scha-pded6bd13", "label": "Scharnachtal, Frau des Schreibers", "members": ["scha:pded6bd13"], "sources": ["scha"], "years": [1426, 1427]}
+{"ids": {}, "jid": "scha-pdf98b57b", "label": "Anni", "members": ["scha:pdf98b57b"], "sources": ["scha"], "years": [1426, 1426]}
+{"ids": {}, "jid": "scha-pe0684026", "label": "Bubenberg, Heinzmann von", "members": ["scha:pe0684026"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-pe089f062", "label": "Schererin", "members": ["scha:pe089f062"], "sources": ["scha"], "years": [1427, 1427]}
+{"ids": {}, "jid": "scha-pe0ed23de", "label": "Klewi (Schmied)", "members": ["scha:pe0ed23de"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-pe17175e0", "label": "Walliser, N.", "members": ["scha:pe17175e0"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-pe1b8f7b1", "label": "Trini", "members": ["scha:pe1b8f7b1"], "sources": ["scha"], "years": [1425, 1425]}
+{"ids": {}, "jid": "scha-pe207673a", "label": "Zanggi, Anderli", "members": ["scha:pe207673a"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-pe225d905", "label": "Eschler, Heini", "members": ["scha:pe225d905"], "sources": ["scha"], "years": [1425, 1425]}
+{"ids": {}, "jid": "scha-pe22e18da", "label": "Stogk, Jensli", "members": ["scha:pe22e18da"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-pe26f5b51", "label": "Hans (Büchsenmeister)", "members": ["scha:pe26f5b51"], "sources": ["scha"], "years": [1427, 1427]}
+{"ids": {}, "jid": "scha-pe31c8f2d", "label": "Muleren, von", "members": ["scha:pe31c8f2d"], "sources": ["scha"], "years": [1427, 1427]}
+{"ids": {}, "jid": "scha-pe33a3e95", "label": "Poss von Solothurn", "members": ["scha:pe33a3e95"], "sources": ["scha"], "years": [1426, 1426]}
+{"ids": {}, "jid": "scha-pe44ac455", "label": "Balsthal, Claus von", "members": ["scha:pe44ac455"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-pe4c8b69e", "label": "Wabern, Peter von", "members": ["scha:pe4c8b69e"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-pe55e9392", "label": "Kech", "members": ["scha:pe55e9392"], "sources": ["scha"], "years": [1426, 1427]}
+{"ids": {}, "jid": "scha-pe6ce758c", "label": "Fritzmann", "members": ["scha:pe6ce758c"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-pe76c4232", "label": "Buttenhart, Jakob", "members": ["scha:pe76c4232"], "sources": ["scha"], "years": [1423, 1427]}
+{"ids": {}, "jid": "scha-pe8097857", "label": "Buocher, Lienhart, Sohn des", "members": ["scha:pe8097857"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-pe89ae126", "label": "Muller, Michel", "members": ["scha:pe89ae126"], "sources": ["scha"], "years": [1428, 1428]}
+{"ids": {}, "jid": "scha-pe9ae3d08", "label": "Interlaken, Propst Ulrich von", "members": ["scha:pe9ae3d08"], "sources": ["scha"], "years": [1425, 1425]}
+{"ids": {}, "jid": "scha-pe9fa6a8f", "label": "Hegker", "members": ["scha:pe9fa6a8f"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-pea23e442", "label": "Knecht (Abrechnung Schilling)", "members": ["scha:pea23e442"], "sources": ["scha"], "years": [1426, 1426]}
+{"ids": {}, "jid": "scha-peaa3aa62", "label": "Schlosserin", "members": ["scha:peaa3aa62"], "sources": ["scha"], "years": [1427, 1428]}
+{"ids": {}, "jid": "scha-peb17a462", "label": "Riggisberg, Zend zu", "members": ["scha:peb17a462"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-pec774f14", "label": "Jaggi, Bruder des", "members": ["scha:pec774f14"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-ped05febd", "label": "Kensli", "members": ["scha:ped05febd"], "sources": ["scha"], "years": [1427, 1427]}
+{"ids": {}, "jid": "scha-ped76283b", "label": "Erlach, Anton von", "members": ["scha:ped76283b"], "sources": ["scha"], "years": [1417, 1417]}
+{"ids": {}, "jid": "scha-peefcf144", "label": "Murerli", "members": ["scha:peefcf144"], "sources": ["scha"], "years": [1426, 1426]}
+{"ids": {}, "jid": "scha-pef1e6adc", "label": "Balmer, Hans", "members": ["scha:pef1e6adc"], "sources": ["scha"], "years": [1426, 1427]}
+{"ids": {}, "jid": "scha-pef254b76", "label": "Lasser", "members": ["scha:pef254b76"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-pef8d6e60", "label": "Konrad, Meister", "members": ["scha:pef8d6e60"], "sources": ["scha"], "years": [1426, 1426]}
+{"ids": {}, "jid": "scha-pefc0a03a", "label": "Zigerli, Rudolf", "members": ["scha:pefc0a03a"], "sources": ["scha"], "years": [1427, 1427]}
+{"ids": {}, "jid": "scha-pf0481fa3", "label": "Schorr, Heini", "members": ["scha:pf0481fa3"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-pf0a3f81c", "label": "Weger (Bussen)", "members": ["scha:pf0a3f81c"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-pf10cdd7b", "label": "Küng", "members": ["scha:pf10cdd7b"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-pf1400533", "label": "Diesbach, Claus von, jüngster Sohn des", "members": ["scha:pf1400533"], "sources": ["scha"], "years": [1426, 1426]}
+{"ids": {}, "jid": "scha-pf14bb391", "label": "Baldegg, Rudolf von", "members": ["scha:pf14bb391"], "sources": ["scha"], "years": [1426, 1426]}
+{"ids": {}, "jid": "scha-pf1876feb", "label": "Gori, Klewi", "members": ["scha:pf1876feb"], "sources": ["scha"], "years": [1427, 1427]}
+{"ids": {}, "jid": "scha-pf1d6de4d", "label": "Eschler (?)", "members": ["scha:pf1d6de4d"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-pf2340b61", "label": "Senggi", "members": ["scha:pf2340b61"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-pf2a0239b", "label": "Anseltingen, Heinrich von", "members": ["scha:pf2a0239b"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-pf2e8ae32", "label": "Gkauch", "members": ["scha:pf2e8ae32"], "sources": ["scha"], "years": [1427, 1427]}
+{"ids": {}, "jid": "scha-pf41da06a", "label": "Schalch", "members": ["scha:pf41da06a"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-pf43c29bb", "label": "Peter, Meister", "members": ["scha:pf43c29bb"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-pf46611ab", "label": "Unbekannte Frau", "members": ["scha:pf46611ab"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-pf519cf97", "label": "Unspunnen, Vogt von", "members": ["scha:pf519cf97"], "sources": ["scha"], "years": [1425, 1428]}
+{"ids": {}, "jid": "scha-pf54abb19", "label": "Ötli", "members": ["scha:pf54abb19"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-pf5cd8891", "label": "Stogk, Ulli", "members": ["scha:pf5cd8891"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-pf671bd4a", "label": "Herblinger", "members": ["scha:pf671bd4a"], "sources": ["scha"], "years": [1426, 1426]}
+{"ids": {}, "jid": "scha-pf6ae22f8", "label": "Einlasser", "members": ["scha:pf6ae22f8"], "sources": ["scha"], "years": [1426, 1426]}
+{"ids": {}, "jid": "scha-pf7449fd7", "label": "Jäggate", "members": ["scha:pf7449fd7"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-pf8b225a1", "label": "Interlaken, Propst Niklaus von", "members": ["scha:pf8b225a1"], "sources": ["scha"], "years": [1421, 1421]}
+{"ids": {}, "jid": "scha-pf8bcc2c3", "label": "Linder, Tochter des", "members": ["scha:pf8bcc2c3"], "sources": ["scha"], "years": [1426, 1426]}
+{"ids": {}, "jid": "scha-pf97daf1d", "label": "Memmingen, Hans von", "members": ["scha:pf97daf1d"], "sources": ["scha"], "years": [1427, 1427]}
+{"ids": {}, "jid": "scha-pfbf81951", "label": "Schmied (Bussen)", "members": ["scha:pfbf81951"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-pfcc88ef9", "label": "Keyser", "members": ["scha:pfcc88ef9"], "sources": ["scha"], "years": [1426, 1427]}
+{"ids": {}, "jid": "scha-pfce7e1ff", "label": "Schaltenbrand", "members": ["scha:pfce7e1ff"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-pfcf3324c", "label": "Wolhusen, Frau von", "members": ["scha:pfcf3324c"], "sources": ["scha"], "years": [1426, 1427]}
+{"ids": {}, "jid": "scha-pfd153e02", "label": "Anseltingen, Frau von", "members": ["scha:pfd153e02"], "sources": ["scha"], "years": [1426, 1426]}
+{"ids": {}, "jid": "scha-pfd94a005", "label": "Küchenmeister", "members": ["scha:pfd94a005"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-pfde12b26", "label": "Stapherra", "members": ["scha:pfde12b26"], "sources": ["scha"], "years": null}
+{"ids": {}, "jid": "scha-pffb666b0", "label": "Scherpin, Frau des", "members": ["scha:pffb666b0"], "sources": ["scha"], "years": null}
 {"ids": {}, "jid": "sg-stadtasg-actors-1000", "label": "Rot, Klaus", "members": ["sg:stadtasg-actors-1000"], "sources": ["sg"], "years": [1491, 1491]}
 {"ids": {}, "jid": "sg-stadtasg-actors-1001", "label": "Rot, Johann", "members": ["sg:stadtasg-actors-1001"], "sources": ["sg"], "years": [1500, 1500]}
 {"ids": {}, "jid": "sg-stadtasg-actors-1002", "label": "NN, Peter", "members": ["sg:stadtasg-actors-1002"], "sources": ["sg"], "years": [1500, 1500]}
