@@ -1,6 +1,6 @@
 # Dasselbe Dokument in zwei Quellen
 
-Stand 22.12.2026. Code: `vv/samedoc.py` und `vv/signatures.py`, Ausgabe: `links/same_documents.csv`, Issue
+Stand 28.12.2026. Code: `vv/samedoc.py` und `vv/signatures.py`, Ausgabe: `links/same_documents.csv`, Issue
 [#4](https://github.com/thodel/vernetzte-vormoderne/issues/4).
 
 Dieselbe Urkunde steht oft in einer Edition im Wortlaut und in einer anderen nur als Regest, als Referat oder in einer
@@ -12,38 +12,45 @@ nur Stichproben.
 
 | Stufe | Beleg (`belege`) | Bedingung |
 |---|---|---|
-| sicher | `herausgeber` | Die Herausgeber nennen das Stück als Druck, Regest oder gleichen Text ([verweisnetz.md](verweisnetz.md)) |
+| sicher | `herausgeber` | Die Herausgeber nennen das Stück als Druck, Regest oder gleichen Text ([verweisnetz.md](verweisnetz.md)), höchstens ein Jahr auseinander oder eine Seite ohne Jahr |
 | sicher | `wortlaut` | gleicher Wortlaut ([textstellen.md](textstellen.md)) und höchstens ein Jahr auseinander |
 | sicher | `signatur` | gleiche Archivsignatur in den Angaben zur Überlieferung, höchstens ein Jahr auseinander (siehe unten) |
 | wahrscheinlich | `signatur-teil` | ebenso, aber eine Edition fasst unter ihrer Nummer mehrere Stücke zusammen («(a) … (b) …») |
 | wahrscheinlich | `tag` | gleiches Tagesdatum und ähnlicher Inhalt: Kosinus der `inhalt`-Vektoren mindestens 0,75 ([aehnlichkeit.md](aehnlichkeit.md)) |
 | möglich | `inhalt` | gegenseitig der nächste Nachbar aus der anderen Quelle, Kosinus mindestens 0,75, höchstens ein Jahr auseinander (auf der Karte «gleiche Sache?») |
+| möglich | `herausgeber-fern` | wie `herausgeber`, aber die Jahre liegen weiter auseinander |
 
 Ein Paar erhält die höchste Stufe, die es erreicht, und alle seine Belege. `tage` ist der Abstand der Tagesdaten, `cos`
 die inhaltliche Nähe. Die Datei enthält nur Ids und Zahlen, keinen Text.
 
+**Warum `herausgeber-fern`** (seit 28.12.2026): Vorher galt jeder solche Hinweis der Herausgeber als sicher, auch über
+Jahrhunderte. Unter den 136 Paaren, die mehr als ein Jahr trennt, sind meist andere Dokumente gemeint: ein Bund und
+seine Erneuerung (1332 und 1359), eine Urkunde und ein späterer Streit darüber, ein Sammelartikel der EA zu einem
+Herrschaftsgebiet. Einzelne sind doch dasselbe Stück, von zwei Editionen verschieden datiert (Hilfsgelöbnis Luzerns: 1352
+im Quellenwerk, 1386/88 in der SSRQ).
+
 ## Zahlen
 
-3 247 Paare: 2 071 sicher, 817 wahrscheinlich, 359 möglich. 481 der wahrscheinlichen Paare tragen nur den Beleg
+3 249 Paare: 1 935 sicher, 817 wahrscheinlich, 497 möglich. 481 der wahrscheinlichen Paare tragen nur den Beleg
 `tag`; davon verbinden die Herausgeber 84 mit einem blossen Verweis («vgl.») und der Textvergleich 36 mit einer gemeinsamen
 Textstelle (9 beides), die übrigen 370 hat bisher nichts verbunden.
 
 | Quellen | sicher | wahrscheinlich | möglich |
 |---|---|---|---|
 | Bullinger – QSG | 1 007 | 117 | 33 |
-| EA – SSRQ | 342 | 425 | 188 |
-| Quellenwerk – SSRQ | 414 | 74 | 30 |
-| EA – Quellenwerk | 158 | 106 | 8 |
+| EA – SSRQ | 291 | 425 | 240 |
+| Quellenwerk – SSRQ | 334 | 74 | 110 |
+| EA – Quellenwerk | 154 | 106 | 12 |
 | Königsfelden – Quellenwerk | 34 | 52 | 2 |
 | QSG – SSRQ | 43 | 17 | 10 |
 | Königsfelden – SSRQ | 39 | 13 | 0 |
-| EA – QSG | 5 | 9 | 33 |
-| übrige | 29 | 4 | 55 |
+| EA – QSG | 4 | 9 | 34 |
+| übrige | 29 | 4 | 56 |
 
 ## Auf der Karte
 
 `vv.docmap site` liest die Liste und schreibt die Stufe in jede Linie der Dokumentkarte (`dokumente.html`). Die Auswahl
-«Linien: dasselbe Dokument, nach Stufe» färbt die 3 247 Paare nach Stufe; das Blatt eines Dokuments nennt bei jedem
+«Linien: dasselbe Dokument, nach Stufe» färbt die 3 249 Paare nach Stufe; das Blatt eines Dokuments nennt bei jedem
 Gegenstück die Stufe. Paare, die nichts sonst verbindet, bekommen eine eigene Art: 18 «gleiche Signatur», 370 «gleicher
 Tag (Vorschlag)», mit der inhaltlichen Nähe. Die Tabelle unter der Karte zählt die Stufen je Quellenpaar.
 

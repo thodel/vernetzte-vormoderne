@@ -112,6 +112,10 @@ def _text_kind(volume: str, text: str) -> str | None:
     return "wortlaut"
 
 
+#: numbers read as a year: «1000» in Waldmann's enfeoffment (15th c.), «1111» in a chapter of a chronicle
+FALSE_YEAR = {"QSG_NF_II_1-157", "QSG_NF_I_1-62"}
+
+
 def documents():
     """The pieces of the printed volumes; the same volumes are left out as in the register (SKIP)."""
     page = one("qsg", "s/stuecke.html").decode()
@@ -126,6 +130,8 @@ def documents():
         if path not in rows:
             continue
         vol, key, no, date, year, at, title, regest, kind = rows[path]
+        if f"{vol}-{key}" in FALSE_YEAR:
+            year = None
         text = " ".join(html_text(x) for x in by_class(main_of(data), "TEXT"))
         # a mere date line below a printed summary is no text
         text_kind = _text_kind(vol, "" if regest and len(text.split()) < 8 else text)

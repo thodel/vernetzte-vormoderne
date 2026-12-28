@@ -5,7 +5,7 @@ import pytest
 from lxml import html
 
 from vv import gittree
-from vv.adapters import qsg
+from vv.adapters import qsg, thun
 from vv.common import DOC_SOURCES, KINDS, NORM, TEXT_KINDS, document
 from vv.texts import cut, guess_lang, html_text, iso_date, tei_text, xml
 
@@ -62,6 +62,23 @@ def test_summaries_in_german_are_reports():
 def test_document_year_comes_from_the_date():
     r = document("ea", "x", "t", date="1291-08-01", year_to=1291)
     assert (r["id"], r["year"], r["year_to"]) == ("ea:x", 1291, None)
+
+
+def test_a_year_alone_is_no_date():
+    d = document("qw", "1", "t", date="1269-00-00")
+    assert (d["date"], d["year"]) == (None, 1269)
+
+
+def test_thun_leaves_a_doubtful_century_open():
+    dates = {f"v_{n}": {"year": 1420 + n % 20, "date_text": "anno mo cccc xxviij"} for n in range(60)}
+    dates |= {"v_60": {"year": 1239, "date_text": "Barnabe anno dm ijcxxxix etc."},        # read for iiijc
+              "v_61": {"year": 1331, "date_text": "Georii anno domini mo cccmo xxxjo"},
+              "v_62": {"year": 1536, "date_text": "Jacobi anno millmo cccc xxxvijo"},      # contradicts itself
+              "v_63": {"year": 1535, "date_text": "Mathei anno etc. xxxv"},                # century supplied
+              "v_64": {"year": 1588, "date_text": "Actum 8.ten januarij Jm 1588.ten"},     # a later letter, kept
+              "v_65": {"year": 1390, "date_text": "Pauli conversionis anno mo ccc xc"}}    # fits no century: kept
+    open_year = thun.doubtful_years(dates, dict.fromkeys(dates, "v")) - thun.FALSE_YEAR
+    assert open_year == {"v_60", "v_61", "v_62", "v_63"}
 
 
 def test_gittree_wants_only_the_listed_paths(monkeypatch, tmp_path):

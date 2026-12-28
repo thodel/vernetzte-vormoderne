@@ -3,13 +3,14 @@
 A document stands in one edition in full and in another as a regest, a reference or a new reading. Evidence, strongest
 first, each pair from two sources:
 
-  sicher          the editors call it the same piece (Druck, Regest, gleicher Text; links/verweise), or the same wording
-                  (vv.textlinks, `wortlaut`) or the same archive signature (vv.signatures, `signatur`), each dated no
-                  more than a year apart
+  sicher          the editors call it the same piece (Druck, Regest, gleicher Text; links/verweise; `herausgeber`), or
+                  the same wording (vv.textlinks, `wortlaut`) or the same archive signature (vv.signatures,
+                  `signatur`), each dated no more than a year apart; the editors' word also stands where a date is missing
   wahrscheinlich  the same day and content alike: cosine of the `inhalt` vectors at least SAME_DAY_COS; or the same
                   signature where one edition gives several pieces under one number (`signatur-teil`)
   möglich         each the other's nearest by content from another source, cosine at least vv.docmap.SIMILAR, no more
-                  than a year apart (on the map «gleiche Sache?»)
+                  than a year apart (on the map «gleiche Sache?»); or the editors' reference where the years lie further
+                  apart (`herausgeber-fern`): mostly a register, a renewal or a later copy, not the same document
 
 A pair gets the highest grade it reaches and all its evidence. Documents are never merged. Signatures say where the
 piece lies only in the Quellenwerk, the SSRQ and Königsfelden (vv.signatures).
@@ -48,12 +49,20 @@ def several(d: dict) -> bool:
     return bool(PART.search(" ".join(filter(None, (d.get("title"), d.get("regest"))))))
 
 
+def years_apart(a: dict, b: dict) -> int | None:
+    """Years between the two spans of time, 0 where they touch; None where one has no year."""
+    if not a["year"] or not b["year"]:
+        return None
+    return max(0, a["year"] - (b.get("year_to") or b["year"]), b["year"] - (a.get("year_to") or a["year"]))
+
+
 def evidence(a: dict, b: dict, *, editors: bool, wortlaut: bool, cos: float | None, mutual: bool,
              signature: bool = False) -> list[str]:
-    """What speaks for the same document, as short names: herausgeber, wortlaut, signatur(-teil), tag, inhalt."""
+    """What speaks for the same document, as short names: herausgeber(-fern), wortlaut, signatur(-teil), tag,
+    inhalt."""
     out = []
     if editors:
-        out.append("herausgeber")
+        out.append("herausgeber" if (years_apart(a, b) or 0) <= NEAR_YEARS else "herausgeber-fern")
     alike = a["year"] and b["year"] and abs(a["year"] - b["year"]) <= NEAR_YEARS
     if wortlaut and alike:
         out.append("wortlaut")

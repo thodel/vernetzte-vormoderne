@@ -71,8 +71,13 @@ Rückvermerke. Im Quellenwerk stehen die Worte der Bearbeiter kursiv; sie zähle
 - Die Druckbände unterscheiden nicht zwischen Urkunde und Satzung. Stücke der SSRQ heissen deshalb alle «Rechtsquelle».
 - **QSG Bd. 20 und 23–25:** Dort stehen Briefe teils im Wortlaut, teils als deutsche Zusammenfassung. `text_kind` ist
   nach den ersten Wörtern bestimmt und in rund einem von sechs Fällen falsch.
-- **Thun und Turmbücher:** Datum und Jahr sind maschinell gelesen. Einzelne sind offensichtlich falsch (Thun 1239
-  statt 1439).
+- **Thun und Turmbücher:** Datum und Jahr sind maschinell gelesen. In Thun bleibt das Jahr leer, wo das
+  Jahrhundert zweifelhaft ist (47 Briefe, `doubtful_years` in `vv/adapters/thun.py`): «ijcxxxix» ergäbe 1239 für 1439, und
+  «anno etc. lxxxiij» nennt gar keines. `date_text` behält den Wortlaut. Einzelne andere Jahre können falsch sein.
+- **Falsche Jahre der Editionen:** In den EA vier Mal eine 5 für eine 3 (1351 statt 1331, nach dem Quellenwerk
+  berichtigt) und drei Seitenzahlen, in den QSG zwei blosse Zahlen (1000, 1111). Die Listen stehen in den Adaptern.
+- **Königsfelden:** Drei Orte haben im Register Koordinaten, die der Region und den Normdaten desselben Eintrags
+  widersprechen (Staretschwil bei Wien, Kirchberg BE im Elsass, Esslingen am Neckar in Esslingen ZH). Sie bleiben ohne Koordinaten.
 - **Bullinger Digital:** Text und Regesten werden ausgewertet, aber nicht weitergegeben. Die Liste nennt nur
   Korrespondenten, Datum, Ort und Link.
 

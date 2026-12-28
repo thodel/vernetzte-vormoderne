@@ -5,13 +5,15 @@
 title = "Sammlung Schweizerischer Rechtsquellen (Druckbände, neu gelesen)"
 short = "SSRQ"
 repo = "thodel/ssrq_print_pages"
-commit = "6ba76a604cb5aa3b12e159a7404241d140be731b"
+commit = "d2967c326075fd7f6a35ef64e6f22dedb5870798"
 site = "https://thodel.github.io/ssrq_print_pages/"
 license = "Register und Verknüpfungen: siehe ssrq_print; Editionstexte SSRQ CC BY-NC-SA 4.0"
 # Personen und Orte des Superregisters, Orte mit Koordinaten, Stücke mit Jahr
 files = ["r/data/persons-*.json", "r/data/places-*.json", "k/places.json", "s/documents.json"]
 
+# Die Dokumente bleiben auf dem Stand, für den Karte und Textvergleich gerechnet sind.
 [ssrq.documents]
+commit = "6ba76a604cb5aa3b12e159a7404241d140be731b"
 paths = ["s/documents.json", "v/*/d/*.html", "e/*/d/*.html"]
 
 [kf]
@@ -42,7 +44,7 @@ paths = ["data/stasg_missiv_*.xml", "tei_unedited/*.xml"]
 title = "Thuner Missiven (Burgerarchiv Thun), maschinell gelesen und registriert"
 short = "Thun Missiven"
 repo = "dhbern/thun-missiven-data"
-commit = "f743dd30708c47887c599965959e8ed3a3e3742a"
+commit = "8bc8151feb7519d8fd8b183052ab223a0e6c507d"
 site = "https://dhbern.github.io/thun-missiven-data/"
 license = "CC BY-SA 4.0; Register automatisch erzeugt, ungeprüft"
 files = ["registers/persons.json", "registers/places.json"]
@@ -67,7 +69,7 @@ paths = ["data/letters/*.xml"]
 title = "Berner Turmbücher (StABE B IX 422–509), Personen und Orte aus allen Einträgen"
 short = "Turmbücher"
 repo = "DHBern/turmbuecher-data"
-commit = "af6ee6387101f1ee774c038bcf76cafde009795a"
+commit = "e64561a32770c6b037983dc6ccab0523dd4e2ac0"
 site = "https://dhbern.github.io/turmbuecher-data/"
 license = "Register automatisch erzeugt (qwen3.8, gpt-oss-120b, Claude Opus 5.6), ungeprüft; Bilder gemeinfrei (StABE)"
 files = ["register/personen_register.json", "register/orte.json"]

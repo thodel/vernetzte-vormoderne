@@ -86,10 +86,20 @@ HLS-Artikel, nicht an den Editionen selbst.
 | richtig (Kommentar, zitierte Literatur, Datum des Stücks) | 69 |
 | nicht zu entscheiden | 10 |
 
-- **Falsche:** `config/id_sperren.tsv`, 133 Einträge mit Grund. Davon fielen 95 durch die Jahre auf; 38 weitere standen
+- **Falsche:** 133 Einträge in `config/id_sperren.tsv`, mit Grund. Davon fielen 95 durch die Jahre auf; 38 weitere standen
   bei denselben Personen und passten nach Amt oder Ort nicht. Die Einträge bleiben im Index, ohne die fremde HLS-Nummer.
 - **Richtige und offene:** `config/id_geprueft.tsv`. Sie werden nicht wieder gemeldet.
 - **Grenze der Prüfung:** Namensvettern mit passenden Jahren findet sie nicht. Dass es sie gibt, zeigen die 38.
+
+**Durchsicht vom 28.12.2026:** Personen und Orte, deren Einträge sich widersprechen. Gelesen wurden Register,
+Beschreibung und HLS-Titel, nicht die Editionen.
+- **Personen:** 72 Gruppen mit mehr als 60 Jahren Abstand. 69 Einträge neu gesperrt. Meist führt das SSRQ-Register unter
+  einer Nummer mehrere Männer mit häufigem Namen (Hans Kaspar: sechs). Bei den übrigen erklärt sich der Abstand aus dem Jahr
+  des Bandes, aus zitierter Literatur oder aus einem Kommentar, oder er bleibt offen (Konrad Hässi, Konrad Payer).
+- **Orte:** 285 Einträge gesperrt, 284 davon in der SSRQ. Verglichen wurden die Namensformen mit dem HLS-Titel und die
+  Koordinaten. Teils ist ein ähnlicher Name gemeint (Muhen war mit München verknüpft, Konstanz mit Constantine), teils
+  trägt eine Flur oder ein Bach die Nummer der Gemeinde (Bätzenmatt: Birmensdorf). Zweifelhafte Fälle blieben stehen.
+- Die Nummern stammen aus dem SSRQ-Register und wären dort zu berichtigen; die Sperren wirken nur in diesem Index.
 
 ## Paare von Hand (`config/paare_geprueft.tsv`)
 

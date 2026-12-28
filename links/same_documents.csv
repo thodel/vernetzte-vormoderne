@@ -1181,7 +1181,7 @@ ea:EA_1-0013,qw:QW_I_2-788,wahrscheinlich,tag inhalt,0,0.894
 ea:EA_1-0015,qw:QW_I_2-806,wahrscheinlich,tag inhalt,0,0.865
 ea:EA_1-0018,qw:QW_I_2-830,wahrscheinlich,tag inhalt,0,0.926
 ea:EA_1-0019,qw:QW_III_1-doc-33,wahrscheinlich,tag,0,0.779
-ea:EA_1-0019,qw:QW_I_2-546,sicher,herausgeber,2155,0.698
+ea:EA_1-0019,qw:QW_I_2-546,möglich,herausgeber-fern,2155,0.698
 ea:EA_1-0019,qw:QW_I_2-831,sicher,herausgeber tag,0,0.806
 ea:EA_1-0019,qw:QW_I_2-832,sicher,herausgeber tag,0,0.822
 ea:EA_1-0020,qw:QW_I_2-833,wahrscheinlich,tag inhalt,0,0.886
@@ -1218,7 +1218,7 @@ ea:EA_1-0047,qw:QW_III_1-doc-83,wahrscheinlich,tag,0,0.811
 ea:EA_1-0047,qw:QW_I_2-1457,wahrscheinlich,tag inhalt,0,0.854
 ea:EA_1-0048,qw:QW_I_2-1469,sicher,herausgeber tag,0,0.780
 ea:EA_1-0049,qw:QW_I_2-1481,sicher,herausgeber tag inhalt,0,0.781
-ea:EA_1-0050,qw:QW_I_2-1584,sicher,herausgeber,7305,0.857
+ea:EA_1-0050,qw:QW_I_2-1584,sicher,herausgeber tag inhalt,0,0.857
 ea:EA_1-0051,qw:QW_I_2-1635,sicher,herausgeber,0,0.527
 ea:EA_1-0052,qw:QW_I_2-1638,wahrscheinlich,tag,0,0.792
 ea:EA_1-0053,qw:QW_I_3a-19,sicher,herausgeber,0,0.701
@@ -1233,7 +1233,7 @@ ea:EA_1-0058,qw:QW_I_3a-122,sicher,herausgeber tag inhalt,0,0.849
 ea:EA_1-0058,qw:QW_I_3a-125,sicher,herausgeber,4,0.809
 ea:EA_1-0059,qw:QW_I_3a-130,wahrscheinlich,tag inhalt,0,0.811
 ea:EA_1-0060,qw:QW_I_3a-160,sicher,herausgeber tag,0,0.805
-ea:EA_1-0061,qw:QW_III_1-doc-38,sicher,herausgeber,1309,0.637
+ea:EA_1-0061,qw:QW_III_1-doc-38,möglich,herausgeber-fern,1309,0.637
 ea:EA_1-0061,qw:QW_I_3a-177,sicher,herausgeber wortlaut tag inhalt,0,0.894
 ea:EA_1-0062,qw:QW_I_3a-236,wahrscheinlich,tag inhalt,0,0.832
 ea:EA_1-0063,qw:QW_I_3a-248,sicher,herausgeber tag inhalt,0,0.811
@@ -1497,7 +1497,7 @@ ea:EA_1-A0107,qw:QW_I_2-595,wahrscheinlich,tag inhalt,0,0.882
 ea:EA_1-A0108,qw:QW_I_2-632,wahrscheinlich,tag,0,0.832
 ea:EA_1-A0108,ssrq:SH_I_1-44,wahrscheinlich,tag,0,0.852
 ea:EA_1-A0109,qw:QW_I_2-690,wahrscheinlich,tag inhalt,0,0.796
-ea:EA_1-A0110,ssrq:BE_I_3-36,sicher,herausgeber,899,0.816
+ea:EA_1-A0110,ssrq:BE_I_3-36,möglich,herausgeber-fern,899,0.816
 ea:EA_1-A0111,ssrq:SO_I_1-26,wahrscheinlich,tag inhalt,0,0.849
 ea:EA_1-A0113,ssrq:AG_I_7-17,möglich,inhalt,,0.837
 ea:EA_1-A0115,qw:QW_I_2-918,sicher,herausgeber tag,0,0.879
@@ -1507,13 +1507,13 @@ ea:EA_1-A0115,ssrq:FR_I_1_1-19,wahrscheinlich,tag,0,0.834
 ea:EA_1-A0115,ssrq:SO_I_1-27,wahrscheinlich,tag,0,0.838
 ea:EA_1-A0117,qw:QW_I_2-1025,sicher,herausgeber tag,0,0.789
 ea:EA_1-A0118,ssrq:FR_I_1_1-20,wahrscheinlich,tag inhalt,0,0.903
-ea:EA_1-A0125,qw:QW_I_2-1152,sicher,herausgeber,73779,0.911
+ea:EA_1-A0125,qw:QW_I_2-1152,sicher,herausgeber tag inhalt,0,0.911
 ea:EA_1-A0128,ssrq:BE_I_3-41,wahrscheinlich,tag,0,0.845
 ea:EA_1-A0131,qw:QW_I_2-1245,sicher,herausgeber tag inhalt,0,0.858
 ea:EA_1-A0132,qw:QW_I_2-1283,wahrscheinlich,tag inhalt,0,0.905
 ea:EA_1-A0133,ssrq:SH_I_1-51,wahrscheinlich,tag inhalt,0,0.864
 ea:EA_1-A0134,ssrq:BE_II_9-14,möglich,inhalt,,0.768
-ea:EA_1-A0135,qw:QW_I_2-1445,sicher,herausgeber,731,0.731
+ea:EA_1-A0135,qw:QW_I_2-1445,möglich,herausgeber-fern,731,0.731
 ea:EA_1-A0137,qw:QW_I_2-1379,sicher,herausgeber,178,0.659
 ea:EA_1-A0138,qw:QW_I_2-1379,wahrscheinlich,tag,0,0.843
 ea:EA_1-A0138,ssrq:BE_I_3-43,wahrscheinlich,tag,0,0.810
@@ -1523,16 +1523,17 @@ ea:EA_1-A0143,qw:QW_I_2-1532,sicher,herausgeber tag,0,0.860
 ea:EA_1-A0143,ssrq:BE_I_3-46,wahrscheinlich,tag inhalt,0,0.875
 ea:EA_1-A0144,ssrq:BE_I_3-47,sicher,herausgeber tag inhalt,0,0.887
 ea:EA_1-A0146,ssrq:BE_I_3-49,sicher,herausgeber tag inhalt,0,0.833
-ea:EA_1-A0148,qw:QW_I_2-1601,sicher,herausgeber,7290,0.829
-ea:EA_1-A0150,ssrq:BE_I_13-17,sicher,herausgeber,7305,0.788
+ea:EA_1-A0148,qw:QW_I_2-1601,sicher,herausgeber inhalt,15,0.829
+ea:EA_1-A0150,ssrq:BE_I_13-17,möglich,herausgeber-fern,7305,0.788
 ea:EA_1-A0152,ssrq:BE_I_13-18a,sicher,herausgeber,0,0.465
 ea:EA_1-A0152,ssrq:SO_I_1-33,wahrscheinlich,tag,0,0.852
-ea:EA_1-A0154,qw:QW_I_3a-69,sicher,herausgeber,7305,0.789
+ea:EA_1-A0154,qw:QW_I_3a-69,möglich,herausgeber-fern,7305,0.789
 ea:EA_1-A0157,qw:QW_I_3a-90,sicher,herausgeber,,0.842
+ea:EA_1-A0157,ssrq:BE_II_6-37,möglich,inhalt,,0.849
 ea:EA_1-A0159,ssrq:BE_I_3-53,wahrscheinlich,tag inhalt,0,0.898
-ea:EA_1-A0161,ssrq:BE_I_13-17,sicher,herausgeber,1462,0.787
+ea:EA_1-A0161,ssrq:BE_I_13-17,möglich,herausgeber-fern,1462,0.787
 ea:EA_1-A0168,ssrq:BE_I_3-57,wahrscheinlich,tag,0,0.768
-ea:EA_1-A0169,qsg:QSG_AF_18-46,sicher,herausgeber,,0.686
+ea:EA_1-A0169,qsg:QSG_AF_18-46,möglich,herausgeber-fern,,0.686
 ea:EA_1-A0169,qw:QW_I_3a-195,wahrscheinlich,tag,0,0.818
 ea:EA_1-A0169,qw:QW_I_3a-196,möglich,inhalt,1,0.841
 ea:EA_1-A0173,ssrq:BE_II_11-229,wahrscheinlich,tag,0,0.789
@@ -1584,7 +1585,7 @@ ea:EA_1-A0253,ssrq:SH_I_1-82,wahrscheinlich,tag,0,0.864
 ea:EA_1-A0256,ssrq:SH_I_1-83,sicher,herausgeber tag inhalt,0,0.834
 ea:EA_1-A0256,ssrq:SO_I_1-59,wahrscheinlich,tag,0,0.822
 ea:EA_1-A0261,ssrq:BE_II_11-15b,wahrscheinlich,tag,0,0.816
-ea:EA_1-A0263,ssrq:SO_I_1-59,sicher,herausgeber,1494,0.759
+ea:EA_1-A0263,ssrq:SO_I_1-59,möglich,herausgeber-fern,1494,0.759
 ea:EA_1-A0264,ssrq:BE_I_3-78,sicher,herausgeber tag,0,0.854
 ea:EA_1-A0265,ssrq:BE_I_3-79,wahrscheinlich,tag inhalt,0,0.875
 ea:EA_1-A0272,ssrq:FR_I_2_6-26,möglich,inhalt,,0.770
@@ -1742,7 +1743,7 @@ ea:EA_1-B0040,ssrq:BE_I_3-1-3,sicher,wortlaut,0,0.567
 ea:EA_1-B0040,ssrq:BE_I_3-2-3,sicher,wortlaut,3,0.652
 ea:EA_1-B0040,ssrq:BE_I_3-98g,sicher,wortlaut tag inhalt,0,0.863
 ea:EA_1-B0040,ssrq:GL_1.1-49,sicher,wortlaut,0,0.746
-ea:EA_1-B0040,ssrq:SO_I_1-98,sicher,herausgeber,902,0.678
+ea:EA_1-B0040,ssrq:SO_I_1-98,möglich,herausgeber-fern,902,0.678
 ea:EA_1-B0040,ssrq:ZG_1.1-359,wahrscheinlich,tag,0,0.773
 ea:EA_1-B0041,qw:QW_III_1-doc-9,sicher,wortlaut,0,0.673
 ea:EA_1-B0041,ssrq:ZG_1.1-360,sicher,herausgeber,0,0.685
@@ -1761,7 +1762,7 @@ ea:EA_1-B0049,ssrq:GL_1.1-93A,sicher,wortlaut tag inhalt,0,0.876
 ea:EA_2-0004,ssrq:LU_II_2.1-24,wahrscheinlich,tag,0,0.837
 ea:EA_2-0009,ssrq:AG_I_2.1-40,möglich,inhalt,1,0.900
 ea:EA_2-0010,ssrq:ZG_1.1-278,wahrscheinlich,tag,0,0.776
-ea:EA_2-0020,ssrq:AG_II_8-10,sicher,herausgeber,728,0.574
+ea:EA_2-0020,ssrq:AG_II_8-10,möglich,herausgeber-fern,728,0.574
 ea:EA_2-0040,ssrq:ZG_1.1-468,wahrscheinlich,tag,0,0.808
 ea:EA_2-0041,ssrq:BE_I_4.1-146a,sicher,herausgeber,,0.809
 ea:EA_2-0043,ssrq:BE_I_4.1-146b,möglich,inhalt,,0.913
@@ -1779,7 +1780,7 @@ ea:EA_2-0088,ssrq:LU_I_2-11,sicher,wortlaut,5,0.719
 ea:EA_2-0089,ssrq:BE_II_10-388,wahrscheinlich,tag,0,0.828
 ea:EA_2-0089,ssrq:BE_II_10-388a,wahrscheinlich,tag inhalt,0,0.950
 ea:EA_2-0089,ssrq:SO_I_1-149,wahrscheinlich,tag,0,0.834
-ea:EA_2-0089,ssrq:SO_I_1-149d,sicher,herausgeber,720,0.718
+ea:EA_2-0089,ssrq:SO_I_1-149d,möglich,herausgeber-fern,720,0.718
 ea:EA_2-0093,ssrq:ZG_1.2-1807,wahrscheinlich,tag,0,0.795
 ea:EA_2-0093,ssrq:ZG_1.2-1808,wahrscheinlich,tag inhalt,0,0.865
 ea:EA_2-0095,ssrq:AG_II_1-217,wahrscheinlich,tag,0,0.778
@@ -1795,7 +1796,7 @@ ea:EA_2-0120,ssrq:SO_I_1-149e,sicher,herausgeber tag,0,0.840
 ea:EA_2-0121,ssrq:SO_I_1-149e,wahrscheinlich,tag,0,0.841
 ea:EA_2-0123,ssrq:ZG_1.1-471,wahrscheinlich,tag,0,0.807
 ea:EA_2-0124,ssrq:LU_II_1-23a,möglich,inhalt,30,0.848
-ea:EA_2-0125,ssrq:AG_II_8-16,sicher,herausgeber,1824,0.649
+ea:EA_2-0125,ssrq:AG_II_8-16,möglich,herausgeber-fern,1824,0.649
 ea:EA_2-0126,ssrq:LU_II_1-23,wahrscheinlich,tag,0,0.784
 ea:EA_2-0126,ssrq:LU_II_1-23a,sicher,wortlaut tag,0,0.814
 ea:EA_2-0127,ssrq:LU_II_1-23b,sicher,wortlaut tag inhalt,0,0.892
@@ -1848,7 +1849,7 @@ ea:EA_2-0438,ssrq:SG_I_2_1-26,möglich,inhalt,,0.842
 ea:EA_2-0439,ssrq:BE_I_4.1-160c,möglich,inhalt,,0.913
 ea:EA_2-0443,ssrq:SG_I_2_1-27,möglich,inhalt,,0.817
 ea:EA_2-0444,ssrq:AG_II_8-19,sicher,herausgeber,4,0.680
-ea:EA_2-0445,ssrq:BE_I_4.1-164l,sicher,herausgeber,,0.619
+ea:EA_2-0445,ssrq:BE_I_4.1-164l,möglich,herausgeber-fern,,0.619
 ea:EA_2-0452,ssrq:AG_II_1-21-2,wahrscheinlich,tag,0,0.787
 ea:EA_2-0452,ssrq:BE_I_4.1-140h,möglich,inhalt,,0.839
 ea:EA_2-0454,ssrq:BE_I_4.1-170b,möglich,inhalt,,0.896
@@ -1910,7 +1911,7 @@ ea:EA_2-0823,ssrq:AG_I_3-29,sicher,wortlaut tag,0,0.768
 ea:EA_2-0823,ssrq:AG_I_3-54-2,wahrscheinlich,tag inhalt,0,0.853
 ea:EA_2-0864,ssrq:ZG_1.1-687,sicher,wortlaut tag,0,0.779
 ea:EA_2-0867,thun:bat_666_59,möglich,inhalt,10,0.767
-ea:EA_2-0868,ssrq:LU_II_1-36a,sicher,herausgeber,1727,0.633
+ea:EA_2-0868,ssrq:LU_II_1-36a,möglich,herausgeber-fern,1727,0.633
 ea:EA_2-0869,thun:bat_666_63,möglich,inhalt,5,0.830
 ea:EA_2-0879,ssrq:AG_II_10-28a,wahrscheinlich,tag inhalt,0,0.784
 ea:EA_2-0889,ssrq:ZG_1.1-497,wahrscheinlich,tag inhalt,0,0.808
@@ -1999,7 +2000,7 @@ ea:EA_3_1-0325,ssrq:Sargans_mit_Links-101,wahrscheinlich,tag,0,0.821
 ea:EA_3_1-0331,ssrq:ZG_1.1-499,wahrscheinlich,tag inhalt,0,0.903
 ea:EA_3_1-0334,qsg:QSG_NF_II_1-227,möglich,inhalt,617,0.782
 ea:EA_3_1-0338,qsg:QSG_NF_II_1-216,wahrscheinlich,tag,0,0.768
-ea:EA_3_1-0351,ssrq:AG_II_8-16b,sicher,herausgeber,19737,0.596
+ea:EA_3_1-0351,ssrq:AG_II_8-16b,möglich,herausgeber-fern,19737,0.596
 ea:EA_3_1-0370,ssrq:Rheintal_mit_Links-69,sicher,herausgeber tag inhalt,0,0.805
 ea:EA_3_1-0371,ssrq:GL_1.1-93E,wahrscheinlich,tag,0,0.854
 ea:EA_3_1-0371,ssrq:Rheintal_mit_Links-69,sicher,herausgeber,1,0.775
@@ -2055,8 +2056,8 @@ ea:EA_3_2-0194,ssrq:BE_I_4.1-170g,sicher,wortlaut,,0.791
 ea:EA_3_2-0199,ssrq:AG_II_10-25e,wahrscheinlich,tag,0,0.782
 ea:EA_3_2-0257,ssrq:FR_I_1_1-287,möglich,inhalt,252,0.902
 ea:EA_3_2-0262,ssrq:BE_I_4.1-184g,sicher,herausgeber,,0.643
-ea:EA_3_2-0269,ssrq:LU_II_1-45b,sicher,herausgeber,1253,0.695
-ea:EA_3_2-0271,ssrq:BE_I_4.1-184f,sicher,herausgeber,,0.620
+ea:EA_3_2-0269,ssrq:LU_II_1-45b,möglich,herausgeber-fern,1253,0.695
+ea:EA_3_2-0271,ssrq:BE_I_4.1-184f,möglich,herausgeber-fern,,0.620
 ea:EA_3_2-0276,qsg:QSG_NF_I_2-340,möglich,inhalt,,0.810
 ea:EA_3_2-0316,ssrq:BE_I_4.1-185l,sicher,wortlaut,,0.811
 ea:EA_3_2-0327,ssrq:GR_B_II_2-437,wahrscheinlich,tag,0,0.783
@@ -2138,7 +2139,7 @@ ea:EA_4_1a-0446,ssrq:SG_I_2_1-18,wahrscheinlich,tag inhalt,0,0.756
 ea:EA_4_1a-0478,ssrq:TG_I_1-2-85,möglich,inhalt,59,0.807
 ea:EA_4_1a-0516,ssrq:GL_1.1-108C,sicher,wortlaut,0,0.557
 ea:EA_4_1a-0560,ssrq:GL_1.1-110C,sicher,wortlaut,2,0.812
-ea:EA_4_1a-0565,ssrq:AG_II_8-129,sicher,herausgeber,29712,0.598
+ea:EA_4_1a-0565,ssrq:AG_II_8-129,möglich,herausgeber-fern,29712,0.598
 ea:EA_4_1a-0565,ssrq:GL_1.1-110D,sicher,wortlaut,1,0.559
 ea:EA_4_1a-0586,ssrq:BE_II_6-193,möglich,inhalt,,0.786
 ea:EA_4_1a-0603,ssrq:Rheintal_mit_Links-113,möglich,inhalt,22,0.751
@@ -2158,7 +2159,7 @@ ea:EA_4_1b-0268,ssrq:SO_I_2-131,möglich,inhalt,65,0.834
 ea:EA_4_1b-0340,ssrq:SG_I_2_3-113a,wahrscheinlich,tag,0,0.762
 ea:EA_4_1b-0361,ssrq:GE_2-624,möglich,inhalt,,0.813
 ea:EA_4_1b-0387,ssrq:AG_II_8-47a,sicher,herausgeber,77,0.593
-ea:EA_4_1b-0387,ssrq:AG_II_8-57,sicher,herausgeber,1220,0.383
+ea:EA_4_1b-0387,ssrq:AG_II_8-57,möglich,herausgeber-fern,1220,0.383
 ea:EA_4_1b-0389,ssrq:TG_I_1-2-87,sicher,wortlaut,0,0.605
 ea:EA_4_1b-0435,ssrq:TG_I_1-2-88,sicher,wortlaut,,0.694
 ea:EA_4_1b-0440,ssrq:SG_I_2_3-109a,möglich,inhalt,,0.771
@@ -2218,7 +2219,7 @@ ea:EA_4_1c-0513,ssrq:BE_I_4.2-202a,möglich,inhalt,,0.840
 ea:EA_4_1c-0532,ssrq:BE_I_4.2-192y,möglich,inhalt,,0.834
 ea:EA_4_1c-0585,ssrq:BE_I_4.2-192aa,möglich,inhalt,,0.774
 ea:EA_4_1c-0699,ssrq:AG_II_1-119,möglich,inhalt,,0.763
-ea:EA_4_1c-0724,ssrq:AG_II_8-1-2,sicher,herausgeber,1216,0.660
+ea:EA_4_1c-0724,ssrq:AG_II_8-1-2,möglich,herausgeber-fern,1216,0.660
 ea:EA_4_1c-B0002,ssrq:BE_I_4.1-189e,möglich,inhalt,,0.901
 ea:EA_4_1c-B0005,ssrq:GE_2-714,sicher,wortlaut,0,0.461
 ea:EA_4_1d-0043,ssrq:Bischofszell_Teil_2-191,möglich,inhalt,104,0.839
@@ -2236,18 +2237,18 @@ ea:EA_4_1d-0277,ssrq:GL_1.1-125,wahrscheinlich,tag,0,0.831
 ea:EA_4_1d-0290,ssrq:BE_I_4.2-197h,möglich,inhalt,,0.892
 ea:EA_4_1d-0293,ssrq:BE_I_4.2-197i,möglich,inhalt,,0.877
 ea:EA_4_1d-0331,ssrq:AG_II_8-63,sicher,herausgeber,128,0.498
-ea:EA_4_1d-0409,ssrq:AG_II_8-66,sicher,herausgeber,1233,0.455
-ea:EA_4_1d-0423,ssrq:AG_II_8-66,sicher,herausgeber,1122,0.520
-ea:EA_4_1d-0430,ssrq:AG_II_8-66,sicher,herausgeber,1066,0.532
-ea:EA_4_1d-0435,ssrq:AG_II_8-66,sicher,herausgeber,1030,0.441
-ea:EA_4_1d-0468,ssrq:AG_II_8-66,sicher,herausgeber,926,0.530
+ea:EA_4_1d-0409,ssrq:AG_II_8-66,möglich,herausgeber-fern,1233,0.455
+ea:EA_4_1d-0423,ssrq:AG_II_8-66,möglich,herausgeber-fern,1122,0.520
+ea:EA_4_1d-0430,ssrq:AG_II_8-66,möglich,herausgeber-fern,1066,0.532
+ea:EA_4_1d-0435,ssrq:AG_II_8-66,möglich,herausgeber-fern,1030,0.441
+ea:EA_4_1d-0468,ssrq:AG_II_8-66,möglich,herausgeber-fern,926,0.530
 ea:EA_4_1d-0481,ssrq:GE_2-853,wahrscheinlich,tag,0,0.850
 ea:EA_4_1d-B0001,ssrq:ZG_1.1-514,wahrscheinlich,tag,0,0.805
 ea:EA_4_1d-B0002,ssrq:BE_I_4.2-195b,möglich,inhalt,,0.788
 ea:EA_4_1e-0002,ssrq:TG_I_1-2-2-5,möglich,inhalt,,0.784
 ea:EA_4_1e-0012,ssrq:TG_I_1-2-129,möglich,inhalt,140,0.901
 ea:EA_4_1e-0046,sg:stasg_missiv_unedited_00681,möglich,inhalt,,0.862
-ea:EA_4_1e-0047,ssrq:AG_II_8-66,sicher,herausgeber,646,0.571
+ea:EA_4_1e-0047,ssrq:AG_II_8-66,möglich,herausgeber-fern,646,0.571
 ea:EA_4_1e-0089,ssrq:AG_II_8-66,sicher,herausgeber,435,0.567
 ea:EA_4_1e-0100,ssrq:AG_II_8-66,sicher,herausgeber,387,0.527
 ea:EA_4_1e-0110,ssrq:AG_II_8-66,sicher,herausgeber,344,0.568
@@ -2277,14 +2278,14 @@ ea:EA_4_1e-B0003,ssrq:TG_I_1-2-152,sicher,wortlaut,0,0.707
 ea:EA_4_1e-B0003,ssrq:ZG_1.1-518,wahrscheinlich,tag,0,0.835
 ea:EA_4_2_I-0005,ssrq:TG_I_1-2-154,möglich,inhalt,78,0.851
 ea:EA_4_2_I-0092,qsg:QSG_AF_24-222,möglich,inhalt,25,0.770
-ea:EA_4_2_I-0244,ssrq:AG_II_8-A,sicher,herausgeber,,0.433
+ea:EA_4_2_I-0244,ssrq:AG_II_8-A,möglich,herausgeber-fern,,0.433
 ea:EA_4_2_I-0396,ssrq:AG_II_8-87,sicher,herausgeber,356,0.496
 ea:EA_4_2_I-0406,ssrq:AG_II_8-87,sicher,herausgeber,181,0.419
 ea:EA_4_2_I-0425,ssrq:SG_III_1-26-2,wahrscheinlich,tag,0,0.873
 ea:EA_4_2_I-0629,ssrq:SG_III_1-316,möglich,inhalt,101,0.807
 ea:EA_4_2_I-0685,sg:stasg_missiv_unedited_01188,möglich,inhalt,,0.789
 ea:EA_4_2_I-0694,ssrq:AG_II_5-72,möglich,inhalt,158,0.798
-ea:EA_4_2_I-0716,ssrq:AG_II_8-111,sicher,herausgeber,4085,0.561
+ea:EA_4_2_I-0716,ssrq:AG_II_8-111,möglich,herausgeber-fern,4085,0.561
 ea:EA_4_2_I-0733,sg:stasg_missiv_unedited_01182,möglich,inhalt,245,0.851
 ea:EA_4_2_I-0744,ssrq:AG_II_8-93,möglich,inhalt,13,0.806
 ea:EA_4_2_II-B0003,ssrq:BE_I_4.2-195d,möglich,inhalt,,0.910
@@ -2303,9 +2304,9 @@ ea:EA_4_2_II-B0025,ssrq:ZG_1.1-525,wahrscheinlich,tag,0,0.754
 ea:EA_4_2_II-B0026,ssrq:BE_I_4.2-195l,sicher,wortlaut,,0.779
 ea:EA_4_2_II-B0027,ssrq:BE_I_4.2-192k,sicher,wortlaut,,0.726
 ea:EA_4_2_II-B0028,ssrq:GE_3-1236,sicher,wortlaut tag,0,0.838
-ea:EA_4_2_II-H06,ssrq:AG_II_8-111,sicher,herausgeber,,0.476
-ea:EA_4_2_II-H06,ssrq:AG_II_8-87,sicher,herausgeber,,0.380
-ea:EA_4_2_II-H06,ssrq:AG_II_8-A,sicher,herausgeber,,0.693
+ea:EA_4_2_II-H06,ssrq:AG_II_8-111,möglich,herausgeber-fern,,0.476
+ea:EA_4_2_II-H06,ssrq:AG_II_8-87,möglich,herausgeber-fern,,0.380
+ea:EA_4_2_II-H06,ssrq:AG_II_8-A,möglich,herausgeber-fern,,0.693
 ea:EA_5_1_I-0046,ssrq:SO_I_2-406,sicher,wortlaut,22,0.564
 ea:EA_5_1_I-0093,ssrq:GE_3-1260,wahrscheinlich,tag,0,0.819
 ea:EA_5_1_I-0387,ssrq:Sargans_mit_Links-189,sicher,wortlaut,59,0.630
@@ -2333,8 +2334,8 @@ ea:EA_5_1_II-B0022,ssrq:BE_I_4.2-195p,möglich,inhalt,,0.949
 ea:EA_5_1_II-B0026,ssrq:BE_I_4.1-189i,möglich,inhalt,,0.877
 ea:EA_5_1_II-B0027,ssrq:BE_I_4.2-195r,möglich,inhalt,,0.877
 ea:EA_5_1_II-B0027,ssrq:GE_3-1484,sicher,wortlaut tag,0,0.796
-ea:EA_5_1_II-H01,ssrq:AG_II_8-126,sicher,herausgeber,,0.598
-ea:EA_5_1_II-H06,ssrq:AG_II_8-111b,sicher,herausgeber,,0.531
+ea:EA_5_1_II-H01,ssrq:AG_II_8-126,möglich,herausgeber-fern,,0.598
+ea:EA_5_1_II-H06,ssrq:AG_II_8-111b,möglich,herausgeber-fern,,0.531
 ea:EA_5_1_II-H06,ssrq:AG_II_8-95,sicher,herausgeber,,0.642
 ea:EA_5_2_I-0004,sg:stasg_missiv_unedited_02092,möglich,inhalt,,0.874
 ea:EA_5_2_I-0055,ssrq:GL_1.1-137E,wahrscheinlich,tag,0,0.787
@@ -2357,7 +2358,7 @@ ea:EA_5_2_I-0647,sg:stasg_missiv_unedited_02974,möglich,inhalt,13,0.810
 ea:EA_5_2_I-0689,ssrq:GL_1.1-175C,wahrscheinlich,tag,0,0.812
 ea:EA_5_2_I-0701,sg:stasg_missiv_unedited_03033,wahrscheinlich,tag,0,0.812
 ea:EA_5_2_I-0718,ssrq:GL_1.1-175C,möglich,inhalt,211,0.913
-ea:EA_5_2_I-0745,ssrq:AG_II_8-155,sicher,herausgeber,,0.300
+ea:EA_5_2_I-0745,ssrq:AG_II_8-155,möglich,herausgeber-fern,,0.300
 ea:EA_5_2_I-0804,ssrq:AG_II_8-155a,wahrscheinlich,tag,0,0.798
 ea:EA_5_2_I-0805,ssrq:TG_I_3-5-310,möglich,inhalt,442,0.792
 ea:EA_5_2_I-0809,ssrq:GL_1.1-189A,möglich,inhalt,444,0.763
@@ -2374,7 +2375,7 @@ ea:EA_5_2_I-1027,ssrq:GR_B_II_2-514,wahrscheinlich,tag,0,0.800
 ea:EA_5_2_I-1027,ssrq:GR_B_II_2-514a,sicher,wortlaut tag inhalt,0,0.819
 ea:EA_5_2_I-1029,ssrq:GL_1.1-192B,wahrscheinlich,tag,0,0.849
 ea:EA_5_2_I-1047,sg:stasg_missiv_unedited_03618,möglich,inhalt,16,0.836
-ea:EA_5_2_I-1098,ssrq:AG_II_8-103d,sicher,herausgeber,1470,0.578
+ea:EA_5_2_I-1098,ssrq:AG_II_8-103d,möglich,herausgeber-fern,1470,0.578
 ea:EA_5_2_II-B0010,ssrq:GL_1.1-149,sicher,wortlaut,71,0.732
 ea:EA_5_2_II-B0015,ssrq:GR_B_II_2-385,sicher,wortlaut tag,0,0.785
 ea:EA_5_2_II-B0027,ssrq:GR_B_II_2-495,wahrscheinlich,tag,0,0.755
@@ -2384,9 +2385,9 @@ ea:EA_5_2_II-B0030,ssrq:BE_I_4.2-7,sicher,wortlaut,,0.625
 ea:EA_5_2_II-B0032,ssrq:GR_B_II_2-387,wahrscheinlich,tag,0,0.763
 ea:EA_5_2_II-B0033,ssrq:BE_I_4.2-195u,sicher,herausgeber wortlaut,,0.728
 ea:EA_5_2_II-H02,ssrq:TG_I_3-5-269,möglich,inhalt,,0.810
-ea:EA_5_2_II-H06,ssrq:AG_II_8-103d,sicher,herausgeber,,0.505
-ea:EA_5_2_II-H06,ssrq:AG_II_8-144,sicher,herausgeber,,0.576
-ea:EA_5_2_II-H06,ssrq:AG_II_8-155,sicher,herausgeber,,0.302
+ea:EA_5_2_II-H06,ssrq:AG_II_8-103d,möglich,herausgeber-fern,,0.505
+ea:EA_5_2_II-H06,ssrq:AG_II_8-144,möglich,herausgeber-fern,,0.576
+ea:EA_5_2_II-H06,ssrq:AG_II_8-155,möglich,herausgeber-fern,,0.302
 ea:EA_6_1_I-0010,ssrq:AG_II_8-103d,sicher,herausgeber,372,0.639
 ea:EA_6_1_I-0097,ssrq:LU_II_2.1-148,wahrscheinlich,tag inhalt,0,0.830
 ea:EA_6_1_I-0162,ssrq:AG_II_8-4-2,sicher,herausgeber,192,0.417
@@ -2404,20 +2405,20 @@ ea:EA_6_1_II-B0001,ssrq:GR_B_II_2-402,sicher,wortlaut,0,0.672
 ea:EA_6_1_II-B0001,ssrq:GR_B_II_2-404,sicher,wortlaut,46,0.692
 ea:EA_6_1_II-B0006,ssrq:BE_I_4.2-204a,möglich,inhalt,,0.778
 ea:EA_6_1_II-B0010,ssrq:BE_I_4.2-204c,möglich,inhalt,,0.778
-ea:EA_6_1_II-B0012,ssrq:BE_I_13-141,sicher,herausgeber,52005,0.746
-ea:EA_6_1_II-B0012,ssrq:GE_4-2104,sicher,herausgeber,1941,0.735
+ea:EA_6_1_II-B0012,ssrq:BE_I_13-141,möglich,herausgeber-fern,52005,0.746
+ea:EA_6_1_II-B0012,ssrq:GE_4-2104,möglich,herausgeber-fern,1941,0.735
 ea:EA_6_1_II-B0014,ssrq:AG_II_8-168a,sicher,wortlaut,10,0.498
 ea:EA_6_1_II-B0017,ssrq:Rheintal_mit_Links-225,sicher,wortlaut tag inhalt,0,0.812
-ea:EA_6_1_II-H01,ssrq:AG_II_8-170b,sicher,herausgeber,,0.565
+ea:EA_6_1_II-H01,ssrq:AG_II_8-170b,möglich,herausgeber-fern,,0.565
 ea:EA_6_1_II-H06,ssrq:AG_II_8-103d,sicher,herausgeber,,0.513
-ea:EA_6_1_II-H06,ssrq:AG_II_8-192,sicher,herausgeber,,0.439
+ea:EA_6_1_II-H06,ssrq:AG_II_8-192,möglich,herausgeber-fern,,0.439
 ea:EA_6_1_II-H20,ssrq:SG_I_2_3-228,möglich,inhalt,,0.826
 ea:EA_6_2_I-0058,ssrq:GL_1.1-157A,wahrscheinlich,tag,0,0.806
 ea:EA_6_2_I-0059,ssrq:GL_1.1-157A,wahrscheinlich,tag,0,0.753
 ea:EA_6_2_I-0138,ssrq:BE_I_4.2-202f,möglich,inhalt,,0.873
-ea:EA_6_2_I-0149,ssrq:AG_II_8-A-2,sicher,herausgeber,,0.512
+ea:EA_6_2_I-0149,ssrq:AG_II_8-A-2,möglich,herausgeber-fern,,0.512
 ea:EA_6_2_I-0156,ssrq:AG_II_8-211,sicher,herausgeber,346,0.506
-ea:EA_6_2_I-0156,ssrq:AG_II_8-A-2,sicher,herausgeber,,0.458
+ea:EA_6_2_I-0156,ssrq:AG_II_8-A-2,möglich,herausgeber-fern,,0.458
 ea:EA_6_2_I-0204,ssrq:BE_I_4.2-192v,sicher,wortlaut,,0.668
 ea:EA_6_2_I-0258,ssrq:AG_II_8-209c,sicher,herausgeber,20,0.369
 ea:EA_6_2_I-0297,ssrq:GL_1.1-190B,möglich,inhalt,,0.782
@@ -2438,16 +2439,16 @@ ea:EA_6_2_II-B0008,ssrq:TG_I_3-5-526,sicher,wortlaut,,0.825
 ea:EA_6_2_II-B0008,ssrq:ZG_1.1-533,wahrscheinlich,tag,0,0.752
 ea:EA_6_2_II-B0009,ssrq:SG_II_2_1-269,sicher,wortlaut tag,0,0.783
 ea:EA_6_2_II-B0010,ssrq:SG_II_2_1-269,sicher,wortlaut tag,0,0.763
-ea:EA_6_2_II-H01,ssrq:AG_II_8-180,sicher,herausgeber,,0.515
+ea:EA_6_2_II-H01,ssrq:AG_II_8-180,möglich,herausgeber-fern,,0.515
 ea:EA_6_2_II-H02,ssrq:TG_I_3-5-1,möglich,inhalt,,0.770
-ea:EA_6_2_II-H06,ssrq:AG_II_8-209c,sicher,herausgeber,,0.570
-ea:EA_6_2_II-H06,ssrq:AG_II_8-211,sicher,herausgeber,,0.691
-ea:EA_6_2_II-H06,ssrq:AG_II_8-221,sicher,herausgeber,,0.450
-ea:EA_6_2_II-H06,ssrq:AG_II_8-222a,sicher,herausgeber,,0.576
-ea:EA_6_2_II-H06,ssrq:AG_II_8-226,sicher,herausgeber,,0.567
-ea:EA_6_2_II-H06,ssrq:AG_II_8-A-2,sicher,herausgeber,,0.523
+ea:EA_6_2_II-H06,ssrq:AG_II_8-209c,möglich,herausgeber-fern,,0.570
+ea:EA_6_2_II-H06,ssrq:AG_II_8-211,möglich,herausgeber-fern,,0.691
+ea:EA_6_2_II-H06,ssrq:AG_II_8-221,möglich,herausgeber-fern,,0.450
+ea:EA_6_2_II-H06,ssrq:AG_II_8-222a,möglich,herausgeber-fern,,0.576
+ea:EA_6_2_II-H06,ssrq:AG_II_8-226,möglich,herausgeber-fern,,0.567
+ea:EA_6_2_II-H06,ssrq:AG_II_8-A-2,möglich,herausgeber-fern,,0.523
 ea:EA_7_1-0012,ssrq:AG_II_9-94b,wahrscheinlich,tag inhalt,0,0.761
-ea:EA_7_1-0080,ssrq:Rheintal_mit_Links-254,sicher,herausgeber,1457,0.525
+ea:EA_7_1-0080,ssrq:Rheintal_mit_Links-254,möglich,herausgeber-fern,1457,0.525
 ea:EA_7_1-0135,ssrq:Rheintal_mit_Links-254,sicher,herausgeber,,0.576
 ea:EA_7_1-0148,ssrq:VD_C_1-210,möglich,inhalt,307,0.825
 ea:EA_7_1-0154,ssrq:Rheintal_mit_Links-254,sicher,herausgeber,0,0.477
@@ -2460,16 +2461,16 @@ ea:EA_7_1-B0001,ssrq:AG_II_9-1,sicher,wortlaut,56,0.407
 ea:EA_7_1-B0001,ssrq:TG_I_3-5-526,sicher,wortlaut,,0.703
 ea:EA_7_1-B0002,ssrq:TG_I_3-5-526,sicher,wortlaut,,0.597
 ea:EA_7_1-B0007,ssrq:BE_I_4.2-193l,möglich,inhalt,,0.881
-ea:EA_7_1-H04,ssrq:Rheintal_mit_Links-254,sicher,herausgeber,,0.568
+ea:EA_7_1-H04,ssrq:Rheintal_mit_Links-254,möglich,herausgeber-fern,,0.568
 ea:EA_7_1-H07,ssrq:AG_II_9-93a,möglich,inhalt,,0.814
 ea:EA_7_1-H08,ssrq:AG_I_2.1-554,sicher,wortlaut,,0.619
 ea:EA_7_1-H08,ssrq:AG_I_2.1-555,sicher,wortlaut,,0.666
 ea:EA_7_1-H28,ssrq:SG_II_2_1-269,sicher,wortlaut,,0.758
 ea:EA_7_2-0111,ssrq:Sargans_mit_Links-325,wahrscheinlich,tag,0,0.803
 ea:EA_7_2-0161,ssrq:BE_I_13-315,sicher,wortlaut,41,0.778
-ea:EA_7_2-B0009,ssrq:BE_I_13-141,sicher,herausgeber,93524,0.754
+ea:EA_7_2-B0009,ssrq:BE_I_13-141,möglich,herausgeber-fern,93524,0.754
 ea:EA_7_2-B0009,ssrq:ZG_1.1-536,wahrscheinlich,tag inhalt,0,0.934
-ea:EA_8-H03,ssrq:Rheintal_mit_Links-199,sicher,herausgeber,,0.442
+ea:EA_8-H03,ssrq:Rheintal_mit_Links-199,möglich,herausgeber-fern,,0.442
 kf:AA_0428_0002,qw:QW_I_1-1659,wahrscheinlich,tag,0,0.951
 kf:AA_0428_0006,qw:QW_I_2-435,wahrscheinlich,tag inhalt,0,0.901
 kf:AA_0428_0020,qw:QW_I_2-577,wahrscheinlich,tag,0,0.830
@@ -2728,11 +2729,11 @@ qw:QW_II_2-blasien-1,ssrq:ZG_1.1-68,sicher,herausgeber,,0.756
 qw:QW_II_2-einsiedeln-1,ssrq:ZG_1.1-42,sicher,wortlaut,,0.755
 qw:QW_II_2-einsiedeln-7,ssrq:ZG_1.1-49,sicher,herausgeber,,0.330
 qw:QW_II_2-einsiedeln-8,ssrq:AG_II_2-76,sicher,wortlaut,,0.579
-qw:QW_II_2-einsiedeln-8,ssrq:SG_III_1-360,sicher,herausgeber,,0.630
+qw:QW_II_2-einsiedeln-8,ssrq:SG_III_1-360,möglich,herausgeber-fern,,0.630
 qw:QW_II_2-einsiedeln-8,ssrq:ZG_1.1-45,sicher,wortlaut inhalt,,0.780
 qw:QW_II_2-einsiedeln-8,ssrq:ZG_1.1-46,sicher,wortlaut,,0.628
 qw:QW_II_2-engelberg-1,ssrq:ZG_1.1-74,sicher,herausgeber,,0.692
-qw:QW_II_2-engelberg-2,ssrq:BE_II_7-26,sicher,herausgeber,,0.671
+qw:QW_II_2-engelberg-2,ssrq:BE_II_7-26,möglich,herausgeber-fern,,0.671
 qw:QW_II_2-engelberg-6,ssrq:BE_II_7-26,möglich,inhalt,,0.805
 qw:QW_II_2-fraumuenster-2,ssrq:ZG_1.1-15,sicher,wortlaut inhalt,,0.891
 qw:QW_II_2-fraumuenster-3,ssrq:ZG_1.1-16,sicher,wortlaut inhalt,,0.850
@@ -2762,18 +2763,18 @@ qw:QW_II_3-hofluzern-2,ssrq:LU_I_1-13a,sicher,herausgeber,,0.654
 qw:QW_II_3-hofluzern-2,ssrq:LU_I_1-13b,sicher,herausgeber,,0.594
 qw:QW_II_3-hofluzern-2,ssrq:LU_I_1-13c,sicher,herausgeber,,0.465
 qw:QW_II_3-hofluzern-2,ssrq:LU_I_1-6b,sicher,herausgeber,,0.704
-qw:QW_II_3-hofluzern-5,ssrq:AG_II_1-284,sicher,herausgeber,,0.706
-qw:QW_II_3-hofluzern-5,ssrq:LU_I_1-7,sicher,herausgeber,,0.717
+qw:QW_II_3-hofluzern-5,ssrq:AG_II_1-284,möglich,herausgeber-fern,,0.706
+qw:QW_II_3-hofluzern-5,ssrq:LU_I_1-7,möglich,herausgeber-fern,,0.717
 qw:QW_II_3-stadtluzern-3,ssrq:LU_I_1-53a,sicher,herausgeber,,0.746
 qw:QW_I_1-1001,ssrq:SG_II_2_1-3b,sicher,herausgeber tag inhalt,0,0.908
 qw:QW_I_1-1001,ssrq:ZG_1.1-11,sicher,herausgeber,0,0.532
-qw:QW_I_1-1009,ssrq:ZG_1.1-96,sicher,herausgeber,6816,0.845
+qw:QW_I_1-1009,ssrq:ZG_1.1-96,möglich,herausgeber-fern,6816,0.845
 qw:QW_I_1-101,ssrq:SH_I_1-8,sicher,wortlaut,28,0.649
 qw:QW_I_1-1013,ssrq:ZG_1.1-79,sicher,herausgeber tag inhalt,0,0.886
 qw:QW_I_1-1014,ssrq:BE_I_3-13,wahrscheinlich,tag inhalt,0,0.899
 qw:QW_I_1-1019,ssrq:AG_I_5-6,sicher,herausgeber,,0.751
 qw:QW_I_1-102,ssrq:ZG_1.1-57,sicher,herausgeber inhalt,,0.961
-qw:QW_I_1-1027,ssrq:BE_II_10-46b,sicher,herausgeber,73136,0.669
+qw:QW_I_1-1027,ssrq:BE_II_10-46b,möglich,herausgeber-fern,73136,0.669
 qw:QW_I_1-1046,ssrq:BE_II_7-4,sicher,herausgeber tag inhalt,0,0.770
 qw:QW_I_1-1048,ssrq:VD_B_1-40,wahrscheinlich,tag,0,0.791
 qw:QW_I_1-105,ssrq:LU_II_1-2,sicher,herausgeber tag inhalt,0,0.896
@@ -2789,7 +2790,7 @@ qw:QW_I_1-1096,ssrq:ZG_1.1-217,sicher,herausgeber inhalt,,0.942
 qw:QW_I_1-1114,ssrq:BE_I_3-15,wahrscheinlich,tag inhalt,0,0.888
 qw:QW_I_1-1138,ssrq:ZG_1.1-106,sicher,herausgeber tag inhalt,0,0.825
 qw:QW_I_1-114,ssrq:ZG_1.1-261,sicher,herausgeber tag inhalt,0,0.911
-qw:QW_I_1-1143,ssrq:ZG_1.1-152,sicher,herausgeber,,0.646
+qw:QW_I_1-1143,ssrq:ZG_1.1-152,möglich,herausgeber-fern,,0.646
 qw:QW_I_1-115,ssrq:BE_II_8-1a,möglich,inhalt,,0.836
 qw:QW_I_1-1151,ssrq:AG_I_7-7,möglich,inhalt,,0.752
 qw:QW_I_1-1153,ssrq:ZG_1.1-156,sicher,herausgeber,670,0.685
@@ -2811,12 +2812,12 @@ qw:QW_I_1-1345,ssrq:ZG_1.1-219,sicher,herausgeber,0,0.724
 qw:QW_I_1-1355,ssrq:SO_I_1-12,möglich,inhalt,315,0.781
 qw:QW_I_1-137,ssrq:ZG_1.1-58,sicher,herausgeber,,0.763
 qw:QW_I_1-137,ssrq:ZG_1.1-59,sicher,herausgeber inhalt,,0.858
-qw:QW_I_1-1385,ssrq:SG_II_2_1-2,sicher,herausgeber,10513,0.844
+qw:QW_I_1-1385,ssrq:SG_II_2_1-2,möglich,herausgeber-fern,10513,0.844
 qw:QW_I_1-1388,ssrq:ZG_1.1-240,sicher,herausgeber,0,0.366
 qw:QW_I_1-1392,ssrq:ZG_1.1-108,sicher,herausgeber tag inhalt,0,0.869
 qw:QW_I_1-1399,ssrq:ZG_1.1-158,sicher,herausgeber tag inhalt,0,0.917
 qw:QW_I_1-14,ssrq:ZG_1.1-1,wahrscheinlich,tag inhalt,0,0.795
-qw:QW_I_1-14,ssrq:ZG_1.1-3,sicher,herausgeber,12805,0.649
+qw:QW_I_1-14,ssrq:ZG_1.1-3,möglich,herausgeber-fern,12805,0.649
 qw:QW_I_1-1400,ssrq:AG_I_1-1,sicher,herausgeber,0,0.732
 qw:QW_I_1-1415,ssrq:FR_I_1_1-11,möglich,inhalt,,0.926
 qw:QW_I_1-1419,ssrq:AG_I_1-2,sicher,herausgeber,0,0.684
@@ -2836,15 +2837,15 @@ qw:QW_I_1-161,ssrq:ZG_1.1-67,sicher,herausgeber tag inhalt,0,0.861
 qw:QW_I_1-1624,ssrq:LU_I_1-6a,sicher,herausgeber wortlaut tag,0,0.830
 qw:QW_I_1-1626,ssrq:LU_I_1-6a,möglich,inhalt,7,0.857
 qw:QW_I_1-163,ssrq:LU_I_1-1,sicher,herausgeber wortlaut,0,0.722
-qw:QW_I_1-164,ssrq:GL_1.1-2C,sicher,herausgeber,,0.538
+qw:QW_I_1-164,ssrq:GL_1.1-2C,möglich,herausgeber-fern,,0.538
 qw:QW_I_1-164,ssrq:GL_1.1-3,wahrscheinlich,tag,0,0.850
 qw:QW_I_1-164,ssrq:SG_III_1-148-2,sicher,herausgeber tag,0,0.799
 qw:QW_I_1-164,ssrq:ZG_1.1-53,sicher,herausgeber tag inhalt,0,0.896
 qw:QW_I_1-1643,ssrq:ZG_1.1-220,sicher,herausgeber inhalt,,0.827
 qw:QW_I_1-1643,ssrq:ZG_1.1-222,sicher,herausgeber,,0.702
-qw:QW_I_1-1643,ssrq:ZG_1.1-223,sicher,herausgeber,,0.749
+qw:QW_I_1-1643,ssrq:ZG_1.1-223,möglich,herausgeber-fern,,0.749
 qw:QW_I_1-1645,ssrq:LU_I_1-7,sicher,herausgeber,,0.756
-qw:QW_I_1-1645,ssrq:LU_I_1-8,sicher,herausgeber,,0.524
+qw:QW_I_1-1645,ssrq:LU_I_1-8,möglich,herausgeber-fern,,0.524
 qw:QW_I_1-1657,ssrq:SO_I_1-16,sicher,wortlaut,0,0.719
 qw:QW_I_1-1668,ssrq:BE_II_6-13,sicher,wortlaut inhalt,,0.881
 qw:QW_I_1-167,ssrq:ZG_1.1-61,sicher,herausgeber,,0.792
@@ -2856,10 +2857,10 @@ qw:QW_I_1-177,ssrq:ZG_1.1-82,sicher,herausgeber,,0.633
 qw:QW_I_1-178,ssrq:ZG_1.1-239,sicher,herausgeber,,0.758
 qw:QW_I_1-184,ssrq:ZG_1.1-62,sicher,herausgeber tag,0,0.775
 qw:QW_I_1-188,ssrq:ZG_1.1-63,sicher,herausgeber inhalt,,0.884
-qw:QW_I_1-188,ssrq:ZG_1.1-74,sicher,herausgeber,,0.543
+qw:QW_I_1-188,ssrq:ZG_1.1-74,möglich,herausgeber-fern,,0.543
 qw:QW_I_1-196,ssrq:GL_1.1-4B,sicher,wortlaut tag inhalt,0,0.767
-qw:QW_I_1-20,ssrq:ZG_1.1-2,sicher,herausgeber,5894,0.394
-qw:QW_I_1-21,ssrq:ZG_1.1-5,sicher,herausgeber,,0.449
+qw:QW_I_1-20,ssrq:ZG_1.1-2,möglich,herausgeber-fern,5894,0.394
+qw:QW_I_1-21,ssrq:ZG_1.1-5,möglich,herausgeber-fern,,0.449
 qw:QW_I_1-219,ssrq:AG_I_6-1,sicher,wortlaut tag inhalt,0,0.818
 qw:QW_I_1-237,ssrq:ZG_1.1-83,sicher,herausgeber tag,0,0.864
 qw:QW_I_1-24,ssrq:ZG_1.1-4,sicher,herausgeber,0,0.700
@@ -2867,9 +2868,9 @@ qw:QW_I_1-247,ssrq:ZG_1.1-262,sicher,herausgeber,,0.702
 qw:QW_I_1-262,ssrq:ZG_1.1-7,sicher,herausgeber,0,0.524
 qw:QW_I_1-292,ssrq:ZG_1.2-1682,sicher,herausgeber tag inhalt,0,0.919
 qw:QW_I_1-293,ssrq:ZG_1.1-84,sicher,herausgeber tag inhalt,0,0.922
-qw:QW_I_1-295,ssrq:BE_II_10-46b,sicher,herausgeber,,0.612
+qw:QW_I_1-295,ssrq:BE_II_10-46b,möglich,herausgeber-fern,,0.612
 qw:QW_I_1-309,ssrq:ZG_1.1-85,sicher,herausgeber inhalt,,0.894
-qw:QW_I_1-317,ssrq:GL_1.1-8,sicher,herausgeber,,0.493
+qw:QW_I_1-317,ssrq:GL_1.1-8,möglich,herausgeber-fern,,0.493
 qw:QW_I_1-330,ssrq:ZG_1.1-148,möglich,inhalt,,0.967
 qw:QW_I_1-333,ssrq:ZG_1.1-215,sicher,herausgeber inhalt,,0.917
 qw:QW_I_1-338,ssrq:ZG_1.1-75,sicher,herausgeber,0,0.404
@@ -2901,65 +2902,65 @@ qw:QW_I_1-483,ssrq:BE_II_7-2,sicher,herausgeber wortlaut inhalt,,0.846
 qw:QW_I_1-511,ssrq:ZG_1.1-150,sicher,herausgeber,,0.518
 qw:QW_I_1-512,ssrq:ZG_1.1-150,sicher,herausgeber,,0.588
 qw:QW_I_1-524,ssrq:ZG_1.1-9,sicher,herausgeber tag inhalt,0,0.879
-qw:QW_I_1-525,ssrq:ZG_1.1-61,sicher,herausgeber,,0.888
+qw:QW_I_1-525,ssrq:ZG_1.1-61,möglich,herausgeber-fern,,0.888
 qw:QW_I_1-544,ssrq:Sargans_mit_Links-2,möglich,inhalt,,0.782
 qw:QW_I_1-564,ssrq:ZG_1.1-94,sicher,herausgeber tag inhalt,0,0.911
 qw:QW_I_1-60,ssrq:LU_II_1-1,sicher,herausgeber inhalt,,0.868
 qw:QW_I_1-602,ssrq:ZG_1.1-95,sicher,herausgeber tag inhalt,0,0.843
 qw:QW_I_1-606,ssrq:ZG_1.1-96,sicher,herausgeber tag inhalt,0,0.958
 qw:QW_I_1-615,ssrq:ZG_1.1-151,sicher,herausgeber,,0.660
-qw:QW_I_1-618,ssrq:BE_II_10-46b,sicher,herausgeber,80410,0.681
-qw:QW_I_1-634,ssrq:ZG_1.1-11,sicher,herausgeber,,0.579
+qw:QW_I_1-618,ssrq:BE_II_10-46b,möglich,herausgeber-fern,80410,0.681
+qw:QW_I_1-634,ssrq:ZG_1.1-11,möglich,herausgeber-fern,,0.579
 qw:QW_I_1-635,ssrq:ZG_1.1-152,sicher,herausgeber,,0.508
 qw:QW_I_1-655,ssrq:BE_I_3-7,sicher,wortlaut inhalt,1,0.923
-qw:QW_I_1-660,ssrq:AG_II_10-6,sicher,herausgeber,55349,0.481
+qw:QW_I_1-660,ssrq:AG_II_10-6,möglich,herausgeber-fern,55349,0.481
 qw:QW_I_1-661,ssrq:AG_I_5-4,sicher,herausgeber,,0.785
-qw:QW_I_1-667,ssrq:LU_I_1-4,sicher,herausgeber,,0.660
-qw:QW_I_1-667,ssrq:LU_I_1-5,sicher,herausgeber,,0.681
+qw:QW_I_1-667,ssrq:LU_I_1-4,möglich,herausgeber-fern,,0.660
+qw:QW_I_1-667,ssrq:LU_I_1-5,möglich,herausgeber-fern,,0.681
 qw:QW_I_1-670,ssrq:BE_I_3-8,möglich,inhalt,15,0.927
 qw:QW_I_1-672,ssrq:ZG_1.1-153,sicher,herausgeber tag inhalt,0,0.926
 qw:QW_I_1-675,ssrq:BE_II_6-5,möglich,inhalt,,0.855
 qw:QW_I_1-677,ssrq:SO_I_1-8,wahrscheinlich,tag inhalt,0,0.829
 qw:QW_I_1-684,ssrq:ZG_1.1-210,sicher,herausgeber tag,0,0.803
 qw:QW_I_1-684,ssrq:ZG_1.1-97,sicher,herausgeber tag inhalt,0,0.875
-qw:QW_I_1-686,ssrq:ZG_1.1-94,sicher,herausgeber,1869,0.744
+qw:QW_I_1-686,ssrq:ZG_1.1-94,möglich,herausgeber-fern,1869,0.744
 qw:QW_I_1-693,ssrq:SG_II_2_1-2,sicher,herausgeber tag inhalt,0,0.849
-qw:QW_I_1-696,ssrq:ZG_1.1-96,sicher,herausgeber,1691,0.921
+qw:QW_I_1-696,ssrq:ZG_1.1-96,möglich,herausgeber-fern,1691,0.921
 qw:QW_I_1-699,ssrq:ZG_1.1-154,sicher,herausgeber inhalt,,0.962
-qw:QW_I_1-722,ssrq:ZG_1.1-94,sicher,herausgeber,2435,0.778
-qw:QW_I_1-724,ssrq:ZG_1.1-95,sicher,herausgeber,2104,0.792
+qw:QW_I_1-722,ssrq:ZG_1.1-94,möglich,herausgeber-fern,2435,0.778
+qw:QW_I_1-724,ssrq:ZG_1.1-95,möglich,herausgeber-fern,2104,0.792
 qw:QW_I_1-725,ssrq:ZG_1.1-98,sicher,herausgeber tag inhalt,0,0.807
 qw:QW_I_1-726,ssrq:ZG_1.1-99,sicher,herausgeber tag,0,0.799
 qw:QW_I_1-73,ssrq:ZG_1.1-6,sicher,herausgeber wortlaut inhalt,,0.804
-qw:QW_I_1-732,ssrq:ZG_1.1-96,sicher,herausgeber,2117,0.827
-qw:QW_I_1-739,ssrq:ZG_1.1-95,sicher,herausgeber,2251,0.809
+qw:QW_I_1-732,ssrq:ZG_1.1-96,möglich,herausgeber-fern,2117,0.827
+qw:QW_I_1-739,ssrq:ZG_1.1-95,möglich,herausgeber-fern,2251,0.809
 qw:QW_I_1-744,ssrq:BE_II_7-3,wahrscheinlich,tag inhalt,0,0.885
 qw:QW_I_1-744,ssrq:BE_I_3-10,wahrscheinlich,tag,0,0.883
 qw:QW_I_1-744,ssrq:FR_I_1_1-7,sicher,wortlaut tag,0,0.791
-qw:QW_I_1-750,ssrq:AG_II_10-6,sicher,herausgeber,54035,0.353
+qw:QW_I_1-750,ssrq:AG_II_10-6,möglich,herausgeber-fern,54035,0.353
 qw:QW_I_1-750,ssrq:ZG_1.1-211,sicher,herausgeber tag inhalt,0,0.802
-qw:QW_I_1-758,ssrq:ZG_1.1-95,sicher,herausgeber,2434,0.804
-qw:QW_I_1-765,ssrq:ZG_1.1-154,sicher,herausgeber,,0.787
-qw:QW_I_1-771,ssrq:ZG_1.1-150,sicher,herausgeber,,0.561
-qw:QW_I_1-772,ssrq:ZG_1.1-150,sicher,herausgeber,,0.564
-qw:QW_I_1-773,ssrq:ZG_1.1-150,sicher,herausgeber,,0.569
-qw:QW_I_1-779,ssrq:ZG_1.1-95,sicher,herausgeber,2675,0.780
+qw:QW_I_1-758,ssrq:ZG_1.1-95,möglich,herausgeber-fern,2434,0.804
+qw:QW_I_1-765,ssrq:ZG_1.1-154,möglich,herausgeber-fern,,0.787
+qw:QW_I_1-771,ssrq:ZG_1.1-150,möglich,herausgeber-fern,,0.561
+qw:QW_I_1-772,ssrq:ZG_1.1-150,möglich,herausgeber-fern,,0.564
+qw:QW_I_1-773,ssrq:ZG_1.1-150,möglich,herausgeber-fern,,0.569
+qw:QW_I_1-779,ssrq:ZG_1.1-95,möglich,herausgeber-fern,2675,0.780
 qw:QW_I_1-78,ssrq:SG_III_1-147-2,sicher,herausgeber tag,0,0.784
 qw:QW_I_1-78,ssrq:ZG_1.1-52,sicher,herausgeber tag inhalt,0,0.940
-qw:QW_I_1-819,ssrq:ZG_1.1-151,sicher,herausgeber,,0.584
+qw:QW_I_1-819,ssrq:ZG_1.1-151,möglich,herausgeber-fern,,0.584
 qw:QW_I_1-824,ssrq:ZG_1.1-212,sicher,herausgeber tag inhalt,0,0.815
-qw:QW_I_1-824,ssrq:ZG_1.1-99,sicher,herausgeber,1084,0.716
+qw:QW_I_1-824,ssrq:ZG_1.1-99,möglich,herausgeber-fern,1084,0.716
 qw:QW_I_1-83,ssrq:GL_1.1-4A,sicher,wortlaut,,0.707
 qw:QW_I_1-832,ssrq:ZG_1.1-100,sicher,herausgeber tag inhalt,0,0.881
 qw:QW_I_1-834,ssrq:ZG_1.1-78,sicher,herausgeber,0,0.595
-qw:QW_I_1-839,ssrq:ZG_1.1-96,sicher,herausgeber,3446,0.878
-qw:QW_I_1-842,ssrq:ZG_1.1-151,sicher,herausgeber,,0.630
-qw:QW_I_1-843,ssrq:ZG_1.1-151,sicher,herausgeber,,0.634
-qw:QW_I_1-844,ssrq:ZG_1.1-151,sicher,herausgeber,,0.572
+qw:QW_I_1-839,ssrq:ZG_1.1-96,möglich,herausgeber-fern,3446,0.878
+qw:QW_I_1-842,ssrq:ZG_1.1-151,möglich,herausgeber-fern,,0.630
+qw:QW_I_1-843,ssrq:ZG_1.1-151,möglich,herausgeber-fern,,0.634
+qw:QW_I_1-844,ssrq:ZG_1.1-151,möglich,herausgeber-fern,,0.572
 qw:QW_I_1-85,ssrq:ZG_1.1-56,sicher,herausgeber tag inhalt,0,0.832
 qw:QW_I_1-851,ssrq:ZG_1.1-101,sicher,herausgeber,0,0.747
 qw:QW_I_1-856,ssrq:ZG_1.1-10,sicher,herausgeber tag inhalt,0,0.852
-qw:QW_I_1-859,ssrq:ZG_1.1-150,sicher,herausgeber,,0.545
+qw:QW_I_1-859,ssrq:ZG_1.1-150,möglich,herausgeber-fern,,0.545
 qw:QW_I_1-865,ssrq:SG_II_2_1-3a,sicher,herausgeber signatur,56,0.770
 qw:QW_I_1-867,ssrq:ZG_1.1-101,sicher,herausgeber,231,0.722
 qw:QW_I_1-871,ssrq:ZG_1.1-102,sicher,herausgeber tag inhalt,0,0.871
@@ -2968,13 +2969,13 @@ qw:QW_I_1-886,ssrq:SG_II_2_1-4,sicher,herausgeber signatur tag inhalt,0,0.858
 qw:QW_I_1-892,ssrq:ZG_1.1-264,sicher,herausgeber tag inhalt,0,0.912
 qw:QW_I_1-90,ssrq:SH_I_1-3,möglich,inhalt,,0.798
 qw:QW_I_1-912,ssrq:ZG_1.1-155,sicher,herausgeber tag,0,0.824
-qw:QW_I_1-913,ssrq:ZG_1.1-11,sicher,herausgeber,1951,0.632
+qw:QW_I_1-913,ssrq:ZG_1.1-11,möglich,herausgeber-fern,1951,0.632
 qw:QW_I_1-913,ssrq:ZG_1.1-155,sicher,herausgeber,0,0.736
 qw:QW_I_1-923,ssrq:ZG_1.1-155,sicher,herausgeber,112,0.773
 qw:QW_I_1-926,ssrq:ZG_1.1-213,sicher,herausgeber tag inhalt,0,0.784
-qw:QW_I_1-942,ssrq:ZG_1.1-101,sicher,herausgeber,1635,0.634
-qw:QW_I_1-942,ssrq:ZG_1.1-11,sicher,herausgeber,1303,0.593
-qw:QW_I_1-943,ssrq:ZG_1.1-101,sicher,herausgeber,1637,0.701
+qw:QW_I_1-942,ssrq:ZG_1.1-101,möglich,herausgeber-fern,1635,0.634
+qw:QW_I_1-942,ssrq:ZG_1.1-11,möglich,herausgeber-fern,1303,0.593
+qw:QW_I_1-943,ssrq:ZG_1.1-101,möglich,herausgeber-fern,1637,0.701
 qw:QW_I_1-968,ssrq:AG_I_5-5,sicher,wortlaut,,0.654
 qw:QW_I_1-982,ssrq:ZG_1.1-214,sicher,herausgeber tag inhalt,0,0.913
 qw:QW_I_2-1011,ssrq:ZG_1.1-20,sicher,herausgeber tag inhalt,0,0.951
@@ -2982,20 +2983,20 @@ qw:QW_I_2-1025,ssrq:BE_II_7-14,sicher,wortlaut tag inhalt,0,0.855
 qw:QW_I_2-1058,ssrq:SG_II_2_1-9,sicher,herausgeber,0,0.632
 qw:QW_I_2-1106,ssrq:ZG_1.1-115,sicher,herausgeber tag inhalt,0,0.880
 qw:QW_I_2-1109,ssrq:GL_1.1-17,sicher,wortlaut,0,0.692
-qw:QW_I_2-1111,ssrq:BE_II_7-68,sicher,herausgeber,45307,0.699
+qw:QW_I_2-1111,ssrq:BE_II_7-68,möglich,herausgeber-fern,45307,0.699
 qw:QW_I_2-1128,ssrq:BE_I_7.1-15a,möglich,inhalt,,0.825
-qw:QW_I_2-1132,ssrq:BE_II_7-68,sicher,herausgeber,45154,0.577
+qw:QW_I_2-1132,ssrq:BE_II_7-68,möglich,herausgeber-fern,45154,0.577
 qw:QW_I_2-1143,ssrq:ZG_1.1-116,sicher,herausgeber tag,0,0.794
 qw:QW_I_2-1148,ssrq:SG_II_2_1-10,sicher,herausgeber,21,0.530
 qw:QW_I_2-1156,ssrq:SG_II_2_1-10,sicher,herausgeber signatur,0,0.730
 qw:QW_I_2-116,ssrq:ZG_1.1-43,sicher,herausgeber,2,0.489
-qw:QW_I_2-1173,ssrq:GL_1.1-42,sicher,herausgeber,10483,0.421
+qw:QW_I_2-1173,ssrq:GL_1.1-42,möglich,herausgeber-fern,10483,0.421
 qw:QW_I_2-1180,ssrq:SG_II_2_1-10,sicher,herausgeber,209,0.639
 qw:QW_I_2-1196,ssrq:ZG_1.1-117,sicher,herausgeber tag inhalt,0,0.754
 qw:QW_I_2-1239,ssrq:LU_I_1-12c,sicher,wortlaut,0,0.618
 qw:QW_I_2-1242,ssrq:ZH_AF_I_2-1-6,wahrscheinlich,tag inhalt,0,0.799
 qw:QW_I_2-1245,ssrq:SH_I_1-49,sicher,herausgeber tag,0,0.779
-qw:QW_I_2-1254,ssrq:LU_I_1-6b,sicher,herausgeber,,0.778
+qw:QW_I_2-1254,ssrq:LU_I_1-6b,möglich,herausgeber-fern,,0.778
 qw:QW_I_2-1312,ssrq:AG_I_7-19,möglich,inhalt,,0.808
 qw:QW_I_2-1312,ssrq:SH_I_1-51,sicher,herausgeber,0,0.703
 qw:QW_I_2-1314,ssrq:ZG_1.1-118,sicher,herausgeber,0,0.525
@@ -3004,7 +3005,7 @@ qw:QW_I_2-1321,ssrq:BE_II_8-12c,wahrscheinlich,tag,0,0.821
 qw:QW_I_2-1321,ssrq:BE_II_8-12d,wahrscheinlich,tag inhalt,0,0.861
 qw:QW_I_2-1322,ssrq:GL_1.1-19,sicher,herausgeber wortlaut tag,0,0.765
 qw:QW_I_2-1322,ssrq:SG_III_1-4,sicher,herausgeber wortlaut tag inhalt,0,0.785
-qw:QW_I_2-1326,ssrq:ZG_1.1-227,sicher,herausgeber,2553,0.526
+qw:QW_I_2-1326,ssrq:ZG_1.1-227,möglich,herausgeber-fern,2553,0.526
 qw:QW_I_2-1346,ssrq:ZG_1.1-119,sicher,herausgeber tag inhalt,0,0.814
 qw:QW_I_2-1350,ssrq:ZG_1.1-44,sicher,herausgeber,0,0.653
 qw:QW_I_2-1379,ssrq:BE_I_3-43,wahrscheinlich,tag,0,0.905
@@ -3018,7 +3019,7 @@ qw:QW_I_2-1435,ssrq:AG_I_6-9,sicher,herausgeber tag,0,0.763
 qw:QW_I_2-1437,ssrq:LU_I_1-15b,sicher,herausgeber wortlaut tag inhalt,0,0.773
 qw:QW_I_2-1448,ssrq:LU_I_1-17,möglich,inhalt,,0.842
 qw:QW_I_2-1464,ssrq:LU_I_1-11d,sicher,herausgeber,,0.739
-qw:QW_I_2-1475,ssrq:LU_I_1-11e,sicher,herausgeber,751,0.619
+qw:QW_I_2-1475,ssrq:LU_I_1-11e,möglich,herausgeber-fern,751,0.619
 qw:QW_I_2-1479,ssrq:LU_II_1-6a,sicher,herausgeber,0,0.711
 qw:QW_I_2-1492,ssrq:LU_I_1-11d,sicher,herausgeber wortlaut inhalt,,0.800
 qw:QW_I_2-1509,ssrq:ZG_1.1-23,sicher,herausgeber tag inhalt,0,0.892
@@ -3028,17 +3029,17 @@ qw:QW_I_2-1548,ssrq:LU_I_1-18b,sicher,herausgeber wortlaut tag,0,0.751
 qw:QW_I_2-1548,ssrq:LU_I_1-18c,sicher,wortlaut,8,0.613
 qw:QW_I_2-1551,ssrq:LU_I_1-18b,sicher,wortlaut,8,0.561
 qw:QW_I_2-1551,ssrq:LU_I_1-18c,sicher,herausgeber wortlaut,0,0.638
-qw:QW_I_2-1559,ssrq:LU_I_1-16,sicher,herausgeber,,0.631
+qw:QW_I_2-1559,ssrq:LU_I_1-16,möglich,herausgeber-fern,,0.631
 qw:QW_I_2-1579,ssrq:ZG_1.1-120,sicher,herausgeber tag inhalt,0,0.873
 qw:QW_I_2-1583,ssrq:ZG_1.1-121,sicher,herausgeber tag inhalt,0,0.790
 qw:QW_I_2-1589,ssrq:ZG_1.1-122,sicher,herausgeber tag inhalt,0,0.930
 qw:QW_I_2-1590,ssrq:ZG_1.1-122,sicher,herausgeber tag,0,0.806
 qw:QW_I_2-1607,ssrq:AG_II_2-76,sicher,herausgeber,,0.426
-qw:QW_I_2-1638,ssrq:LU_II_1-12a,sicher,herausgeber,9793,0.819
+qw:QW_I_2-1638,ssrq:LU_II_1-12a,möglich,herausgeber-fern,9793,0.819
 qw:QW_I_2-254,ssrq:AG_II_1-2-3,möglich,inhalt,,0.825
 qw:QW_I_2-292,ssrq:ZG_1.1-112,sicher,herausgeber,0,0.726
 qw:QW_I_2-303,ssrq:AG_I_4-8,sicher,herausgeber wortlaut,,0.575
-qw:QW_I_2-31,ssrq:LU_I_1-8,sicher,herausgeber,,0.732
+qw:QW_I_2-31,ssrq:LU_I_1-8,möglich,herausgeber-fern,,0.732
 qw:QW_I_2-312,ssrq:GL_1.1-11,sicher,herausgeber wortlaut,,0.633
 qw:QW_I_2-32,ssrq:BE_I_3-19b,wahrscheinlich,tag,0,0.780
 qw:QW_I_2-331-332,ssrq:AG_II_10-2a,wahrscheinlich,tag,0,0.764
@@ -3048,7 +3049,7 @@ qw:QW_I_2-355,ssrq:BE_II_7-8,sicher,herausgeber wortlaut,7,0.751
 qw:QW_I_2-364,ssrq:SG_III_1-3,sicher,herausgeber wortlaut inhalt,1,0.806
 qw:QW_I_2-39,ssrq:ZG_1.1-110,sicher,herausgeber,0,0.734
 qw:QW_I_2-418,ssrq:LU_II_1-4,sicher,herausgeber inhalt,,0.941
-qw:QW_I_2-438,ssrq:ZG_1.1-225,sicher,herausgeber,,0.606
+qw:QW_I_2-438,ssrq:ZG_1.1-225,möglich,herausgeber-fern,,0.606
 qw:QW_I_2-439,ssrq:ZG_1.1-242,sicher,herausgeber wortlaut,0,0.582
 qw:QW_I_2-475,ssrq:ZG_1.1-243,sicher,herausgeber,0,0.728
 qw:QW_I_2-476,ssrq:ZG_1.1-243,wahrscheinlich,tag,0,0.820
@@ -3057,13 +3058,13 @@ qw:QW_I_2-489,ssrq:ZG_1.1-113,sicher,herausgeber tag inhalt,0,0.847
 qw:QW_I_2-504-505,ssrq:BE_II_6-20,möglich,inhalt,,0.878
 qw:QW_I_2-515,ssrq:ZG_1.1-160,sicher,herausgeber,0,0.610
 qw:QW_I_2-542,ssrq:SG_I_2_3-11,sicher,herausgeber signatur tag inhalt,0,0.789
-qw:QW_I_2-568,ssrq:LU_I_1-9,sicher,herausgeber,,0.545
-qw:QW_I_2-57,ssrq:ZG_1.1-224,sicher,herausgeber,,0.606
-qw:QW_I_2-615,ssrq:LU_I_1-9,sicher,herausgeber,,0.584
+qw:QW_I_2-568,ssrq:LU_I_1-9,möglich,herausgeber-fern,,0.545
+qw:QW_I_2-57,ssrq:ZG_1.1-224,möglich,herausgeber-fern,,0.606
+qw:QW_I_2-615,ssrq:LU_I_1-9,möglich,herausgeber-fern,,0.584
 qw:QW_I_2-632,ssrq:SH_I_1-44,sicher,herausgeber wortlaut tag,0,0.828
 qw:QW_I_2-656,ssrq:BE_II_8-11,sicher,herausgeber tag inhalt,0,0.865
 qw:QW_I_2-657,ssrq:BE_II_8-11,wahrscheinlich,tag,0,0.750
-qw:QW_I_2-659,ssrq:LU_II_1-5,sicher,herausgeber,,0.567
+qw:QW_I_2-659,ssrq:LU_II_1-5,möglich,herausgeber-fern,,0.567
 qw:QW_I_2-677,ssrq:ZG_1.1-17,sicher,herausgeber tag,0,0.787
 qw:QW_I_2-686,ssrq:BE_II_10-3a,wahrscheinlich,tag,0,0.811
 qw:QW_I_2-706,ssrq:SG_II_2_1-8a,sicher,herausgeber,1,0.786
@@ -3071,7 +3072,7 @@ qw:QW_I_2-740,ssrq:ZG_1.1-18,sicher,herausgeber tag inhalt,0,0.929
 qw:QW_I_2-753,ssrq:SH_I_1-45,sicher,herausgeber tag inhalt,0,0.929
 qw:QW_I_2-786,ssrq:GL_1.1-13,sicher,wortlaut tag inhalt,0,0.961
 qw:QW_I_2-790,ssrq:LU_I_1-9,sicher,herausgeber wortlaut,,0.537
-qw:QW_I_2-815,ssrq:LU_II_1-3,sicher,herausgeber,,0.735
+qw:QW_I_2-815,ssrq:LU_II_1-3,möglich,herausgeber-fern,,0.735
 qw:QW_I_2-848,ssrq:ZG_1.1-253,sicher,herausgeber tag,0,0.804
 qw:QW_I_2-852,ssrq:ZG_1.1-114,sicher,herausgeber tag inhalt,0,0.913
 qw:QW_I_2-88,ssrq:ZG_1.1-111,sicher,herausgeber tag inhalt,0,0.861
@@ -3084,9 +3085,9 @@ qw:QW_I_2-918,ssrq:FR_I_1_1-19,sicher,wortlaut tag,0,0.922
 qw:QW_I_2-918,ssrq:SO_I_1-27,sicher,wortlaut tag,0,0.906
 qw:QW_I_2-937,ssrq:GL_1.1-15,sicher,herausgeber,11,0.781
 qw:QW_I_2-945,ssrq:GL_1.1-15,sicher,wortlaut tag,0,0.753
-qw:QW_I_2-945,ssrq:GL_1.1-17,sicher,herausgeber,1375,0.524
+qw:QW_I_2-945,ssrq:GL_1.1-17,möglich,herausgeber-fern,1375,0.524
 qw:QW_I_2-977,ssrq:ZG_1.1-227,sicher,herausgeber,0,0.676
-qw:QW_I_2-991,ssrq:GL_1.1-17,sicher,herausgeber,1031,0.494
+qw:QW_I_2-991,ssrq:GL_1.1-17,möglich,herausgeber-fern,1031,0.494
 qw:QW_I_2-999,ssrq:SH_I_1-48,sicher,herausgeber tag inhalt,0,0.853
 qw:QW_I_3a-1000,ssrq:ZG_1.1-340,sicher,herausgeber inhalt,,0.831
 qw:QW_I_3a-1003,ssrq:GL_1.1-43A,wahrscheinlich,tag,0,0.788
@@ -3133,24 +3134,24 @@ qw:QW_I_3a-176,ssrq:LU_I_1-20,sicher,herausgeber wortlaut,0,0.562
 qw:QW_I_3a-19,ssrq:SH_I_1-61,sicher,herausgeber tag inhalt,0,0.918
 qw:QW_I_3a-19,ssrq:SO_I_1-31,sicher,wortlaut,0,0.615
 qw:QW_I_3a-19,ssrq:ZG_1.1-229,sicher,herausgeber,0,0.659
-qw:QW_I_3a-222,ssrq:LU_I_1-6a,sicher,herausgeber,17640,0.419
+qw:QW_I_3a-222,ssrq:LU_I_1-6a,möglich,herausgeber-fern,17640,0.419
 qw:QW_I_3a-267,ssrq:LU_II_1-7b,sicher,herausgeber tag inhalt,0,0.855
 qw:QW_I_3a-27,ssrq:BE_II_6-34,möglich,inhalt,,0.910
 qw:QW_I_3a-277,ssrq:BE_II_10-7b,sicher,herausgeber tag inhalt,0,0.846
-qw:QW_I_3a-297,ssrq:ZG_1.1-126,sicher,herausgeber,886,0.695
-qw:QW_I_3a-313,ssrq:ZG_1.1-126,sicher,herausgeber,986,0.652
+qw:QW_I_3a-297,ssrq:ZG_1.1-126,möglich,herausgeber-fern,886,0.695
+qw:QW_I_3a-313,ssrq:ZG_1.1-126,möglich,herausgeber-fern,986,0.652
 qw:QW_I_3a-343,ssrq:ZG_1.1-197,sicher,herausgeber inhalt,,0.863
-qw:QW_I_3a-357,ssrq:SG_II_2_1-10,sicher,herausgeber,6631,0.548
+qw:QW_I_3a-357,ssrq:SG_II_2_1-10,möglich,herausgeber-fern,6631,0.548
 qw:QW_I_3a-38,ssrq:BE_II_11-14,wahrscheinlich,tag,0,0.779
-qw:QW_I_3a-391,ssrq:ZG_1.1-255,sicher,herausgeber,1861,0.768
-qw:QW_I_3a-395,ssrq:ZG_1.1-255,sicher,herausgeber,1878,0.751
+qw:QW_I_3a-391,ssrq:ZG_1.1-255,möglich,herausgeber-fern,1861,0.768
+qw:QW_I_3a-395,ssrq:ZG_1.1-255,möglich,herausgeber-fern,1878,0.751
 qw:QW_I_3a-401,ssrq:BE_II_6-44,sicher,wortlaut,,0.719
 qw:QW_I_3a-437,ssrq:LU_II_1-8a,sicher,herausgeber wortlaut tag,0,0.846
 qw:QW_I_3a-437,ssrq:LU_II_1-8b,möglich,inhalt,37,0.911
 qw:QW_I_3a-444,ssrq:LU_II_1-8b,sicher,herausgeber tag,0,0.822
 qw:QW_I_3a-463,ssrq:GL_1.1-25,sicher,herausgeber,0,0.735
-qw:QW_I_3a-468,ssrq:ZG_1.1-126,sicher,herausgeber,2169,0.691
-qw:QW_I_3a-469,ssrq:ZG_1.1-126,sicher,herausgeber,2169,0.602
+qw:QW_I_3a-468,ssrq:ZG_1.1-126,möglich,herausgeber-fern,2169,0.691
+qw:QW_I_3a-469,ssrq:ZG_1.1-126,möglich,herausgeber-fern,2169,0.602
 qw:QW_I_3a-476,ssrq:SG_II_2_1-11,sicher,herausgeber signatur tag inhalt,0,0.854
 qw:QW_I_3a-484,ssrq:LU_I_1-23,sicher,herausgeber wortlaut,0,0.613
 qw:QW_I_3a-495,ssrq:LU_I_1-23,sicher,herausgeber,52,0.568
@@ -3162,11 +3163,11 @@ qw:QW_I_3a-55,ssrq:BE_I_3-50,sicher,wortlaut,0,0.609
 qw:QW_I_3a-57,ssrq:BE_II_7-16c,wahrscheinlich,tag,0,0.752
 qw:QW_I_3a-575,ssrq:ZG_1.1-230,sicher,herausgeber tag inhalt,0,0.949
 qw:QW_I_3a-577,ssrq:ZG_1.1-128,sicher,herausgeber tag inhalt,0,0.830
-qw:QW_I_3a-677,ssrq:LU_I_1-22,sicher,herausgeber,,0.855
+qw:QW_I_3a-677,ssrq:LU_I_1-22,möglich,herausgeber-fern,,0.855
 qw:QW_I_3a-683,ssrq:BE_II_10-8,wahrscheinlich,tag,0,0.769
 qw:QW_I_3a-683,ssrq:BE_II_10-8a,sicher,herausgeber,0,0.507
 qw:QW_I_3a-708,ssrq:ZG_1.1-129,sicher,herausgeber tag,0,0.788
-qw:QW_I_3a-713,ssrq:SG_II_2_1-17,sicher,herausgeber,2617,0.632
+qw:QW_I_3a-713,ssrq:SG_II_2_1-17,möglich,herausgeber-fern,2617,0.632
 qw:QW_I_3a-734,ssrq:BE_II_7-18,wahrscheinlich,tag,0,0.757
 qw:QW_I_3a-755,ssrq:BE_II_7-19,wahrscheinlich,tag inhalt,0,0.868
 qw:QW_I_3a-755,ssrq:BE_I_3-67b,sicher,wortlaut,0,0.649
@@ -3180,7 +3181,7 @@ qw:QW_I_3a-778,ssrq:BE_II_6-51,sicher,wortlaut,,0.659
 qw:QW_I_3a-779,ssrq:SG_II_2_1-15,sicher,herausgeber,0,0.604
 qw:QW_I_3a-780,ssrq:SG_II_2_1-15,wahrscheinlich,tag inhalt,0,0.863
 qw:QW_I_3a-781,ssrq:SG_II_2_1-15,sicher,herausgeber signatur,0,0.728
-qw:QW_I_3a-8,ssrq:ZG_1.1-49,sicher,herausgeber,11183,0.382
+qw:QW_I_3a-8,ssrq:ZG_1.1-49,möglich,herausgeber-fern,11183,0.382
 qw:QW_I_3a-80,ssrq:ZG_1.1-254,sicher,herausgeber inhalt,,0.929
 qw:QW_I_3a-809,ssrq:BE_II_6-52,sicher,wortlaut,,0.908
 qw:QW_I_3a-814,ssrq:ZG_1.1-132,sicher,herausgeber tag inhalt,0,0.853
@@ -3202,21 +3203,21 @@ qw:QW_I_3a-977,ssrq:ZG_1.1-231,sicher,herausgeber,,0.789
 qw:QW_I_3a-981,ssrq:ZG_1.1-133,sicher,herausgeber,0,0.695
 qw:QW_I_3a-989,ssrq:GL_1.1-42_1,sicher,wortlaut tag,0,0.835
 qw:QW_I_3a-989,ssrq:GL_1.1-A,sicher,wortlaut tag,0,0.763
-qw:QW_I_3a-992,ssrq:GL_1.1-C,sicher,herausgeber,,0.954
+qw:QW_I_3a-992,ssrq:GL_1.1-C,möglich,herausgeber-fern,,0.954
 qw:QW_I_3a-993,ssrq:ZG_1.1-337,sicher,herausgeber tag inhalt,0,0.976
 qw:QW_I_3a-994,ssrq:ZG_1.1-337,wahrscheinlich,tag,0,0.823
 qw:QW_I_3a-995,ssrq:GL_1.1-42_1,sicher,wortlaut,23,0.521
 qw:QW_I_3a-995,ssrq:ZG_1.1-338,sicher,herausgeber,0,0.496
-qw:QW_I_3a-997,ssrq:GL_1.1-43B,sicher,herausgeber,,0.600
+qw:QW_I_3a-997,ssrq:GL_1.1-43B,möglich,herausgeber-fern,,0.600
 qw:QW_I_3a-997,ssrq:ZG_1.1-339,sicher,herausgeber inhalt,,0.901
 qw:QW_I_3b-N106,ssrq:ZG_1.1-46,sicher,herausgeber,,0.658
-qw:QW_I_3b-N115,ssrq:AG_I_7-8,sicher,herausgeber,,0.398
+qw:QW_I_3b-N115,ssrq:AG_I_7-8,möglich,herausgeber-fern,,0.398
 qw:QW_I_3b-N12,ssrq:ZG_1.1-263,sicher,herausgeber inhalt,,0.963
-qw:QW_I_3b-N68,ssrq:LU_I_1-9,sicher,herausgeber,,0.664
+qw:QW_I_3b-N68,ssrq:LU_I_1-9,möglich,herausgeber-fern,,0.664
 qw:QW_I_3b-N70,ssrq:ZG_1.1-266,sicher,herausgeber tag inhalt,0,0.899
 qw:QW_I_3b-N76,ssrq:ZG_1.1-267,sicher,herausgeber tag inhalt,0,0.944
 qw:QW_I_3b-N8,ssrq:SG_II_2_1-1,sicher,herausgeber inhalt,,0.919
-qw:QW_I_3b-N95,ssrq:ZG_1.1-267,sicher,herausgeber,2192,0.821
+qw:QW_I_3b-N95,ssrq:ZG_1.1-267,möglich,herausgeber-fern,2192,0.821
 sg:stasg_missiv_00123,thun:bat_664_48,möglich,inhalt,,0.850
 sg:stasg_missiv_00131,ssrq:GR_B_II_2-136,sicher,wortlaut,0,0.721
 sg:stasg_missiv_00171,ssrq:Bischofszell_Teil_2-73,sicher,wortlaut,0,0.611
@@ -3230,6 +3231,7 @@ ssrq:BE_II_11-415,thun:bat_665_164,sicher,wortlaut,366,0.695
 ssrq:BE_II_11-48,thun:bat_663-1_541,sicher,wortlaut tag inhalt,0,0.866
 ssrq:BE_II_11-565,thun:bat_665_104,sicher,wortlaut inhalt,5,0.909
 ssrq:BE_II_11-567,thun:bat_665-1_421,sicher,wortlaut,0,0.673
+ssrq:BE_II_11-593,thun:bat_666-1_439a,möglich,inhalt,,0.788
 ssrq:BE_II_11-63b,thun:bat_665_42,sicher,wortlaut inhalt,,0.802
 ssrq:BE_II_11-73,thun:bat_666_196,sicher,wortlaut inhalt,63,0.887
 ssrq:BE_II_11-80b,thun:bat_666_254,sicher,wortlaut,353,0.799

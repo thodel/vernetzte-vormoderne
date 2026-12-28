@@ -60,6 +60,8 @@ def document(source: str, local_id: str, title: str | None, **kw) -> dict:
            "date": None, "date_text": None, "year": None, "year_to": None, "place": None, "regest": None,
            "lang": None, "kind": None, "text_kind": None, "words": 0, "url": None, "machine": []}
     rec.update({k: v for k, v in kw.items() if v not in (None, "", [], {})})
+    if rec["date"] and "-00" in rec["date"]:  # «1269-00-00»: the source knows the year only
+        rec["year"], rec["date"] = rec["year"] or int(rec["date"][:4]), None
     if rec["date"] and not rec["year"]:
         rec["year"] = int(rec["date"][:4])
     if rec["year_to"] is not None and rec["year_to"] == rec["year"]:

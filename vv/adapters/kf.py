@@ -49,6 +49,11 @@ def _mentions(raw):
     return {k: (len(v), [min(years[k]), max(years[k])] if years[k] else None) for k, v in docs.items()}
 
 
+#: the coordinates contradict region and ids of the same entry: Staretschwil AG near Vienna, Kirchberg BE in Alsace,
+#: Esslingen am Neckar at Esslingen ZH
+FALSE_COORDINATES = {"loc012341", "loc001250", "loc006590"}
+
+
 def load():
     raw = RAW / "kf"
     seen = _mentions(raw)
@@ -79,6 +84,8 @@ def load():
             t = (idno.get("type") or "").lower()
             if t in ("hls", "gnd", "wikidata", "geonames"):
                 ids[t] = norm_id(t, idno.text or "")
+        if lid in FALSE_COORDINATES:
+            geo = []
         n, yrs = seen.get(lid, (0, None))
         places.append(place("kf", lid, name, lat=float(geo[0]) if len(geo) == 2 else None,
                             lon=float(geo[1]) if len(geo) == 2 else None, kind=_txt(el, "t:note[@type='type']"),

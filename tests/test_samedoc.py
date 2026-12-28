@@ -30,6 +30,16 @@ def test_the_editors_word_is_certain_and_all_evidence_is_kept():
     assert found == ["herausgeber", "tag", "inhalt"] and grade(found) == "sicher"
 
 
+def test_the_editors_word_is_not_certain_when_the_years_lie_apart():
+    def found(a, b):
+        return evidence(a, b, editors=True, wortlaut=False, cos=.6, mutual=False)
+    far = found(doc(year=1226), doc(year=1469))
+    assert far == ["herausgeber-fern"] and grade(far) == "möglich"
+    assert grade(found(doc(year=1352), doc(year=1353))) == "sicher"
+    assert grade(found(doc(year=1352), doc())) == "sicher"  # no year says nothing against it
+    assert grade(found(doc(year=1346), {"date": None, "year": 1338, "year_to": 1346})) == "sicher"
+
+
 def test_nearest_by_content_alone_is_only_possible():
     assert grade(["inhalt"]) == "möglich"
 

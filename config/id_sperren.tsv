@@ -12,7 +12,7 @@ ssrq:person004338	Beck, Johannes	hls gnd wikidata viaf histhub	Rat Reichenau 170
 ssrq:person005322	Biber, Heinrich	hls gnd wikidata viaf histhub	Ritter 1304 (HLS 018122 Heinrich Biberli)
 ssrq:person006138	Bodmer, Heinrich	hls gnd wikidata viaf histhub	belegt 1682 (HLS 029378 Heinrich Bodmer)
 ssrq:person007585	Schaller, Claus	hls gnd wikidata viaf histhub	erwähnt 1536, nach dem Tod 1524 (HLS 014763 Niklaus Schaller)
-ssrq:person008381	Bull, Heinrich	ssrq	Bruder des Jakob Bull, 1415; nicht der Reformator
+ssrq:person008381	Bull, Heinrich	ssrq	Bruder des Jakob Bull, 1415; nicht der Reformator; 1415, Bruder von Jakob Bull; per012634 ist Heinrich Bullinger
 ssrq:person013201	Deonna, Henry	hls gnd wikidata viaf histhub	Autor des 20. Jh. (Le Noble Jeu de l'Arc) (HLS 025655 Henri Deonna)
 ssrq:person016771	Feer, Jakob	hls gnd wikidata viaf histhub	Gesandter 1704 (HLS 014117 Jakob Feer)
 ssrq:person017967	Franz Salomon	hls gnd wikidata viaf histhub	Oberkommissär 1791, der Vater (HLS 024452 Franz Salomon Wyss)
@@ -36,7 +36,7 @@ ssrq:person048313	Reich von Reichenstein, Peter	hls gnd wikidata viaf histhub	Ei
 ssrq:person050369	Rouiller, Joseph	hls gnd wikidata viaf histhub	Notar 1750 (HLS 021301 Joseph Rouiller)
 ssrq:person050427	Rubin, Jakob	hls gnd wikidata viaf histhub	Venner zu Thun 1669–1696 (HLS 042468 Jacob Rubin)
 ssrq:person052708	Schenk, Ulrich	hls gnd wikidata viaf histhub	von Guntershausen 1761 (HLS 029781 Ulrich Schenk)
-ssrq:person052997	Schilling, Hans	hls gnd wikidata viaf histhub	von Breslau, 1412 (HLS 014762 Johannes Schilling)
+ssrq:person052997	Schillig, Hans	hls gnd wikidata viaf histhub	von Breslau, 1412 (HLS 014762 Johannes Schilling)
 ssrq:person054068	Schorno, Joseph Karl	hls gnd wikidata viaf histhub	Amtmann 1703, der Vater (HLS 042327 Josef Karl Schorno)
 ssrq:person054113	Schnyder von Wartensee, Franz Xaver	hls gnd wikidata viaf histhub	Stadtschreiber zu Willisau 1774–1783; HLS ist der Komponist (HLS 012264 Franz Xaver Schnyder von Wartensee)
 ssrq:person056355	Spengler, Hans	hls gnd wikidata viaf histhub	belegt 1622 (HLS 021817 Johannes Spengler)
@@ -81,8 +81,8 @@ ssrq:person086103	Imhof, Christoph	hls gnd wikidata viaf histhub	Urner Landvogt 
 ssrq:person086666	Schöni, Felix	hls gnd wikidata viaf histhub	Obervogt zu Aarburg 1561 (HLS 017131 Felix Schöni)
 ssrq:person086670	Schöni, Felix	hls gnd wikidata viaf histhub	Vogt von Bipp 1563–1565 (HLS 017131 Felix Schöni)
 ssrq:person086840	Steiner, Fridly	hls gnd wikidata viaf histhub	des Rats zu Benken 1781 (HLS 022644 Fridolin Steiner)
-ssrq:person087634	Ardüser, Hans	hls gnd wikidata viaf histhub	Landschreiber zu Davos († 1580) (HLS 018116 Johann Ardüser)
-ssrq:person087636	Ardüser, Hans	hls gnd wikidata viaf histhub	Pfarrer 1643–1687; HLS ist der Festungsbauer (HLS 018116 Johann Ardüser)
+ssrq:person087634	Ardüser, Hans	hls gnd wikidata viaf histhub ssrq	Landschreiber zu Davos († 1580) (HLS 018116 Johann Ardüser); Sammeleintrag: SSRQ per020545 fasst mehrere Männer dieses Namens zusammen; Landschreiber zu Davos († 1580)
+ssrq:person087636	Ardüser, Hans	hls gnd wikidata viaf histhub ssrq	Pfarrer 1643–1687; HLS ist der Festungsbauer (HLS 018116 Johann Ardüser); Sammeleintrag: SSRQ per020545 fasst mehrere Männer dieses Namens zusammen; L VDM (1643–1687)
 ssrq:person089336	Rubin, Jakob	hls gnd wikidata viaf histhub	Säger 1717–1739 (HLS 042468 Jacob Rubin)
 ssrq:person089415	Casutt, Jakob	hls gnd wikidata viaf histhub	Hauptmann 1635–1640 (HLS 016805 Jacob Casutt)
 ssrq:person089523	Gonzenbach, Jakob	hls gnd wikidata viaf histhub	Wiesenbesitzer 1596 (HLS 029342 Hans Jakob Gonzenbach)
@@ -92,7 +92,7 @@ ssrq:person089900	Keller, Joachim	hls gnd wikidata viaf histhub	von Hugelshofen 
 ssrq:person091079	Brandenberg, Kaspar	hls gnd wikidata viaf histhub	Kaspar, nicht Karl (HLS 026742 Karl Brandenberg)
 ssrq:person091088	Keller, Kaspar	hls gnd wikidata viaf histhub	Abgeordneter 1714, Thurgau (HLS 027735 Hans Kaspar Keller)
 ssrq:person091089	Keller, Kaspar	hls gnd wikidata viaf histhub	in Landschlacht (HLS 027735 Hans Kaspar Keller)
-ssrq:person091520	Locher, Ulrich	hls gnd wikidata viaf histhub	Müller in Bischofszell 1545 (HLS 015185 Hans Ulrich Locher)
+ssrq:person091520	Locher, Ulrich	hls gnd wikidata viaf histhub	Müller in Bischofszell 1545 (HLS 015185 Hans Ulrich Locher); Müller in Bischofszell 1545; HLS 015185 ist der thurgauische Landschreiber Hans Ulrich Locher (geb. 1551)
 ssrq:person091521	Locher, Ulrich	hls gnd wikidata viaf histhub	Landschreiber 1564–1578, der Vater (HLS 015185 Hans Ulrich Locher)
 ssrq:person092059	Brandenberg, Martin	hls gnd wikidata viaf histhub	Martin, der Vater (HLS 026742 Karl Brandenberg)
 ssrq:person092285	Mont, Melchior	hls gnd wikidata viaf histhub	Oberst 1652–1673 (HLS 016895 Melchior de Mont)
@@ -136,3 +136,357 @@ ssrq:person103319	Wirz, Hans	hls gnd wikidata viaf histhub	des Rats zu Solothurn
 ssrq:person103320	Wirz, Hans	hls gnd wikidata viaf histhub	Statthalter zu Wädenswil 1562 (HLS 014522 Hans Wirz)
 ssrq:person5001106	Gilg Mettler	hls gnd wikidata viaf histhub	HLS ist der Familienartikel Mettler (HLS 022901 Mettler SZ)
 ssrq:person5004702	Ulrich Broger	hls gnd wikidata viaf histhub	HLS ist der Familienartikel Broger (HLS 020857 Broger)
+ssrq:place001772	Baden Stadt	hls	HLS 001585 ist Praden; gemeint ist Baden Stadt (Ober Baden, die flat, die ober flat im Gegensatz z)
+ssrq:place021611	Pradè	hls	HLS 001585 ist Praden; gemeint ist Pradè
+ssrq:place001776	Baden (Stein)	hls	HLS 011369 ist Baldenstein; gemeint ist Baden (Stein)
+ssrq:place011318	Haldenstein	hls	HLS 011369 ist Baldenstein; gemeint ist Haldenstein (Burg, Gde., GR – s. auch Otto; Gde GR)
+ssrq:place018330	Muhen	hls	HLS 006600 ist München; gemeint ist Muhen (Dorf Kanton Argau; Dorf im Bezirk Aarau; Dorf, Kt.)
+ssrq:place006528	Diessenhofen	hls	HLS 003164 ist Biessenhofen; gemeint ist Diessenhofen ((Stadt TG); (Stadt TG), s. auch Bechin Hans, Meyer)
+ssrq:place033999	Ossingen	hls	HLS 001689 ist Effingen; gemeint ist Ossingen (Bezirk Brugg; Dorf B.Brugg)
+ssrq:place003065	Bolens	hls	HLS 050189 ist Blenio Gemeinde; gemeint ist Bolens (Tal u. Gde TI)
+ssrq:place010953	Gugisperg	hls	HLS 000503 ist Rüeggisberg; gemeint ist Gugisperg (Amtsbez. Schwarzenburg, Kt. Bern; BE, distr. Schwa)
+ssrq:place029394	Wäggisberg	hls	HLS 000503 ist Rüeggisberg; gemeint ist Wäggisberg
+ssrq:place013863	Judenthurnn	hls	HLS 059025 ist Thurnen; gemeint ist Judenthurnn
+ssrq:place030241	Weesen, Weßen, Städtlein am Westufer des Walensees	hls	HLS 000709 ist Wassen; gemeint ist Weesen, Weßen, Städtlein am Westufer des Walensees (Städtlein am Westufer des Walensees)
+ssrq:place032382	Vetger	hls	HLS 008757 ist Wigger; gemeint ist Vetger
+ssrq:place030575	wyer	hls	HLS 008757 ist Wigger; gemeint ist wyer (Hof (Gde Waldkirch SG); Platz vor dem Unteren Tor )
+ssrq:place032421	Wetzel	hls	HLS 012144 ist Lützel; gemeint ist Wetzel ((Duvin))
+ssrq:place009482	Gde. Bachs	hls	HLS 003337 ist Mullen; gemeint ist Gde. Bachs
+ssrq:place016724	Lümmi	hls	HLS 001591 ist Lüen; gemeint ist Lümmi
+ssrq:place028966	Trüebach	hls	HLS 001330 ist Tübach; gemeint ist Trüebach (in der Gegend des Triemli; nicht identifizierbar ()
+ssrq:place029180	Tünbach	hls	HLS 001330 ist Tübach; gemeint ist Tünbach (Inhaber einer Schmiede)
+ssrq:place025379	Schwandbach	hls	HLS 000536 ist Schwendibach; gemeint ist Schwandbach (FN, Gde Sumiswald)
+ssrq:place033768	Burgensteins	hls	HLS 003258 ist Wergenstein; gemeint ist Burgensteins (gerichtli zu Saxeten)
+ssrq:place004497	Burgstein, Burgensteyn.	hls	HLS 003258 ist Wergenstein; gemeint ist Burgstein, Burgensteyn. (Schloß und Dorf, Amtsbez. Seftigen)
+ssrq:place006747	Dorlikon	hls	HLS 003122 ist Oerlikon; gemeint ist Dorlikon (Heini; jetzt Talheim)
+ssrq:place007553	Engengau	hls	HLS 003122 ist Oerlikon; gemeint ist Engengau
+ssrq:place027087	Stegwiese	hls	HLS 003122 ist Oerlikon; gemeint ist Stegwiese
+ssrq:place028696	Torlikon	hls	HLS 003122 ist Oerlikon; gemeint ist Torlikon (jetzt Thalheim an der Thur im Kanton ZH 25 Nr 12 B)
+ssrq:place007195	Egolzwil	hls	HLS 001760 ist Egliswil; gemeint ist Egolzwil (Dorf Kanton Luzern A Willisau; Dorf u. Gde. (LU); )
+ssrq:place020485	Oettenwil	hls	HLS 001812 ist Bottenwil; gemeint ist Oettenwil
+ssrq:place023745	Swendi	hls	HLS 000785 ist Schwändi; gemeint ist Swendi (Wüstung bei Buchthalen; östl. des Dorfes zwischen )
+ssrq:place025541	Schwendi	hls	HLS 000785 ist Schwändi; gemeint ist Schwendi ((FN fast aller Gden AR/AI); Speicherschwendi, östl)
+ssrq:place009853	Geschwand	hls	HLS 000785 ist Schwändi; gemeint ist Geschwand (Schwamm)
+ssrq:place025376	Schwand	hls	HLS 000785 ist Schwändi; gemeint ist Schwand ((Gde Waltalingen ZH); Dorf im Hinterland mündendes)
+ssrq:place037640	Weningen	hls	HLS 007072 ist Hüningen; gemeint ist Weningen (Ober-Kanton Zürich Dorf)
+ssrq:place013007	Hundingen	hls	HLS 007072 ist Hüningen; gemeint ist Hundingen (Landgericht Baar)
+ssrq:place004143	Buchhalden	hls	HLS 003321 ist Buchthalen; gemeint ist Buchhalden
+ssrq:place012767	Honstetten	hls	HLS 007893 ist Bonstetten Vogtei; gemeint ist Honstetten (Gem. Eigeltingen, Lkr. Konstanz)
+ssrq:place007146	Eggetsriet	hls	HLS 001324 ist Eggersriet; gemeint ist Eggetsriet (FN (Grenze zw. Littenheid [Gde Sirnach TG] und Obe)
+ssrq:place007372	Eissy d'	hls	HLS 007746 ist Peissy; gemeint ist Eissy d'
+ssrq:place010070	Glätti	hls	HLS 008762 ist Glatt; gemeint ist Glätti (uf der G.)
+ssrq:place014321	Kessenberg	hls	HLS 008502 ist Tessenberg; gemeint ist Kessenberg (SG, Niederbüren (Gut))
+ssrq:place015802	Lauwi	hls	HLS 001253 ist Lauwil; gemeint ist Lauwi (Alp zuhinterst im Weißtannental (Sarganserland), n)
+ssrq:place016712	Lullin	hls	HLS 007741 ist Lully Kloster; gemeint ist Lullin
+ssrq:place020086	Oberstock	hls	HLS 032519 ist Oberstocken; gemeint ist Oberstock (FN wohl unterhalb und westlich des Grates von Rigi)
+ssrq:place023254	Rossbau	hls	HLS 001553 ist Rossa; gemeint ist Rossbau (s. Langenhof)
+ssrq:place023329	Rotenfels, Kr. Immenstadt, Oberallgäu	hls	HLS 001290 ist Oberhallau; gemeint ist Rotenfels, Kr. Immenstadt, Oberallgäu (s.)
+ssrq:place026311	Sonnemberg	hls	HLS 008194 ist Sonnenberg; gemeint ist Sonnemberg ((jetzt Gemeinde Brugg); Bergliegenschaft zwischen )
+ssrq:place026432	Spescha, Beschen, Schpescha, Sppösa, Spesche, Speschia, Spessa, Spöscha, Sposchia	hls	HLS 002207 ist Sessa; gemeint ist Spescha, Beschen, Schpescha, Sppösa, Spesche, Speschia, Spessa, Spöscha, Sposchia
+ssrq:place026816	Staad	hls	HLS 008327 ist Gstaad; gemeint ist Staad (Gde. Thal; Limmathafen; Ortsteil (Gde Thal SG); St)
+ssrq:place028022	Tannenberg	hls	HLS 008448 ist Mannenberg; gemeint ist Tannenberg (Fn oberhalb von Haslen oder Tänniberg zwischen Sch)
+ssrq:place000967	Annenberg	hls	HLS 008448 ist Mannenberg; gemeint ist Annenberg (Weiler (Gde Bernkastel-Kues, Rheinland-Pfalz D))
+ssrq:place017127	Mannenbergn	hls	HLS 008448 ist Mannenberg; gemeint ist Mannenbergn (FN, Gde Rüegsau)
+ssrq:place030440	Weich	hls	HLS 002524 ist Vich; gemeint ist Weich
+ssrq:place033301	Appel	hls	HLS 012143 ist Kappel Kloster; gemeint ist Appel (Appwil s. Abtwil)
+ssrq:place000446	Aletshofen	hls	HLS 000662 ist Altishofen; gemeint ist Aletshofen (D Bayern, Etrringen (Gemeindeteil))
+ssrq:place005626	Constantiæ	hls	HLS 002312 ist Constantine; gemeint ist Constantiæ (Konstanz)
+ssrq:place035303	Konstanz, Chostentz, Constanzie, Constantia, Constantie, Constantz, Costantnz, Costents, Costentz, Kostents (Stadt D)	hls	HLS 002312 ist Constantine; gemeint ist Konstanz, Chostentz, Constanzie, Constantia, Constantie, Constantz, Costantnz, Costents, Costentz, Kostents (Stadt D) ((Stadt D))
+ssrq:place007972	Etschland	hls	HLS 003352 ist Deutschland; gemeint ist Etschland
+ssrq:place027602	Suhl	hls	HLS 003352 ist Deutschland; gemeint ist Suhl
+ssrq:place009291	Galgenberg	hls	HLS 007724 ist Gilgenberg; gemeint ist Galgenberg (Berg mit Wald südlich von Zofingen; m. bei einem R)
+ssrq:place009811	Gerlisberg	hls	HLS 000600 ist Herlisberg; gemeint ist Gerlisberg
+ssrq:place007810	Erlisberg	hls	HLS 000600 ist Herlisberg; gemeint ist Erlisberg (Grenzbach zwischen Bipp und Falkenstein)
+ssrq:place010055	Glasbrunnen	hls	HLS 001067 ist Gänsbrunnen; gemeint ist Glasbrunnen
+ssrq:place011899	Hemmenhofen	hls	HLS 001856 ist Hefenhofen; gemeint ist Hemmenhofen
+ssrq:place015400	Landerswil	hls	HLS 002016 ist Lanterswil; gemeint ist Landerswil (Dorf, Amtsbez.)
+ssrq:place023349	Rothaus	hls	HLS 002021 ist Rothenhausen; gemeint ist Rothaus (Räuchlisberg [Stadt Amriswil TG])
+ssrq:place025102	Schlußberg	hls	HLS 041277 ist Schlossberg; gemeint ist Schlußberg (Binzikon)
+ssrq:place025255	Schönenbühl	hls	HLS 008369 ist Schönbühl; gemeint ist Schönenbühl (Alp im Silbern-gebiet im hintern Klöntal; Alp, Gem)
+ssrq:place027368	Stöffelbach	hls	HLS 001823 ist Staffelbach; gemeint ist Stöffelbach (Zufluß der Reppisch)
+ssrq:place031568	Underwasser	hls	HLS 007678 ist Unterwasser; gemeint ist Underwasser (Nebenfluß der Are im Oberhasli)
+ssrq:place000103	Schinenfluß (Schei-) Schinagelsluß	hls	HLS 001479 ist Scheid; gemeint ist Schinenfluß (Schei-) Schinagelsluß (TK 34 nördl. Strichen)
+ssrq:place001136	Ardenno	hls	HLS 003246 ist Farden; gemeint ist Ardenno ((Ort im Veltlin, I))
+ssrq:place008044	Faden	hls	HLS 003246 ist Farden; gemeint ist Faden (Zg)
+ssrq:place001184	Ärlen	hls	HLS 008000 ist Arlens; gemeint ist Ärlen (Alp, Gem. Guttannen)
+ssrq:place001501	Augusta Aoste (Piémont)	hls	HLS 001204 ist Augst; gemeint ist Augusta Aoste (Piémont) (dux)
+ssrq:place001609	Egg wohl Bözene gg, südöstl. Ausläufer des Linnbergs	hls	HLS 008992 ist Bozen; gemeint ist Egg wohl Bözene gg, südöstl. Ausläufer des Linnbergs
+ssrq:place033625	Bözhalde	hls	HLS 008992 ist Bozen; gemeint ist Bözhalde
+ssrq:place003647	Breit	hls	HLS 007894 ist Breite; gemeint ist Breit (zinkel, FN westlich des See-bodens unterhalb von K)
+ssrq:place004240	Bugnei	hls	HLS 007036 ist Bugey; gemeint ist Bugnei (FN Gde Tujetsch)
+ssrq:place004300	Bulle (Boulo, Bullo)	hls	HLS 001045 ist Bouloz; gemeint ist Bulle (Boulo, Bullo) (ville, c. Fribourg, d. Gruyère)
+ssrq:place005616	Cöno	hls	HLS 041238 ist Echono; gemeint ist Cöno
+ssrq:place008130	Fanaus	hls	HLS 001610 ist Fanas; gemeint ist Fanaus ((FN Gde Sagogn))
+ssrq:place009038	Frutli	hls	HLS 008794 ist Rütli; gemeint ist Frutli (ein einzelnes haus)
+ssrq:place009348	Gamya	hls	HLS 003442 ist Gambia; gemeint ist Gamya (Tal bei Laupen vallis dicta G.)
+ssrq:place009565	Geiger	hls	HLS 008785 ist Eiger; gemeint ist Geiger (Giger)
+ssrq:place035708	meiger	hls	HLS 008785 ist Eiger; gemeint ist meiger
+ssrq:place009698	Genava	hls	HLS 006625 ist Genua; gemeint ist Genava (v. Bibliographie; voir Bibliogr.)
+ssrq:place010247	Gonda	hls	HLS 003473 ist Uganda; gemeint ist Gonda (FN Gde Falera; FN Gde Laax; FN Gde Schuein; FN Gde)
+ssrq:place010782	Gruben	hls	HLS 008069 ist Gruob; gemeint ist Gruben (Hof Grueben (Gde. Murgenthal AG); Oa; Ort; bei Bal)
+ssrq:place011304	Halde	hls	HLS 001876 ist Halden; gemeint ist Halde ((Grenze SG/TG zw. den Gden Goldach SG, Horn TG und)
+ssrq:place011712	Hegnau	hls	HLS 007659 ist Henau; gemeint ist Hegnau
+ssrq:place012305	Hertenftein	hls	HLS 009313 ist Hertenstein; gemeint ist Hertenftein
+ssrq:place015308	Lache	hls	HLS 000719 ist Lachen; gemeint ist Lache (abgegangener Hof (auf der Grenze SG/TG bei Hegi [G)
+ssrq:place016244	Linde	hls	HLS 000362 ist Linden; gemeint ist Linde (Wirtshaus in Wil, Ljnde; Wirtshaus s. Meinrat Mich)
+ssrq:place016494	Lonay	hls	HLS 002612 ist Blonay; gemeint ist Lonay
+ssrq:place017216	Märis	hls	HLS 008124 ist Madris; gemeint ist Märis (FN süd-süd-östlich von Vitznau an der Grenze zu Ge)
+ssrq:place018229	Mortel	hls	HLS 002754 ist Mörel; gemeint ist Mortel
+ssrq:place018743	Muretg	hls	HLS 002754 ist Mörel; gemeint ist Muretg (Alp Gde Duvin)
+ssrq:place020311	Orello	hls	HLS 012990 ist Torello; gemeint ist Orello
+ssrq:place022298	reben	hls	HLS 003287 ist Reiben; gemeint ist reben
+ssrq:place022371	Reich	hls	HLS 002751 ist Greich; gemeint ist Reich
+ssrq:place022979	Ryschi	hls	HLS 000793 ist Risch; gemeint ist Ryschi (am FN auf der Allmend von Winkel)
+ssrq:place023681	Runeck	hls	HLS 008165 ist Grüneck; gemeint ist Runeck
+ssrq:place024050	Saglias	hls	HLS 049625 ist Sâles; gemeint ist Saglias
+ssrq:place024188	Salers	hls	HLS 049625 ist Sâles; gemeint ist Salers
+ssrq:place027849	Suscheryt	hls	HLS 002650 ist Suchy; gemeint ist Suscheryt
+ssrq:place028960	Trügli	hls	HLS 001304 ist Trogen; gemeint ist Trügli
+ssrq:place028839	Tresme	hls	HLS 059220 ist Tresa; gemeint ist Tresme (lieu-dit, com. de Gruyères)
+ssrq:place029925	Wandel	hls	HLS 013172 ist Vanel; gemeint ist Wandel (Alp, Gem. Meiringen)
+ssrq:place030988	Wynau (Winnôw, Weinaw)	hls	HLS 001339 ist Widnau; gemeint ist Wynau (Winnôw, Weinaw) (Bauernunruhen LXIX f., Nr. 153c, 154a; Dorf 13^{29)
+ssrq:place034329	Gampe	hls	HLS 002717 ist Gampel; gemeint ist Gampe (Gde. Bronschhofen)
+ssrq:place002151	Bätershausen, Bäterschußen, Bëtterschu-ßen, Pätershausen	hls	HLS 007096 ist Petershausen; gemeint ist Bätershausen, Bäterschußen, Bëtterschu-ßen, Pätershausen ((Gde Kemmental TG))
+ssrq:place003571	Brande	hls	HLS 007546 ist Randen; gemeint ist Brande (Fn oberhalb Näfels und Oberurnen; TG, Schönholzers)
+ssrq:place005084	chasnes	hls	HLS 000937 ist Chénens; gemeint ist chasnes
+ssrq:place005516	Coindrieu Chindrieu	hls	HLS 006641 ist Savoyen; gemeint ist Coindrieu Chindrieu
+ssrq:place024079	Saint-Genis	hls	HLS 006641 ist Savoyen; gemeint ist Saint-Genis
+ssrq:place006906	Dürrenroth, Kirchgemeinde, A. Trachselwald	hls	HLS 015343 ist Taufers; gemeint ist Dürrenroth, Kirchgemeinde, A. Trachselwald
+ssrq:place028106	Tavel	hls	HLS 015343 ist Taufers; gemeint ist Tavel (de Tabernis FR, distr. Singine)
+ssrq:place007799	Erlibach	hls	HLS 000281 ist Erlach Gemeinde; gemeint ist Erlibach (Dorf am Zürichsee; Ellerbach)
+ssrq:place007882	Escher	hls	HLS 000409 ist Eschert; gemeint ist Escher
+ssrq:place009923	Gibswil	hls	HLS 000742 ist Giswil; gemeint ist Gibswil (Wald)
+ssrq:place013439	Immenegg	hls	HLS 024560 ist Simmenegg; gemeint ist Immenegg (Zg)
+ssrq:place014154	Kastel (Castel)	hls	HLS 008343 ist Castels; gemeint ist Kastel (Castel) (im (Gde Wynigen), Wald)
+ssrq:place016946	Madach	hls	HLS 001697 ist Mandach; gemeint ist Madach (D Baden-Württemberg (Landgericht))
+ssrq:place018099	Montreux (Mestru, Mustrux)	hls	HLS 002395 ist Mutrux; gemeint ist Montreux (Mestru, Mustrux) (paroisse, c. Vaud, d. Vevey, com. Châtelard, Planc)
+ssrq:place018278	Motier	hls	HLS 000414 ist Moutier Gemeinde; gemeint ist Motier (Dorf im Oberwistenach; ecclesia parochialis s. Pet)
+ssrq:place019900	oberes	hls	HLS 002722 ist Oberems; gemeint ist oberes
+ssrq:place031708	unteres	hls	HLS 002725 ist Unterems; gemeint ist unteres
+ssrq:place020218	Ölberg	hls	HLS 011160 ist Olsberg Kloster; gemeint ist Ölberg (IL; bei Jerusalem)
+ssrq:place020414	Oßwald	hls	HLS 008211 ist Rosswald; gemeint ist Oßwald
+ssrq:place024777	Schaugen	hls	HLS 001401 ist Niederhelfenschwil; gemeint ist Schaugen
+ssrq:place027570	Swandegg	hls	HLS 015152 ist Sandegg; gemeint ist Swandegg (Schwandegg)
+ssrq:place027128	Stein (Steine)	hls	HLS 000737 ist Steinen Gemeinde; gemeint ist Stein (Steine) (Dorf (Argau))
+ssrq:place031597	Wenglen	hls	HLS 008374 ist Wengen; gemeint ist Wenglen (Wängiacker)
+ssrq:place035261	Klausen	hls	HLS 001210 ist Lausen; gemeint ist Klausen (s. auch Nig Franz)
+ssrq:place036502	Rūfswil	hls	HLS 000650 ist Ruswil Gemeinde; gemeint ist Rūfswil (Hof- bzw. Weilername Rufswil, Ruefswil (Gdn. Ufhus)
+ssrq:place022776	Riefwysl	hls	HLS 000650 ist Ruswil Gemeinde; gemeint ist Riefwysl (Dorf (Waldshut))
+ssrq:place036557	Saarburg	hls	HLS 001810 ist Aarburg Gemeinde; gemeint ist Saarburg ((Stadt D))
+ssrq:place037689	Wolhusen (Kanton Luzern)	hls	HLS 011152 ist Luzern Amt; gemeint ist Wolhusen (Kanton Luzern) (lechen von)
+ssrq:place000263	Ägerten	hls	HLS 000434 ist Aegerten; gemeint ist Ägerten (Hof (Gde. Willisau))
+ssrq:place001946	Bamberg	hls	HLS 007689 ist Balmberg; gemeint ist Bamberg ((Stadt in Oberfranken, Bayern))
+ssrq:place004508	Burgund	hls	HLS 003439 ist Burundi; gemeint ist Burgund ((ze Bürgenden) Hochburgund; Landgrafschaft, Landgr)
+ssrq:place005293	Chomont	hls	HLS 027273 ist Chaumont; gemeint ist Chomont
+ssrq:place005636	Contrin	hls	HLS 007605 ist Cointrin; gemeint ist Contrin
+ssrq:place009350	Gamlikon	hls	HLS 001993 ist Amlikon; gemeint ist Gamlikon
+ssrq:place011200	Hadlikon	hls	HLS 000015 ist Adlikon; gemeint ist Hadlikon
+ssrq:place033415	Baltikon	hls	HLS 000138 ist Altikon; gemeint ist Baltikon
+ssrq:place006978	Ebitzhalden	hls	HLS 000138 ist Altikon; gemeint ist Ebitzhalden
+ssrq:place011956	Herdern (Herderen) D Lkr. Waldshut	hls	HLS 001974 ist Herdern; gemeint ist Herdern (Herderen) D Lkr. Waldshut (D Lkr. Waldshut)
+ssrq:place015224	Küssnacht am Rigi, Küsnach, Küsnach (Gde. SZ)	hls	HLS 007905 ist Küsnacht Vogtei; gemeint ist Küssnacht am Rigi, Küsnach, Küsnach (Gde. SZ)
+ssrq:place018120	Moosburg	hls	HLS 011368 ist Mörsburg; gemeint ist Moosburg ((Gde Güttingen TG); TG, Bischofszell (Hof, Haus); )
+ssrq:place018415	Mühlthal	hls	HLS 001817 ist Mühlethal; gemeint ist Mühlthal (Weiler am Walensee; s. dort)
+ssrq:place022507	Reschen	hls	HLS 003253 ist Reischen; gemeint ist Reschen (FN Gde Vals)
+ssrq:place022738	Riedern am Wald, Riederen, Propstei	hls	HLS 000782 ist Riedern; gemeint ist Riedern am Wald, Riederen, Propstei (St. Leodegar (Gde Ühlingen-Birkendorf Baden-Württe)
+ssrq:place024166	Salach	hls	HLS 001861 ist Salmsach; gemeint ist Salach (FN Gde Wangen; bei Goldach)
+ssrq:place024828	Schenaus	hls	HLS 001446 ist Schnaus; gemeint ist Schenaus (FN Gde Lumbrin)
+ssrq:place029807	Walliswil	hls	HLS 003110 ist Alliswil; gemeint ist Walliswil ((Amtsbez. Wangen, Kt. Bern); südl. Murgental)
+ssrq:place030755	Wilderen	hls	HLS 008199 ist Wildern; gemeint ist Wilderen (Gde Affeltrangen TG)
+ssrq:place030862	Villars sur Marly	hls	HLS 000983 ist Villarsel-sur-Marly; gemeint ist Villars sur Marly (Wile[re] prope Tentenens FR, distr. Sarine, comm. )
+ssrq:place037732	Verheim	hls	HLS 001825 ist Uerkheim; gemeint ist Verheim
+ssrq:place000334	Ailingen	hls	HLS 007059 ist Gailingen; gemeint ist Ailingen (Dorf (Stadt Friedrichshafen D))
+ssrq:place010612	Griessbach	hls	HLS 008323 ist Giessbach; gemeint ist Griessbach
+ssrq:place014366	Kidenberg	hls	HLS 001108 ist Kienberg; gemeint ist Kidenberg (zu Wesen)
+ssrq:place019075	Neü-Rüthyberg	hls	HLS 001108 ist Kienberg; gemeint ist Neü-Rüthyberg (in Wesen)
+ssrq:place019076	Neü-Rüthyberg oder Kidenberg	hls	HLS 001108 ist Kienberg; gemeint ist Neü-Rüthyberg oder Kidenberg (östlich des Klosterberges ob Wesen.)
+ssrq:place018339	Mühlbach, Müllbach, Müllibach	hls	HLS 002692 ist Mühlebach; gemeint ist Mühlbach, Müllbach, Müllibach (sw.)
+ssrq:place020340	Orsingen	hls	HLS 007093 ist Norsingen; gemeint ist Orsingen (Lkr. Konstanz)
+ssrq:place032254	Ursinbach	hls	HLS 000207 ist Ursenbach; gemeint ist Ursinbach (Grenzbach auf dem Urnerboden, heute Scheidbach gen)
+ssrq:place035227	Kienbach	hls	HLS 015325 ist Krienbach; gemeint ist Kienbach
+ssrq:place000816	Ammans Bach	hls	HLS 001990 ist Kaltenbach; gemeint ist Ammans Bach (mündet in die Thur bei Wyden (Gde Uesslingen-Buch )
+ssrq:place004470	Burghalde	hls	HLS 001955 ist Weingarten; gemeint ist Burghalde (FN Burgdorf; Hof (Gde Bichelsee-Balterswil TG); Ku)
+ssrq:place010391	grafschaft A.	hls	HLS 047281 ist Grafschaft; gemeint ist grafschaft A.
+ssrq:place012554	Höhe, Höchi, Hôhy, Altikon	hls	HLS 000138 ist Altikon; gemeint ist Höhe, Höchi, Hôhy, Altikon
+ssrq:place019295	Niderdorf	hls	HLS 001255 ist Niederdorf; gemeint ist Niderdorf (Ort bei Goßau)
+ssrq:place019311	Niderglat	hls	HLS 000069 ist Niederglatt; gemeint ist Niderglat (Ort bei Niederruzwil (Toggenburg))
+ssrq:place025303	Schotten	hls	HLS 001729 ist Schöftland; gemeint ist Schotten (Elienor von, Herzogin zu Osterreich (Gemahlin Sigm)
+ssrq:place027237	Steisslingen	hls	HLS 001115 ist Stüsslingen; gemeint ist Steisslingen (Gde Baden-Württemberg D; s. Ebinger N.)
+ssrq:place033401	Baldenberg	hls	HLS 008311 ist Ballenberg; gemeint ist Baldenberg
+ssrq:place035460	Lauterbach	hls	HLS 001135 ist Luterbach; gemeint ist Lauterbach (s. Oftingen)
+ssrq:place010140	Gmüind	hls	HLS 007341 ist Baden-Württemberg; gemeint ist Gmüind
+ssrq:place011744	Heilbronn	hls	HLS 007341 ist Baden-Württemberg; gemeint ist Heilbronn ((Württemberg))
+ssrq:place023432	Rottweil (Baden-Württemberg)	hls	HLS 007341 ist Baden-Württemberg; gemeint ist Rottweil (Baden-Württemberg) (Landgericht)
+ssrq:place031979	Worb	hls	HLS 000360 ist Konolfingen Gemeinde; gemeint ist Worb ((BE A. Konolfingen); Amtsbez. Konolfingen, Kt. Ber)
+ssrq:place024203	Salins, Frankreich	hls	HLS 003354 ist Frankreich; gemeint ist Salins, Frankreich
+ssrq:place016304	Linth	hls	HLS 008761 ist Limmat; gemeint ist Linth ((Fluss GL, SG, SZ), (ehem. Kanton); Fluß (durch di)
+ssrq:place034487	gottshauß, kloster	hls	HLS 001871 ist Gottshaus; gemeint ist gottshauß, kloster (Stift St. Gallen)
+ssrq:place004015	Brunnenbach	hls	HLS 007433 ist Bäch; gemeint ist Brunnenbach ((Bach nördl. Rank RJ); Bach (Bla…senberg [Gde Muol)
+ssrq:place004108	Buchbach	hls	HLS 007433 ist Bäch; gemeint ist Buchbach (SG, TG (Flurname); bei Aadorf TG)
+ssrq:place009176	Furthbach	hls	HLS 007433 ist Bäch; gemeint ist Furthbach (bei Uerental [Bronschofen Stadt Wil SG])
+ssrq:place011113	Güter	hls	HLS 007433 ist Bäch; gemeint ist Güter (Allmendrechte; alpen)
+ssrq:place023319	Rötelbach	hls	HLS 007433 ist Bäch; gemeint ist Rötelbach (Grenzbach südl. Rehhag (TK 169) wohl identisch mit)
+ssrq:place027080	Stegenbach	hls	HLS 007433 ist Bäch; gemeint ist Stegenbach (auf der Grenze SG/TG nw. Sittenhub [Gde Berg SG])
+ssrq:place003964	Brumbach	hls	HLS 007433 ist Bäch; gemeint ist Brumbach (Bach aus dem Raum Braunwald; Gde Oberbüren SG)
+ssrq:place018340	Mühlbächli	hls	HLS 007433 ist Bäch; gemeint ist Mühlbächli ((Grenze SG/TG w. Roggwil [Gde TG]))
+ssrq:place024646	Schachentobelbächli	hls	HLS 007433 ist Bäch; gemeint ist Schachentobelbächli (Grenze zw. Heiligkreuz [Gde Wuppenau TG] und Zucke)
+ssrq:place025444	Schwärzibächli	hls	HLS 007433 ist Bäch; gemeint ist Schwärzibächli (bei Buchackern [Gde Erlen TG])
+ssrq:place028725	Tösslibach	hls	HLS 007433 ist Bäch; gemeint ist Tösslibach (Kümmertshausen [Gde Erlen TG])
+ssrq:place004176	Buchruti	hls	HLS 001879 ist Schweizersholz; gemeint ist Buchruti (Stadt Bischofszell TG; TG, Kradolf-Schönenberg (Ho)
+ssrq:place028279	Teufelsgässlein	hls	HLS 001886 ist Zihlschlacht; gemeint ist Teufelsgässlein (Strasse)
+ssrq:place028433	Thron	hls	HLS 045234 ist Hauptwil-Gottshaus; gemeint ist Thron (Flurname)
+ssrq:place028437	Thuben Wisli	hls	HLS 045237 ist Zihlschlacht-Sitterdorf; gemeint ist Thuben Wisli (Wies-, Weideland)
+ssrq:place028472	Thurbad	hls	HLS 012008 ist Bischofszell Stift; gemeint ist Thurbad (Bad)
+ssrq:place028476	Thurbrücke	hls	HLS 012008 ist Bischofszell Stift; gemeint ist Thurbrücke (Brücke)
+ssrq:place028506	Thurmühle	hls	HLS 012008 ist Bischofszell Stift; gemeint ist Thurmühle (Mühle)
+ssrq:place028556	Tiergarten	hls	HLS 045237 ist Zihlschlacht-Sitterdorf; gemeint ist Tiergarten (Flurname; s. Zurzach Dorf)
+ssrq:place028610	Tobelwis	hls	HLS 012008 ist Bischofszell Stift; gemeint ist Tobelwis (Flurname)
+ssrq:place011645	Hausmatt	hls	HLS 007892 ist Birmensdorf Vogtei; gemeint ist Hausmatt
+ssrq:place011824	Heiti	hls	HLS 007893 ist Bonstetten Vogtei; gemeint ist Heiti
+ssrq:place031032	Weingalen	hls	HLS 000040 ist Bassersdorf; gemeint ist Weingalen
+ssrq:place002171	Bätzenmatt	hls	HLS 007892 ist Birmensdorf Vogtei; gemeint ist Bätzenmatt
+ssrq:place002600	Bertschinsacker	hls	HLS 007892 ist Birmensdorf Vogtei; gemeint ist Bertschinsacker
+ssrq:place027010	Stappen	hls	HLS 007892 ist Birmensdorf Vogtei; gemeint ist Stappen (Altstetten)
+ssrq:place027085	Steggraben	hls	HLS 007893 ist Bonstetten Vogtei; gemeint ist Steggraben
+ssrq:place026073	Silberegg	hls	HLS 007892 ist Birmensdorf Vogtei; gemeint ist Silberegg
+ssrq:place026404	Sparenäst	hls	HLS 007892 ist Birmensdorf Vogtei; gemeint ist Sparenäst
+ssrq:place026410	Spättlen	hls	HLS 007893 ist Bonstetten Vogtei; gemeint ist Spättlen
+ssrq:place026455	Spychmatt	hls	HLS 007892 ist Birmensdorf Vogtei; gemeint ist Spychmatt
+ssrq:place026474	Spilhave	hls	HLS 007893 ist Bonstetten Vogtei; gemeint ist Spilhave
+ssrq:place003646	Breistel	hls	HLS 047134 ist Dielsdorf; gemeint ist Breistel
+ssrq:place007083	Egert	hls	HLS 000042 ist Dietlikon; gemeint ist Egert
+ssrq:place007236	Eich	hls	HLS 000040 ist Bassersdorf; gemeint ist Eich (TG (Flurname); Waldstück zw. Elgg [Gde ZH] und Ett)
+ssrq:place007537	Engelberger Gut	hls	HLS 007893 ist Bonstetten Vogtei; gemeint ist Engelberger Gut
+ssrq:place022608	Rheinhalde	hls	HLS 000019 ist Dachsen; gemeint ist Rheinhalde
+ssrq:place022638	Ribacker	hls	HLS 007893 ist Bonstetten Vogtei; gemeint ist Ribacker
+ssrq:place022641	Ribersbrunnen	hls	HLS 007893 ist Bonstetten Vogtei; gemeint ist Ribersbrunnen
+ssrq:place022713	Riedacker	hls	HLS 000140 ist Brütten; gemeint ist Riedacker
+ssrq:place022743	Riedgasse	hls	HLS 047134 ist Dielsdorf; gemeint ist Riedgasse
+ssrq:place022751	Riedli	hls	HLS 000062 ist Boppelsen; gemeint ist Riedli
+ssrq:place022808	Rietikon	hls	HLS 007893 ist Bonstetten Vogtei; gemeint ist Rietikon
+ssrq:place032163	Urhu	hls	HLS 007892 ist Birmensdorf Vogtei; gemeint ist Urhu
+ssrq:place015562	Langesforren	hls	HLS 000142 ist Dättlikon; gemeint ist Langesforren
+ssrq:place007145	Eggetsbühl	hls	HLS 003162 ist Anetswil; gemeint ist Eggetsbühl ((Gde Wängi TG))
+ssrq:place025261	Schönenwegen	hls	HLS 001321 ist St. Gallen Gemeinde; gemeint ist Schönenwegen (Straubenzell, (Wälder); zwischen Bruggen und der S)
+ssrq:place011812	Heisch	hls	HLS 007886 ist Hausen ZH; gemeint ist Heisch
+ssrq:place031084	Weinreben	hls	HLS 008341 ist Matten; gemeint ist Weinreben (Dietikon)
+ssrq:place036746	Schuffelbüel	hls	HLS 000437 ist Bühl; gemeint ist Schuffelbüel
+ssrq:place016642	Lucermatt	hls	HLS 012144 ist Lützel; gemeint ist Lucermatt (im Bereich der Halde, Einwohner)
+ssrq:place016867	Lützelauer Wald	hls	HLS 012144 ist Lützel; gemeint ist Lützelauer Wald
+ssrq:place016876	Lützelmurzg	hls	HLS 007672 ist Murg; gemeint ist Lützelmurzg
+ssrq:place016923	Luzerner See	hls	HLS 001566 ist Lü; gemeint ist Luzerner See
+ssrq:place016729	Lun	hls	HLS 001591 ist Lüen; gemeint ist Lun (FN, Grenzpunkt im Amt Bettwil; Fn (AG Bettwil, Bez)
+ssrq:place016709	Lukmanier	hls	HLS 007084 ist Marienberg; gemeint ist Lukmanier (Passübergang Bündner Oberland-Tessin)
+ssrq:place004242	Buͦhalde	hls	HLS 001876 ist Halden; gemeint ist Buͦhalde (Birmensdorf)
+ssrq:place008764	Frauenkappelen	hls	HLS 000176 ist Kappelen; gemeint ist Frauenkappelen ((Amtsbezirk Laupen, Kt. Bern); Capellen, Capella i)
+ssrq:place003010	Blasenberq	hls	HLS 001955 ist Weingarten; gemeint ist Blasenberq (Gde Lommis TG)
+ssrq:place005918	Crusch	hls	HLS 001608 ist Grüsch; gemeint ist Crusch (FN Gde Disentis/Mustér; FN Gde Sumvitg; FN Gde Vri)
+ssrq:place011265	Hagenau	hls	HLS 007022 ist Elsass; gemeint ist Hagenau (Forst; France, dép. Bas-Rhin; Stadt; Stadt im Elsa)
+ssrq:place011174	Habkerig	hls	HLS 000334 ist Habkern; gemeint ist Habkerig (Gde Obersteckholz ehem. Dorf; ehem. Grangie St. Ur)
+ssrq:place016711	Lully (FR)	hls	HLS 007738 ist Lullier; gemeint ist Lully (FR) (village, c. Fribourg, d. Broye; fait partie du man)
+ssrq:place031116	Winterthur	hls	HLS 003121 ist Oberwinterthur; gemeint ist Winterthur ((Kt. Zürich); (Stadt ZH); Getreide; Kt. Zürich; La)
+ssrq:place031907	Wolkenstein	hls	HLS 006604 ist Paris; gemeint ist Wolkenstein
+ssrq:place027061	Steckholz	hls	HLS 008226 ist Holz; gemeint ist Steckholz (Dorf, A. Arwangen; ehem. Hof von St. Urban, heute )
+ssrq:place026473	Spilhalde	hls	HLS 007438 ist Brunnen; gemeint ist Spilhalde
+ssrq:place026007	Siegbberg	hls	HLS 007141 ist Vorarlberg; gemeint ist Siegbberg
+ssrq:place007362	Eisengasse	hls	HLS 007438 ist Brunnen; gemeint ist Eisengasse
+ssrq:place003216	Bohl	hls	HLS 008314 ist Boll; gemeint ist Bohl (Alp bei Habkern; FN (Ennetach [Gde Erlen TG]); Sta)
+ssrq:place030588	Weieren	hls	HLS 008757 ist Wigger; gemeint ist Weieren (Gde. Zuzwil; Weiler (Gde Zuzwil SG))
+ssrq:place010642	Grindelwald	hls	HLS 001181 ist Grindel; gemeint ist Grindelwald (A. Interlaken; Amtsbez. Interlaken, Kt. Bern; Dorf)
+ssrq:place029077	Trog	hls	HLS 001304 ist Trogen; gemeint ist Trog (Alp bei Habkern)
+ssrq:place029200	Tuor	hls	HLS 008764 ist Thur; gemeint ist Tuor ((= Plantaturm in Zuoz); FN Gde Sumvitg)
+ssrq:place029496	Val Giuv	hls	HLS 008111 ist Juf; gemeint ist Val Giuv (Seitental, Alp Gde Tujetsch)
+ssrq:place029960	Wangenried	hls	HLS 001882 ist Riedt; gemeint ist Wangenried (Gde)
+ssrq:place025061	Schloss Bischofszell	hls	HLS 012008 ist Bischofszell Stift; gemeint ist Schloss Bischofszell (TG, Bischofszell (Schloss))
+ssrq:place025699	Seeland	hls	HLS 003364 ist Niederlande; gemeint ist Seeland (Region; bernische Landschaft zwischen Nidau und In)
+ssrq:place033356	Auw Aumatt Auwtheil jetzt Au an der Are	hls	HLS 001778 ist Auw; gemeint ist Auw Aumatt Auwtheil jetzt Au an der Are
+ssrq:place033400	Baldeggersee	hls	HLS 003339 ist Richensee; gemeint ist Baldeggersee (See des luzernischen Seetals)
+ssrq:place033737	Bülberg	hls	HLS 008314 ist Boll; gemeint ist Bülberg
+ssrq:place033880	Daiwil	hls	HLS 003157 ist Tennwil; gemeint ist Daiwil (Weiler (Gde. Willisau))
+ssrq:place033096	Zurmühle	hls	HLS 003455 ist Mali; gemeint ist Zurmühle (amtßfändrich zu Weggis)
+ssrq:place032406	Wettingen	hls	HLS 000508 ist Uttigen; gemeint ist Wettingen ((Ide. im Bez. Baden; (chem. Zisterzienserkloster G)
+ssrq:place032676	Zell	hls	HLS 007101 ist Radolfzell; gemeint ist Zell ((im Wiesental, Baden); LU, Gde; Meierhof. Achram.;)
+ssrq:place012860	Hornstaad	hls	HLS 001857 ist Horn; gemeint ist Hornstaad ((Gde Gaienhofen D))
+ssrq:place012873	Horw	hls	HLS 008640 ist Horben; gemeint ist Horw ((Gde. LU); (Gde. LU); Vogt, Vogtei Kriens und H.; )
+ssrq:place028059	Tanzmatte	hls	HLS 000772 ist Matt; gemeint ist Tanzmatte (FN, beim Stadtpark Dantz)
+ssrq:place023557	Rüdtligen	hls	HLS 001280 ist Rüdlingen; gemeint ist Rüdtligen (Gde; ehem. Niedergericht, Gemeinde)
+ssrq:place035030	Ibergbach (Y-)	hls	HLS 001749 ist Sisseln; gemeint ist Ibergbach (Y-)
+ssrq:place035689	Mättenwil	hls	HLS 003285 ist Mett; gemeint ist Mättenwil (Gde Ballwil LU; TK 165)
+ssrq:place035083	Imholz, im Holtz	hls	HLS 008226 ist Holz; gemeint ist Imholz, im Holtz
+ssrq:place019727	Ober-	hls	HLS 007894 ist Breite; gemeint ist Ober- (Werd (TK 35))
+ssrq:place018609	Mundanaïra	hls	HLS 001410 ist Mon; gemeint ist Mundanaïra
+ssrq:place034564	Grueb	hls	HLS 008069 ist Gruob; gemeint ist Grueb (TG, Gottshaus (Hof); nicht identifizierbar (im Geb)
+ssrq:place026378	Soudam	hls	HLS 003466 ist Sudan; gemeint ist Soudam (Nygodus)
+ssrq:place015947	Len	hls	HLS 006788 ist Lehn; gemeint ist Len
+ssrq:place003957	Brül	hls	HLS 000437 ist Bühl; gemeint ist Brül (Birmensdorf; Fn im Raum Niederurnen-Bilt en; TG, H)
+ssrq:place021691	Prätsch	hls	HLS 002713 ist Bratsch; gemeint ist Prätsch (Alp, Gde. Peist, Brêtsch, Pretsch; alp auf B.)
+ssrq:person5004676	Rudolf von Habsburg-Österreich	ssrq	Beleg 1466; per004676 ist über die Konkordanz Kaiser Rudolf II. (1552–1612)
+sg:stadtasg-actors-430	Geroldseck, Heinrich von	ssrq gnd	belegt 1452; SSRQ per026870 ist ein Heinrich von Geroldseck, der 1264 vorkommt
+ssrq:person076702	Gerber, Martin	hls gnd wikidata viaf histhub	in Tobel, aus Unterwalden; HLS 012638 ist Fürstabt Martin Gerbert von St. Blasien
+ssrq:person035666	Lant, Heinrich	hls gnd wikidata viaf histhub	von Hirslanden 1411; HLS 028603 ist Heinrich Planta von Zuoz
+ssrq:person102539	Matter, Heinrich	hls gnd wikidata viaf histhub ssrq	Bürger zu Wil; HLS 016684 ist der Berner Schultheiss Heinrich Matter
+ssrq:person059625	Thüring von Brandis	ssrq	1323–1330, quittiert für Mülenen; per000443 ist Ulrich Thüring von Brandis um 1400
+ssrq:person076718	Hans Kaspar	ssrq	Sammeleintrag: SSRQ per016621 fasst mehrere Männer dieses Namens zusammen; ZH, Major
+ssrq:person076919	Hans Kaspar	ssrq	Sammeleintrag: SSRQ per016621 fasst mehrere Männer dieses Namens zusammen; Ziegler in Bischofszell (ab 1760)
+ssrq:person098166	Hans Kaspar	ssrq	Sammeleintrag: SSRQ per016621 fasst mehrere Männer dieses Namens zusammen; Kirchenvogt Mollis
+ssrq:person098167	Hans Kaspar	ssrq	Sammeleintrag: SSRQ per016621 fasst mehrere Männer dieses Namens zusammen; Meister
+ssrq:person098176	Hans Kaspar	ssrq	Sammeleintrag: SSRQ per016621 fasst mehrere Männer dieses Namens zusammen; ZH, Landschreiber Grüningen, Schwager des Brunner N.
+ssrq:person098178	Hans Kaspar	ssrq	Sammeleintrag: SSRQ per016621 fasst mehrere Männer dieses Namens zusammen; d. R. und Constaffelherr
+ssrq:person098048	Hans Jakob	ssrq	Sammeleintrag: SSRQ per017989 fasst mehrere Männer dieses Namens zusammen; Untervogt, von Hünenberg
+ssrq:person098052	Hans Jakob	ssrq	Sammeleintrag: SSRQ per017989 fasst mehrere Männer dieses Namens zusammen; Brandstifter, Sohn des Hans und der Anna
+ssrq:person098053	Hans Jakob	ssrq	Sammeleintrag: SSRQ per017989 fasst mehrere Männer dieses Namens zusammen; Landschreiber CV
+ssrq:person098054	Hans Jakob	ssrq	Sammeleintrag: SSRQ per017989 fasst mehrere Männer dieses Namens zusammen; des Rats von Thun
+ssrq:person098075	Hans Jakob	ssrq	Sammeleintrag: SSRQ per017989 fasst mehrere Männer dieses Namens zusammen; 1562
+ssrq:person098092	Hans Jakob	ssrq	Sammeleintrag: SSRQ per017989 fasst mehrere Männer dieses Namens zusammen; Schultheiss (1568–1585)
+ssrq:person097520	Frei, Hans	ssrq	Sammeleintrag: SSRQ per006412 fasst mehrere Männer dieses Namens zusammen; zu LU
+ssrq:person097521	Frei, Hans	ssrq	Sammeleintrag: SSRQ per006412 fasst mehrere Männer dieses Namens zusammen; Gerichtszeuge zu Sumiswald
+ssrq:person097522	Frei, Hans	ssrq	Sammeleintrag: SSRQ per006412 fasst mehrere Männer dieses Namens zusammen; zu Reiden
+ssrq:person097523	Frei, Hans	ssrq	Sammeleintrag: SSRQ per006412 fasst mehrere Männer dieses Namens zusammen; 2 Personen dieses Namens zu Altishofen
+ssrq:person098249	Hans Peter	ssrq	Sammeleintrag: SSRQ per006952 fasst mehrere Männer dieses Namens zusammen; Hauptmann (1587)
+ssrq:person100162	Peter, Hans	ssrq	Sammeleintrag: SSRQ per006952 fasst mehrere Männer dieses Namens zusammen; Vogt zu Regensberg
+ssrq:person087974	Sailer, Hans	ssrq	Sammeleintrag: SSRQ per011558 fasst mehrere Männer dieses Namens zusammen; Hausbesitzer in Wil
+ssrq:person102863	Sailer, Hans	ssrq	Sammeleintrag: SSRQ per011558 fasst mehrere Männer dieses Namens zusammen; 1426
+ssrq:person065337	Wolf, Hans	ssrq	Sammeleintrag: SSRQ per012335 fasst mehrere Männer dieses Namens zusammen; Fischer
+ssrq:person098348	Hans Wolf	ssrq	Sammeleintrag: SSRQ per012335 fasst mehrere Männer dieses Namens zusammen; von der O., alt-venner
+ssrq:person101494	Wolf, Hans	ssrq	Sammeleintrag: SSRQ per012335 fasst mehrere Männer dieses Namens zusammen; (Vals)
+ssrq:person052467	Schärer, Hans	ssrq	Sammeleintrag: SSRQ per013640 fasst mehrere Männer dieses Namens zusammen; in Rumendingen
+ssrq:person087374	Schärer, Hans	ssrq	Sammeleintrag: SSRQ per013640 fasst mehrere Männer dieses Namens zusammen; 1496
+ssrq:person100585	Schärer, Hans	ssrq	Sammeleintrag: SSRQ per013640 fasst mehrere Männer dieses Namens zusammen; in der Kirchhore Grossdietwil
+ssrq:person102888	Schärer, Hans	ssrq	Sammeleintrag: SSRQ per013640 fasst mehrere Männer dieses Namens zusammen; Vertreter der Gemeinde
+ssrq:person032886	Keller, Martin	ssrq	Sammeleintrag: SSRQ per014421 fasst mehrere Männer dieses Namens zusammen; von Berg
+ssrq:person092063	Keller, Martin	ssrq	Sammeleintrag: SSRQ per014421 fasst mehrere Männer dieses Namens zusammen; von Bottighofen
+ssrq:person088304	Schmid, Heini	ssrq	Sammeleintrag: SSRQ per014649 fasst mehrere Männer dieses Namens zusammen; ein Schuhmacher?
+ssrq:person102948	Schmid, Heini	ssrq	Sammeleintrag: SSRQ per014649 fasst mehrere Männer dieses Namens zusammen; 1394
+ssrq:person102949	Schmid, Heini	ssrq	Sammeleintrag: SSRQ per014649 fasst mehrere Männer dieses Namens zusammen; von Schüpfen
+ssrq:person102950	Schmid, Heini	ssrq	Sammeleintrag: SSRQ per014649 fasst mehrere Männer dieses Namens zusammen; von Kirchberg
+ssrq:person102951	Schmid, Heini	ssrq	Sammeleintrag: SSRQ per014649 fasst mehrere Männer dieses Namens zusammen; Ennetbühls
+ssrq:person070463	Müller, Clewi	ssrq	Sammeleintrag: SSRQ per014867 fasst mehrere Männer dieses Namens zusammen; von Habkern
+ssrq:person086217	Müller, Clewi	ssrq	Sammeleintrag: SSRQ per014867 fasst mehrere Männer dieses Namens zusammen; 1487
+ssrq:person086224	Müller, Clewi	ssrq	Sammeleintrag: SSRQ per014867 fasst mehrere Männer dieses Namens zusammen; v. Melchnau
+ssrq:person102637	Müller, Clewi	ssrq	Sammeleintrag: SSRQ per014867 fasst mehrere Männer dieses Namens zusammen; von Arburg
+ssrq:person097005	Cantieni, Kaspar	ssrq	Sammeleintrag: SSRQ per018881 fasst mehrere Männer dieses Namens zusammen; Ammann von Schluen
+ssrq:person097007	Cantieni, Kaspar	ssrq	Sammeleintrag: SSRQ per018881 fasst mehrere Männer dieses Namens zusammen; von Andiast, Ammann
+ssrq:person097008	Cantieni, Kaspar	ssrq	Sammeleintrag: SSRQ per018881 fasst mehrere Männer dieses Namens zusammen; Ammann von Waltensburg-Rueun
+ssrq:person087635	Ardüser, Hans	ssrq	Sammeleintrag: SSRQ per020545 fasst mehrere Männer dieses Namens zusammen; Statthalter
+ssrq:person000400	Ackerman, Hans	ssrq	Sammeleintrag: SSRQ per000867 fasst mehrere Männer dieses Namens zusammen; 1500
+ssrq:person077033	Ackermann, Hans	ssrq	Sammeleintrag: SSRQ per000867 fasst mehrere Männer dieses Namens zusammen; 1426
+ssrq:person069364	Gruber, Johann	ssrq	Leutpriester 1335; per026607 ist ein Johann Gruber von 1402
+ssrq:person085385	Äbli, Bartholomäus	ssrq	heisst Bartholomäus Äbli; per022959 ist Bartholomäus Joos
+ssrq:person090859	Pfiffer, Jost	hls ssrq gnd wikidata viaf histhub	Jost Pfiffer, Ratsherr von Luzern; verknüpft ist der Glarner Jost Pfändler (HLS 018017)
+ssrq:person068555	Seon, Anna	hls gnd wikidata viaf histhub	Frau des Rudolf von Bonstetten 1369; HLS 012959 ist Anna Seiler, Stifterin des Berner Inselspitals (gest. vor 1360)
+ssrq:person087576	Hermann, Hans	ssrq	heisst Hans Hermann; per007090 ist Hans Jann
+ssrq:person090025	Peter, Johann	hls gnd wikidata viaf histhub	1662, Bruder von Mathiass Andriu; HLS 042748 ist Johann Peter Aebli (1804–1879)
+ssrq:person000408	Ackermann, Hans Konrad	hls gnd wikidata viaf histhub	heisst Hans Konrad Ackermann; HLS 007930 ist der Schauspieler Konrad Ernst Ackermann
+ssrq:person091077	Kaspar	hls ssrq gnd wikidata viaf histhub	nur der Vorname, ohne Jahr und Beschreibung: nicht bestimmbar
+ssrq:person091099	Kaspar	hls ssrq gnd wikidata viaf histhub	nur der Vorname, ohne Jahr und Beschreibung: nicht bestimmbar
+ssrq:person087335	Hans	hls ssrq gnd wikidata viaf histhub	nur der Vorname, ohne Jahr und Beschreibung: nicht bestimmbar
+ssrq:person087957	Hans	hls ssrq gnd wikidata viaf histhub	nur der Vorname, ohne Jahr und Beschreibung: nicht bestimmbar
+ssrq:person026937	Hinwil, Hans Jörg	hls gnd wikidata viaf histhub	Hans Jörg, Bruder von Christof; HLS 018231 ist Hans von Hinwil (eigener Eintrag person026936)
+ssrq:person100988	Streiff, Heinrich	hls gnd wikidata viaf histhub	1713 Waagmeister; HLS 028578 ist Johann Heinrich Streiff, geb. 1709
+ssrq:person005072	Beroldingen, Hektor	hls gnd wikidata viaf histhub	Landeshauptmann 1653–1675; HLS 015166 ist Hektor von Beroldingen (um 1570 – nach 1631)
+ssrq:person027311	Holdermeyer, Niclaus	hls gnd wikidata viaf histhub	belegt 1534–1545; HLS 025898 ist Propst Niklaus Holdermeyer, geb. 1547/48
+bullinger:P8400	Peter Kolin (Cholinus)	hls wikidata	Briefpartner Bullingers 1539; HLS 026776 ist Ammann Peter Kolin, gefallen 1422
+bullinger:P20749	Heinrich Kolin	hls wikidata	heisst Heinrich Kolin; HLS 026776 ist Peter Kolin, gefallen 1422
+sg:stadtasg-places-345	Tiengen	hls	HLS 007142 ist Waldshut; gemeint ist Tiengen
+ssrq:person085654	Berther, Jakob	ssrq	Sammeleintrag: SSRQ per023063 fasst mehrere Männer dieses Namens zusammen; Landammann 1465–1478
+ssrq:person103482	Berther, Jakob	ssrq	Sammeleintrag: SSRQ per023063 fasst mehrere Männer dieses Namens zusammen; Landammann 1645–1683

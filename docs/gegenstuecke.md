@@ -32,12 +32,12 @@ Die Dateien enthalten nur Ids, Titel, Daten, Zahlen und Links, keinen Text.
 
 | Quelle | Gegenstücke | Stücke | davon maschinell gefunden |
 |---|---|---|---|
-| SSRQ | 15 674 | 7 553 | 13 831 |
-| EA | 3 309 | 1 531 | 2 673 |
-| QSG | 2 254 | 1 762 | 2 224 |
+| SSRQ | 15 561 | 7 533 | 13 831 |
+| EA | 3 258 | 1 508 | 2 673 |
+| QSG | 2 253 | 1 761 | 2 224 |
 | Turmbücher | 2 129 | 1 336 | 2 129 |
 | Bullinger | 1 861 | 1 706 | 1 861 |
-| Quellenwerk | 1 407 | 795 | 778 |
+| Quellenwerk | 1 336 | 740 | 778 |
 | Königsfelden | 1 195 | 566 | 1 195 |
 | St. Galler Missiven | 438 | 303 | 438 |
 | Thuner Missiven | 223 | 153 | 223 |

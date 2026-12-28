@@ -17,6 +17,9 @@ KIND = {"edition": "Abschied", "herrschaft": "Herrschaftsartikel", "schirmort": 
         "beilagen": "Beilage", "anhang": "Beilage"}
 
 FALSE_YEAR = {"EA_7_1-0494"}  # the year of the treaty that the title names
+#: a 3 read as 5: the Quellenwerk prints the same piece with the same day or month (I/2 1584, 1152, 1601; I/3a 90)
+MISREAD_YEAR = {"EA_1-0050": (1351, 1331), "EA_1-A0125": (1525, 1323), "EA_1-A0148": (1351, 1331),
+                "EA_1-A0157": (1355, 1335)}
 
 
 def _dates(page) -> tuple[str | None, int | None]:
@@ -36,7 +39,7 @@ def documents():
         if path not in rows:
             continue
         pid, vol, part, no, year, date, title, _, town, _ = rows[path]
-        if year and re.search(rf"Seite {year}\b", date or ""):  # a page number read as a year
+        if year and re.search(rf"\b(?:Seite|S\.) ?{year}\b", date or ""):  # a page number read as a year
             year = None
         if pid in FALSE_YEAR:
             year = None
@@ -61,6 +64,9 @@ def documents():
                 report |= "source" not in ed.get("class").split()
         text = " ".join(p for p in parts if p)
         full, last = _dates(page)
+        if pid in MISREAD_YEAR and year == MISREAD_YEAR[pid][0]:
+            year, last = MISREAD_YEAR[pid][1], None
+            full = full and f"{year}{full[4:]}"
         if full and year and int(full[:4]) != year:
             full = None
         yield document("ea", pid, re.sub(r" \([^()]*\)$", "", title) if at else title, date=full, date_text=date,
