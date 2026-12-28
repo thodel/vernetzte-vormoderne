@@ -33,6 +33,9 @@ Plan, Entscheide und offene Fragen: [PLAN.md](PLAN.md). Weitere Dokumentation:
   ([opendata.swiss](https://opendata.swiss/de/dataset/ehedaten-kanton-zurich-16-bis-18-jahrhundert),
   [Zenodo](https://doi.org/10.5281/zenodo.11191059), CC BY 4.0): Personen mit einer Normdaten-Id im Index, alle 296 207 Einträge
   auf der Seite [Ehen](https://thodel.github.io/vernetzte-vormoderne/ehen.html) ([docs/ehedaten.md](docs/ehedaten.md)).
+- **Zürcher Stillstandsprotokolle** des 17. Jahrhunderts, Texte vom Staatsarchiv des Kantons Zürich
+  ([opendata.swiss](https://opendata.swiss/de/dataset/zurcher-stillstandsprotokolle-des-17-jahrhunderts), CC BY-SA 4.0),
+  Personen und Orte maschinell erkannt, ungeprüft ([stillstandsprotokolle](https://thodel.github.io/stillstandsprotokolle/)).
 - **Eidgenössische Abschiede (EA)** 1245–1798 ([ea_print](https://thodel.github.io/ea_print_pages/)) und
   **Quellenwerk zur Entstehung der Schweizerischen Eidgenossenschaft (QW)**
   ([qw_print](https://thodel.github.io/qw_print_pages/)): vorerst nur die Dokumente, noch keine Personen und Orte.

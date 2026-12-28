@@ -11,8 +11,8 @@ dieselbe Zerlegung. Es gibt zwei Reihen:
 
 | Reihe | Was eingebettet ist | Dokumente |
 |---|---|---|
-| `inhalt` | das Regest; sonst der Titel, ein kurzer zusammen mit dem Textanfang; bei Titeln ohne Aussage (Briefe «X an Y», Signaturen) nur der Textanfang | 102 988 |
-| `text` | der Quellentext in Abschnitten von rund 1 500 Zeichen, höchstens 24 je Dokument; auf der Karte deren Mittel | 89 207 |
+| `inhalt` | das Regest; sonst der Titel, ein kurzer zusammen mit dem Textanfang; bei Titeln ohne Aussage (Briefe «X an Y», Signaturen) nur der Textanfang | 103 909 |
+| `text` | der Quellentext in Abschnitten von rund 1 500 Zeichen, höchstens 24 je Dokument; auf der Karte deren Mittel | 90 120 |
 
 Die Vektoren und die Texte liegen nicht im Repo. Im Netz stehen nur Positionen, Titel und Links.
 
@@ -44,6 +44,10 @@ Paare «dasselbe» unter dem nächsten Hundertstel. Darum gelten die unveränder
 UMAP ordnet die Dokumente in der Fläche und im Raum an, k-means teilt die Fläche in 80 Gebiete. Auf der Karte liegen 47 %
 (`inhalt`) bzw. 34 % (`text`) der Paare «dasselbe» unter dem nächsten Hundertstel aller Dokumente, beim gleichen Wortlaut
 66 % (`text`). Abstände über grosse Strecken bedeuten nichts.
+
+Die 921 Zürcher Stillstandsprotokolle kamen am 28.12.2026 dazu, ohne die Karte neu zu rechnen: Jedes steht bei seinen nächsten
+Nachbarn (`vv.docmap place`), alle anderen Dokumente und die Gebiete blieben, wo sie waren. Die Einbettungen rechnete dasselbe
+Modell auf einem eigenen Server (Kosinus zu 60 schon vorhandenen Vektoren: im Mittel 0,9999).
 
 Die Namen der Gebiete schlägt ein Sprachmodell aus einer Stichprobe vor; sie sind von Claude durchgesehen und stehen in
 `config/kartengebiete.json`. Ein Name sagt, worum es in vielen Dokumenten des Gebiets geht, nicht in allen.

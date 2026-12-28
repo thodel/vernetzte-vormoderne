@@ -29,6 +29,20 @@ Verglichen wurden Nachname, erster Vorname und die Zeit (28.12.2026):
 Darum gibt es für alle anderen keine Verbindung und keine Kante, sondern die Suche. Personenseiten mit einem Zürcher Ort und
 passender Zeit verweisen auf sie; die Zuordnung bleibt den Lesenden überlassen.
 
+## Paare aus den Stillstandsprotokollen
+
+Anders ist es, wo eine Quelle **beide Eheleute** nennt. Die [Stillstandsprotokolle](https://thodel.github.io/stillstandsprotokolle/)
+tun das oft. Gesucht wird die Heirat mit beiden Familiennamen, beiden Vornamen und passender Zeit (`stillstand/ehen.py` dort).
+Gegenprobe: dieselbe Suche, aber jede Frau gegen die eines anderen Paars vertauscht.
+
+| 1 786 Paare aus den Protokollen | gefunden | Gegenprobe (Mittel aus fünf) |
+|---|---|---|
+| in der eigenen Gemeinde | 671 | 1,6 |
+| anderswo im Kanton | 123 | 12,6 |
+
+In der eigenen Gemeinde ist ein Treffer also kaum je Zufall («wahrscheinlich»), anderswo in etwa jedem zehnten Fall
+(«möglich»). Diese Ehen stehen auf den Personenseiten mit ihrer Stufe.
+
 ## Grenzen
 
 - Dieselbe Ehe steht oft mehrmals da: in zwei Gemeinden, oder als Verkündung und Trauung.

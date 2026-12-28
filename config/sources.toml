@@ -104,6 +104,19 @@ file = "EDB_16_18_Jh_Stand_2024_05_14.csv"
 site = "https://opendata.swiss/de/dataset/ehedaten-kanton-zurich-16-bis-18-jahrhundert"
 license = "CC BY 4.0, Staatsarchiv des Kantons Zürich"
 
+# Zürcher Stillstandsprotokolle: Personen und Orte aus der Namenerkennung (Claude Opus 5.6 und eigenes Modell), ungeprüft.
+[still]
+title = "Zürcher Stillstandsprotokolle des 17. Jahrhunderts (Staatsarchiv des Kantons Zürich)"
+short = "Stillstand"
+repo = "thodel/stillstandsprotokolle"
+commit = "ed47724877d442d2a64d7c520134fda35f373d49"
+site = "https://thodel.github.io/stillstandsprotokolle/"
+license = "CC BY-SA 4.0, Staatsarchiv des Kantons Zürich; Register automatisch erzeugt"
+files = ["data/personen.json", "data/orte.json", "data/orte_geo.json", "data/ehen.json"]
+
+[still.documents]
+paths = ["data/docs.jsonl"]
+
 # EA und Quellenwerk liefern vorerst nur ihre Dokumente, keine Register (entschieden am 17.12.2026).
 [ea]
 title = "Amtliche Sammlung der älteren Eidgenössischen Abschiede 1245–1798 (neu gelesen)"

@@ -7,6 +7,7 @@ Every source says it in its own way; only what the source itself assigns is used
   sg         persName/orgName/placeName @ref in the letters; in the letters read by machine the tags are a model's
   thun       the automatic register: letters of each entry
   turm       the automatic registers: entries of each person and place
+  still      the automatic registers: protocols of each person and place
   bullinger  persName/placeName @ref in the letters: correspondents and persons named in the text
   qsg        the printed registers give pages: a page counts for the piece on it; if more pieces share the page, for
              those whose text has the entry's first word
@@ -78,6 +79,13 @@ def turm(add) -> None:
             add(f"turm:{orte['places'][i]['id'].replace(':', '-')}", f"turm:{entry}")
 
 
+def still(add) -> None:
+    for kind in ("persons", "places"):
+        for r in read_jsonl(NORM / "still" / f"{kind}.jsonl"):
+            for d in r["extra"]["docs"]:
+                add(r["id"], f"still:{d}")
+
+
 def qsg(add) -> None:
     """Register references are pages. A page belongs to the pieces that begin on it and to the one that runs on; where
     that is more than one, only the pieces whose text has the entry's first word count (data/raw/texts, local only)."""
@@ -102,7 +110,7 @@ def qsg(add) -> None:
 
 
 READERS = {
-    "ssrq": ssrq, "kf": kf, "thun": thun, "turm": turm, "qsg": qsg,
+    "ssrq": ssrq, "kf": kf, "thun": thun, "turm": turm, "qsg": qsg, "still": still,
     "sg": tagged("sg", ("data/stasg_missiv_*.xml", "tei_unedited/*.xml"),
                  lambda r: r if r.startswith("stadtasg-") else None),
     "bullinger": tagged("bullinger", ("data/letters/*.xml",),

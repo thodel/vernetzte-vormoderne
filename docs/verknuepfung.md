@@ -34,6 +34,20 @@ Umgekehrt geht das nicht, ohne dass jemand eine Zusammenführung zurücknimmt.
      eigene Bündelung.
    - **Grosse Blöcke:** Blöcke über 150 Datensätze («Hans Müller») werden übersprungen und gezählt.
 
+### Namen aus den Stillstandsprotokollen
+
+Die Personen der Zürcher Stillstandsprotokolle sind meist Dorfleute mit häufigen Namen. Die Regel oben verband sie mit
+Namensvettern in Graubünden, St. Gallen oder im Aargau (28.12.2026, beim Lesen von 25 Kanten «wahrscheinlich» fast nur solche).
+Ihre Gemeinde ist aber bekannt. Darum braucht es für diese Quelle mehr als Name und Jahre (`local_pair` in `vv/link.py`):
+
+- alle Vornamen vertragen sich (Hans Jakob ist nicht Hans Kaspar; Hans und Johann gelten als gleich), **und**
+- die andere Quelle nennt die Gemeinde oder den Wohnort, **oder** die Person trägt ein Amt, das über das Dorf hinaus bekannt ist
+  (Bürgermeister, Landvogt, Pfarrer, Zunftmeister …), und die andere gehört nach Zürich. Nennt auch die andere Quelle das Amt und
+  passen Zeit und voller Name, heisst die Kante «wahrscheinlich», sonst «möglich».
+
+Ehepaare, die ein Protokoll mit beiden Namen nennt, sind mit ihrer Heirat in den Ehedaten verbunden; die Probe dazu steht in
+[ehedaten.md](ehedaten.md).
+
 ## Gemeinsame Ids
 
 - **SSRQ-Register:** Königsfelden, die St. Galler Missiven und Teile des Thuner Registers verwenden die

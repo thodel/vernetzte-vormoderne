@@ -86,8 +86,64 @@ def km(a, b) -> float | None:
     return 6371 * math.acos(min(1, math.sin(p1) * math.sin(p2) + math.cos(p1) * math.cos(p2) * math.cos(dl)))
 
 
+#: offices of the city and the state of Zurich: whoever holds one is known beyond the parish (folded beginnings of words)
+OFFICES = tuple(fold(w) for w in (
+    "Bürgermeister", "Statthalter", "Säckelmeister", "Seckelmeister", "Zunftmeister", "Ratsherr", "Rat", "Räte", "Landvogt",
+    "Obervogt", "Stadtschreiber", "Landschreiber", "Antistes", "Pfarrer", "Dekan", "Kammerer", "Obmann", "Junker", "Hauptmann"))
+NOWHERE = {fold(w) for w in ("ZH", "Zürich", "Kloster", "Breite", "Berg", "Hof", "Eich", "Burg", "Tal", "Rohr", "Oberdorf", "Unterdorf")}
+
+
+def about(r) -> str:
+    return f" {fold(' '.join([*(r.get('roles') or []), r.get('occupation') or '', r.get('note') or '', *(r.get('places') or [])]))} "
+
+
+def offices(r) -> set[str]:
+    words = fold(" ".join([*(r.get("roles") or []), r.get("occupation") or "", r.get("note") or ""])).split()
+    return {o for o in OFFICES if any(w == o or (len(o) > 5 and w.startswith(o)) for w in words)}
+
+
+def forenames(r) -> set[tuple[str, ...]]:
+    """«Johann Kaspar», «Hans Caspar» -> (hans, kaspar)."""
+    out = set()
+    for f in {r["name"], *r["forms"]}:
+        last, comma, first = f.partition(",")
+        ws = fold(first).split() if comma else fold(last).split()[:-1]
+        out.add(tuple("hans" if w in HANS else w for w in ws))
+    return out
+
+
+HANS = {fold(w) for w in ("Hans", "Hanns", "Johann", "Johannes", "Joh", "Hanß")}
+
+
+def local_pair(a, b) -> tuple[str, str] | None:
+    """A person known only by a common name in one parish (Stillstandsprotokolle). The name says nothing by itself: of 41
+    pairs graded by name, year and canton, hardly one was more than a namesake (28.12.2026). It takes the parish or home in
+    what the other source says, or an office known beyond the parish, held in Zurich."""
+    if a["source"] != "still":
+        a, b = b, a
+    if not years_fit(a.get("years"), b.get("years")):
+        return None
+    pairs = [(x, y) for x in forenames(a) for y in forenames(b) if x and y]
+    full = any(x == y for x, y in pairs)
+    if not any(x[:len(y)] == y[:len(x)] for x, y in pairs):      # Hans Jakob is not Hans Kaspar
+        return None
+    other = about(b)
+    home = next((p for p in a["places"] if len(f := fold(p)) > 3 and f not in NOWHERE and f" {f} " in other), None)
+    if home:
+        return "wahrscheinlich" if full else "möglich", f"name+jahre+ort {home}"
+    zurich = f" {fold('ZH')} " in other or f" {fold('Zürich')}" in other
+    if zurich and (mine := offices(a)):
+        same = mine & offices(b)
+        near = max(a["years"][0], b["years"][0]) - min(a["years"][1], b["years"][1]) <= 10
+        if same or b["ids"].get("hls"):
+            return ("wahrscheinlich" if same and near and full else "möglich"), "name+jahre+Zürich" + ("+amt" if same else "")
+    return None
+
+
 def person_pair(a, b) -> tuple[str, str] | None:
     """Grade a name match between two persons of different sources, or None."""
+    if "still" in (a["source"], b["source"]):
+        return local_pair(a, b)
     fit = years_fit(a.get("years"), b.get("years"))
     if fit is False:
         return None

@@ -62,6 +62,10 @@ II/1–2 Waldmann, III/5–6 Schiner; QSG nun 10 599 Personen, 3 784 Orte, 7 578
 mit der QSG wurden durchgelesen (mit der Neuen Folge drei in qsg_print gesperrt: jüngere Namensvettern in NF II/2); vier beruhten auf falschen HLS-Nummern der anderen Quellen und sind in
 `config/id_sperren.tsv` gesperrt. Von den Kanten wurde nur eine Stichprobe gelesen.
 
+Am 28.12.2026 kamen zwei Zürcher Quellen dazu, beide vom Staatsarchiv des Kantons Zürich: die **Ehedaten** (296 207 Einträge zum
+Nachschlagen; im Index nur die Personen mit HLS- oder GND-Nummer, [docs/ehedaten.md](docs/ehedaten.md)) und die
+**Stillstandsprotokolle** (921 Dokumente, Namen maschinell erkannt, [docs/verknuepfung.md](docs/verknuepfung.md)).
+
 Dazu eine Konkordanz der Dokumente (thodel/ssrq_print#11) und Missiven ↔ Stücke (#12).
 
 **M5 — Dokumente und implizite Verweise** (Epic [#1](https://github.com/thodel/vernetzte-vormoderne/issues/1)).

@@ -101,7 +101,7 @@ def test_gittree_wants_only_the_listed_paths(monkeypatch, tmp_path):
 def test_list_keeps_the_contract(source):
     path = NORM / source / "documents.jsonl"
     rows = [json.loads(x) for x in path.open()]
-    assert len({r["id"] for r in rows}) == len({r["url"] for r in rows}) == len(rows) > 1000
+    assert len({r["id"] for r in rows}) == len({r["url"] for r in rows}) == len(rows) > 900
     for r in rows:
         assert r["source"] == source and r["id"] == f"{source}:{r['local_id']}"
         assert r["url"].startswith("https://") and r["kind"] in KINDS and r["text_kind"] in (None, *TEXT_KINDS)

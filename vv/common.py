@@ -21,7 +21,7 @@ LINKS = ROOT / "links"               # edges and the joint index (in git)
 SITE = ROOT / "site"
 
 UA = "vernetzte-vormoderne/0.1 (research project, DH Bern; cached, gentle)"
-SOURCES = ("ssrq", "kf", "sg", "thun", "bullinger", "turm", "qsg", "ehe")
+SOURCES = ("ssrq", "kf", "sg", "thun", "bullinger", "turm", "qsg", "ehe", "still")
 # ea and qw deliver documents only, their registers come later; ehe is a list of marriages, not of documents
 DOC_SOURCES = (*(s for s in SOURCES if s != "ehe"), "ea", "qw")
 KINDS = ("Urkunde", "Satzung", "Rechtsquelle", "Abschied", "Herrschaftsartikel", "Beilage", "Brief", "Akte", "Verhör",

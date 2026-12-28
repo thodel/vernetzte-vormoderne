@@ -1,6 +1,6 @@
 // Vernetzte Vormoderne — shared helpers, search, person page, map. No build step.
-const SRC = { ssrq: "SSRQ", kf: "Königsfelden", sg: "SG Missiven", thun: "Thun Missiven", bullinger: "Bullinger", turm: "Berner Turmbücher", qsg: "QSG", ehe: "Ehedaten Zürich" };
-const ORDER = ["ssrq", "kf", "sg", "thun", "bullinger", "turm", "qsg", "ehe"];
+const SRC = { ssrq: "SSRQ", kf: "Königsfelden", sg: "SG Missiven", thun: "Thun Missiven", bullinger: "Bullinger", turm: "Berner Turmbücher", qsg: "QSG", ehe: "Ehedaten Zürich", still: "Stillstandsprotokolle" };
+const ORDER = ["ssrq", "kf", "sg", "thun", "bullinger", "turm", "qsg", "ehe", "still"];
 const ID_URL = {
   hls: (v) => `https://hls-dhs-dss.ch/de/articles/${v}/`,
   gnd: (v) => `https://d-nb.info/gnd/${v}`,
@@ -113,7 +113,7 @@ async function personPage() {
   h += "</tbody></table>";
   const ehen = p.members.flatMap((m) => m.marriages || []);
   if (ehen.length) {
-    h += `<h3>Ehen</h3><ul>${ehen.map(([d, who, par, url]) => `<li>${esc(ehDate(d))} mit ${esc(who.split(", ").reverse().join(" "))} <span class="small">· ${esc(par)} · <a href="${esc(url)}">Archivkatalog</a></span></li>`).join("")}</ul>
+    h += `<h3>Ehen</h3><ul>${ehen.map(([d, who, par, url, grade]) => `<li>${esc(ehDate(d))} mit ${esc(who.split(", ").reverse().join(" "))} <span class="small">· ${esc(par)} · <a href="${esc(url)}">Archivkatalog</a>${grade ? ` · über die Namen des Paars gefunden, ${esc(grade)}` : ""}</span></li>`).join("")}</ul>
       <p class="small">Aus den <a href="https://opendata.swiss/de/dataset/ehedaten-kanton-zurich-16-bis-18-jahrhundert">Ehedaten des Kantons Zürich</a>, Staatsarchiv des Kantons Zürich, CC BY 4.0. Dieselbe Ehe kann in zwei Gemeinden oder als Verkündung und Trauung eingetragen sein.</p>`;
   } else if (p.years && p.years[1] >= 1524 && p.years[0] <= 1800 && p.label.includes(", ") && p.members.some((m) => (m.places || []).some((x) => /^ZH$|Zürich/.test(x)))) {
     h += `<p class="small sans"><a href="ehen.html?n=${encodeURIComponent(p.label.split(", ")[0])}&v=${encodeURIComponent(p.label.split(", ")[1])}">Gleiche Namen in den Zürcher Ehedaten</a> (nicht geprüft, ob es dieselbe Person ist)</p>`;

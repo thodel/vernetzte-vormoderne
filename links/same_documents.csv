@@ -2296,7 +2296,7 @@ ea:EA_4_2_II-B0008,ssrq:ZG_1.1-521,wahrscheinlich,tag inhalt,0,0.882
 ea:EA_4_2_II-B0010,ssrq:ZG_1.1-522,wahrscheinlich,tag,0,0.759
 ea:EA_4_2_II-B0013,ssrq:BE_I_4.2-195f,möglich,inhalt,,0.944
 ea:EA_4_2_II-B0013,ssrq:ZG_1.1-524,wahrscheinlich,tag,0,0.849
-ea:EA_4_2_II-B0018a,ssrq:ZG_1.1-525,wahrscheinlich,tag,0,0.797
+ea:EA_4_2_II-B0018a,ssrq:ZG_1.1-525,wahrscheinlich,tag inhalt,0,0.797
 ea:EA_4_2_II-B0021,ssrq:BE_I_4.2-190q,möglich,inhalt,,0.905
 ea:EA_4_2_II-B0021,ssrq:GE_3-1201,wahrscheinlich,tag,0,0.765
 ea:EA_4_2_II-B0023,ssrq:ZG_1.1-526,wahrscheinlich,tag,0,0.751
@@ -2471,14 +2471,14 @@ ea:EA_7_2-0161,ssrq:BE_I_13-315,sicher,wortlaut,41,0.778
 ea:EA_7_2-B0009,ssrq:BE_I_13-141,möglich,herausgeber-fern,93524,0.754
 ea:EA_7_2-B0009,ssrq:ZG_1.1-536,wahrscheinlich,tag inhalt,0,0.934
 ea:EA_8-H03,ssrq:Rheintal_mit_Links-199,möglich,herausgeber-fern,,0.442
-kf:AA_0428_0002,qw:QW_I_1-1659,wahrscheinlich,tag,0,0.951
-kf:AA_0428_0006,qw:QW_I_2-435,wahrscheinlich,tag inhalt,0,0.901
-kf:AA_0428_0020,qw:QW_I_2-577,wahrscheinlich,tag,0,0.830
+kf:AA_0428_0002,qw:QW_I_1-1659,wahrscheinlich,tag inhalt,0,0.951
+kf:AA_0428_0006,qw:QW_I_2-435,wahrscheinlich,tag,0,0.901
+kf:AA_0428_0020,qw:QW_I_2-577,wahrscheinlich,tag inhalt,0,0.830
 kf:AA_0428_0026,qw:QW_I_2-653,wahrscheinlich,tag,0,0.787
 kf:AA_0428_0045,qw:QW_I_2-780,wahrscheinlich,tag inhalt,0,0.904
 kf:AA_0428_0063a,qw:QW_I_2-990,wahrscheinlich,tag inhalt,0,0.853
 kf:AA_0428_0070,ssrq:AG_II_2-4,wahrscheinlich,tag,0,0.933
-kf:AA_0428_0073,qw:QW_I_2-1045,wahrscheinlich,tag inhalt,0,0.957
+kf:AA_0428_0073,qw:QW_I_2-1045,wahrscheinlich,tag,0,0.957
 kf:AA_0428_0075,qw:QW_I_2-1121,wahrscheinlich,tag,0,0.807
 kf:AA_0428_0086,qw:QW_I_2-1235,wahrscheinlich,tag inhalt,0,0.905
 kf:AA_0428_0086,qw:QW_I_2-1236,wahrscheinlich,tag,0,0.862
@@ -2489,32 +2489,33 @@ kf:AA_0428_0097,qw:QW_I_2-1452,wahrscheinlich,tag,0,0.902
 kf:AA_0428_0098,qw:QW_I_2-1455,wahrscheinlich,tag,0,0.885
 kf:AA_0428_0098a,qw:QW_I_2-1456,wahrscheinlich,tag,0,0.759
 kf:AA_0428_0102,qw:QW_I_2-1480,wahrscheinlich,tag,0,0.809
-kf:AA_0428_0109,qw:QW_I_2-1507,wahrscheinlich,tag inhalt,0,0.878
+kf:AA_0428_0109,qw:QW_I_2-1507,wahrscheinlich,tag,0,0.878
 kf:AA_0428_0133,qw:QW_I_3a-29,wahrscheinlich,tag inhalt,0,0.870
 kf:AA_0428_0227,qw:QW_I_3a-839,wahrscheinlich,tag,0,0.857
 kf:AA_0428a_0070,ssrq:AG_II_2-4,wahrscheinlich,tag,0,0.933
 kf:AA_0428a_L_0070,ssrq:AG_I_2.2-5,sicher,wortlaut,0,0.745
 kf:AA_0429_0002,qw:QW_I_1-1659,wahrscheinlich,tag,0,0.951
-kf:AA_0429_0020,qw:QW_I_2-577,wahrscheinlich,tag inhalt,0,0.830
+kf:AA_0429_0020,qw:QW_I_2-577,wahrscheinlich,tag,0,0.830
 kf:AA_0429_0036,ssrq:AG_II_2-3,wahrscheinlich,tag,0,0.848
 kf:AA_0429_0045,qw:QW_I_2-780,wahrscheinlich,tag,0,0.904
 kf:AA_0429_0063a,qw:QW_I_2-990,wahrscheinlich,tag,0,0.853
 kf:AA_0429_0070,ssrq:AG_II_2-4,wahrscheinlich,tag,0,0.933
-kf:AA_0429_0073,qw:QW_I_2-1045,wahrscheinlich,tag,0,0.957
+kf:AA_0429_0073,qw:QW_I_2-1045,wahrscheinlich,tag inhalt,0,0.957
 kf:AA_0429_0086,qw:QW_I_2-1235,wahrscheinlich,tag,0,0.905
 kf:AA_0429_0086,qw:QW_I_2-1236,wahrscheinlich,tag,0,0.862
 kf:AA_0429_0097,qw:QW_I_2-1452,wahrscheinlich,tag,0,0.902
 kf:AA_0429_0133,qw:QW_I_3a-29,wahrscheinlich,tag,0,0.870
 kf:AA_0429_0155,qw:QW_I_3a-146,wahrscheinlich,tag,0,0.904
 kf:AA_0429_0176,qw:QW_I_3a-146,wahrscheinlich,tag,0,0.852
-kf:AA_0429_0238,qw:QW_I_3a-938,wahrscheinlich,tag inhalt,0,0.892
+kf:AA_0429_0238,qw:QW_I_3a-938,wahrscheinlich,tag,0,0.892
 kf:AA_0429_0307b,ssrq:AG_I_2.1-10,sicher,wortlaut,0,0.737
 kf:AA_0429_0354b,qsg:QSG_AF_21-A-14,sicher,wortlaut,590,0.683
 kf:AA_0429_0494a,ssrq:AG_I_4-20-2,sicher,wortlaut inhalt,,0.777
+kf:AA_0429_0564,ssrq:AG_I_4-27-2,möglich,inhalt,,0.857
 kf:AA_0429_0614,ssrq:AG_II_2-14,wahrscheinlich,tag,0,0.847
-kf:AA_0429_0812,ssrq:AG_II_2-20,wahrscheinlich,tag,0,0.882
-kf:U-17_0002,qw:QW_I_1-1659,wahrscheinlich,tag inhalt,0,0.951
-kf:U-17_0006,qw:QW_I_2-435,sicher,signatur tag,0,0.901
+kf:AA_0429_0812,ssrq:AG_II_2-20,wahrscheinlich,tag inhalt,0,0.882
+kf:U-17_0002,qw:QW_I_1-1659,wahrscheinlich,tag,0,0.951
+kf:U-17_0006,qw:QW_I_2-435,sicher,signatur tag inhalt,0,0.901
 kf:U-17_0009,qw:QW_I_2-541,wahrscheinlich,signatur-teil,0,0.727
 kf:U-17_0010,qw:QW_I_2-541,wahrscheinlich,signatur-teil,6,0.743
 kf:U-17_0013,qw:QW_I_2-556,wahrscheinlich,signatur-teil,2,0.724
@@ -2555,7 +2556,7 @@ kf:U-17_0086,qw:QW_I_2-1236,wahrscheinlich,tag,0,0.862
 kf:U-17_0097,qw:QW_I_2-1452,sicher,signatur tag,0,0.902
 kf:U-17_0098,qw:QW_I_2-1455,sicher,signatur tag inhalt,0,0.885
 kf:U-17_0102,qw:QW_I_2-1480,sicher,wortlaut signatur tag inhalt,0,0.809
-kf:U-17_0109,qw:QW_I_2-1507,sicher,wortlaut signatur tag,0,0.878
+kf:U-17_0109,qw:QW_I_2-1507,sicher,wortlaut signatur tag inhalt,0,0.878
 kf:U-17_0131,qw:QW_I_3a-28,sicher,wortlaut signatur,0,0.682
 kf:U-17_0132,qw:QW_I_3a-28,sicher,wortlaut signatur,0,0.628
 kf:U-17_0133,qw:QW_I_3a-29,sicher,wortlaut signatur tag,0,0.870
@@ -2573,7 +2574,7 @@ kf:U-17_0228,qw:QW_I_3a-839,wahrscheinlich,signatur-teil tag,0,0.906
 kf:U-17_0229,qw:QW_I_3a-848,sicher,wortlaut signatur tag,0,0.907
 kf:U-17_0233,qw:QW_I_3a-894,sicher,signatur tag,0,0.869
 kf:U-17_0235,ssrq:AG_II_2-6,sicher,wortlaut,,0.610
-kf:U-17_0238,qw:QW_I_3a-938,sicher,wortlaut signatur tag,0,0.892
+kf:U-17_0238,qw:QW_I_3a-938,sicher,wortlaut signatur tag inhalt,0,0.892
 kf:U-17_0240,ssrq:AG_II_2-77,wahrscheinlich,tag,0,0.770
 kf:U-17_0241,ssrq:AG_II_2-77,sicher,wortlaut tag,0,0.799
 kf:U-17_0241,ssrq:AG_II_2-78,wahrscheinlich,tag,0,0.755
@@ -2590,7 +2591,7 @@ kf:U-17_0441,ssrq:AG_II_2-11,sicher,wortlaut tag inhalt,0,0.789
 kf:U-17_0446,ssrq:AG_II_2-12,sicher,wortlaut,0,0.377
 kf:U-17_0479,ssrq:AG_II_2-13,sicher,wortlaut inhalt,,0.880
 kf:U-17_0537,ssrq:AG_II_2-83,sicher,wortlaut signatur tag inhalt,0,0.861
-kf:U-17_0564,ssrq:AG_I_4-27-2,sicher,wortlaut inhalt,,0.857
+kf:U-17_0564,ssrq:AG_I_4-27-2,sicher,wortlaut,,0.857
 kf:U-17_0614,ssrq:AG_II_2-14,wahrscheinlich,tag,0,0.847
 kf:U-17_0618_01,ssrq:AG_II_2-15,sicher,wortlaut,0,0.573
 kf:U-17_0620,ssrq:AG_II_2-16,sicher,wortlaut,0,0.669
@@ -2599,7 +2600,7 @@ kf:U-17_0626,ssrq:AG_II_2-16,sicher,wortlaut,88,0.668
 kf:U-17_0763,ssrq:AG_II_1-286b,sicher,wortlaut signatur,0,0.703
 kf:U-17_0789,ssrq:AG_II_2-18,sicher,wortlaut,,0.728
 kf:U-17_0806,ssrq:AG_II_2-18,sicher,wortlaut,,0.727
-kf:U-17_0812,ssrq:AG_II_2-20,wahrscheinlich,tag inhalt,0,0.882
+kf:U-17_0812,ssrq:AG_II_2-20,wahrscheinlich,tag,0,0.882
 kf:U-17_0829,ssrq:AG_II_1-296,sicher,wortlaut signatur tag inhalt,0,0.756
 kf:U-17_0844_01,ssrq:AG_II_2-22,sicher,wortlaut tag,0,0.773
 kf:U-17_0844_01,ssrq:AG_II_9-232,wahrscheinlich,tag,0,0.797

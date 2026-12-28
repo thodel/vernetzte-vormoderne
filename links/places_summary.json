@@ -1,19 +1,19 @@
 {
- "records": 47148,
- "joint": 45670,
+ "records": 48321,
+ "joint": 46843,
  "joint_several_sources": 631,
  "edges": {
-  "wahrscheinlich": 6003,
+  "wahrscheinlich": 6892,
   "Konflikt": 6,
-  "möglich": 15743
+  "möglich": 18982
  },
  "steps": {
   "sicher": 1478,
   "Konflikt": 31,
   "kandidat wahrscheinlich": 680,
   "kandidat möglich": 479,
-  "möglich": 17286,
-  "wahrscheinlich": 7034,
+  "möglich": 20760,
+  "wahrscheinlich": 8033,
   "Block zu gross (übersprungen)": 2
  }
 }

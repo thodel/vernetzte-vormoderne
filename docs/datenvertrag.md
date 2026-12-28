@@ -66,6 +66,7 @@ Rückvermerke. Im Quellenwerk stehen die Worte der Bearbeiter kursiv; sie zähle
 | Thuner Missiven | 2 549 | 2 545 | |
 | QSG, Neue Folge (Bd. I/1–2, II/1–2, III/5–6) | 2 154 | 1 840 | Register; Abt. IV (Bibliographie) |
 | Königsfelden | 1 557 | 1 527 | |
+| Zürcher Stillstandsprotokolle | 921 | 921 | – (ein Dokument ist ein Jahresprotokoll einer Gemeinde) |
 
 **Grenzen:**
 - Die Druckbände unterscheiden nicht zwischen Urkunde und Satzung. Stücke der SSRQ heissen deshalb alle «Rechtsquelle».
@@ -92,6 +93,7 @@ Rückvermerke. Im Quellenwerk stehen die Worte der Bearbeiter kursiv; sie zähle
 | Bullinger | Commit | `persons.xml` | `localities.xml` | GND, HLS, Bullinger `P…`; Briefe (CMIF) über die GND |
 | Berner Turmbücher | Commit | `register/personen_register.json` (automatisch, nur `match_forms`; Personen nur mit Vornamenformen fehlen); seit 24.12.2026 aus allen Einträgen, aus der Erschliessung nach der besten Lesung (Rolle, Herkunft, Beruf) und der Namenerkennung (nur Name, selten Herkunft) | `register/orte.json`: Koordinaten über die swisstopo-Suche nach dem Namen | keine; nur Kanten |
 | Zürcher Ehedaten | Zenodo 10.5281/zenodo.11191059 | nur Eheleute mit Normdaten-Id ([ehedaten.md](ehedaten.md)) | – | HLS, GND |
+| Zürcher Stillstandsprotokolle | Commit | `data/personen.json` (Namenerkennung mit Claude Opus 5.6 und eigenem Modell; ein Eintrag ist ein Name in einer Gemeinde) | `data/orte.json`, Koordinaten über die swisstopo-Suche | keine; nur Kanten |
 | EA, Quellenwerk | Commit | vorerst nur Dokumente | – | – |
 | QSG, Alte Folge | Commit | `g/register.json` der Seite (ohne Verweise, Familien, Bd. 11, 12, 19) | ja, Koordinaten der verknüpften Orte | automatisch verknüpft: nur «sicher» als Id (HLS, GND, Wikidata, `per…` über Königsfelden); Rest `cands` |
 
