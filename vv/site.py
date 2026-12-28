@@ -38,6 +38,13 @@ def edges(kind: str) -> dict:
     return out
 
 
+def member(r: dict) -> dict:
+    out = {k: r[k] for k in KEEP if r.get(k)}
+    if ms := (r.get("extra") or {}).get("marriages"):
+        out["marriages"] = ms
+    return out
+
+
 def build() -> dict:
     data = SITE / "data"
     cfg = sources()
@@ -51,7 +58,7 @@ def build() -> dict:
         b = bios.get(j["jid"], {})
         page = {"jid": j["jid"], "label": j["label"], "years": j.get("years"), "ids": j["ids"],
                 "sources": j["sources"],
-                "members": [{k: recs[m].get(k) for k in KEEP if recs[m].get(k)} for m in j["members"] if m in recs],
+                "members": [member(recs[m]) for m in j["members"] if m in recs],
                 "edges": [[o, label.get(o, o), g, why] for o, g, why in pe.get(j["jid"], [])][:30],
                 "bio": {k: b[k] for k in ("bio", "unsicher", "model", "belege", "generated", "hls") if b.get(k)},
                 "steckbrief": b.get("steckbrief")}

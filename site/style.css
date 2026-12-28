@@ -53,6 +53,7 @@
   --bullinger: var(--cat-pers); --bullinger-pale: var(--cat-pers-pale);
   --turm: var(--cat-pers-dk);  --turm-pale: #e3d3d4;
   --qsg: var(--cat-source-dk); --qsg-pale: #e6dccb;
+  --ehe: #7a6a1f; --ehe-pale: #ece7cf;
   --multi: var(--heading);
 
   --font-head:  "Barlow Condensed", "Arial Narrow", Helvetica, sans-serif;
@@ -130,6 +131,7 @@ input[type=search]:focus { outline: 2px solid var(--link); outline-offset: 1px; 
 .chip.thun { background: var(--thun-pale); border-left-color: var(--thun); }
 .chip.bullinger { background: var(--bullinger-pale); border-left-color: var(--bullinger); }
 .chip.turm { background: var(--turm-pale); border-left-color: var(--turm); }
+.chip.ehe { background: var(--ehe-pale); border-left-color: var(--ehe); }
 .chip.qsg { background: var(--qsg-pale); border-left-color: var(--qsg); }
 
 /* ── Sicherheitsstufen wie die Verknüpfungsstufen von vernetzte-schweiz ── */
@@ -173,3 +175,9 @@ th, td { text-align: left; padding: 7px 8px; border-bottom: 1px solid var(--bord
 @media (max-width: 600px) { body { font-size: 16px; } #map { height: 70vh; } .brand { font-size: 1.6rem; } }
 
 @media (max-width: 420px) { .band a { font-size: .95rem; padding: 9px 10px; } }
+.ehform { display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: end; margin: 14px 0; font-family: var(--font-nav); }
+.ehform label { display: grid; gap: 3px; font-size: .92rem; }
+.ehform input, .ehform select, .ehform button { font: inherit; font-size: 1rem; padding: 7px 9px; min-height: 40px; box-sizing: border-box; border: 1px solid var(--border); background: var(--panel); color: inherit; }
+.ehform input { width: 13rem; } .ehform input[type=number] { width: 6rem; } .ehform select { max-width: 14rem; }
+.ehform button { cursor: pointer; font-weight: 600; }
+#ehres { overflow-x: auto; }

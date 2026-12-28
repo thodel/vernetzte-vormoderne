@@ -29,6 +29,10 @@ Plan, Entscheide und offene Fragen: [PLAN.md](PLAN.md). Weitere Dokumentation:
 - **Quellen zur Schweizer Geschichte (QSG):** Register der Alten Folge 1877–1906, neu gelesen und
   zusammengeführt ([qsg_print](https://thodel.github.io/qsg_print_pages/)). Ohne die Bände zur Helvetik und
   zum 19. Jahrhundert (11, 12, 19); Bd. 15/2 nur mit seinem Register, denn der Band enthält keine Dokumente.
+- **Zürcher Ehedaten** 1524–1800, Staatsarchiv des Kantons Zürich
+  ([opendata.swiss](https://opendata.swiss/de/dataset/ehedaten-kanton-zurich-16-bis-18-jahrhundert),
+  [Zenodo](https://doi.org/10.5281/zenodo.11191059), CC BY 4.0): Personen mit einer Normdaten-Id im Index, alle 296 207 Einträge
+  auf der Seite [Ehen](https://thodel.github.io/vernetzte-vormoderne/ehen.html) ([docs/ehedaten.md](docs/ehedaten.md)).
 - **Eidgenössische Abschiede (EA)** 1245–1798 ([ea_print](https://thodel.github.io/ea_print_pages/)) und
   **Quellenwerk zur Entstehung der Schweizerischen Eidgenossenschaft (QW)**
   ([qw_print](https://thodel.github.io/qw_print_pages/)): vorerst nur die Dokumente, noch keine Personen und Orte.
@@ -70,6 +74,7 @@ make qlever     # owl:sameAs und Verwandtschaft aus dem Bestandsgraphen -> links
 make link       # gemeinsamer Index -> links/{persons,places}.jsonl, links/*_edges.csv
 make bio        # Steckbriefe; mit Modell (tei): Kurzbiografien -> links/bios.jsonl
 make site       # Daten der Seite -> site/data/
+make ehen       # Suche in den Zürcher Ehedaten -> site/data/ehen/
 make verweise   # Verweisnetz SSRQ, QW, EA, QSG und weitere -> links/verweise/, site/data/verweise/
 make serve      # http://localhost:8000
 make test

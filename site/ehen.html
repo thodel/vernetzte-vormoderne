@@ -1,0 +1,32 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="style.css">
+<title>Ehen · Vernetzte Vormoderne</title></head>
+<body data-page="ehen"><header class="top">
+  <div class="wrap row">
+    <a class="brand" href="index.html">Vernetzte <span class="accent">Vormoderne</span></a>
+    <span class="tagline">Personen und Orte der Schweiz, etwa 1200–1800</span>
+    <span class="badge-alpha">Demonstrator</span>
+  </div>
+  <div class="band"><nav class="wrap">
+    <a href="index.html">Personen</a>
+    <a href="karte.html">Karte</a>
+    <a href="dokumente.html">Dokumente</a>
+    <a href="verweise.html">Verweise</a>
+    <a href="ehen.html" aria-current="page">Ehen</a>
+    <a href="https://github.com/thodel/vernetzte-vormoderne">Daten und Code</a>
+  </nav></div>
+</header>
+<main class="wrap"><p class="kicker">Zürcher Ehedaten</p><h1>Ehen im Kanton Zürich, 1524–1800</h1>
+<p class="lead">Alle <span id="ehn">296 207</span> Einträge aus den Ehebüchern der Zürcher Kirchgemeinden, wie sie das Staatsarchiv des Kantons Zürich erfasst hat:
+<a href="https://opendata.swiss/de/dataset/ehedaten-kanton-zurich-16-bis-18-jahrhundert">Datensatz «Ehedaten Kanton Zürich, 16. bis 18. Jahrhundert» auf opendata.swiss</a>
+(<a href="https://doi.org/10.5281/zenodo.11191059">Zenodo, doi:10.5281/zenodo.11191059</a>, Version 6.0, <a href="https://creativecommons.org/licenses/by/4.0/deed.de">CC BY 4.0</a>).</p>
+<form id="ehform" class="ehform"><label>Familienname <input id="ehname" type="search" autocomplete="off" placeholder="z. B. Gessner" required></label>
+<label>Vorname <input id="ehvor" type="search" autocomplete="off"></label>
+<label>Kirchgemeinde <select id="ehpar"><option value="">alle</option></select></label>
+<label>von <input id="ehvon" type="number" min="1524" max="1800"></label><label>bis <input id="ehbis" type="number" min="1524" max="1800"></label><button>Suchen</button></form>
+<p id="ehcount" class="small" aria-live="polite"></p><div id="ehres"></div>
+<p class="small">Gesucht wird nach Mann und Frau, unabhängig von der Schreibweise (Meier findet Meyer). Dieselbe Ehe steht oft mehrmals da, weil sie in zwei Gemeinden oder als Verkündung und Trauung eingetragen ist.</p>
+<p class="small">Personen, denen das Staatsarchiv einen Artikel im Historischen Lexikon der Schweiz oder eine GND-Nummer zugewiesen hat, sind mit dem gemeinsamen Index verbunden und zeigen ihre Ehen auf der Personenseite.
+Alle anderen werden nicht über den Namen zugeordnet: Er ist zu häufig, die Treffer wären oft zufällig (<a href="https://github.com/thodel/vernetzte-vormoderne/blob/main/docs/ehedaten.md">Messung</a>).</p>
+</main><footer class="foot"><div class="wrap"><p>Code MIT · Verknüpfungen CC0 · Angaben der Quellen unter deren Lizenzen (siehe Startseite). Personen, die nur «wahrscheinlich» oder «möglich» dieselben sind, werden nicht zusammengeführt.</p></div></footer>
+<script src="app.js"></script></body></html>

@@ -92,6 +92,18 @@ files = ["g/register.json"]
 [qsg.documents]
 paths = ["s/stuecke.json", "s/stuecke.html", "v/*/d/*.html", "v/*/pages.json", "g/data/*.json"]
 
+# Zürcher Ehedaten: nur die Eheleute mit einer Normdaten-Id werden Personen des Index, alle Einträge stehen auf ehen.html
+# (docs/ehedaten.md, 28.12.2026).
+[ehe]
+title = "Zürcher Ehedaten des 16. bis 18. Jahrhunderts (Staatsarchiv des Kantons Zürich)"
+short = "Ehedaten"
+zenodo = "11191059"
+version = "6.0"
+doi = "10.5281/zenodo.11191059"
+file = "EDB_16_18_Jh_Stand_2024_05_14.csv"
+site = "https://opendata.swiss/de/dataset/ehedaten-kanton-zurich-16-bis-18-jahrhundert"
+license = "CC BY 4.0, Staatsarchiv des Kantons Zürich"
+
 # EA und Quellenwerk liefern vorerst nur ihre Dokumente, keine Register (entschieden am 17.12.2026).
 [ea]
 title = "Amtliche Sammlung der älteren Eidgenössischen Abschiede 1245–1798 (neu gelesen)"

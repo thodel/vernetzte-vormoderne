@@ -1,6 +1,6 @@
 // Vernetzte Vormoderne — shared helpers, search, person page, map. No build step.
-const SRC = { ssrq: "SSRQ", kf: "Königsfelden", sg: "SG Missiven", thun: "Thun Missiven", bullinger: "Bullinger", turm: "Berner Turmbücher", qsg: "QSG" };
-const ORDER = ["ssrq", "kf", "sg", "thun", "bullinger", "turm", "qsg"];
+const SRC = { ssrq: "SSRQ", kf: "Königsfelden", sg: "SG Missiven", thun: "Thun Missiven", bullinger: "Bullinger", turm: "Berner Turmbücher", qsg: "QSG", ehe: "Ehedaten Zürich" };
+const ORDER = ["ssrq", "kf", "sg", "thun", "bullinger", "turm", "qsg", "ehe"];
 const ID_URL = {
   hls: (v) => `https://hls-dhs-dss.ch/de/articles/${v}/`,
   gnd: (v) => `https://d-nb.info/gnd/${v}`,
@@ -111,6 +111,13 @@ async function personPage() {
       <td>${years(m.years)}</td><td>${extra}</td></tr>`;
   }
   h += "</tbody></table>";
+  const ehen = p.members.flatMap((m) => m.marriages || []);
+  if (ehen.length) {
+    h += `<h3>Ehen</h3><ul>${ehen.map(([d, who, par, url]) => `<li>${esc(ehDate(d))} mit ${esc(who.split(", ").reverse().join(" "))} <span class="small">· ${esc(par)} · <a href="${esc(url)}">Archivkatalog</a></span></li>`).join("")}</ul>
+      <p class="small">Aus den <a href="https://opendata.swiss/de/dataset/ehedaten-kanton-zurich-16-bis-18-jahrhundert">Ehedaten des Kantons Zürich</a>, Staatsarchiv des Kantons Zürich, CC BY 4.0. Dieselbe Ehe kann in zwei Gemeinden oder als Verkündung und Trauung eingetragen sein.</p>`;
+  } else if (p.years && p.years[1] >= 1524 && p.years[0] <= 1800 && p.label.includes(", ") && p.members.some((m) => (m.places || []).some((x) => /^ZH$|Zürich/.test(x)))) {
+    h += `<p class="small sans"><a href="ehen.html?n=${encodeURIComponent(p.label.split(", ")[0])}&v=${encodeURIComponent(p.label.split(", ")[1])}">Gleiche Namen in den Zürcher Ehedaten</a> (nicht geprüft, ob es dieselbe Person ist)</p>`;
+  }
   if (p.edges.length) {
     h += `<h3>Möglicherweise dieselbe Person</h3><p class="small">Nicht zusammengeführt: die Übereinstimmung ist nicht sicher (docs/verknuepfung.md).</p><ul>`;
     for (const [o, lab, g, why] of p.edges) {
@@ -127,6 +134,51 @@ async function personPage() {
     el.innerHTML = `<a href="dokumente.html#e=${encodeURIComponent(jid)}">${n === 1 ? "Das Dokument" : `Die ${n.toLocaleString("de-CH")} Dokumente`}, ${n === 1 ? "das" : "die"} diese Person ${n === 1 ? "nennt" : "nennen"}, auf der Karte aller Dokumente</a>${doppelt}`;
     el.hidden = false;
   }).catch(() => {});
+}
+
+// ------------------------------------------------------------------ marriages (vv/ehen.py)
+const MON = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"];
+function ehDate(d) {
+  const m = /^(\d{4})(?:\.(\d\d))?(?:\.(\d\d))?$/.exec(d);
+  return !m ? d : [m[3] && `${+m[3]}.`, m[2] && MON[+m[2] - 1], m[1]].filter(Boolean).join(" ");
+}
+// the files for a folded surname: `exact` the ones that can hold it, otherwise also longer names that begin with it
+function ehFiles(files, t, exact) {
+  return files.filter((f) => f === `${t}_` || (!f.endsWith("_") && t.startsWith(f)) || (!exact && f.startsWith(t)));
+}
+async function ehenPage() {
+  const idx = await json("data/ehen/idx.json");
+  const key = (s) => fold(s).replace(/ /g, "");
+  $("#ehpar").insertAdjacentHTML("beforeend", idx.parishes.map((p, i) => `<option value="${i}">${esc(p)}</option>`).join(""));
+  const cache = {}, get = (f) => (cache[f] ??= json(`data/ehen/${f}.json`));
+  let run = 0;
+  async function search() {
+    const me = ++run, t = key($("#ehname").value), out = $("#ehres"), count = $("#ehcount");
+    out.innerHTML = "";
+    if (t.length < 2) { count.textContent = "Bitte mindestens zwei Buchstaben des Familiennamens eingeben."; return; }
+    count.textContent = "Suche läuft …";
+    const vor = fold($("#ehvor").value).split(" ").filter(Boolean), par = $("#ehpar").value, von = +$("#ehvon").value || 0, bis = +$("#ehbis").value || 9999;
+    const ok = (r) => vor.every((v) => fold(r[1]).split(" ").some((w) => w.startsWith(v))) && (par === "" || r[9] === +par) && r[8] >= von && r[8] <= bis;
+    const load = async (names, exact) => {
+      const files = [...new Set(names.flatMap((n) => ehFiles(idx.files, n, exact)))].slice(0, 40);
+      const rows = (await Promise.all(files.map(get))).flat();
+      return rows.filter((r) => { const k = key(r[0]); return names.some((n) => (exact ? k === n : k.startsWith(n))) && ok(r); });
+    };
+    let rows = await load([t, `uon${t}`], true), longer = false;
+    if (!rows.length) { rows = await load([t], false); longer = true; }
+    if (me !== run) return;
+    rows = [...new Map(rows.map((r) => [r[10], r])).values()].sort((a, b) => a[8] - b[8] || (a[7] < b[7] ? -1 : 1));
+    count.textContent = !rows.length ? "Keine Einträge." : `${rows.length.toLocaleString("de-CH")} ${rows.length === 1 ? "Eintrag" : "Einträge"}${longer ? ", Familiennamen, die so beginnen" : ""}${rows.length > 300 ? " (die ersten 300; mit Vorname, Gemeinde oder Jahren eingrenzen)" : ""}`;
+    if (!rows.length) return;
+    const who = (n, v, o) => `${esc(v)} <b>${esc(n)}</b>${o ? `<br><span class="small">${esc(o)}</span>` : ""}`;
+    out.innerHTML = `<table><thead><tr><th>Datum</th><th>Mann</th><th>Frau</th><th>Kirchgemeinde</th><th></th></tr></thead><tbody>${rows.slice(0, 300).map((r) => {
+      const a = who(r[0], r[1], r[2]), b = who(r[4], r[5], r[6]);
+      return `<tr><td>${esc(ehDate(r[7]))}</td><td>${r[3] === "m" ? a : b}</td><td>${r[3] === "m" ? b : a}</td><td>${esc(idx.parishes[r[9]])}</td><td><a href="https://suche.staatsarchiv.djiktzh.ch/detail.aspx?ID=${r[10]}">Archivkatalog</a></td></tr>`;
+    }).join("")}</tbody></table>`;
+  }
+  $("#ehform").addEventListener("submit", (e) => { e.preventDefault(); search(); });
+  const u = new URLSearchParams(location.search);
+  if (u.get("n")) { $("#ehname").value = u.get("n"); $("#ehvor").value = u.get("v") || ""; search(); }
 }
 
 // ------------------------------------------------------------------ map
@@ -163,7 +215,7 @@ async function mapPage() {
 
 document.addEventListener("DOMContentLoaded", () => {
   const page = document.body.dataset.page;
-  ({ start: startPage, person: personPage, map: mapPage, refs: () => refsPage() })[page]?.().catch((e) => {
+  ({ start: startPage, person: personPage, map: mapPage, ehen: ehenPage, refs: () => refsPage() })[page]?.().catch((e) => {
     document.querySelector("main").insertAdjacentHTML("beforeend", `<p class="note">Fehler: ${esc(e.message)}</p>`);
   });
   if (document.body.dataset.page === "person") window.addEventListener("hashchange", personPage);

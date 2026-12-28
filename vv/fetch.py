@@ -54,7 +54,12 @@ def fetch_zenodo(name: str, cfg: dict) -> str:
     if (dst / "VERSION").exists() and (dst / "VERSION").read_text().strip() == cfg["version"]:
         return cfg["version"]
     rec = json.loads(get(f"https://zenodo.org/api/records/{cfg['zenodo']}"))
-    f = next(x for x in rec["files"] if x["key"] == cfg["zip"])
+    f = next(x for x in rec["files"] if x["key"] == (cfg.get("file") or cfg["zip"]))
+    if "file" in cfg:  # one plain file
+        dst.mkdir(parents=True, exist_ok=True)
+        (dst / cfg["file"]).write_bytes(get(f["links"]["self"], timeout=600))
+        (dst / "VERSION").write_text(cfg["version"] + "\n")
+        return cfg["version"]
     outer = zipfile.ZipFile(io.BytesIO(get(f["links"]["self"], timeout=600)))
     dst.mkdir(parents=True, exist_ok=True)
     archives = [outer]  # the record's file is the repository archive; older records nest it once more
