@@ -45233,6 +45233,7 @@
 {"ids": {}, "jid": "turm-gazetteer-Ort Hagen (BE) - Grossaffoltern", "label": "Hagen", "lat": 47.04786, "lon": 7.35038, "members": ["turm:gazetteer-Ort Hagen (BE) - Grossaffoltern"], "sources": ["turm"], "years": null}
 {"ids": {}, "jid": "turm-gazetteer-Ort Hauenstein (SO) - Hauenstein-Ifenthal", "label": "Hauenstein", "lat": 47.37761, "lon": 7.87192, "members": ["turm:gazetteer-Ort Hauenstein (SO) - Hauenstein-Ifenthal"], "sources": ["turm"], "years": null}
 {"ids": {}, "jid": "turm-gazetteer-Ort Heidbühl (BE) - Eggiwil", "label": "Heidbühl", "lat": 46.87205, "lon": 7.80134, "members": ["turm:gazetteer-Ort Heidbühl (BE) - Eggiwil"], "sources": ["turm"], "years": null}
+{"ids": {}, "jid": "turm-gazetteer-Ort Heimenschwand (BE) - Buchholterberg", "label": "Heimenschwand", "lat": 46.82129, "lon": 7.68615, "members": ["turm:gazetteer-Ort Heimenschwand (BE) - Buchholterberg"], "sources": ["turm"], "years": null}
 {"ids": {}, "jid": "turm-gazetteer-Ort Heinrichswil (SO) - Drei Höfe", "label": "Heinrichswil", "lat": 47.15837, "lon": 7.6369, "members": ["turm:gazetteer-Ort Heinrichswil (SO) - Drei Höfe"], "sources": ["turm"], "years": null}
 {"ids": {}, "jid": "turm-gazetteer-Ort Heiteren (BE) - Oberbalm", "label": "Heiteren", "lat": 46.85533, "lon": 7.39216, "members": ["turm:gazetteer-Ort Heiteren (BE) - Oberbalm"], "sources": ["turm"], "years": null}
 {"ids": {}, "jid": "turm-gazetteer-Ort Helgisried (BE) - Rüeggisberg", "label": "Helgisried", "lat": 46.81579, "lon": 7.43158, "members": ["turm:gazetteer-Ort Helgisried (BE) - Rüeggisberg"], "sources": ["turm"], "years": null}
@@ -45579,6 +45580,7 @@
 {"ids": {}, "jid": "turm-gazetteer-Quartierteil Kleinwabern (BE) - Köniz", "label": "Kleinwabern", "lat": 46.92206, "lon": 7.45948, "members": ["turm:gazetteer-Quartierteil Kleinwabern (BE) - Köniz"], "sources": ["turm"], "years": null}
 {"ids": {}, "jid": "turm-gazetteer-Quartierteil Kräyigen (BE) - Muri bei Bern", "label": "Kräyigen", "lat": 46.92508, "lon": 7.49947, "members": ["turm:gazetteer-Quartierteil Kräyigen (BE) - Muri bei Bern"], "sources": ["turm"], "years": null}
 {"ids": {}, "jid": "turm-gazetteer-Quartierteil Landshut (BE) - Utzenstorf", "label": "Landshut", "lat": 47.13499, "lon": 7.55056, "members": ["turm:gazetteer-Quartierteil Landshut (BE) - Utzenstorf"], "sources": ["turm"], "years": null}
+{"ids": {}, "jid": "turm-gazetteer-Quartierteil Lengg (BE) - Diemtigen", "label": "Lengg", "lat": 46.65769, "lon": 7.58183, "members": ["turm:gazetteer-Quartierteil Lengg (BE) - Diemtigen"], "sources": ["turm"], "years": null}
 {"ids": {}, "jid": "turm-gazetteer-Quartierteil Lupfen (LU) - Reiden", "label": "Lupfen", "lat": 47.22264, "lon": 7.95162, "members": ["turm:gazetteer-Quartierteil Lupfen (LU) - Reiden"], "sources": ["turm"], "years": null}
 {"ids": {}, "jid": "turm-gazetteer-Quartierteil Margeli (BE) - Adelboden", "label": "Margeli", "lat": 46.49708, "lon": 7.57108, "members": ["turm:gazetteer-Quartierteil Margeli (BE) - Adelboden"], "sources": ["turm"], "years": null}
 {"ids": {}, "jid": "turm-gazetteer-Quartierteil Morillon (BE) - Köniz", "label": "Morillon", "lat": 46.93137, "lon": 7.44499, "members": ["turm:gazetteer-Quartierteil Morillon (BE) - Köniz"], "sources": ["turm"], "years": null}
@@ -45851,6 +45853,7 @@
 {"ids": {}, "jid": "turm-gg25-3215", "label": "Rorschach", "lat": 47.47552, "lon": 9.49388, "members": ["turm:gg25-3215"], "sources": ["turm"], "years": null}
 {"ids": {}, "jid": "turm-gg25-323", "label": "Bannwil", "lat": 47.23807, "lon": 7.72994, "members": ["turm:gg25-323"], "sources": ["turm"], "years": null}
 {"ids": {}, "jid": "turm-gg25-3233", "label": "Berneck", "lat": 47.42608, "lon": 9.61048, "members": ["turm:gg25-3233"], "sources": ["turm"], "years": null}
+{"ids": {}, "jid": "turm-gg25-3235", "label": "Rheineck", "lat": 47.47298, "lon": 9.58252, "members": ["turm:gg25-3235"], "sources": ["turm"], "years": null}
 {"ids": {}, "jid": "turm-gg25-3236", "label": "St. Margrethen", "lat": 47.45516, "lon": 9.62552, "members": ["turm:gg25-3236"], "sources": ["turm"], "years": null}
 {"ids": {}, "jid": "turm-gg25-3237", "label": "Thal", "lat": 47.48341, "lon": 9.55889, "members": ["turm:gg25-3237"], "sources": ["turm"], "years": null}
 {"ids": {}, "jid": "turm-gg25-324", "label": "Bleienbach", "lat": 47.18229, "lon": 7.75381, "members": ["turm:gg25-324"], "sources": ["turm"], "years": null}
@@ -46088,7 +46091,6 @@
 {"ids": {}, "jid": "turm-gg25-546", "label": "Münchenbuchsee", "lat": 47.01679, "lon": 7.43973, "members": ["turm:gg25-546"], "sources": ["turm"], "years": null}
 {"ids": {}, "jid": "turm-gg25-5477", "label": "Cossonay", "lat": 46.6127, "lon": 6.5014, "members": ["turm:gg25-5477"], "sources": ["turm"], "years": null}
 {"ids": {}, "jid": "turm-gg25-5486", "label": "L'Isle", "lat": 46.62106, "lon": 6.40625, "members": ["turm:gg25-5486"], "sources": ["turm"], "years": null}
-{"ids": {}, "jid": "turm-gg25-5489", "label": "Mex", "lat": 46.57587, "lon": 6.5607, "members": ["turm:gg25-5489"], "sources": ["turm"], "years": null}
 {"ids": {}, "jid": "turm-gg25-5492", "label": "Montricher", "lat": 46.60308, "lon": 6.35748, "members": ["turm:gg25-5492"], "sources": ["turm"], "years": null}
 {"ids": {}, "jid": "turm-gg25-5497", "label": "Pompaples", "lat": 46.67654, "lon": 6.51815, "members": ["turm:gg25-5497"], "sources": ["turm"], "years": null}
 {"ids": {}, "jid": "turm-gg25-5498", "label": "La Sarraz", "lat": 46.65501, "lon": 6.50806, "members": ["turm:gg25-5498"], "sources": ["turm"], "years": null}

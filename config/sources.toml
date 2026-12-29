@@ -69,13 +69,15 @@ paths = ["data/letters/*.xml"]
 title = "Berner Turmbücher (StABE B IX 422–509), Personen und Orte aus allen Einträgen"
 short = "Turmbücher"
 repo = "DHBern/turmbuecher-data"
-commit = "e64561a32770c6b037983dc6ccab0523dd4e2ac0"
+commit = "b0ff2e1c4276bf6d07b74d62cd51f1941d8718d4"
 site = "https://dhbern.github.io/turmbuecher-data/"
 license = "Register automatisch erzeugt (qwen3.8, gpt-oss-120b, Claude Opus 5.6), ungeprüft; Bilder gemeinfrei (StABE)"
 files = ["register/personen_register.json", "register/orte.json"]
 
 # Die Dokumente bleiben auf dem Stand vom 14.12.2026, bis Karte und Textvergleich neu gerechnet werden
-# (die Einträge sind dieselben, nur die Lesung ist seither besser).
+# (die Einbettungen brauchen einen Server mit GPU). Seit 28.12.2026 sind im Register 234 Doppelseiten in richtiger
+# Zeilenfolge und die Einträge dort neu abgegrenzt: 107 neue fehlen auf der Karte, rund 126 haben dort die alten Grenzen;
+# Links auf entfallene leitet die Seite der Turmbücher weiter.
 [turm.documents]
 commit = "888fe69abd191cdb9fcff27cd58e67809cdb0640"
 paths = ["entries/entries.jsonl", "readings/transkribus-bestand.jsonl", "readings/joint.jsonl", "readings/beste.jsonl"]
