@@ -140,10 +140,52 @@ def local_pair(a, b) -> tuple[str, str] | None:
     return None
 
 
-def person_pair(a, b) -> tuple[str, str] | None:
+RANKS = tuple(fold(w) for w in ("Schultheiss", "Untervogt", "Ammann", "Bischof", "Komtur", "Abt", "Propst", "Ritter", "Graf"))
+CITIES = {fold(w) for w in ("Zürich", "Bern", "Luzern", "Basel", "Schaffhausen", "Freiburg", "Solothurn", "Konstanz", "Uri", "Schwyz",
+                            "Unterwalden", "Zug", "Glarus")}
+#: a surname borne with this many different forenames in the whole index says little («Hans Meier»)
+COMMON = 12
+
+
+def common_surnames(records) -> set[str]:
+    """Folded surnames that many people bear, counted over every source."""
+    names = defaultdict(set)
+    for r in records:
+        for s, f in {name_key(x) for x in r["forms"]}:
+            if s and f:
+                names[s].add(f)
+    return {s for s, f in names.items() if len(f) >= COMMON}
+
+
+def charter_pair(a, b, common=frozenset()) -> tuple[str, str] | None:
+    """A person of a cartulary (Diplomatarium Wettingense). Nothing without a year on both sides: the volume's register and
+    its rent lists carry none, and their names met people of 1650. A canton code is no shared place. For a surname that many bear
+    it takes the town or an office in what the other source says; without them the years have to be close, and it stays «möglich»."""
+    if a["source"] != "wett":
+        a, b = b, a
+    if not years_fit(a.get("years"), b.get("years")):
+        return None
+    gap = max(a["years"][0], b["years"][0]) - min(a["years"][1], b["years"][1])
+    full = bool({tuple(sorted(fold(f).split())) for f in a["forms"]} & {tuple(sorted(fold(f).split())) for f in b["forms"]})
+    other = about(b)
+    here = {fold(p) for p in a["places"] if len(p) > 2}
+    elsewhere = here and not here & CITIES & set(other.split()) and CITIES & set(other.split())     # Ammann of Schwyz, councillor of Zurich
+    home = next((p for p in a["places"] if len(f := fold(p)) > 3 and f" {f} " in other), None)
+    mine = f" {fold(a.get('occupation') or '')} "
+    office = (offices(a) & offices(b)) or {w for w in RANKS if f" {w} " in mine and f" {w} " in other}
+    if full and gap <= 15 and (home or office and not elsewhere):
+        return "wahrscheinlich", "name+jahre" + (f"+ort {home}" if home else "") + ("+amt" if office else "")
+    if {name_key(f)[0] for f in a["forms"]} & common:
+        return ("möglich", "name+jahre") if gap <= 10 else None
+    return ("wahrscheinlich" if full and gap <= 10 and not elsewhere else "möglich"), "name+jahre"
+
+
+def person_pair(a, b, common=frozenset()) -> tuple[str, str] | None:
     """Grade a name match between two persons of different sources, or None."""
     if "still" in (a["source"], b["source"]):
         return local_pair(a, b)
+    if "wett" in (a["source"], b["source"]):
+        return charter_pair(a, b, common)
     fit = years_fit(a.get("years"), b.get("years"))
     if fit is False:
         return None
@@ -306,6 +348,7 @@ def build(kind: str = "persons") -> dict:
         for k in keys:
             if k[0] and (kind == "places" or k[1]):
                 blocks[k].append(rid)
+    common = common_surnames(records.values()) if kind == "persons" else frozenset()
     seen = set()
     for rids in blocks.values():
         rids = sorted(set(rids))
@@ -317,7 +360,7 @@ def build(kind: str = "persons") -> dict:
             if ra["source"] == rb["source"] or joint.find(a) == joint.find(b) or (a, b) in seen:
                 continue
             seen.add((a, b))
-            g = person_pair(ra, rb) if kind == "persons" else place_pair(ra, rb)
+            g = person_pair(ra, rb, common) if kind == "persons" else place_pair(ra, rb)
             if g:
                 add_edge(a, b, g[0], g[1])
                 st[g[0]] += 1

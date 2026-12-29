@@ -95,6 +95,7 @@ Rückvermerke. Im Quellenwerk stehen die Worte der Bearbeiter kursiv; sie zähle
 | Zürcher Ehedaten | Zenodo 10.5281/zenodo.11191059 | nur Eheleute mit Normdaten-Id ([ehedaten.md](ehedaten.md)) | – | HLS, GND |
 | Zürcher Stillstandsprotokolle | Commit | `data/personen.json` (Namenerkennung mit Claude Opus 5.6 und eigenem Modell; ein Eintrag ist ein Name in einer Gemeinde) | `data/orte.json`, Koordinaten über die swisstopo-Suche | keine; nur Kanten |
 | Schuldenbuch Scharnachtal | Commit | `data/register.json` (automatisch, ohne Gruppen) | ja; Koordinaten nur, wo die Bestimmung sicher ist | nur «sicher» als Id; Rest `cands` |
+| Diplomatarium Wettingense | Commit | `data/register.json` (automatisch) | ja; Koordinaten swisstopo, nur Schweiz | keine; Kanten nur mit Jahr auf beiden Seiten (`charter_pair`) |
 | EA, Quellenwerk | Commit | vorerst nur Dokumente | – | – |
 | QSG, Alte Folge | Commit | `g/register.json` der Seite (ohne Verweise, Familien, Bd. 11, 12, 19) | ja, Koordinaten der verknüpften Orte | automatisch verknüpft: nur «sicher» als Id (HLS, GND, Wikidata, `per…` über Königsfelden); Rest `cands` |
 

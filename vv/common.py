@@ -21,10 +21,10 @@ LINKS = ROOT / "links"               # edges and the joint index (in git)
 SITE = ROOT / "site"
 
 UA = "vernetzte-vormoderne/0.1 (research project, DH Bern; cached, gentle)"
-SOURCES = ("ssrq", "kf", "sg", "thun", "bullinger", "turm", "qsg", "ehe", "still", "scha")
+SOURCES = ("ssrq", "kf", "sg", "thun", "bullinger", "turm", "qsg", "ehe", "still", "scha", "wett")
 # ea and qw deliver documents only, their registers come later; ehe is a list of marriages, not of documents; scha delivers
-# its register only, its entries come with the next computation of the document map
-DOC_SOURCES = (*(s for s in SOURCES if s not in ("ehe", "scha")), "ea", "qw")
+# its register only, its entries come with the next computation of the document map; so does wett
+DOC_SOURCES = (*(s for s in SOURCES if s not in ("ehe", "scha", "wett")), "ea", "qw")
 KINDS = ("Urkunde", "Satzung", "Rechtsquelle", "Abschied", "Herrschaftsartikel", "Beilage", "Brief", "Akte", "Verhör",
          "Urteil", "Urfehde", "Urbar", "Rechnung", "Chronik", "Darstellung", "Andere")
 TEXT_KINDS = ("wortlaut", "referat", "nur regest")  # None: the source prints or holds no text

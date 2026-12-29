@@ -36,6 +36,9 @@ Plan, Entscheide und offene Fragen: [PLAN.md](PLAN.md). Weitere Dokumentation:
 - **Zürcher Stillstandsprotokolle** des 17. Jahrhunderts, Texte vom Staatsarchiv des Kantons Zürich
   ([opendata.swiss](https://opendata.swiss/de/dataset/zurcher-stillstandsprotokolle-des-17-jahrhunderts), CC BY-SA 4.0),
   Personen und Orte maschinell erkannt, ungeprüft ([stillstandsprotokolle](https://thodel.github.io/stillstandsprotokolle/)).
+- **Diplomatarium Wettingense:** Personen und Orte aus dem Urkundenbuch des Klosters Wettingen (Staatsarchiv Aargau,
+  AA/3116, um 1490, Urkunden des 13. bis 16. Jh.); Lesung, Namen und Register maschinell und ungeprüft, darum nur Kanten,
+  keine Zusammenführung ([wettingen](https://thodel.github.io/wettingen/)). Die Urkunden selbst fehlen noch in der Dokumentkarte.
 - **Schuldenbuch Scharnachtal:** Personen und Orte aus den Heften DQ 336 und DQ 337 des Staatsarchivs Bern, um
   1416–1428, maschinell gelesen und erschlossen, ungeprüft
   ([scharnachtal-schuldenbuch](https://dhbern.github.io/scharnachtal-schuldenbuch/)).

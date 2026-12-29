@@ -128,6 +128,16 @@ site = "https://dhbern.github.io/scharnachtal-schuldenbuch/"
 license = "CC BY-SA 4.0 (Texte und Daten); Register und Verknüpfungen automatisch erzeugt"
 files = ["data/register.json"]
 
+# Diplomatarium Wettingense: das Urkundenbuch des Klosters Wettingen; Personen und Orte aus der Namenerkennung, ungeprüft.
+[wett]
+title = "Diplomatarium Wettingense, Urkunden 13.–16. Jh. (Staatsarchiv Aargau, AA/3116)"
+short = "Wettingen"
+repo = "thodel/wettingen"
+commit = "64b12b30281a52443b508db8de1a761f96a1bf56"
+site = "https://thodel.github.io/wettingen/"
+license = "CC BY-SA 4.0 (Texte und Daten); Register automatisch erzeugt (Claude Opus 5.6), ungeprüft"
+files = ["data/register.json"]
+
 # EA und Quellenwerk liefern vorerst nur ihre Dokumente, keine Register (entschieden am 17.12.2026).
 [ea]
 title = "Amtliche Sammlung der älteren Eidgenössischen Abschiede 1245–1798 (neu gelesen)"
