@@ -123,6 +123,7 @@ QSG_AF_12,qsg,QSG Bd. 12,QSG Bd. 12,edition,https://thodel.github.io/qsg_print_p
 QSG_AF_13,qsg,QSG Bd. 13,QSG Bd. 13,edition,https://thodel.github.io/qsg_print_pages/v/QSG_AF_13/index.html
 QSG_AF_14,qsg,QSG Bd. 14,QSG Bd. 14,edition,https://thodel.github.io/qsg_print_pages/v/QSG_AF_14/index.html
 QSG_AF_15_1,qsg,QSG Bd. 15/1,QSG Bd. 15/1,edition,https://thodel.github.io/qsg_print_pages/v/QSG_AF_15_1/index.html
+QSG_AF_15_2,qsg,QSG Bd. 15/2,QSG Bd. 15/2,edition,https://thodel.github.io/qsg_print_pages/v/QSG_AF_15_2/index.html
 QSG_AF_16,qsg,QSG Bd. 16,QSG Bd. 16,edition,https://thodel.github.io/qsg_print_pages/v/QSG_AF_16/index.html
 QSG_AF_17,qsg,QSG Bd. 17,QSG Bd. 17,edition,https://thodel.github.io/qsg_print_pages/v/QSG_AF_17/index.html
 QSG_AF_18,qsg,QSG Bd. 18,QSG Bd. 18,edition,https://thodel.github.io/qsg_print_pages/v/QSG_AF_18/index.html
@@ -133,6 +134,15 @@ QSG_AF_22,qsg,QSG Bd. 22,QSG Bd. 22,edition,https://thodel.github.io/qsg_print_p
 QSG_AF_23,qsg,QSG Bd. 23,QSG Bd. 23,edition,https://thodel.github.io/qsg_print_pages/v/QSG_AF_23/index.html
 QSG_AF_24,qsg,QSG Bd. 24,QSG Bd. 24,edition,https://thodel.github.io/qsg_print_pages/v/QSG_AF_24/index.html
 QSG_AF_25,qsg,QSG Bd. 25,QSG Bd. 25,edition,https://thodel.github.io/qsg_print_pages/v/QSG_AF_25/index.html
+QSG_NF_III_5,qsg,QSG NF III/5,QSG NF III/5,edition,https://thodel.github.io/qsg_print_pages/v/QSG_NF_III_5/index.html
+QSG_NF_III_6,qsg,QSG NF III/6,QSG NF III/6,edition,https://thodel.github.io/qsg_print_pages/v/QSG_NF_III_6/index.html
+QSG_NF_II_1,qsg,QSG NF II/1,QSG NF II/1,edition,https://thodel.github.io/qsg_print_pages/v/QSG_NF_II_1/index.html
+QSG_NF_II_2,qsg,QSG NF II/2,QSG NF II/2,edition,https://thodel.github.io/qsg_print_pages/v/QSG_NF_II_2/index.html
+QSG_NF_IV_1_3_1,qsg,QSG NF IV/1.3.1,QSG NF IV/1.3.1,edition,https://thodel.github.io/qsg_print_pages/v/QSG_NF_IV_1_3_1/index.html
+QSG_NF_IV_1_3_2,qsg,QSG NF IV/1.3.2,QSG NF IV/1.3.2,edition,https://thodel.github.io/qsg_print_pages/v/QSG_NF_IV_1_3_2/index.html
+QSG_NF_IV_1_3_3,qsg,QSG NF IV/1.3.3,QSG NF IV/1.3.3,edition,https://thodel.github.io/qsg_print_pages/v/QSG_NF_IV_1_3_3/index.html
+QSG_NF_I_1,qsg,QSG NF I/1,QSG NF I/1,edition,https://thodel.github.io/qsg_print_pages/v/QSG_NF_I_1/index.html
+QSG_NF_I_2,qsg,QSG NF I/2,QSG NF I/2,edition,https://thodel.github.io/qsg_print_pages/v/QSG_NF_I_2/index.html
 QW_III_1,qw,QW III/1,QW III/1,edition,https://thodel.github.io/qw_print_pages/v/QW_III_1/index.html
 QW_III_2,qw,QW III/2,QW III/2,edition,https://thodel.github.io/qw_print_pages/v/QW_III_2/index.html
 QW_III_3,qw,QW III/3,QW III/3,edition,https://thodel.github.io/qw_print_pages/v/QW_III_3/index.html
@@ -243,6 +253,7 @@ mohr,werk,"Mohr, CD","Th. von Mohr, Codex diplomaticus (Graubünden)",edition,ht
 mollat,werk,Mollat,"G. Mollat (Hg.), Jean XXII (1316–1334). Lettres communes",regesten,https://archive.org/search?query=title%3A%28lettres+communes+analys%C3%A9es%29+AND+%28Jean+XXII%29
 motta,werk,Motta/Tagliabue,"E. Motta / E. Tagliabue, Pel quarto centenario della battaglia di Calven, 1899",edition,https://archive.org/details/bub_gb_AiMuAAAAYAAJ
 neugart,werk,Neugart,"T. Neugart, Codex diplomaticus Alemanniae",edition,
+oberbad,werk,Oberbad. GB,"J. Kindler von Knobloch, Oberbadisches Geschlechterbuch",literatur,
 oechsli,werk,"Oechsli, Anfänge","W. Oechsli, Die Anfänge der Schweizerischen Eidgenossenschaft",literatur,
 ott,werk,"Ott, Richtebrief","F. Ott (Hg.), Der Richtebrief der Burger von Zürich (Archiv für schweiz. Geschichte 5, 1847)",edition,https://archive.org/details/archivfrschweize05zric
 pupikofer,werk,Pupikofer n. A.,"J. A. Pupikofer, Geschichte des Thurgaus, 2. Aufl., 1886–1889",literatur,https://books.google.com/books?id=FNS5W_otK24C

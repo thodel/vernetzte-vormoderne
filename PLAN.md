@@ -89,7 +89,7 @@ heisst seit 25.12. «Parallelstück im selben Band». Offen: Prüfung je Sprache
 Empfänger, Daten der Thuner Missiven.
 
 **M6 — Verweisnetz.** ✔ ausdrückliche Verweise, 17.12.2026: 94 956 zwischen SSRQ, QW, EA, QSG, weiteren Werken und
-Zeitschriften, mit Filtern auf `verweise.html`; am 30.12.2026 mit Steck/Tobler, nun 106 394. Offen dazu:
+Zeitschriften, mit Filtern auf `verweise.html`; am 30.12.2026 mit Steck/Tobler und den freien Bänden der QSG, Neue Folge, nun 109 812. Offen dazu:
 Steck/Tobler auf der Dokumentkarte (Vektoren, GPUStack). Die impliziten Verweise gehören zu M5. Offen: von Hand ausgezählte Genauigkeit der
 Muster, weitere Ausgangspunkte. Konzept: [docs/verweisnetz.md](docs/verweisnetz.md).
 

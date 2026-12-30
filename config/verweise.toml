@@ -26,7 +26,7 @@ site = "https://thodel.github.io/ea_print_pages/"
 kurz = "QSG"
 titel = "Quellen zur Schweizer Geschichte, Alte Folge (ohne Bd. 15/2)"
 repo = "thodel/qsg_print_pages"
-commit = "402318c133d7b470f71c36a5390b976df0738774"
+commit = "1c479ec3b25bb1fb786b4281f34d489929e09682"
 site = "https://thodel.github.io/qsg_print_pages/"
 
 # Quellenwerke ausserhalb der Reihen, bisher Steck/Tobler; die Site liegt in docs/

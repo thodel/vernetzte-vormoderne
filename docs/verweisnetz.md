@@ -40,7 +40,7 @@ Zählungen, Verworfenes mit Grund).
 
 ### Stand 30.12.2026
 
-106 394 Verweise; davon sind 31 572 die EA-internen Verbindungen von Sachartikel und
+109 812 Verweise; davon sind 31 572 die EA-internen Verbindungen von Sachartikel und
 Abschied, die auf der Seite erst der Filter «Art» zuschaltet.
 
 | von \ nach | SSRQ | EA | QW | QSG | Steck/Tobler | Zeitschriften | weitere Werke |
@@ -48,13 +48,19 @@ Abschied, die auf der Seite erst der Filter «Art» zuschaltet.
 | SSRQ | 12 424 | 5 973 | 489 | 86 | 186 | 2 158 | 8 578 |
 | EA | 14 | 31 572 | 2 | – | – | 494 | 534 |
 | QW | 30 | 371 | 10 903 | 532 | – | 2 995 | 9 407 |
-| QSG | – | 801 | – | 1 706 | – | 1 858 | 4 342 |
+| QSG | – | 1 874 | – | 2 806 | – | 2 046 | 5 399 |
 | Steck/Tobler | – | 89 | – | – | 4 | 2 | 24 |
 | Zeitschriften | – | 10 820 | – | – | – | – | – |
 
 Neu am 30.12.2026: **Steck/Tobler**, *Aktensammlung zur Geschichte der Berner-Reformation 1521–1532* (`smr`). 186 Verweise der SSRQ,
 die vorher nur auf das Werk führten (`stecktob`), führen jetzt auf 165 Stücke, 5 Seiten und 16-mal auf den Band; keiner ging
 verloren. 28 davon mit dem Titel des Ziels durchgesehen, kein Widerspruch. Die Sammlung selbst zitiert 119-mal, vor allem die EA.
+
+Ebenfalls am 30.12.2026: Die QSG wird im selben Stand gelesen wie für Personen und Dokumente (`1c479ec`, vorher 17.12.2026). Damit
+kommen 3 418 Verweise dazu, fast alle aus den sechs freien Bänden der Neuen Folge (Brennwald, Waldmann, Schiner) und Bd. 15/2; keiner fiel
+weg. 30 davon gelesen; wo beide Stücke datiert sind, liegen 461 von 498 neuen Verweisen auf die EA höchstens ein Jahr auseinander. Dabei zeigten sich zwei Fehler der QSG-Site, die vorher dort berichtigt wurden: «Absch. I» in den Bänden
+NF III/5–6 meint Imeschs Walliser Landratsabschiede, nicht die EA (159 Links), und vierstellige Seiten mit Buchstabe («1235 l») führten auf
+eine falsche Seite (36 Links).
 
 Neu am 18.12.2026: 895 Verweise auf Werke aus der Siglen-Zuweisung (Topographischer Atlas 389, Feller 186, Dierauer 160,
 Thurgauisches Urkundenbuch 125 mit Link auf den Band, URZH 35); sonst unverändert. Die SSRQ-Seiten enthalten Stücke, deren
@@ -128,7 +134,7 @@ stehen in der Adresse, eine Ansicht lässt sich also verlinken (`verweise.html?p
 - Nicht jede Schreibweise wird gelesen. Von 5 678 Stellen mit einer Sigle der Rechtsquellen oder der QSG in den Stücken der SSRQ
   bleiben 533 ohne Kante (vor dem 18.12.2026: 3 341). Es sind vor allem ältere Drucke, die die Site nicht hat («RQ Argau
   Landschaft», «RQ Gaster», «RQ Murten», «RQ Aarau», «SRQ Rheinfelden»), «SSRQ GR B III/1» (zwei Bände der Site),
-  «SSRQ LU II/2» ohne Teil, die Neue Folge und Bd. 15/2 der QSG (nicht auf der Site) und Erwähnungen ohne Stelle
+  «SSRQ LU II/2» ohne Teil, die geschützten Bände der Neuen Folge der QSG (nicht auf der Site) und Erwähnungen ohne Stelle
   («wird in den RQ Bern erfolgen»).
 
 ### Nächste Ausbaustufen über die vier Editionen hinaus
