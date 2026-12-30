@@ -109,8 +109,18 @@ def qsg(add) -> None:
                                 add(f"qsg:{rid}", doc)
 
 
+def smr(add) -> None:
+    """Steck/Tobler's registers give the numbers of the pieces, so every reference leads to one."""
+    for _, data in files("smr", "g/data/*.json"):
+        for rid, entry in json.loads(data).items():
+            for printed in entry[0]:
+                for _, url in printed[4]:
+                    if m := re.search(r"v/(\w+)/d/([\w.-]+)\.html", url or ""):
+                        add(f"smr:{rid}", f"smr:{m[1]}-{m[2]}")
+
+
 READERS = {
-    "ssrq": ssrq, "kf": kf, "thun": thun, "turm": turm, "qsg": qsg, "still": still,
+    "ssrq": ssrq, "kf": kf, "thun": thun, "turm": turm, "qsg": qsg, "smr": smr, "still": still,
     "sg": tagged("sg", ("data/stasg_missiv_*.xml", "tei_unedited/*.xml"),
                  lambda r: r if r.startswith("stadtasg-") else None),
     "bullinger": tagged("bullinger", ("data/letters/*.xml",),

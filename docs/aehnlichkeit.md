@@ -52,6 +52,9 @@ Modell auf einem eigenen Server (Kosinus zu 60 schon vorhandenen Vektoren: im Mi
 Die Namen der Gebiete schlägt ein Sprachmodell aus einer Stichprobe vor; sie sind von Claude durchgesehen und stehen in
 `config/kartengebiete.json`. Ein Name sagt, worum es in vielen Dokumenten des Gebiets geht, nicht in allen.
 
+**Noch nicht auf der Karte:** die 3 283 Stücke von Steck/Tobler (seit 30.12.2026 in der Dokumentenliste); ihre Vektoren brauchen
+GPUStack.
+
 **Später hinzugekommene Dokumente** werden in die bestehende Anordnung eingesetzt, statt sie neu zu rechnen
 (`python -m vv.docmap place`): Jedes neue Dokument kommt in das Gebiet seines nächsten Nachbarn auf der Karte und dort an
 die mittlere Lage seiner zehn nächsten Nachbarn in diesem Gebiet, gewichtet nach der Ähnlichkeit. So bleiben Lage,

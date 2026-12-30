@@ -10,7 +10,7 @@ Beziehungen sind geplant (Teil 2) und werden von den ausdrücklichen getrennt ge
 
 | Ebene | Beispiel | Bemerkung |
 |---|---|---|
-| Sammlung | `ssrq`, `qw`, `ea`, `qsg`, `zeitschrift`, `werk` | die vier Editionen und was darüber hinausgeht |
+| Sammlung | `ssrq`, `qw`, `ea`, `qsg`, `smr`, `zeitschrift`, `werk` | die fünf Editionen und was darüber hinausgeht |
 | Band oder Werk | `QW_I_2`, `gfr`, `ubzh` | weitere Werke: `config/werke.tsv` |
 | Stück | `QW_I_2/39`, `szg-002/<pid>` | Stück einer Edition oder Aufsatz auf e-periodica |
 
@@ -38,19 +38,23 @@ Zählungen, Verworfenes mit Grund).
 4. Dazu kommen Auswertungen von `ea_print`: Sachartikel und Abschied, SSRQ → EA, gleicher Text, e-periodica ↔ EA.
 5. `vv/refs/site.py` schreibt die Daten der Seite `verweise.html`.
 
-### Stand 18.12.2026
+### Stand 30.12.2026
 
-106 253 Verweise (nach dem Ausbau der Werkliste am 18.12.2026 abends: +5 257, keiner verloren); davon sind 31 572 die EA-internen Verbindungen von Sachartikel und
-Abschied, die auf der Seite erst der Filter «Art» zuschaltet. Ohne sie und ohne Verweise innerhalb desselben Bandes zeigt die
-Seite rund 55 900.
+106 394 Verweise; davon sind 31 572 die EA-internen Verbindungen von Sachartikel und
+Abschied, die auf der Seite erst der Filter «Art» zuschaltet.
 
-| von \ nach | SSRQ | EA | QW | QSG | Zeitschriften | weitere Werke |
-|---|---:|---:|---:|---:|---:|---:|
-| SSRQ | 12 424 | 5 973 | 489 | 86 | 1 486 | 6 503 |
-| EA | 14 | 31 572 | 2 | – | 494 | 284 |
-| QW | 30 | 371 | 10 903 | 532 | 2 977 | 8 678 |
-| QSG | – | 801 | – | 1 706 | 1 679 | 3 159 |
-| Zeitschriften | – | 10 820 | – | – | – | – |
+| von \ nach | SSRQ | EA | QW | QSG | Steck/Tobler | Zeitschriften | weitere Werke |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| SSRQ | 12 424 | 5 973 | 489 | 86 | 186 | 2 158 | 8 578 |
+| EA | 14 | 31 572 | 2 | – | – | 494 | 534 |
+| QW | 30 | 371 | 10 903 | 532 | – | 2 995 | 9 407 |
+| QSG | – | 801 | – | 1 706 | – | 1 858 | 4 342 |
+| Steck/Tobler | – | 89 | – | – | 4 | 2 | 24 |
+| Zeitschriften | – | 10 820 | – | – | – | – | – |
+
+Neu am 30.12.2026: **Steck/Tobler**, *Aktensammlung zur Geschichte der Berner-Reformation 1521–1532* (`smr`). 186 Verweise der SSRQ,
+die vorher nur auf das Werk führten (`stecktob`), führen jetzt auf 165 Stücke, 5 Seiten und 16-mal auf den Band; keiner ging
+verloren. 28 davon mit dem Titel des Ziels durchgesehen, kein Widerspruch. Die Sammlung selbst zitiert 119-mal, vor allem die EA.
 
 Neu am 18.12.2026: 895 Verweise auf Werke aus der Siglen-Zuweisung (Topographischer Atlas 389, Feller 186, Dierauer 160,
 Thurgauisches Urkundenbuch 125 mit Link auf den Band, URZH 35); sonst unverändert. Die SSRQ-Seiten enthalten Stücke, deren

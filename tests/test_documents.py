@@ -24,6 +24,13 @@ def test_iso_date(line, date):
     assert iso_date(line) == date
 
 
+def test_steck_tobler_prints_the_month_first():
+    from vv.adapters.qsg import _day
+    assert iso_date(_day("STECK_TOBLER", "Januar 14 [1527]"), 1527) == "1527-01-14"
+    assert iso_date(_day("STECK_TOBLER", "Vor März 10 [1530]"), 1530) is None      # no day of its own
+    assert _day("QSG_AF_24", "Januar 14 [1527]") == "Januar 14 [1527]"
+
+
 def test_iso_date_refuses_another_year():
     assert iso_date("Project vom 4. Juli 1655", 1655) == "1655-07-04"
     assert iso_date("Project vom 4. Juli 1655", 1701) is None

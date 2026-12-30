@@ -1,6 +1,6 @@
-/* Verweisnetz. Die vier Farben der Editionen sind auf Farbfehlsichtigkeit geprüft (kleinster Abstand ΔE 8.8);
+/* Verweisnetz. Die Farben der Editionen sind auf Farbfehlsichtigkeit geprüft (kleinster Abstand ΔE 8.8, mit Steck/Tobler 7.4);
    weitere Werke und Zeitschriften sind grau und an der Form erkennbar. */
-:root { --v-ssrq: #d21938; --v-ea: #2f6ea5; --v-qsg: #c98a00; --v-qw: #0f9a78; --v-zeitschrift: #6b6b6b; --v-werk: #6b6b6b; }
+:root { --v-ssrq: #d21938; --v-ea: #2f6ea5; --v-qsg: #c98a00; --v-qw: #0f9a78; --v-smr: #520a6a; --v-zeitschrift: #6b6b6b; --v-werk: #6b6b6b; }
 .vfilter { display: flex; flex-wrap: wrap; gap: 10px 22px; align-items: flex-end; background: var(--panel); border: 1px solid var(--border);
   border-top: 4px solid var(--cat-ann-dk); padding: 14px 16px; font-family: var(--font-nav); font-size: .95rem; }
 .vfilter fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }

@@ -62,11 +62,12 @@ def scan(arg: tuple[str, str]) -> tuple[str, dict, list[dict], Counter]:
     cites = []
     if ed != "ea":
         cites += read.qw(page.text)
-    if ed in ("ssrq", "qw", "qsg"):
+    if ed in ("ssrq", "qw", "qsg", "smr"):
         cites += read.qsg(page.text)
         cites += read.ssrq(page.text, LABELS, p.vol)
-    if ed in ("qw", "qsg"):
+    if ed in ("qw", "qsg", "smr"):
         cites += read.own(page.text, p.vol)
+    cites += read.steck(page.text)
     cites += read.works(page.text, p.vol)
     for c in cites:
         hit = next((r for r in rows if r.get("href") and r["s"] < c.end and r["e"] > c.start), None)

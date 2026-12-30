@@ -184,3 +184,16 @@ def test_volume_links_of_works():
     assert [x.key for x in read.works("DIERAUER II 298f. FELLER I 419.")] == ["dierauer", "feller"]
     assert one(read.works("westlich von Zell (Top. Atlas, Blatt 68)")).place == "68"
     assert one(read.works("URZH VI, 7316; 7318")).key == "urzh"
+
+
+def test_steck_tobler_by_page_and_number():
+    c = one(read.steck("Druck: Steck und Tobler p. 707 Nr. 1660."))
+    assert (c.ed, c.vols, c.page, c.nrs) == ("smr", ("STECK_TOBLER",), 707, ("1660",))
+    c = one(read.steck("STECK und TOBLER Aktensammlung z. Gesch. d. Berner Reform. 1923 712 Nr. 1667"))
+    assert (c.page, c.nrs) == (712, ("1667",))
+    c = one(read.steck("Steck-Tobler, Aktensammlung, Nr. 631, Nr. 633"))
+    assert c.page is None and c.nrs == ("631", "633")
+    c = one(read.steck("Steck und Tobler I 946 30 (Nr. 2105)"))
+    assert (c.page, c.nrs) == (946, ("2105",))
+    assert one(read.steck("Steck-Tobler, Aktensammlung zur Geschichte der Berner Reformation 1521–1532, Bern 1923, S. 12")).page == 12
+    assert one(read.own("vgl. Nr. 512", "STECK_TOBLER")).ed == "smr"

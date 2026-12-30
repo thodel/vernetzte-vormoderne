@@ -94,6 +94,21 @@ files = ["g/register.json"]
 [qsg.documents]
 paths = ["s/stuecke.json", "s/stuecke.html", "v/*/d/*.html", "v/*/pages.json", "g/data/*.json"]
 
+# Medieval and Early Modern Swiss Materials (reread): gemeinfreie Quellenwerke ausserhalb der grossen Reihen. Bisher ein Werk,
+# Steck/Tobler (STECK_TOBLER); die Site liegt im Ordner docs/ des Repos.
+[smr]
+title = "R. Steck, G. Tobler, Aktensammlung zur Geschichte der Berner-Reformation 1521–1532 (neu gelesen)"
+short = "Steck/Tobler"
+repo = "thodel/swiss-early-modern-reread"
+commit = "0ba726fd245f87a87d1296f1288101131dd15fad"
+site = "https://thodel.github.io/swiss-early-modern-reread/"
+license = "CC BY 4.0 (Aufbereitung); Druck gemeinfrei; Verknüpfungen automatisch erzeugt"
+files = ["docs/g/register.json"]
+
+[smr.documents]
+root = "docs"
+paths = ["s/stuecke.json", "s/stuecke.html", "v/*/d/*.html", "g/data/*.json"]
+
 # Zürcher Ehedaten: nur die Eheleute mit einer Normdaten-Id werden Personen des Index, alle Einträge stehen auf ehen.html
 # (docs/ehedaten.md, 28.12.2026).
 [ehe]

@@ -26,6 +26,8 @@ Plan, Entscheide und offene Fragen: [PLAN.md](PLAN.md). Weitere Dokumentation:
 - **Berner Turmbücher:** Personen und Orte aus allen Einträgen (StABE B IX 422–509), maschinell gelesen und
   erkannt, ungeprüft
   ([turmbuecher-data](https://dhbern.github.io/turmbuecher-data/#/register/personen)).
+- **Steck/Tobler:** Aktensammlung zur Geschichte der Berner-Reformation 1521–1532, neu gelesen, mit Registern
+  ([swiss-early-modern-reread](https://thodel.github.io/swiss-early-modern-reread/))
 - **Quellen zur Schweizer Geschichte (QSG):** Register der Alten Folge 1877–1906, neu gelesen und
   zusammengeführt ([qsg_print](https://thodel.github.io/qsg_print_pages/)). Ohne die Bände zur Helvetik und
   zum 19. Jahrhundert (11, 12, 19); Bd. 15/2 nur mit seinem Register, denn der Band enthält keine Dokumente.
@@ -52,7 +54,7 @@ Plan, Entscheide und offene Fragen: [PLAN.md](PLAN.md). Weitere Dokumentation:
 
 Jede Quelle ist in [config/sources.toml](config/sources.toml) an einen Commit bzw. eine Version gebunden.
 
-Für das [Verweisnetz](docs/verweisnetz.md) kommen die Textseiten von SSRQ, QW, EA und QSG dazu, gebunden in
+Für das [Verweisnetz](docs/verweisnetz.md) kommen die Textseiten von SSRQ, QW, EA, QSG und Steck/Tobler dazu, gebunden in
 [config/verweise.toml](config/verweise.toml).
 
 ## Grundsatz
@@ -84,7 +86,7 @@ make link       # gemeinsamer Index -> links/{persons,places}.jsonl, links/*_edg
 make bio        # Steckbriefe; mit Modell (tei): Kurzbiografien -> links/bios.jsonl
 make site       # Daten der Seite -> site/data/
 make ehen       # Suche in den Zürcher Ehedaten -> site/data/ehen/
-make verweise   # Verweisnetz SSRQ, QW, EA, QSG und weitere -> links/verweise/, site/data/verweise/
+make verweise   # Verweisnetz SSRQ, QW, EA, QSG, Steck/Tobler und weitere -> links/verweise/, site/data/verweise/
 make serve      # http://localhost:8000
 make test
 ```

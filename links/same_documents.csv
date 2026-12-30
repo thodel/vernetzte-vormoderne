@@ -1,6 +1,7 @@
 a,b,stufe,belege,tage,cos
 bullinger:100,qsg:QSG_AF_23-96,sicher,wortlaut,0,0.585
 bullinger:1004,qsg:QSG_AF_23-132,sicher,wortlaut,0,0.575
+bullinger:10076,smr:STECK_TOBLER-3255,sicher,wortlaut,0,
 bullinger:10213,qsg:QSG_AF_23-1,sicher,wortlaut,0,0.475
 bullinger:10228,ssrq:SO_I_2-155,möglich,inhalt,125,0.756
 bullinger:1026,qsg:QSG_AF_23-133,sicher,wortlaut,0,0.539
@@ -2120,29 +2121,87 @@ ea:EA_3_2-B0040,ssrq:BE_I_4.1-189b,möglich,inhalt,,0.913
 ea:EA_3_2-B0041,ssrq:BE_I_4.1-174b,sicher,wortlaut,,0.751
 ea:EA_4_1a-0019,ssrq:FR_I_1_1-294,möglich,inhalt,,0.900
 ea:EA_4_1a-0037,ssrq:Sargans_mit_Links-133,sicher,wortlaut,,0.575
+ea:EA_4_1a-0120,smr:STECK_TOBLER-169,sicher,wortlaut,0,
 ea:EA_4_1a-0127,sg:stasg_missiv_00551,möglich,inhalt,121,0.842
 ea:EA_4_1a-0128,ssrq:GR_B_II_2-482a,wahrscheinlich,tag,0,0.795
+ea:EA_4_1a-0144,smr:STECK_TOBLER-257,sicher,wortlaut,9,
 ea:EA_4_1a-0153,ssrq:Rheintal_mit_Links-106,wahrscheinlich,tag inhalt,0,0.847
 ea:EA_4_1a-0158,ssrq:SSRQ-ZH-NF_I_1_3-118-1,möglich,inhalt,25,0.765
+ea:EA_4_1a-0160,smr:STECK_TOBLER-318,sicher,wortlaut,0,
 ea:EA_4_1a-0168,ssrq:AG_II_8-44,sicher,herausgeber,4,0.539
+ea:EA_4_1a-0175,smr:STECK_TOBLER-383,sicher,wortlaut,0,
 ea:EA_4_1a-0177,ssrq:FR_I_1_1-295,möglich,inhalt,49,0.871
+ea:EA_4_1a-0178,smr:STECK_TOBLER-400,sicher,wortlaut,10,
+ea:EA_4_1a-0188,smr:STECK_TOBLER-445,sicher,wortlaut,9,
+ea:EA_4_1a-0191,smr:STECK_TOBLER-448,sicher,wortlaut,1,
+ea:EA_4_1a-0219,smr:STECK_TOBLER-496,sicher,wortlaut,0,
 ea:EA_4_1a-0234,ssrq:SSRQ-ZH-NF_I_1_3-119-1,möglich,inhalt,323,0.781
 ea:EA_4_1a-0272,ssrq:BE_II_10-153e,möglich,inhalt,,0.757
 ea:EA_4_1a-0300,sg:stasg_missiv_00556,sicher,wortlaut,3,0.555
 ea:EA_4_1a-0310,ssrq:VD_B_1-223,möglich,inhalt,37,0.853
 ea:EA_4_1a-0322,ssrq:VD_B_1-54,wahrscheinlich,tag,0,0.814
+ea:EA_4_1a-0329,smr:STECK_TOBLER-785,sicher,wortlaut,0,
+ea:EA_4_1a-0339,smr:STECK_TOBLER-814,sicher,wortlaut,0,
 ea:EA_4_1a-0346,ssrq:VD_B_1-54,möglich,inhalt,83,0.836
+ea:EA_4_1a-0363,smr:STECK_TOBLER-893,sicher,wortlaut,0,
 ea:EA_4_1a-0370,ssrq:GR_B_II_2-484,wahrscheinlich,tag,0,0.764
 ea:EA_4_1a-0391,ssrq:VD_B_2-105,wahrscheinlich,tag inhalt,0,0.841
+ea:EA_4_1a-0418,smr:STECK_TOBLER-1123,sicher,wortlaut,7,
+ea:EA_4_1a-0422,smr:STECK_TOBLER-1138,sicher,wortlaut,0,
+ea:EA_4_1a-0422,smr:STECK_TOBLER-1142,sicher,wortlaut,6,
 ea:EA_4_1a-0434,ssrq:BE_I_4.1-170l,sicher,wortlaut inhalt,,0.933
+ea:EA_4_1a-0436,smr:STECK_TOBLER-1175,sicher,wortlaut,0,
+ea:EA_4_1a-0436,smr:STECK_TOBLER-1177,sicher,wortlaut,3,
+ea:EA_4_1a-0436,smr:STECK_TOBLER-1178,sicher,wortlaut,3,
 ea:EA_4_1a-0446,ssrq:SG_I_2_1-18,wahrscheinlich,tag inhalt,0,0.756
+ea:EA_4_1a-0467,smr:STECK_TOBLER-1271,sicher,wortlaut,0,
+ea:EA_4_1a-0470,smr:STECK_TOBLER-1280,sicher,wortlaut,2,
 ea:EA_4_1a-0478,ssrq:TG_I_1-2-85,möglich,inhalt,59,0.807
+ea:EA_4_1a-0487,smr:STECK_TOBLER-1374,sicher,wortlaut,0,
+ea:EA_4_1a-0494,smr:STECK_TOBLER-1411,sicher,wortlaut,1,
+ea:EA_4_1a-0494,smr:STECK_TOBLER-1424,sicher,wortlaut,10,
+ea:EA_4_1a-0497,smr:STECK_TOBLER-1425,sicher,wortlaut,1,
+ea:EA_4_1a-0497,smr:STECK_TOBLER-1433,sicher,wortlaut,3,
+ea:EA_4_1a-0501,smr:STECK_TOBLER-1444,sicher,wortlaut,0,
+ea:EA_4_1a-0502,smr:STECK_TOBLER-1538,sicher,wortlaut,,
+ea:EA_4_1a-0503,smr:STECK_TOBLER-1385,sicher,wortlaut,40,
+ea:EA_4_1a-0503,smr:STECK_TOBLER-1401,sicher,wortlaut,25,
+ea:EA_4_1a-0503,smr:STECK_TOBLER-1409,sicher,wortlaut,19,
+ea:EA_4_1a-0503,smr:STECK_TOBLER-1410,sicher,wortlaut,19,
+ea:EA_4_1a-0503,smr:STECK_TOBLER-1416,sicher,wortlaut,14,
+ea:EA_4_1a-0503,smr:STECK_TOBLER-1428,sicher,wortlaut,9,
+ea:EA_4_1a-0503,smr:STECK_TOBLER-1429,sicher,wortlaut,9,
+ea:EA_4_1a-0503,smr:STECK_TOBLER-1432,sicher,wortlaut,6,
+ea:EA_4_1a-0503,smr:STECK_TOBLER-1436,sicher,wortlaut,5,
+ea:EA_4_1a-0503,smr:STECK_TOBLER-1446,sicher,wortlaut,2,
+ea:EA_4_1a-0503,smr:STECK_TOBLER-1449,sicher,wortlaut,1,
+ea:EA_4_1a-0503,smr:STECK_TOBLER-1450,sicher,wortlaut,1,
+ea:EA_4_1a-0503,smr:STECK_TOBLER-1462,sicher,wortlaut,6,
+ea:EA_4_1a-0503,smr:STECK_TOBLER-1466,sicher,wortlaut,,
+ea:EA_4_1a-0503,smr:STECK_TOBLER-1478,sicher,wortlaut,15,
+ea:EA_4_1a-0503,smr:STECK_TOBLER-1494,sicher,wortlaut,,
+ea:EA_4_1a-0503,smr:STECK_TOBLER-1499,sicher,wortlaut,,
+ea:EA_4_1a-0509,smr:STECK_TOBLER-1515,sicher,wortlaut,3,
 ea:EA_4_1a-0516,ssrq:GL_1.1-108C,sicher,wortlaut,0,0.557
+ea:EA_4_1a-0517,smr:STECK_TOBLER-1583,sicher,wortlaut,6,
+ea:EA_4_1a-0525,smr:STECK_TOBLER-1645,sicher,wortlaut,0,
+ea:EA_4_1a-0544,smr:STECK_TOBLER-1721,sicher,wortlaut,8,
 ea:EA_4_1a-0560,ssrq:GL_1.1-110C,sicher,wortlaut,2,0.812
+ea:EA_4_1a-0562,smr:STECK_TOBLER-1798,sicher,wortlaut,5,
+ea:EA_4_1a-0565,smr:STECK_TOBLER-1827,sicher,wortlaut,3,
 ea:EA_4_1a-0565,ssrq:AG_II_8-129,möglich,herausgeber-fern,29712,0.598
 ea:EA_4_1a-0565,ssrq:GL_1.1-110D,sicher,wortlaut,1,0.559
 ea:EA_4_1a-0586,ssrq:BE_II_6-193,möglich,inhalt,,0.786
+ea:EA_4_1a-0588,smr:STECK_TOBLER-1920,sicher,wortlaut,14,
+ea:EA_4_1a-0595,smr:STECK_TOBLER-2008,sicher,wortlaut,4,
 ea:EA_4_1a-0603,ssrq:Rheintal_mit_Links-113,möglich,inhalt,22,0.751
+ea:EA_4_1a-0608,smr:STECK_TOBLER-2067,sicher,wortlaut,3,
+ea:EA_4_1a-0609,smr:STECK_TOBLER-2075,sicher,wortlaut,7,
+ea:EA_4_1a-0613,smr:STECK_TOBLER-2086,sicher,wortlaut,4,
+ea:EA_4_1a-0613,smr:STECK_TOBLER-2091,sicher,wortlaut,7,
+ea:EA_4_1a-0613,smr:STECK_TOBLER-2092,sicher,wortlaut,8,
+ea:EA_4_1a-0615,smr:STECK_TOBLER-2076,sicher,wortlaut,8,
+ea:EA_4_1a-0615,smr:STECK_TOBLER-2079,sicher,wortlaut,5,
 ea:EA_4_1a-B0001,ssrq:BE_I_4.1-186o,möglich,inhalt,,0.895
 ea:EA_4_1a-B0001,ssrq:ZG_1.1-507,wahrscheinlich,tag,0,0.891
 ea:EA_4_1a-B0002,ssrq:GR_B_II_2-482a,wahrscheinlich,tag,0,0.806
@@ -2150,24 +2209,55 @@ ea:EA_4_1a-B0004,ssrq:VD_B_1-55,sicher,herausgeber wortlaut,0,0.748
 ea:EA_4_1a-B0005,ssrq:GE_2-587,sicher,wortlaut tag,0,0.754
 ea:EA_4_1a-B0005,ssrq:GE_2-587_1,sicher,wortlaut,,0.768
 ea:EA_4_1b-0015,ssrq:BE_I_13-161,wahrscheinlich,tag,0,0.870
+ea:EA_4_1b-0019,smr:STECK_TOBLER-2119,sicher,wortlaut,6,
+ea:EA_4_1b-0019,smr:STECK_TOBLER-2127,sicher,wortlaut,2,
+ea:EA_4_1b-0030,smr:STECK_TOBLER-2167,sicher,wortlaut,0,
+ea:EA_4_1b-0030,smr:STECK_TOBLER-2177,sicher,wortlaut,5,
+ea:EA_4_1b-0041,smr:STECK_TOBLER-2197,sicher,wortlaut,5,
+ea:EA_4_1b-0049,smr:STECK_TOBLER-2210,sicher,wortlaut,0,
+ea:EA_4_1b-0057,smr:STECK_TOBLER-2235,sicher,wortlaut,3,
+ea:EA_4_1b-0106,smr:STECK_TOBLER-2309,sicher,wortlaut,0,
+ea:EA_4_1b-0119,smr:STECK_TOBLER-2335,sicher,wortlaut,1,
+ea:EA_4_1b-0123,smr:STECK_TOBLER-2348,sicher,wortlaut,1,
+ea:EA_4_1b-0123,smr:STECK_TOBLER-2354,sicher,wortlaut,1,
 ea:EA_4_1b-0125,ssrq:GL_1.1-112C,sicher,herausgeber wortlaut,2,0.708
 ea:EA_4_1b-0134,ssrq:BE_I_4.2-192a,sicher,wortlaut,,0.766
+ea:EA_4_1b-0136,smr:STECK_TOBLER-2377,sicher,wortlaut,3,
+ea:EA_4_1b-0136,smr:STECK_TOBLER-2414,sicher,wortlaut,10,
+ea:EA_4_1b-0146,smr:STECK_TOBLER-2455,sicher,wortlaut,8,
+ea:EA_4_1b-0146,smr:STECK_TOBLER-2456,sicher,wortlaut,,
+ea:EA_4_1b-0146,smr:STECK_TOBLER-2458,sicher,wortlaut,9,
+ea:EA_4_1b-0156,smr:STECK_TOBLER-2478,sicher,wortlaut,10,
+ea:EA_4_1b-0156,smr:STECK_TOBLER-2483,sicher,wortlaut,12,
+ea:EA_4_1b-0169,smr:STECK_TOBLER-2503,sicher,wortlaut,10,
+ea:EA_4_1b-0175,smr:STECK_TOBLER-2502,sicher,wortlaut,0,
+ea:EA_4_1b-0175,smr:STECK_TOBLER-2511,sicher,wortlaut,4,
 ea:EA_4_1b-0178,ssrq:BE_I_4.1-170m,möglich,inhalt,,0.905
+ea:EA_4_1b-0192,smr:STECK_TOBLER-2536,sicher,wortlaut,1,
+ea:EA_4_1b-0212,smr:STECK_TOBLER-2579,sicher,wortlaut,7,
 ea:EA_4_1b-0225,ssrq:SO_I_2-131,sicher,wortlaut tag,0,0.787
 ea:EA_4_1b-0230,ssrq:SG_I_2_3-112,möglich,inhalt,172,0.767
+ea:EA_4_1b-0248,smr:STECK_TOBLER-2700,sicher,wortlaut,14,
 ea:EA_4_1b-0268,ssrq:SO_I_2-131,möglich,inhalt,65,0.834
+ea:EA_4_1b-0333,smr:STECK_TOBLER-2797,sicher,wortlaut,14,
+ea:EA_4_1b-0336,smr:STECK_TOBLER-2820,sicher,wortlaut,3,
 ea:EA_4_1b-0340,ssrq:SG_I_2_3-113a,wahrscheinlich,tag,0,0.762
+ea:EA_4_1b-0347,smr:STECK_TOBLER-2838,sicher,wortlaut,1,
 ea:EA_4_1b-0361,ssrq:GE_2-624,möglich,inhalt,,0.813
 ea:EA_4_1b-0387,ssrq:AG_II_8-47a,sicher,herausgeber,77,0.593
 ea:EA_4_1b-0387,ssrq:AG_II_8-57,möglich,herausgeber-fern,1220,0.383
 ea:EA_4_1b-0389,ssrq:TG_I_1-2-87,sicher,wortlaut,0,0.605
+ea:EA_4_1b-0417,smr:STECK_TOBLER-2899,sicher,wortlaut,0,
 ea:EA_4_1b-0435,ssrq:TG_I_1-2-88,sicher,wortlaut,,0.694
 ea:EA_4_1b-0440,ssrq:SG_I_2_3-109a,möglich,inhalt,,0.771
 ea:EA_4_1b-0452,ssrq:VD_B_1-57,wahrscheinlich,tag,0,0.792
+ea:EA_4_1b-0591,smr:STECK_TOBLER-3070,sicher,wortlaut,1,
 ea:EA_4_1b-0596,ssrq:TG_I_1-2-89,sicher,wortlaut,,0.552
 ea:EA_4_1b-0599,ssrq:GL_1.1-115A,wahrscheinlich,tag inhalt,0,0.860
 ea:EA_4_1b-0600,ssrq:GL_1.1-115A,wahrscheinlich,tag,0,0.793
+ea:EA_4_1b-0632,smr:STECK_TOBLER-3104,sicher,wortlaut,1,
 ea:EA_4_1b-0645,ssrq:GL_1.1-115D,wahrscheinlich,tag inhalt,0,0.893
+ea:EA_4_1b-0649,smr:STECK_TOBLER-3224,sicher,wortlaut,4,
 ea:EA_4_1b-0651,ssrq:AG_II_8-49,sicher,wortlaut,5,0.498
 ea:EA_4_1b-0652,ssrq:AG_II_8-48,wahrscheinlich,tag,0,0.756
 ea:EA_4_1b-0652,ssrq:AG_II_8-48a,wahrscheinlich,tag,0,0.756
@@ -2177,6 +2267,7 @@ ea:EA_4_1b-0659,ssrq:AG_II_8-51,sicher,wortlaut,0,0.526
 ea:EA_4_1b-0660,ssrq:GL_1.1-116A,wahrscheinlich,tag inhalt,0,0.812
 ea:EA_4_1b-0662,ssrq:AG_II_8-48b,sicher,herausgeber,22,0.511
 ea:EA_4_1b-0665,ssrq:SG_II_2_1-122a,möglich,inhalt,,0.802
+ea:EA_4_1b-0666,smr:STECK_TOBLER-3271,sicher,wortlaut,10,
 ea:EA_4_1b-0678,ssrq:AG_II_8-50c,wahrscheinlich,tag,0,0.802
 ea:EA_4_1b-0711,ssrq:GL_1.1-116B,möglich,inhalt,7,0.846
 ea:EA_4_1b-0715,ssrq:GL_1.1-116B,wahrscheinlich,tag,0,0.781
@@ -2613,6 +2704,8 @@ kf:U-17_0910,ssrq:AG_II_2-85,sicher,wortlaut tag inhalt,0,0.754
 kf:U-17_0924,ssrq:AG_II_2-27,sicher,wortlaut,0,0.697
 kf:U-17_0925,ssrq:AG_I_4-42-2,sicher,wortlaut,,0.805
 kf:U-17_0926,ssrq:AG_II_3-74,sicher,wortlaut,0,0.584
+kf:U-17_0927b,smr:STECK_TOBLER-427,sicher,wortlaut,342,
+kf:U-17_0937f,smr:STECK_TOBLER-1789,sicher,wortlaut,0,
 qsg:QSG_AF_03-A-11,ssrq:SH_I_1-5,sicher,wortlaut tag,0,0.826
 qsg:QSG_AF_03-A-13,ssrq:SH_I_1-6a,sicher,wortlaut,0,0.677
 qsg:QSG_AF_03-A-2,ssrq:SH_I_1-1,sicher,wortlaut tag inhalt,0,0.971
@@ -2670,6 +2763,7 @@ qsg:QSG_AF_21-312,ssrq:VD_B_1-160,möglich,inhalt,17,0.784
 qsg:QSG_AF_21-523,ssrq:SG_I_2_3-193,sicher,wortlaut inhalt,232,0.750
 qsg:QSG_AF_21-A-1,ssrq:LU_II_1-2,sicher,wortlaut,,0.695
 qsg:QSG_AF_21-A-2,qw:QW_I_1-525,wahrscheinlich,tag,0,0.753
+qsg:QSG_AF_22-B.2.55,smr:STECK_TOBLER-386,sicher,wortlaut,0,
 qsg:QSG_NF_III_5-240,ssrq:LU_II_2.1-73,wahrscheinlich,tag inhalt,0,0.765
 qsg:QSG_NF_III_5-241,ssrq:AG_I_2.1-110,wahrscheinlich,tag inhalt,0,0.831
 qsg:QSG_NF_III_5-242,ssrq:AG_II_8-43,sicher,wortlaut,0,0.659
@@ -3225,7 +3319,113 @@ sg:stasg_missiv_00171,ssrq:Bischofszell_Teil_2-73,sicher,wortlaut,0,0.611
 sg:stasg_missiv_00187,ssrq:Bischofszell_Teil_2-74,sicher,wortlaut tag inhalt,0,0.818
 sg:stasg_missiv_00192,ssrq:Bischofszell_Teil_2-73,sicher,wortlaut,334,0.713
 sg:stasg_missiv_00279,ssrq:Bischofszell_Teil_2-79,sicher,wortlaut tag inhalt,0,0.830
+sg:stasg_missiv_00566,smr:STECK_TOBLER-3115,sicher,wortlaut,0,
 sg:stasg_missiv_unedited_01569,ssrq:GL_1.2-43G,möglich,inhalt,,0.760
+smr:STECK_TOBLER-1021,thun:bat_666-1_459a,sicher,wortlaut,363,
+smr:STECK_TOBLER-1023,ssrq:BE_I_12-43a,sicher,wortlaut,,
+smr:STECK_TOBLER-1093,ssrq:BE_I_6.1-16m,sicher,herausgeber wortlaut,,
+smr:STECK_TOBLER-1221,ssrq:BE_I_6.1-16n,sicher,herausgeber,,
+smr:STECK_TOBLER-1265,ssrq:BE_I_6.1-16o,sicher,herausgeber,,
+smr:STECK_TOBLER-1282,ssrq:BE_I_6.1-16o,sicher,herausgeber wortlaut,,
+smr:STECK_TOBLER-1324,ssrq:AG_I_5-127,sicher,wortlaut,,
+smr:STECK_TOBLER-133,ssrq:BE_II_9-477,sicher,wortlaut,0,
+smr:STECK_TOBLER-1360,ssrq:BE_I_10-130a,sicher,herausgeber wortlaut,,
+smr:STECK_TOBLER-1391,ssrq:BE_II_10-156b,sicher,wortlaut,0,
+smr:STECK_TOBLER-1403,ssrq:BE_II_6-184,sicher,wortlaut,,
+smr:STECK_TOBLER-1490,ssrq:BE_I_6.1-17a,sicher,herausgeber,,
+smr:STECK_TOBLER-1494,ssrq:BE_I_6.1-17b,sicher,herausgeber,,
+smr:STECK_TOBLER-1504,ssrq:BE_I_6.1-17c,sicher,herausgeber,,
+smr:STECK_TOBLER-1513,ssrq:BE_I_6.1-17d,sicher,herausgeber wortlaut,,
+smr:STECK_TOBLER-1527,ssrq:BE_I_6.1-17d,sicher,herausgeber,,
+smr:STECK_TOBLER-1539,ssrq:BE_I_6.1-20c-beta,sicher,herausgeber wortlaut,,
+smr:STECK_TOBLER-1551,ssrq:BE_I_6.1-20a,sicher,herausgeber,,
+smr:STECK_TOBLER-1561,ssrq:BE_II_6-184,sicher,herausgeber wortlaut,,
+smr:STECK_TOBLER-1562,ssrq:BE_I_6.1-19a,sicher,herausgeber wortlaut,,
+smr:STECK_TOBLER-1575,ssrq:BE_I_6.1-21a,sicher,herausgeber,,
+smr:STECK_TOBLER-1585,ssrq:BE_II_5-100a,sicher,wortlaut,,
+smr:STECK_TOBLER-1588,ssrq:BE_I_4.1-183x,sicher,wortlaut,,
+smr:STECK_TOBLER-1606,ssrq:BE_I_6.1-21a,sicher,herausgeber,,
+smr:STECK_TOBLER-1647,ssrq:BE_I_6.1-20a,sicher,herausgeber wortlaut,,
+smr:STECK_TOBLER-1660,ssrq:BE_II_6-186,sicher,herausgeber wortlaut,,
+smr:STECK_TOBLER-1660,ssrq:BE_I_6.1-19b,sicher,herausgeber wortlaut,,
+smr:STECK_TOBLER-1665,ssrq:BE_II_6-186,sicher,herausgeber,,
+smr:STECK_TOBLER-1690,ssrq:BE_I_6.1-20b,sicher,herausgeber wortlaut,,
+smr:STECK_TOBLER-1694,ssrq:BE_I_6.1-20a,sicher,herausgeber,,
+smr:STECK_TOBLER-1702,ssrq:BE_I_6.1-20b,sicher,herausgeber,,
+smr:STECK_TOBLER-1731,ssrq:BE_I_6.1-20b,sicher,herausgeber,,
+smr:STECK_TOBLER-1738,ssrq:BE_I_6.1-20b,sicher,herausgeber,,
+smr:STECK_TOBLER-1740,ssrq:BE_I_6.1-21d,sicher,herausgeber,,
+smr:STECK_TOBLER-1741,ssrq:BE_I_6.1-21d,sicher,herausgeber wortlaut,,
+smr:STECK_TOBLER-1753,ssrq:BE_I_6.1-21e,sicher,herausgeber,,
+smr:STECK_TOBLER-1823,ssrq:AG_I_5-128,sicher,wortlaut,,
+smr:STECK_TOBLER-1829,ssrq:BE_I_6.1-21d,sicher,herausgeber,,
+smr:STECK_TOBLER-1999,ssrq:BE_II_7-96a,sicher,herausgeber wortlaut,0,
+smr:STECK_TOBLER-2016,ssrq:BE_II_7-96b,sicher,herausgeber wortlaut,0,
+smr:STECK_TOBLER-2016,ssrq:BE_I_4.2-190i,sicher,wortlaut,,
+smr:STECK_TOBLER-2023,ssrq:BE_II_3-72,sicher,wortlaut,0,
+smr:STECK_TOBLER-2056,ssrq:BE_II_6-190,sicher,herausgeber wortlaut,,
+smr:STECK_TOBLER-2068,ssrq:BE_I_6.1-21f,sicher,wortlaut,,
+smr:STECK_TOBLER-2072,ssrq:BE_I_6.1-21g,sicher,herausgeber,,
+smr:STECK_TOBLER-2095,ssrq:BE_II_6-191,sicher,herausgeber,,
+smr:STECK_TOBLER-2098,ssrq:BE_I_6.1-22b,sicher,herausgeber,,
+smr:STECK_TOBLER-2104,ssrq:BE_I_6.1-21d,sicher,herausgeber,,
+smr:STECK_TOBLER-2123,ssrq:BE_I_6.1-20c-alpha,sicher,wortlaut,,
+smr:STECK_TOBLER-2150,ssrq:BE_I_10-130b,sicher,wortlaut,,
+smr:STECK_TOBLER-2180,ssrq:BE_I_6.1-19d-alpha,sicher,herausgeber,,
+smr:STECK_TOBLER-2187,ssrq:BE_I_6.1-22a,sicher,herausgeber,,
+smr:STECK_TOBLER-2188,ssrq:BE_I_6.1-22a,sicher,herausgeber,,
+smr:STECK_TOBLER-2190,ssrq:BE_I_6.1-22a,sicher,herausgeber,,
+smr:STECK_TOBLER-2219,ssrq:BE_I_6.1-23a,sicher,herausgeber,,
+smr:STECK_TOBLER-2287,ssrq:BE_II_6-192,sicher,herausgeber wortlaut,,
+smr:STECK_TOBLER-2323,ssrq:Entlebuch_mit_Links-86,sicher,herausgeber wortlaut,0,
+smr:STECK_TOBLER-2336,ssrq:BE_I_6.1-21c,sicher,herausgeber,,
+smr:STECK_TOBLER-2451,ssrq:BE_II_4-81,sicher,wortlaut,,
+smr:STECK_TOBLER-2466,ssrq:BE_I_5-18d-iota,sicher,herausgeber,,
+smr:STECK_TOBLER-2467,ssrq:BE_I_6.1-21c,sicher,herausgeber,,
+smr:STECK_TOBLER-2467,ssrq:BE_I_6.1-21h,sicher,herausgeber,,
+smr:STECK_TOBLER-2520,ssrq:BE_II_8-161,sicher,wortlaut,0,
+smr:STECK_TOBLER-2576,ssrq:BE_I_6.1-20b,sicher,herausgeber,,
+smr:STECK_TOBLER-2594,ssrq:BE_II_6-194,sicher,herausgeber wortlaut,,
+smr:STECK_TOBLER-2595,ssrq:BE_I_6.1-21i,sicher,herausgeber,,
+smr:STECK_TOBLER-2601,ssrq:BE_I_7.1-15u,sicher,wortlaut,,
+smr:STECK_TOBLER-2629,ssrq:BE_I_10-130c,sicher,wortlaut,,
+smr:STECK_TOBLER-2655,ssrq:BE_II_6-196,sicher,wortlaut,,
+smr:STECK_TOBLER-2668,ssrq:BE_II_10-160,sicher,herausgeber wortlaut,0,
+smr:STECK_TOBLER-2746,ssrq:BE_I_7.1-24a,sicher,herausgeber,,
+smr:STECK_TOBLER-2750,ssrq:BE_I_11-195,sicher,herausgeber,,
+smr:STECK_TOBLER-2768,ssrq:BE_I_6.1-23c,sicher,herausgeber wortlaut,,
+smr:STECK_TOBLER-2794,ssrq:BE_I_10-130c,sicher,herausgeber,,
+smr:STECK_TOBLER-2822,ssrq:BE_I_6.1-20d-alpha,sicher,herausgeber,,
+smr:STECK_TOBLER-2826,ssrq:BE_I_8.1-65,sicher,herausgeber,,
+smr:STECK_TOBLER-2829,ssrq:BE_I_6.1-21k,sicher,herausgeber wortlaut,,
+smr:STECK_TOBLER-2834,ssrq:BE_I_10-86b,sicher,wortlaut,,
+smr:STECK_TOBLER-2834,ssrq:BE_I_6.1-20e-beta,sicher,herausgeber,,
+smr:STECK_TOBLER-2858,ssrq:BE_I_6.1-23a,sicher,herausgeber,,
+smr:STECK_TOBLER-2975,ssrq:BE_I_7.1-III-2,sicher,herausgeber wortlaut,,
+smr:STECK_TOBLER-3058,ssrq:BE_I_6.1-24a,sicher,herausgeber,,
+smr:STECK_TOBLER-3264,ssrq:BE_I_6.1-20d-beta,sicher,herausgeber wortlaut,,
+smr:STECK_TOBLER-344,ssrq:BE_I_6.1-16b,sicher,herausgeber,,
+smr:STECK_TOBLER-382,ssrq:BE_I_6.1-16c,sicher,herausgeber,,
+smr:STECK_TOBLER-398,ssrq:BE_I_6.1-16d,sicher,herausgeber,,
+smr:STECK_TOBLER-426,ssrq:BE_I_6.1-16f,sicher,herausgeber,,
+smr:STECK_TOBLER-427,ssrq:BE_I_6.1-16f,sicher,herausgeber,,
+smr:STECK_TOBLER-510,ssrq:BE_I_6.1-16e,sicher,herausgeber,,
+smr:STECK_TOBLER-510,ssrq:SO_I_2-101,sicher,wortlaut,42,
+smr:STECK_TOBLER-577,ssrq:BE_I_6.1-16g,sicher,herausgeber,,
+smr:STECK_TOBLER-610,ssrq:BE_I_6.1-16h,sicher,herausgeber,,
+smr:STECK_TOBLER-614,ssrq:BE_I_6.1-16i,sicher,wortlaut,,
+smr:STECK_TOBLER-615,ssrq:BE_I_6.1-16i,sicher,wortlaut,,
+smr:STECK_TOBLER-619,ssrq:AG_I_5-125a,sicher,wortlaut,1,
+smr:STECK_TOBLER-625,ssrq:BE_II_8-155,sicher,wortlaut,0,
+smr:STECK_TOBLER-628,ssrq:BE_II_10-153,sicher,herausgeber,,
+smr:STECK_TOBLER-645,ssrq:BE_II_10-154b,sicher,wortlaut,15,
+smr:STECK_TOBLER-664,ssrq:BE_II_10-154b,sicher,wortlaut,38,
+smr:STECK_TOBLER-685,ssrq:BE_II_10-154b,sicher,wortlaut,75,
+smr:STECK_TOBLER-712,ssrq:BE_II_10-506a,sicher,wortlaut,0,
+smr:STECK_TOBLER-743,ssrq:BE_I_6.1-16l,sicher,herausgeber wortlaut,,
+smr:STECK_TOBLER-872,ssrq:BE_I_10-2a,sicher,wortlaut,,
+smr:STECK_TOBLER-892,ssrq:BE_I_6.1-16l,sicher,herausgeber,,
+smr:STECK_TOBLER-913,ssrq:BE_I_7.1-3b-2,sicher,wortlaut,,
 ssrq:BE_II_11-243,thun:bat_664_337,sicher,wortlaut inhalt,9,0.782
 ssrq:BE_II_11-409,thun:bat_663_243,möglich,inhalt,,0.797
 ssrq:BE_II_11-415,thun:bat_665_164,sicher,wortlaut,366,0.695

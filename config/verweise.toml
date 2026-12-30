@@ -29,6 +29,15 @@ repo = "thodel/qsg_print_pages"
 commit = "402318c133d7b470f71c36a5390b976df0738774"
 site = "https://thodel.github.io/qsg_print_pages/"
 
+# Quellenwerke ausserhalb der Reihen, bisher Steck/Tobler; die Site liegt in docs/
+[editionen.smr]
+kurz = "Steck/Tobler"
+titel = "R. Steck, G. Tobler, Aktensammlung zur Geschichte der Berner-Reformation 1521–1532"
+repo = "thodel/swiss-early-modern-reread"
+commit = "0ba726fd245f87a87d1296f1288101131dd15fad"
+root = "docs"
+site = "https://thodel.github.io/swiss-early-modern-reread/"
+
 # Verweise, die ein Projekt selbst ausgewertet und noch nicht (ganz) auf seiner Seite hat. Pfade unter ~/Repos bzw. absolut;
 # sha256 (16 Zeichen) bindet den Stand: eine andere Datei bricht `make verweise` ab. VV_AUSWERTUNGEN nennt einen anderen Ordner.
 # Am 17.12.2026 gelesen aus ~/Repos/ea_print/out am Stand 5e046ac von ea_print.

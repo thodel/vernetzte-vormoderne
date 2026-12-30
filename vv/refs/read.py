@@ -188,6 +188,20 @@ def qsg(text: str) -> Iterator[Cite]:
             yield Cite(m.start(), end, "qsg", ("QSG_AF_15_1" if two else "QSG_AF_14",), page)
 
 
+# Steck/Tobler counts its pages and numbers through both volumes: «Steck und Tobler I 946 30 (Nr. 2105)», «Steck-Tobler, Nr. 628–630»
+STECK = re.compile(
+    r"(?<![\wäöüß.])S(?:teck|TECK) ?(?:und|u\.|[–/-]) ?T(?:obler|OBLER)\b"
+    r"(?:,? ?Akt\w*\.?(?: ?z\w*\.? ?Ge[^;\d]{0,60}?Ref\w*\.?)?)?(?:,? ?1521 ?[–-] ?(?:15)?32)?(?:,? ?(?:Bern )?19[12]\d(?![\d.]))?"
+    r"(?:,? ?(?:Bd\. ?)?I{1,2}\b)?"
+)
+
+
+def steck(text: str) -> Iterator[Cite]:
+    for m in STECK.finditer(text):
+        page, nrs, end = _place(text, m.end(), "page")
+        yield Cite(m.start(), end, "smr", ("STECK_TOBLER",), page, nrs)
+
+
 def _qsg3(text: str, at: int, page: int | None, end: int) -> tuple[int | None, int, int]:
     glued = re.search(r"III(?:\d{1,2}|[¹²³]) (\d{1,3})\b", text[at : end + 8])  # «III8 74»: the 8 is a note
     if glued:
@@ -369,7 +383,7 @@ def own(text: str, vol: str) -> Iterator[Cite]:
             target = {1: "QW_I_1", 2: "QW_I_2", 3: "QW_I_3a"}[b]
         nrs = [m["n"].replace(" ", "")]
         end = _more(text, m.end(), nrs, dots=True)
-        yield Cite(m.start(), end, target.split("_")[0].lower(), (target,), None, tuple(nrs))
+        yield Cite(m.start(), end, "smr" if target == "STECK_TOBLER" else target.split("_")[0].lower(), (target,), None, tuple(nrs))
 
 
 # ---------------------------------------------------------------- further works

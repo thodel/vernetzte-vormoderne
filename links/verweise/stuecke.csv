@@ -5655,6 +5655,7 @@ BE_I_6.1/20e-kappa,20eκ,Frauenkloster Rüegsau.,1547,v/BE_I_6.1/d/20e-kappa.htm
 BE_I_6.1/20e-pi,20eπ,Hettiswil.,1583,v/BE_I_6.1/d/20e-pi.html
 BE_I_6.1/20f-beta,20fβ,«Ordnung closter guͤtter etc.».,1534,v/BE_I_6.1/d/20f-beta.html
 BE_I_6.1/21a,21a,«Ordnung der decanen und camerer».,1528,v/BE_I_6.1/d/21a.html
+BE_I_6.1/21b,21b,"«Das nachtmal des herrn, wie die predicanten das gestellt».",1528,v/BE_I_6.1/d/21b.html
 BE_I_6.1/21c,21c,"Verbot, Rosenkränze zu tragen.",1528,v/BE_I_6.1/d/21c.html
 BE_I_6.1/21d,21d,"Feiertage, Chorgericht, Eidformel.",1528,v/BE_I_6.1/d/21d.html
 BE_I_6.1/21e,21e,"«Bilder, alltar und mäßpfaffen ußzerütten».",1528,v/BE_I_6.1/d/21e.html
@@ -8595,6 +8596,7 @@ EA_4_1b/0146,146,Zu Anfang dieses Tages werden die Vertrags= und Friedensbriefe 
 EA_4_1b/0158,158,"Tag der vier Städte Bern, Freiburg, Solothurn und Biel (Neuenburg)",1529,v/EA_4_1b/d/0158.html
 EA_4_1b/0159,159,"Die Boten von Lucern und Schwyz schreiben an Zürich: Sie seien berichtet, daß der jetzige Hauptmann zu St. … (Lucern)",1529,v/EA_4_1b/d/0159.html
 EA_4_1b/0160,160,Nach Anhörung einer Botschaft von Zürich wird folgender Beschluß gefaßt: (Bern),1529,v/EA_4_1b/d/0160.html
+EA_4_1b/0163,163,"Burgertag der Städte Zürich, Bern und Constanz (Zürich)",1529,v/EA_4_1b/d/0163.html
 EA_4_1b/0168,168,168. (Glarus),1529,v/EA_4_1b/d/0168.html
 EA_4_1b/0169,169,"Burgertag der sechs Städte Zürich, Bern, Basel, St. Gallen, Mühlhausen, Biel (und Constanz).* (Baden)",1529,v/EA_4_1b/d/0169.html
 EA_4_1b/0171,171,Tag der V Orte (Uri),1529,v/EA_4_1b/d/0171.html
@@ -26078,6 +26080,249 @@ SO_I_2/6,6,Bussen.,1439,v/SO_I_2/d/6.html
 SO_I_2/7,7,Zeugnis der Frauen.,1439,v/SO_I_2/d/7.html
 SO_I_2/8,8,Zoll.,1440,v/SO_I_2/d/8.html
 SO_I_2/84,84,Vennerwahl.,1517,v/SO_I_2/d/84.html
+STECK_TOBLER/1093,1093,"Präsentationen, Kosten",1527,v/STECK_TOBLER/d/1093.html
+STECK_TOBLER/115,115,"Tagsatzung in Bern an den päpstlichen Legaten, Bischof von Veroli in Basel",1522,v/STECK_TOBLER/d/115.html
+STECK_TOBLER/1176,1176,Den fünf orten ein antwurt und gan Zürich ein abgeschrift. Das sy zů růwen syen …,1527,v/STECK_TOBLER/d/1176.html
+STECK_TOBLER/1205,1205,Antworten der Gemeinden (auf No. 1196),1527,v/STECK_TOBLER/d/1205.html
+STECK_TOBLER/1221,1221,Stadt und Land. Mandat,1527,v/STECK_TOBLER/d/1221.html
+STECK_TOBLER/1265,1265,"Darzů gemein burger mit der gloggen, von wägen der vögten, versampt. Hern …",1527,v/STECK_TOBLER/d/1265.html
+STECK_TOBLER/1280,1280,"Zürich, Bern, St. Gallen, Wiedertäufer",1527,v/STECK_TOBLER/d/1280.html
+STECK_TOBLER/1282,1282,Kloster Interlaken. Bevogtung aufgeschoben,1527,v/STECK_TOBLER/d/1282.html
+STECK_TOBLER/1330,1330,Antworten der Gemeinden wegen der Priesterehe,1527,v/STECK_TOBLER/d/1330.html
+STECK_TOBLER/1339,1339,Darzů sind versamlot gwäsen rät und burger von der priestern ee wägen und ward …,1527,v/STECK_TOBLER/d/1339.html
+STECK_TOBLER/1343,1343,An die Amtleute. Priesterehe,1527,v/STECK_TOBLER/d/1343.html
+STECK_TOBLER/1344,1344,Stadt und Land. Priesterehe,1527,v/STECK_TOBLER/d/1344.html
+STECK_TOBLER/1360,1360,Bettlerordnung,1527,v/STECK_TOBLER/d/1360.html
+STECK_TOBLER/1389,1389,"Ann kilchhern zů Hassle. Das m. h. bericht, wie er des amman Halters tochter …",1527,v/STECK_TOBLER/d/1389.html
+STECK_TOBLER/1443,1443,"Darzů m. h. die burger. Ein pottschaft gan Lutzern, sontag vor Anthony, zů …",1528,v/STECK_TOBLER/d/1443.html
+STECK_TOBLER/1444,1444,Instruktion der Boten von Freiburg,1528,v/STECK_TOBLER/d/1444.html
+STECK_TOBLER/1452,1452,"Sollen die weltschen in latin disputieren, zůletst. Am morgen umb die 7 nach …",1528,v/STECK_TOBLER/d/1452.html
+STECK_TOBLER/1465,1465,"Verzeichnis derer, die die Thesen der Disputation unterschrieben haben",1528,v/STECK_TOBLER/d/1465.html
+STECK_TOBLER/1485,1485,"Instruction uf den fürnämen wysen Hans Bischoff, venner, zů haltender tagleystung zů Lutzern, uf Agathe anno 28 angesetzt",1528,v/STECK_TOBLER/d/1485.html
+STECK_TOBLER/1490,1490,Disem priester biss vassnachten erloupt; aldan das huss rumen. Dem von Rhinach …,1528,v/STECK_TOBLER/d/1490.html
+STECK_TOBLER/1494,1494,Vorwort und Einleitung der Akten der Disputation,1528,v/STECK_TOBLER/d/1494.html
+STECK_TOBLER/1504,1504,Durchführung der Reformation in der Stadt Bern,1528,v/STECK_TOBLER/d/1504.html
+STECK_TOBLER/1513,1513,Reformationsmandat für das Gebiet von Bern,1528,v/STECK_TOBLER/d/1513.html
+STECK_TOBLER/1519,1519,Bern an Solothurn. Dank,1528,v/STECK_TOBLER/d/1519.html
+STECK_TOBLER/1524,1524,"Ann vogt von Arberg. Denen von Bargen, so in der frouwen von Tedlingen holtz …",1528,v/STECK_TOBLER/d/1524.html
+STECK_TOBLER/1527,1527,Stadt und Land. Durchführung der Reformation,1528,v/STECK_TOBLER/d/1527.html
+STECK_TOBLER/1534,1534,Instruction der boten an die Landgemeinden. Reformation,1528,v/STECK_TOBLER/d/1534.html
+STECK_TOBLER/1539,1539,"Fraubrunnen, Klosterfrauen",1528,v/STECK_TOBLER/d/1539.html
+STECK_TOBLER/1551,1551,Bern an die Gemeinde Äschi,1528,v/STECK_TOBLER/d/1551.html
+STECK_TOBLER/1561,1561,Instruktion der Boten nach Interlaken,1528,v/STECK_TOBLER/d/1561.html
+STECK_TOBLER/1562,1562,Gemeinde Bern an den Rat,1528,v/STECK_TOBLER/d/1562.html
+STECK_TOBLER/1566,1566,Klage aus der Gemeinde Hilterfingen gegen den Helfer [Christian Vogt?] daselbst,1528,v/STECK_TOBLER/d/1566.html
+STECK_TOBLER/1568,1568,"Gan Luzern venner Bischoff, von Werd. Den botten in die instruction, die von …",1528,v/STECK_TOBLER/d/1568.html
+STECK_TOBLER/1575,1575,"Darzů m. h. die burger. Zwinglis sach und Nifenecker, sind beid urkundt geläsen …",1528,v/STECK_TOBLER/d/1575.html
+STECK_TOBLER/1582,1582,Bern an Zürich,1528,v/STECK_TOBLER/d/1582.html
+STECK_TOBLER/1586,1586,Königsfelden. Beatrix von Landenberg,1528,v/STECK_TOBLER/d/1586.html
+STECK_TOBLER/1606,1606,Neues Kapitel zu Nidau,1528,v/STECK_TOBLER/d/1606.html
+STECK_TOBLER/1607,1607,Meister zum Heil. Geist,1528,v/STECK_TOBLER/d/1607.html
+STECK_TOBLER/1609,1609,Vater von Thorberg,1528,v/STECK_TOBLER/d/1609.html
+STECK_TOBLER/162,162,Bern an den Bischof von Lausanne. Siebeneichen,1522,v/STECK_TOBLER/d/162.html
+STECK_TOBLER/1633,1633,Bern an Zürich,1528,v/STECK_TOBLER/d/1633.html
+STECK_TOBLER/1634,1634,Ann vogt zů Torberg. Niclus Schürstein sin zůbracht gůtt geben; des übrigen …,1528,v/STECK_TOBLER/d/1634.html
+STECK_TOBLER/1637,1637,Bern an Luzern,1528,v/STECK_TOBLER/d/1637.html
+STECK_TOBLER/1639,1639,Bern an Zürich. Aufruhr im Oberland,1528,v/STECK_TOBLER/d/1639.html
+STECK_TOBLER/1645,1645,Bern an Unterwalden. Danksagung,1528,v/STECK_TOBLER/d/1645.html
+STECK_TOBLER/1647,1647,"Stadt und Land, Jahrzeiten. Aufruhr",1528,v/STECK_TOBLER/d/1647.html
+STECK_TOBLER/1648,1648,Bern an Zürich,1528,v/STECK_TOBLER/d/1648.html
+STECK_TOBLER/1649,1649,"Darzů m. h. die burger. — Die botschaft von Zürich erschinen und erpotten, das …",1528,v/STECK_TOBLER/d/1649.html
+STECK_TOBLER/1651,1651,Bern an die Ratsboten der Eidgenossenschaft zu Luzern,1528,v/STECK_TOBLER/d/1651.html
+STECK_TOBLER/1653,1653,Kloster Tedlingen. Austritt,1528,v/STECK_TOBLER/d/1653.html
+STECK_TOBLER/1659,1659,"Darzů m, h. die burger und die von statt und land, Die von Hassle sind mitt ir …",1528,v/STECK_TOBLER/d/1659.html
+STECK_TOBLER/1660,1660,Aufruhr im Oberland,1528,v/STECK_TOBLER/d/1660.html
+STECK_TOBLER/1663,1663,Bern an Bremgarten. Doctor Burkard,1528,v/STECK_TOBLER/d/1663.html
+STECK_TOBLER/1665,1665,Stadt und Land,1528,v/STECK_TOBLER/d/1665.html
+STECK_TOBLER/1667,1667,"Fryweybell. Die metz harin bringen, wo sy ein eyd uss dem land than. Zwüschen …",1528,v/STECK_TOBLER/d/1667.html
+STECK_TOBLER/1669,1669,"Bern an Luzern, wegen des Schaffners zu Biberstein und der unsern zu Rinach",1528,v/STECK_TOBLER/d/1669.html
+STECK_TOBLER/1686,1686,Die brieff von Inderlappen verläsen und antwurt von Wallis. Ann m. h. burger …,1528,v/STECK_TOBLER/d/1686.html
+STECK_TOBLER/1690,1690,"Jahrzeiten, Heimfall",1528,v/STECK_TOBLER/d/1690.html
+STECK_TOBLER/1694,1694,Bolligen; Bruderschaft,1528,v/STECK_TOBLER/d/1694.html
+STECK_TOBLER/1702,1702,Bern an die Amtleute. Jahrzeiten. Heiden,1528,v/STECK_TOBLER/d/1702.html
+STECK_TOBLER/1723,1723,"Sind die von Schwartzemburg, Guggisperg und Rügisperg von des stoss wegen des …",1528,v/STECK_TOBLER/d/1723.html
+STECK_TOBLER/1728,1728,"Darzů m. h. die burger. Uli Hugi von Turnen ist gichtig worden, das er zů …",1528,v/STECK_TOBLER/d/1728.html
+STECK_TOBLER/1729,1729,Bruder Peter von Thorberg. Abfertigung,1528,v/STECK_TOBLER/d/1729.html
+STECK_TOBLER/1731,1731,Bern an Solothurn. Stiftungen,1528,v/STECK_TOBLER/d/1731.html
+STECK_TOBLER/1732,1732,"Darzů m. h. die LX und ouch die burger. Cüntzly quittanz, das er siner ämptern …",1528,v/STECK_TOBLER/d/1732.html
+STECK_TOBLER/1738,1738,Altar Hans Apothekers,1528,v/STECK_TOBLER/d/1738.html
+STECK_TOBLER/1740,1740,Darzů m. h. die burger,1528,v/STECK_TOBLER/d/1740.html
+STECK_TOBLER/1741,1741,Stadt und Land. Feiertage. Chorgericht,1528,v/STECK_TOBLER/d/1741.html
+STECK_TOBLER/1749,1749,Darzů m. h. die burger. Burgrechtbrieff Zürich und Bern uffrichten uff ir …,1528,v/STECK_TOBLER/d/1749.html
+STECK_TOBLER/1752,1752,Bern an Hasle,1528,v/STECK_TOBLER/d/1752.html
+STECK_TOBLER/1753,1753,An Stadt und Land. Messpfaffen. Bilder. Altäre,1528,v/STECK_TOBLER/d/1753.html
+STECK_TOBLER/1761,1761,"Darzů m. h. die burger. Dero von Balmoss all tag I mass win by Kayser, der …",1528,v/STECK_TOBLER/d/1761.html
+STECK_TOBLER/1767,1767,Bern an Uri. Hasle,1528,v/STECK_TOBLER/d/1767.html
+STECK_TOBLER/1776,1776,Bern an Luzern. Murner,1528,v/STECK_TOBLER/d/1776.html
+STECK_TOBLER/1789,1789,"Klosterfrau Sägesser, Königsfelden, Leibgeding",1528,v/STECK_TOBLER/d/1789.html
+STECK_TOBLER/1790,1790,Bern an Hasle,1528,v/STECK_TOBLER/d/1790.html
+STECK_TOBLER/1827,1827,Bern an Glarus,1528,v/STECK_TOBLER/d/1827.html
+STECK_TOBLER/1829,1829,"Underwalden, der landtamman: «Wo ist der Stein, do die gůther verschriben und …",1528,v/STECK_TOBLER/d/1829.html
+STECK_TOBLER/1849,1849,Bern an die Ungehorsamen zu Hasle,1528,v/STECK_TOBLER/d/1849.html
+STECK_TOBLER/1851,1851,Bern an Zürich,1528,v/STECK_TOBLER/d/1851.html
+STECK_TOBLER/1871,1871,Her Ulrich Wedeli die pfarr zů Wimmis verlichen,1528,v/STECK_TOBLER/d/1871.html
+STECK_TOBLER/1886,1886,Bern an Zürich. Burgrecht mit St. Gallen,1528,v/STECK_TOBLER/d/1886.html
+STECK_TOBLER/1913,1913,"Bern an Zürich, St. Gallen und Mülhausen, christliches Burgrecht",1528,v/STECK_TOBLER/d/1913.html
+STECK_TOBLER/1920,1920,Bern an die Evangelischen in Glarus,1528,v/STECK_TOBLER/d/1920.html
+STECK_TOBLER/1932,1932,Bern an den Landrat der Grafschaft Toggenburg,1528,v/STECK_TOBLER/d/1932.html
+STECK_TOBLER/1945,1945,"Die dry dörfly gan Diesbach geleit, so vor gan Oberwyl gehört z’kilchen",1528,v/STECK_TOBLER/d/1945.html
+STECK_TOBLER/1947,1947,Bern an die Tagsatzung in Baden,1528,v/STECK_TOBLER/d/1947.html
+STECK_TOBLER/1977,1977,"umb die zwey am morgen. Die meineidigen, erlosen puren zů Inderlappen sich …",1528,v/STECK_TOBLER/d/1977.html
+STECK_TOBLER/1980,1980,Bern an die Boten von Stadt und Land zu Interlaken,1528,v/STECK_TOBLER/d/1980.html
+STECK_TOBLER/1993,1993,Bern ins Feld,1528,v/STECK_TOBLER/d/1993.html
+STECK_TOBLER/1999,1999,Bern ins Feld,1528,v/STECK_TOBLER/d/1999.html
+STECK_TOBLER/2002,2002,Darzů m. h. die burger,1528,v/STECK_TOBLER/d/2002.html
+STECK_TOBLER/2003,2003,Bern ins Feld,1528,v/STECK_TOBLER/d/2003.html
+STECK_TOBLER/2014,2014,Die poten von Rotwyl. Die zwytracht irn hern von hertzen leid; nit in argen …,1528,v/STECK_TOBLER/d/2014.html
+STECK_TOBLER/2016,2016,"Hasle, Aufruhr",1528,v/STECK_TOBLER/d/2016.html
+STECK_TOBLER/2022,2022,"Haben m. h. geraten, ein můsshaffen anzerichten in St. Jacobs Spital; soll …",1528,v/STECK_TOBLER/d/2022.html
+STECK_TOBLER/2027,2027,"Den von Hassly. Hinfür m. h. gwalt, ein fenner ze setzen, so ein landtman und …",1528,v/STECK_TOBLER/d/2027.html
+STECK_TOBLER/2029,2029,An Stadt und Land,1528,v/STECK_TOBLER/d/2029.html
+STECK_TOBLER/2043,2043,"Ann die botten zů Inderlappen. Sich eigentlich erkunden, ob Moser sinen sun, so …",1528,v/STECK_TOBLER/d/2043.html
+STECK_TOBLER/2056,2056,Bern an den Vogt zu Interlaken,1528,v/STECK_TOBLER/d/2056.html
+STECK_TOBLER/2063,2063,"Clag und anzug, so min hern von Bern gegen und wider die von Underwalden uf jetz verschinem zinstag nach Lucye anno etc. 28 zů Baden in …",1528,v/STECK_TOBLER/d/2063.html
+STECK_TOBLER/2067,2067,Bern an die Boten zu Baden. Murner,1528,v/STECK_TOBLER/d/2067.html
+STECK_TOBLER/2072,2072,Bern an Stadt und Land. Messe. Amtleute,1528,v/STECK_TOBLER/d/2072.html
+STECK_TOBLER/2092,2092,Die Boten zu Basel an Bern,1529,v/STECK_TOBLER/d/2092.html
+STECK_TOBLER/2095,2095,"Soll man den gůttwilligen und gehorsamen, so sich fromcklich an einer statt …",1529,v/STECK_TOBLER/d/2095.html
+STECK_TOBLER/2098,2098,"Darzů m. h. die burger. Die 4 satzung der ehendlen ist mit dem zůsatz, das ein …",1529,v/STECK_TOBLER/d/2098.html
+STECK_TOBLER/2104,2104,"Darzů m. h. die burger. Söllend hinfür die urtheillen, so umb ehendel am …",1529,v/STECK_TOBLER/d/2104.html
+STECK_TOBLER/2105,2105,Bern an den Propst von Interlaken,1529,v/STECK_TOBLER/d/2105.html
+STECK_TOBLER/2106,2106,Bern an Saanen,1529,v/STECK_TOBLER/d/2106.html
+STECK_TOBLER/2121,2121,Bern an die Boten zu Interlaken,1529,v/STECK_TOBLER/d/2121.html
+STECK_TOBLER/2130,2130,Die Gesandten Berns in Baden an den Rat zu Bern,1529,v/STECK_TOBLER/d/2130.html
+STECK_TOBLER/2131,2131,Bern an die Boten zu Baden. Murner,1529,v/STECK_TOBLER/d/2131.html
+STECK_TOBLER/215,215,"Eidg. Räte zu Bern versammelt, an den Landvogt im Thurgau",1523,v/STECK_TOBLER/d/215.html
+STECK_TOBLER/2169,2169,Bern an die Boten in Luzern. Murner,1529,v/STECK_TOBLER/d/2169.html
+STECK_TOBLER/2176,2176,"Bern an Zürich, Unterwalden betr",1529,v/STECK_TOBLER/d/2176.html
+STECK_TOBLER/2180,2180,"Torberg, Krouchtal, jarzytbůch; Walkringen, pfarrer",1529,v/STECK_TOBLER/d/2180.html
+STECK_TOBLER/2187,2187,Dem vogt von Arwangen. Das er dem kilchhern von Melchnouw IIII müdt korn geben …,1529,v/STECK_TOBLER/d/2187.html
+STECK_TOBLER/2188,2188,Hern Lonbach den kouff des hus Thettlingen belipt. Doch die X müdt dinkel und X …,1529,v/STECK_TOBLER/d/2188.html
+STECK_TOBLER/2190,2190,Ehesatzung,1529,v/STECK_TOBLER/d/2190.html
+STECK_TOBLER/2194,2194,Bern an die Boten zu Baden,1529,v/STECK_TOBLER/d/2194.html
+STECK_TOBLER/2204,2204,Bern an die Boten zu Baden,1529,v/STECK_TOBLER/d/2204.html
+STECK_TOBLER/2219,2219,"Ordnung spils, schwerens, kleider, zůtrinkens etc",1529,v/STECK_TOBLER/d/2219.html
+STECK_TOBLER/222,222,Bern an Paris. Stipendiat Nikl. Frantz,1523,v/STECK_TOBLER/d/222.html
+STECK_TOBLER/2228,2228,Zürich über Berns Frieden mit Unterwalden,1529,v/STECK_TOBLER/d/2228.html
+STECK_TOBLER/2246,2246,"Bern an Solothurn, Tagsatzung in Zürich",1529,v/STECK_TOBLER/d/2246.html
+STECK_TOBLER/2256,2256,Bern an die Amtleute zu Stadt und Land,1529,v/STECK_TOBLER/d/2256.html
+STECK_TOBLER/2257,2257,Bern an das Entlibuch,1529,v/STECK_TOBLER/d/2257.html
+STECK_TOBLER/2266,2266,Bern an Mellingen,1529,v/STECK_TOBLER/d/2266.html
+STECK_TOBLER/2287,2287,Darzů m. h. die burger. Den potten und mittler zů Baden. M. h. ir poten nützit …,1529,v/STECK_TOBLER/d/2287.html
+STECK_TOBLER/2298,2298,"Haben m. h. nüw und alt schultheis, venner Willading und her Bastian von Stein …",1529,v/STECK_TOBLER/d/2298.html
+STECK_TOBLER/2309,2309,Gesandte Berns in Aarau an den Rat,1529,v/STECK_TOBLER/d/2309.html
+STECK_TOBLER/2316,2316,Bern an Zürich,1529,v/STECK_TOBLER/d/2316.html
+STECK_TOBLER/2322,2322,Bern an Luzern,1529,v/STECK_TOBLER/d/2322.html
+STECK_TOBLER/2323,2323,Bern an Willisau und Entlibuch,1529,v/STECK_TOBLER/d/2323.html
+STECK_TOBLER/2336,2336,"Söllen die amptlüt hie in der statt torwart und wechter, so usszogen sind, …",1529,v/STECK_TOBLER/d/2336.html
+STECK_TOBLER/234,234,Bern an die elf Orte. Barfüsser. Neuenburg,1523,v/STECK_TOBLER/d/234.html
+STECK_TOBLER/2377,2377,Bern an die Vermittler,1529,v/STECK_TOBLER/d/2377.html
+STECK_TOBLER/2383,2383,Bern ins Feld,1529,v/STECK_TOBLER/d/2383.html
+STECK_TOBLER/2384,2384,Bern an Zürich,1529,v/STECK_TOBLER/d/2384.html
+STECK_TOBLER/2421,2421,Bern an Luzern,1529,v/STECK_TOBLER/d/2421.html
+STECK_TOBLER/2435,2435,"Instruction: Überzug. Recht, kosten. Früntlicheit abgeslagen. Banditen. …",1529,v/STECK_TOBLER/d/2435.html
+STECK_TOBLER/2445,2445,"Berns Gesandte in Baden an den Rat, wegen des christlichen Burgrechts mit Strassburg",1529,v/STECK_TOBLER/d/2445.html
+STECK_TOBLER/2455,2455,Zürich an Bern. Burgrecht mit den Reichsstädten,1529,v/STECK_TOBLER/d/2455.html
+STECK_TOBLER/2456,2456,Niklaus Manuel an den Rat zu Bern. Murner,1529,v/STECK_TOBLER/d/2456.html
+STECK_TOBLER/2458,2458,Gesandte Berns zu Baden an den Rat,1529,v/STECK_TOBLER/d/2458.html
+STECK_TOBLER/2466,2466,"Söllend hinfür die amptlütt acht uff die haben, so die predicanten ir leer halb …",1529,v/STECK_TOBLER/d/2466.html
+STECK_TOBLER/2467,2467,Bern an die Amtleute,1529,v/STECK_TOBLER/d/2467.html
+STECK_TOBLER/2469,2469,"Zürich an Bern. Herzog Ulrich von Württemberg, christliches Burgrecht",1529,v/STECK_TOBLER/d/2469.html
+STECK_TOBLER/2478,2478,"Baden, Niklaus Manuel an den Rat zu Bern",1529,v/STECK_TOBLER/d/2478.html
+STECK_TOBLER/2482,2482,Bern an seine Boten zu Baden oder Zürich,1529,v/STECK_TOBLER/d/2482.html
+STECK_TOBLER/2485,2485,Unterwalden an Basel,1529,v/STECK_TOBLER/d/2485.html
+STECK_TOBLER/249,249,"Bern, Mandat von Viti und Modesti. (Gegenüber das Basler Mandat.) Bern",1523,v/STECK_TOBLER/d/249.html
+STECK_TOBLER/2496,2496,"Niklaus Manuel, von Baden, an Bern",1529,v/STECK_TOBLER/d/2496.html
+STECK_TOBLER/2498,2498,Basel an Bern,1529,v/STECK_TOBLER/d/2498.html
+STECK_TOBLER/2536,2536,"Bern an Glarus, Schaffhausen, Appenzell, Graubündten. Proviantabschlag",1529,v/STECK_TOBLER/d/2536.html
+STECK_TOBLER/2576,2576,Aarberg. Pfründen zu Armenzwecken verwendet,1529,v/STECK_TOBLER/d/2576.html
+STECK_TOBLER/2594,2594,Bern an die Boten zu Interlaken,1529,v/STECK_TOBLER/d/2594.html
+STECK_TOBLER/2595,2595,An Stadt und Land. Avemarialäuten. Schmähworte,1529,v/STECK_TOBLER/d/2595.html
+STECK_TOBLER/2606,2606,"Hinrichtung Christian Kolbs, Nachrede",1529,v/STECK_TOBLER/d/2606.html
+STECK_TOBLER/2614,2614,Bern an Zürich und Glarus,1529,v/STECK_TOBLER/d/2614.html
+STECK_TOBLER/2623,2623,Warnung aus Turin an Farel,1529,v/STECK_TOBLER/d/2623.html
+STECK_TOBLER/2628,2628,Bern an Luzern. Herbot,1529,v/STECK_TOBLER/d/2628.html
+STECK_TOBLER/2642,2642,Bern an Basel. Burgrecht mit Strassburg,1529,v/STECK_TOBLER/d/2642.html
+STECK_TOBLER/2643,2643,Ein Ungenannter an Bern,1529,v/STECK_TOBLER/d/2643.html
+STECK_TOBLER/2647,2647,"Unterseen, Eingabe an den Rat",1529,v/STECK_TOBLER/d/2647.html
+STECK_TOBLER/2665,2665,Bern an Biel. Rotwyl,1529,v/STECK_TOBLER/d/2665.html
+STECK_TOBLER/2668,2668,"Propst von Wangen, Leibgeding",1529,v/STECK_TOBLER/d/2668.html
+STECK_TOBLER/2669,2669,An Stadt und Land. Englischer Schweiss,1529,v/STECK_TOBLER/d/2669.html
+STECK_TOBLER/2681,2681,Bern an die Boten zu Basel,1529,v/STECK_TOBLER/d/2681.html
+STECK_TOBLER/2688,2688,Bern an Luzern und Schwyz,1529,v/STECK_TOBLER/d/2688.html
+STECK_TOBLER/2689,2689,"Adelboden, Pfr. Roland",1529,v/STECK_TOBLER/d/2689.html
+STECK_TOBLER/2710,2710,Bern an Zůrich,1530,v/STECK_TOBLER/d/2710.html
+STECK_TOBLER/2729,2729,Bern an die Boten zu Baden,1530,v/STECK_TOBLER/d/2729.html
+STECK_TOBLER/2746,2746,Gutachten der Geistlichen über das Zinsennehmen,1530,v/STECK_TOBLER/d/2746.html
+STECK_TOBLER/2747,2747,An Stadt und Land. Zinsordnung,1530,v/STECK_TOBLER/d/2747.html
+STECK_TOBLER/2750,2750,Stadt und Land. Pensionen und Reislaufen,1530,v/STECK_TOBLER/d/2750.html
+STECK_TOBLER/2754,2754,Bern an die Boten zu Baden,1530,v/STECK_TOBLER/d/2754.html
+STECK_TOBLER/2768,2768,Bestätigung der Reformationsmandate,1530,v/STECK_TOBLER/d/2768.html
+STECK_TOBLER/2789,2789,Bern an die Boten im Hasle. Hans im Sand,1530,v/STECK_TOBLER/d/2789.html
+STECK_TOBLER/2790,2790,Uff anbringen dero von Fryburg gegen Pharello und Guggisperg und verhör ir …,1530,v/STECK_TOBLER/d/2790.html
+STECK_TOBLER/2794,2794,Bern an alle Amtleute. Bettler,1530,v/STECK_TOBLER/d/2794.html
+STECK_TOBLER/2822,2822,Priorat Rüggisberg. Hettiswyl,1530,v/STECK_TOBLER/d/2822.html
+STECK_TOBLER/2826,2826,Bern an die Klostervögte. Bettler,1530,v/STECK_TOBLER/d/2826.html
+STECK_TOBLER/2829,2829,Bern an die nachbezeichneten Amtleute. Totenläuten,1530,v/STECK_TOBLER/d/2829.html
+STECK_TOBLER/2834,2834,Grosser Spital,1530,v/STECK_TOBLER/d/2834.html
+STECK_TOBLER/2856,2856,Bern an die fünf Orte,1530,v/STECK_TOBLER/d/2856.html
+STECK_TOBLER/2857,2857,"Bern an Zürich, Basel, St. Gallen, Mülhausen, Biel",1530,v/STECK_TOBLER/d/2857.html
+STECK_TOBLER/2858,2858,Stadt und Land. Spiel,1530,v/STECK_TOBLER/d/2858.html
+STECK_TOBLER/2866,2866,Bern an Zürich. Thurgau,1530,v/STECK_TOBLER/d/2866.html
+STECK_TOBLER/2883,2883,Bern an Luzern und Unterwalden,1530,v/STECK_TOBLER/d/2883.html
+STECK_TOBLER/2888,2888,"Bern an Solothurn, Hebold",1530,v/STECK_TOBLER/d/2888.html
+STECK_TOBLER/2890,2890,Bern an Zürich,1530,v/STECK_TOBLER/d/2890.html
+STECK_TOBLER/2909,2909,"Königsfelden, Klosterfrauen",1530,v/STECK_TOBLER/d/2909.html
+STECK_TOBLER/2912,2912,Bern an Zürich. Schönbrunner,1530,v/STECK_TOBLER/d/2912.html
+STECK_TOBLER/2928,2928,"Ordnung der dechan in uns. gn. h. stetten, landen und gebieten",1530,v/STECK_TOBLER/d/2928.html
+STECK_TOBLER/2932,2932,Bern an Zürich. St. Gallen betr,1531,v/STECK_TOBLER/d/2932.html
+STECK_TOBLER/2935,2935,Bern an Zürich. Thurgau betr,1531,v/STECK_TOBLER/d/2935.html
+STECK_TOBLER/2939,2939,Bern an die Boten zu Baden,1531,v/STECK_TOBLER/d/2939.html
+STECK_TOBLER/2958,2958,Bern an Zürich,1531,v/STECK_TOBLER/d/2958.html
+STECK_TOBLER/2965,2965,"Bern an Strassburg. Schmalkaldisches Bündnis, Bucer’sche Concordie",1531,v/STECK_TOBLER/d/2965.html
+STECK_TOBLER/2972,2972,Bern an die Nachbezeichneten,1531,v/STECK_TOBLER/d/2972.html
+STECK_TOBLER/2975,2975,Stadt und Land. Mandat,1531,v/STECK_TOBLER/d/2975.html
+STECK_TOBLER/2994,2994,"Reinhart von Wattenwyl, Schultheiss zu Thun, an Bern",1531,v/STECK_TOBLER/d/2994.html
+STECK_TOBLER/2998,2998,Bern an die Boten nach Zürich,1531,v/STECK_TOBLER/d/2998.html
+STECK_TOBLER/2999,2999,Bern an Luzern. Entlebuch,1531,v/STECK_TOBLER/d/2999.html
+STECK_TOBLER/3004,3004,Bern an das Entlebuch,1531,v/STECK_TOBLER/d/3004.html
+STECK_TOBLER/3014,3014,"Stadt und Land; V Orte, Proviantabschlag",1531,v/STECK_TOBLER/d/3014.html
+STECK_TOBLER/3056,3056,Kaplaneien,1531,v/STECK_TOBLER/d/3056.html
+STECK_TOBLER/3058,3058,"Stadt und Land, Wiedertäufer",1531,v/STECK_TOBLER/d/3058.html
+STECK_TOBLER/3083,3083,Bern an die Boten zu Aarau,1531,v/STECK_TOBLER/d/3083.html
+STECK_TOBLER/3123,3123,Verzeichnis der bei Kappel Umgekommenen,1531,v/STECK_TOBLER/d/3123.html
+STECK_TOBLER/3133,3133,Entlibuch an das Emmental,1531,v/STECK_TOBLER/d/3133.html
+STECK_TOBLER/3264,3264,Kloster Rüegsau,1531,v/STECK_TOBLER/d/3264.html
+STECK_TOBLER/3274,3274,— Doctorem Capitonem von Strassburg pitten hie ze blyben biss uff den sinodum. …,1531,v/STECK_TOBLER/d/3274.html
+STECK_TOBLER/344,344,"Satzungen, die Missbräuche bei Begräbnissen und Hochzeiten etc. betr",1524,v/STECK_TOBLER/d/344.html
+STECK_TOBLER/382,382,"Stadt und Land, von der Luterschen Sache",1524,v/STECK_TOBLER/d/382.html
+STECK_TOBLER/383,383,Die fünf Orte an Bern,1524,v/STECK_TOBLER/d/383.html
+STECK_TOBLER/384,384,Antworten der Gemeinden (auf Nr. 382),1524,v/STECK_TOBLER/d/384.html
+STECK_TOBLER/386,386,Bern an den Provinzial des Predigerordens,1524,v/STECK_TOBLER/d/386.html
+STECK_TOBLER/398,398,Stadt und Land,1524,v/STECK_TOBLER/d/398.html
+STECK_TOBLER/426,426,Kloster Königsfelden,1524,v/STECK_TOBLER/d/426.html
+STECK_TOBLER/427,427,Königsfelden. Quittung,1524,v/STECK_TOBLER/d/427.html
+STECK_TOBLER/441,441,Die fünf Orte an Bern,1524,v/STECK_TOBLER/d/441.html
+STECK_TOBLER/447,447,Bern an Luzern,1524,v/STECK_TOBLER/d/447.html
+STECK_TOBLER/455,455,Bernische Gesandte von der Tagsatzung in Frauenfeld an Bern. Ittingerhandel,1524,v/STECK_TOBLER/d/455.html
+STECK_TOBLER/476,476,"Die Tagsatzung in Bern an Biel, wegen der Priester",1524,v/STECK_TOBLER/d/476.html
+STECK_TOBLER/477,477,"Tagsatzung in Bern an Papst Clemens VII, Bisthum Sitten",1524,v/STECK_TOBLER/d/477.html
+STECK_TOBLER/498,498,"Haben m. h. geraten, den beiden predicanten zů den Barfůssen und Predigern …",1524,v/STECK_TOBLER/d/498.html
+STECK_TOBLER/499,499,Prediger und Barfüsser,1524,v/STECK_TOBLER/d/499.html
+STECK_TOBLER/510,510,Stadt und Land. Evangelium,1524,v/STECK_TOBLER/d/510.html
+STECK_TOBLER/523,523,Bern an das Regiment zů Ensisheim. Königsfelden,1524,v/STECK_TOBLER/d/523.html
+STECK_TOBLER/577,577,Bern an die Amtleute. Böspfennig der Priesterschaft,1525,v/STECK_TOBLER/d/577.html
+STECK_TOBLER/609,609,"Tripolet, der vogt von Etscherlon, hatt angebracht, das ein chorherr von Losan …",1525,v/STECK_TOBLER/d/609.html
+STECK_TOBLER/610,610,Stadt und Land. Reformationsartikel,1525,v/STECK_TOBLER/d/610.html
+STECK_TOBLER/615,615,Bern an Stadt und Land. Ehehändel,1525,v/STECK_TOBLER/d/615.html
+STECK_TOBLER/628,628,Eingabe der Landpriesterschaft,1525,v/STECK_TOBLER/d/628.html
+STECK_TOBLER/631,631,Ueber die Beschwerdeartikel der bernischen Bauern und der Priester,1525,v/STECK_TOBLER/d/631.html
+STECK_TOBLER/633,633,Bern an die Gemeinden. Bauernkrieg,1525,v/STECK_TOBLER/d/633.html
+STECK_TOBLER/743,743,Bern an Stadt und Land. Antwort auf die Artikel der Beschwerden (zunächst an Thun),1525,v/STECK_TOBLER/d/743.html
+STECK_TOBLER/785,785,Zůrich an Bern,1525,v/STECK_TOBLER/d/785.html
+STECK_TOBLER/889,889,Disputation zu Baden,1526,v/STECK_TOBLER/d/889.html
+STECK_TOBLER/892,892,Stadt und land,1526,v/STECK_TOBLER/d/892.html
+STECK_TOBLER/910,910,v. Mülinen. Baden,1526,v/STECK_TOBLER/d/910.html
 Sargans_mit_Links/1,1,"Rechte des Meiers von Ragaz an Weinbergen, Weiden, Höfen, Leuten u. a. in Mels und Ragaz. Auf der Alp Lasa muss der Meier einen Hund halten,",1220,v/Sargans_mit_Links/d/1.html
 Sargans_mit_Links/1-2,1,"1553 Juni 20. Baden: Wegen den obigen Bestimmungen zum Erbrecht entsteht ein Konflikt zwischen den Gemeinden Sargans, Mels, Flums und Wartau",1553,v/Sargans_mit_Links/d/1-2.html
 Sargans_mit_Links/10,10,Leibeigenschaft,1322,v/Sargans_mit_Links/d/10.html

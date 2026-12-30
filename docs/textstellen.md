@@ -3,7 +3,7 @@
 Stand 18.12.2026. Code: `vv/textlinks.py`, Ausgabe: `links/document_edges.csv`, Issue
 [#3](https://github.com/thodel/vernetzte-vormoderne/issues/3).
 
-Verglichen werden die Quellentexte aller Dokumente untereinander: 92 137 Texte aus zehn Quellen, seit 18.12.2026 mit den sechs gemeinfreien Bänden der QSG, Neue Folge, seit 28.12.2026 mit den Zürcher Stillstandsprotokollen. Die Paare sind
+Verglichen werden die Quellentexte aller Dokumente untereinander: 92 137 Texte aus zehn Quellen, seit 18.12.2026 mit den sechs gemeinfreien Bänden der QSG, Neue Folge, seit 28.12.2026 mit den Zürcher Stillstandsprotokollen, seit 30.12.2026 mit Steck/Tobler (nun 95 410 Texte, 16 613 Paare, davon 304 mit Steck/Tobler; die Zahlen weiter unten sind älter). Die Paare sind
 **maschinell gefunden**. Gelesen wurden nur Stichproben.
 
 ## Verfahren

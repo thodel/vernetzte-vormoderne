@@ -21,7 +21,7 @@ LINKS = ROOT / "links"               # edges and the joint index (in git)
 SITE = ROOT / "site"
 
 UA = "vernetzte-vormoderne/0.1 (research project, DH Bern; cached, gentle)"
-SOURCES = ("ssrq", "kf", "sg", "thun", "bullinger", "turm", "qsg", "ehe", "still", "scha", "wett")
+SOURCES = ("ssrq", "kf", "sg", "thun", "bullinger", "turm", "qsg", "smr", "ehe", "still", "scha", "wett")
 # ea and qw deliver documents only, their registers come later; ehe is a list of marriages, not of documents; scha delivers
 # its register only, its entries come with the next computation of the document map; so does wett
 DOC_SOURCES = (*(s for s in SOURCES if s not in ("ehe", "scha", "wett")), "ea", "qw")

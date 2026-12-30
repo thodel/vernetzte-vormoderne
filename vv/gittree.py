@@ -60,10 +60,12 @@ def tree(source: str) -> dict[str, str]:
             _git(repo, "config", "remote.origin.partialclonefilter", "blob:none")
             _git(repo, "fetch", "-q", "--depth", "1", "--filter=blob:none", "origin", s["commit"], lazy=True)
     out = {}
-    roots = sorted({p.split("*")[0].rsplit("/", 1)[0] if "*" in p else p for p in s["paths"]})
+    base = f"{s['root']}/" if s.get("root") else ""  # a site in a folder of the repository: its paths count from there
+    roots = sorted({base + (p.split("*")[0].rsplit("/", 1)[0] if "*" in p else p) for p in s["paths"]})
     for line in _git(repo, "ls-tree", "-r", "-z", s["commit"], "--", *roots).decode().split("\0"):
         if line:
             meta, path = line.split("\t", 1)
+            path = path.removeprefix(base)
             if any(fnmatch.fnmatchcase(path, p) for p in s["paths"]):
                 out[path] = meta.split()[2]
     return out

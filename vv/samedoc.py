@@ -17,7 +17,9 @@ piece lies only in the Quellenwerk, the SSRQ and Königsfelden (vv.signatures).
 
   python -m vv.signatures     # first: -> data/cache/signatures.json
 
-  python -m vv.samedoc        # -> links/same_documents.csv (ids and figures only)"""
+  python -m vv.samedoc        # -> links/same_documents.csv (ids and figures only)
+  python -m vv.samedoc --add smr:                  # keep the list, add the certain pairs of new documents: needs no
+                                                   # vectors, so `tag` and `inhalt` wait for the next full run"""
 from __future__ import annotations
 
 import argparse
@@ -142,11 +144,37 @@ def pairs() -> list[dict]:
     return out
 
 
+def certain(prefix: str) -> list[dict]:
+    """The pairs of documents whose id begins with `prefix` that are «sicher» without any vectors."""
+    info = {d["id"]: d for d in documents()}
+    editors = {p for p, same in explicit(set(info)).items() if same}
+    wortlaut = {tuple(sorted((r["a"], r["b"]))) for r in csv.DictReader((LINKS / "document_edges.csv").open())
+                if r["grade"] == "wortlaut"}
+    signature = shared_signature(set(info))
+    out = []
+    for p in sorted(editors | wortlaut | signature):
+        a, b = p
+        if not (a.startswith(prefix) or b.startswith(prefix)) or info[a]["source"] == info[b]["source"]:
+            continue
+        found = evidence(info[a], info[b], editors=p in editors, wortlaut=p in wortlaut, cos=None, mutual=False,
+                         signature=p in signature)
+        if grade(found) == "sicher":
+            out.append({"a": a, "b": b, "stufe": "sicher", "belege": " ".join(found), "tage": days(info[a], info[b]),
+                        "cos": ""})
+    return out
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--out", default=str(LINKS / "same_documents.csv"))
+    ap.add_argument("--add", metavar="PREFIX", help="only add the certain pairs of the documents with this prefix")
     args = ap.parse_args()
-    rows = pairs()
+    if args.add:
+        with (LINKS / "same_documents.csv").open() as fh:
+            kept = [r for r in csv.DictReader(fh) if not (r["a"].startswith(args.add) or r["b"].startswith(args.add))]
+        rows = sorted(kept + certain(args.add), key=lambda r: (r["a"], r["b"]))
+    else:
+        rows = pairs()
     with open(args.out, "w", newline="") as fh:
         w = csv.DictWriter(fh, FIELDS, lineterminator="\n")
         w.writeheader()

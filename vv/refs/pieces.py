@@ -21,7 +21,7 @@ from ..common import ROOT
 
 CONFIG = tomllib.loads((ROOT / "config" / "verweise.toml").read_text())
 REPOS = Path(os.environ.get("VV_REPOS", Path.home() / "Repos"))
-EDITIONS = ("ssrq", "qw", "ea", "qsg")
+EDITIONS = ("ssrq", "qw", "ea", "qsg", "smr")
 ROMAN = {
     "I": 1,
     "II": 2,
@@ -47,7 +47,7 @@ def checkout(ed: str) -> Path:
     ).stdout.strip()
     if head != cfg["commit"]:
         raise SystemExit(f"{path}: steht auf {head[:10]}, config/verweise.toml verlangt {cfg['commit'][:10]}")
-    return path
+    return path / cfg.get("root", "")
 
 
 def year(text: str | int | None) -> int | None:
@@ -158,7 +158,7 @@ def load(ed: str) -> Edition:
         for r in json.loads((e.root / "s/documents.json").read_text()):
             slug = r[0][len(r[1]) + 1 :]
             _add(e, Piece(r[1], slug, str(r[3]), r[6], r[4] or None, f"v/{r[1]}/d/{slug}.html"))
-    elif ed == "qsg":
+    elif ed in ("qsg", "smr"):
         vols = json.loads((e.root / "s/pages.json").read_text())["vols"]
         for r in json.loads((e.root / "s/stuecke.json").read_text()):
             vol = vols[r[0]]

@@ -40,7 +40,6 @@ anshelm	Anshelm	chronik	Valerius Anshelm, Berner Chronik			A(?:nshelm|NSHELM),? 
 baschron	Basler Chroniken	chronik	Basler Chroniken	https://archive.org/search?query=title%3A%28basler+chroniken%29		Bas(?:ler|l?\.) ?Chron(?:iken|\.)(?=,? ?(?:Bd\. ?)?[IVX\d])	
 strickler	Strickler	edition	J. Strickler, Actensammlung zur Schweizerischen Reformationsgeschichte			Strickler,? ?(?:A(?:c|k)t\w*\.?[^;]{0,50}?)?(?=,? ?(?:[IV]+|Nr|\d))	
 egli	Egli, Actens.	edition	E. Egli, Actensammlung zur Geschichte der Zürcher Reformation			Egli,? ?A(?:c|k)t\w*\.?	
-stecktob	Steck/Tobler	edition	R. Steck, G. Tobler, Aktensammlung zur Geschichte der Berner Reformation			S(?:teck|TECK) ?(?:und|u\.|[–/-]) ?T(?:obler|OBLER)(?:,? ?Akt\w*\.?(?: ?z\w*\.? Ge[^;\d]{0,40}?)?(?=,? ?(?:S\.|Nr|\d)))?	
 blumer	Blumer, Urk.	edition	J. J. Blumer, Urkundensammlung zur Geschichte des Kantons Glarus			Blumer,? ?(?:Urk\w*\.?(?: ?-?[Ss]amml\w*\.?)?(?: Glarus)?|(?=I+ ?,? ?Nr))	
 segesser	Segesser	literatur	A. Ph. Segesser, Rechtsgeschichte der Stadt und Republik Luzern	https://archive.org/details/bub_gb_bx0sAAAAYAAJ		Segesser,? ?(?:(?:Rechtsg\w*\.?|RG(?: LU)?)(?: von Luzern)?|(?=[IV]+[ ,]*\d))	
 oechsli	Oechsli, Anfänge	literatur	W. Oechsli, Die Anfänge der Schweizerischen Eidgenossenschaft			O(?:ech[sſ]li|ECHSLI)(?:,? ?Anf\w*\.?)?(?=,? ?(?:S\.|Reg|Nr|\d|\*))|Oe\.(?= ?\d)	

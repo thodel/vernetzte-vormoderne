@@ -131,5 +131,6 @@ Königsfelden und in der SSRQ Aargau.
 ```bash
 python -m vv.signatures     # zuerst: Signaturen je Stück -> data/cache/signatures.json (nicht im Repo)
 python -m vv.samedoc        # -> links/same_documents.csv (auch `make samedoc`); braucht vv.embed inhalt und vv.docmap layout/place
+python -m vv.samedoc --add smr:   # nur die sicheren Paare neuer Dokumente, ohne Vektoren
 python -m vv.docmap site    # danach: Stufen und neue Linien auf die Karte
 ```

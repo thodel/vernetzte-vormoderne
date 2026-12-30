@@ -64,6 +64,7 @@ Rückvermerke. Im Quellenwerk stehen die Worte der Bearbeiter kursiv; sie zähle
 | Quellenwerk | 5 060 | 4 862 | Einleitungen, Übersetzungen, Verzeichnisse |
 | St. Galler Missiven | 4 089 | 4 049 | |
 | Thuner Missiven | 2 549 | 2 545 | |
+| Steck/Tobler (`smr`), Berner Reformation 1521–1532 | 3 283 | 3 273 | Register |
 | QSG, Neue Folge (Bd. I/1–2, II/1–2, III/5–6) | 2 154 | 1 840 | Register; Abt. IV (Bibliographie) |
 | Königsfelden | 1 557 | 1 527 | |
 | Zürcher Stillstandsprotokolle | 921 | 921 | – (ein Dokument ist ein Jahresprotokoll einer Gemeinde) |
@@ -97,6 +98,7 @@ Rückvermerke. Im Quellenwerk stehen die Worte der Bearbeiter kursiv; sie zähle
 | Schuldenbuch Scharnachtal | Commit | `data/register.json` (automatisch, ohne Gruppen) | ja; Koordinaten nur, wo die Bestimmung sicher ist | nur «sicher» als Id; Rest `cands` |
 | Diplomatarium Wettingense | Commit | `data/register.json` (automatisch) | ja; Koordinaten swisstopo, nur Schweiz | keine; Kanten nur mit Jahr auf beiden Seiten (`charter_pair`) |
 | EA, Quellenwerk | Commit | vorerst nur Dokumente | – | – |
+| Steck/Tobler (`smr`) | Commit | `docs/g/register.json` von swiss-early-modern-reread, gebaut wie die Seite der QSG | ja | wie QSG |
 | QSG, Alte Folge | Commit | `g/register.json` der Seite (ohne Verweise, Familien, Bd. 11, 12, 19) | ja, Koordinaten der verknüpften Orte | automatisch verknüpft: nur «sicher» als Id (HLS, GND, Wikidata, `per…` über Königsfelden); Rest `cands` |
 
 Die Rohdaten (`data/raw/`) sind nicht im Repo; `make fetch` lädt sie am gepinnten Stand.
