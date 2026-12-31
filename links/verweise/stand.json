@@ -1,11 +1,11 @@
 {
- "erzeugt": "2026-12-30",
+ "erzeugt": "2026-12-31",
  "editionen": {
   "ssrq": "5a22aeaf30722d9f44344d6833bf3ed701855d6b",
   "qw": "f79af0cec1b186f52c8f88d6069487e531aaaab6",
   "ea": "d246bcd455f1cbd3a16b1f08a1be7665ada42419",
   "qsg": "1c479ec3b25bb1fb786b4281f34d489929e09682",
-  "smr": "0ba726fd245f87a87d1296f1288101131dd15fad"
+  "smr": "8a4b4e5364f7f28a995ebfe47cc52b95e6e20d63"
  },
  "auswertungen": {
   "ea_intern": {
@@ -34,7 +34,7 @@
   }
  },
  "verworfen": {
-  "doppelt": 8455,
+  "doppelt": 8511,
   "SSRQ → EA: aus der Auswertung von ea_print übernommen": 830,
   "e-periodica → EA: ohne Band": 512,
   "auf den eigenen Band": 396,
@@ -47,7 +47,7 @@
   "ssrq: Link des Projekts ohne Ziel": 17,
   "ssrq → qw: Ziel nicht gefunden": 2
  },
- "verweise": 109812,
+ "verweise": 111006,
  "nach_paar": {
   "ea → ea": 31572,
   "ea → qw": 2,
@@ -56,7 +56,8 @@
   "ea → zeitschrift": 494,
   "qsg → ea": 1874,
   "qsg → qsg": 2806,
-  "qsg → werk": 5399,
+  "qsg → smr": 601,
+  "qsg → werk": 4839,
   "qsg → zeitschrift": 2046,
   "qw → ea": 371,
   "qw → qsg": 532,
@@ -64,28 +65,28 @@
   "qw → ssrq": 30,
   "qw → werk": 9407,
   "qw → zeitschrift": 2995,
-  "smr → ea": 89,
-  "smr → smr": 4,
-  "smr → werk": 24,
-  "smr → zeitschrift": 2,
+  "smr → ea": 1156,
+  "smr → smr": 16,
+  "smr → werk": 40,
+  "smr → zeitschrift": 11,
   "ssrq → ea": 5973,
   "ssrq → qsg": 86,
   "ssrq → qw": 489,
-  "ssrq → smr": 186,
+  "ssrq → smr": 607,
   "ssrq → ssrq": 12424,
-  "ssrq → werk": 8578,
+  "ssrq → werk": 8206,
   "ssrq → zeitschrift": 2158,
   "zeitschrift → ea": 10820
  },
  "nach_stufe": {
-  "stueck": 68143,
-  "stelle": 31453,
-  "seite": 8089,
-  "band": 2127
+  "stueck": 68400,
+  "stelle": 30546,
+  "seite": 9930,
+  "band": 2130
  },
  "nach_art": {
-  "verweis": 61888,
-  "druck": 10030,
+  "verweis": 63036,
+  "druck": 10076,
   "regest": 6189,
   "literatur": 117,
   "abschied": 10585,
@@ -93,7 +94,7 @@
   "gleicher Text": 16
  },
  "nach_herkunft": {
-  "projekt": 61882,
-  "muster": 47930
+  "projekt": 62949,
+  "muster": 48057
  }
 }

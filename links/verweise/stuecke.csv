@@ -1551,6 +1551,7 @@ AG_I_4/32-2,32,"Handwerksordnung der Leineweber von Zürich, Baden, Arau, Bremga
 AG_I_4/33,33,"Kaiser Sigmund bestätigt die Rechte und Freiheiten der Stadt Bremgarten, insbesondere das Recht zum Holzschlag für die Brücke in den Wäldern",1434,v/AG_I_4/d/33.html
 AG_I_4/34,34,Kaiser Sigmund verleiht Bremgarten den Blutbann.,1434,v/AG_I_4/d/34.html
 AG_I_4/38,38,König Friedrich bestätigt die Rechte und Freiheiten der Stadt Bremgarten.,1442,v/AG_I_4/d/38.html
+AG_I_4/38-2,38,"Bern gestattet der Stadt Lenzburg, den Zipfel abzutun, den sie seit der Schlacht bei Sempach am Banner führen mußte.",1487,v/AG_I_4/d/38-2.html
 AG_I_4/39,39,Liegenschaften von Bremgartner Bürgern im Freiamt zahlen kein Reis- noch Schatzgeld.,1448,v/AG_I_4/d/39.html
 AG_I_4/39-2,39,Die Stadt Lenzburg erhält erhöhte Strafbefugnis.,1496,v/AG_I_4/d/39-2.html
 AG_I_4/4,4,Verzicht auf ein Leibgedinge.,1279,v/AG_I_4/d/4.html
@@ -1978,6 +1979,716 @@ AG_I_7/96,96,Rheinfelder Richtung.,1443,v/AG_I_7/d/96.html
 AG_I_7/97,97,Bestätigungsbrief König Friedrichs.,1444,v/AG_I_7/d/97.html
 AG_I_7/98,98,"Rheinfelden erklärt, unter best. Bedingungen wieder zu der Herrschaft Österreich kehren zu wollen.",1444,v/AG_I_7/d/98.html
 AG_I_7/Konig_Sigmund_bestatigt_die_Rechte_der,o. Nr.,"König Sigmund bestätigt die Rechte der Städte Schaffhausen, Rheinefelden, Neuenburg und Breisach.",1413,v/AG_I_7/d/Konig_Sigmund_bestatigt_die_Rechte_der.html
+ANSHELM_1/101,101,Wie die Venedische botschaft von Eidgnossen abgevertiget,1479,v/ANSHELM_1/d/101.html
+ANSHELM_1/102,102,Des Franzesischen kuͤngs und der Eidgnossen vertrag um Burgun,1479,v/ANSHELM_1/d/102.html
+ANSHELM_1/103,103,"Von drien botschaften, so diss jars ein lobliche stat Bern gon Rom hat verrichtet",1479,v/ANSHELM_1/d/103.html
+ANSHELM_1/106,106,Einer loblichen stat Bern notwendig insehen wider reisgloͤuf und fuͤrkouf,1479,v/ANSHELM_1/d/106.html
+ANSHELM_1/108,108,"Dass der Franzesisch kuͤng bin Eidgnossen des Meilaͤndischen kriegs berichtung, sines punds bestätung, und den ersten verordneten zůzug …",1480,v/ANSHELM_1/d/108.html
+ANSHELM_1/111,111,Werbung erzherzog Maximilians von Oesterrich und Burgun an gmein Eidgnossen um frid und vereinung,1480,v/ANSHELM_1/d/111.html
+ANSHELM_1/112,112,Gmeiner Eidgnossen wise antwort uf obgemelte werbung,1480,v/ANSHELM_1/d/112.html
+ANSHELM_1/113,113,"Von gmeinen Eidgnossen verordnete boten, frid zwischen dem kuͤng von Frankrich und herzog Maximilian zů machen",1480,v/ANSHELM_1/d/113.html
+ANSHELM_1/116,116,"Von vil und grossen spaͤnen, uf eine fromme Eidgnoschaft vertruwt zů vertragen",1480,v/ANSHELM_1/d/116.html
+ANSHELM_1/117,117,"Gross spaͤn, einer frommen stat Bern zů berichten angelegen: von Costenz, Saffoy, Losan, Wallis und iretwegen",1480,v/ANSHELM_1/d/117.html
+ANSHELM_1/129,129,"Manung vom Roͤmschen rich an gmein Eidgnossen, boten und kriegsknecht widern Tuͤrken zů geben",1481,v/ANSHELM_1/d/129.html
+ANSHELM_1/130,130,"Werbung des Roͤmschen keisers und herzog Sigmunds von Oesterrich an gmein Eidgnossen, ein botschaft im ze schicken",1481,v/ANSHELM_1/d/130.html
+ANSHELM_1/132,132,"Gmeiner Eidgnossen antwurt und ursach, zům keiser kein botschaft ze schicken",1481,v/ANSHELM_1/d/132.html
+ANSHELM_1/135,135,Handlung der Eidgnossen uf des kuͤngs werbung,1481,v/ANSHELM_1/d/135.html
+ANSHELM_1/136,136,"Von des Tuͤrkischen keiser Mahmets tod, ouch gmeinen Eidgnossen verkuͤnt",1481,v/ANSHELM_1/d/136.html
+ANSHELM_1/139,139,"Dass gmein Eidgnossen die von Rotwil und Wirtenberg vertragen, die grafen Eberharten in puͤndnuͤss genommen und graf Heinrichen in ungunst …",1481,v/ANSHELM_1/d/139.html
+ANSHELM_1/141,141,"Warum und wie die fuͤnf staͤt ein burgrecht gemacht, den drien laͤndren widrig, Luceren in recht vassten, da zů Stans durch brůder Clausen …",1481,v/ANSHELM_1/d/141.html
+ANSHELM_1/142,142,"Lut der nuͤwen verkomnuͤss, von den acht orten zů Stans beschlossen",1481,v/ANSHELM_1/d/142.html
+ANSHELM_1/143,143,Dass die ewig puͤndnuss zwischen den acht orten und den staͤten Solaturn und Friburg gemacht und hiemit der staͤten burgrecht abgetan ward,1481,v/ANSHELM_1/d/143.html
+ANSHELM_1/144,144,Gmeiner Eidgnossen cristliche abratung in d'krieg zů loufen; schamliche kleider und boͤss schwuͤer in aller Eidgnoschaft abzůstellen,1481,v/ANSHELM_1/d/144.html
+ANSHELM_1/165,165,Wie und warum die Venedier und Basler ins babsts ban kommen und vor gmeinen Eidgnossen verklagt sind worden,1482,v/ANSHELM_1/d/165.html
+ANSHELM_1/166,166,Dri spaͤn deren von Basel eins jars erhaben,1482,v/ANSHELM_1/d/166.html
+ANSHELM_1/175,175,"Von vertrag und abstellung der ansprecheren in der Eidgnoschaft wider den herzogen von Meyland, mit erluͤtrung der buͤnden",1482,v/ANSHELM_1/d/175.html
+ANSHELM_1/18,18,Wie und wen das kuͤngrich Burgun abgangen und ans Roͤmsch rich kommen ist,1032,v/ANSHELM_1/d/18.html
+ANSHELM_1/185,185,"Dass ein stat Bern in nammen der fuͤnf staͤten iren ratsboten in Frankrich sante, ire schulden und pensionen zů fergen und durch …",1482,v/ANSHELM_1/d/185.html
+ANSHELM_1/188,188,"Von einem grossen span, so sich zwischen den zweien staͤten Zyrich und Strasburg von eins ketzerischen riters wegen erhept hat",1482,v/ANSHELM_1/d/188.html
+ANSHELM_1/189,189,Der berichtsbrief,1482,v/ANSHELM_1/d/189.html
+ANSHELM_1/192,192,"Von eim span zwischen denen von Zug und dem von Stauffen erhept, durch den herzogen von Oesterrich mit gelt abtragen",1482,v/ANSHELM_1/d/192.html
+ANSHELM_1/193,193,Die grafschaft Salgans von den 7 orten erkouft,1482,v/ANSHELM_1/d/193.html
+ANSHELM_1/194,194,Die grafschaft Mosax verkauft,1482,v/ANSHELM_1/d/194.html
+ANSHELM_1/20,20,"Beherschung und zertrennung des nideren Burguns, und doch alles von Roͤmschen keisern lehen beliben",1048,v/ANSHELM_1/d/20.html
+ANSHELM_1/207,207,"Geboten, die landstrassen zů besseren, und die wirt zů liferen",1482,v/ANSHELM_1/d/207.html
+ANSHELM_1/214,214,"Als ein stat Bern hat beschlossen, die nuͤw verkomnuͤss mit den puͤnden zů schwoͤren, haben's die fuͤnf waldstaͤt do abgeschlagen",1482,v/ANSHELM_1/d/214.html
+ANSHELM_1/218,218,"Von gmeinen Eidgnossen ein botschaft zům nuͤwen kuͤng angesehen, und von im ein herliche botschaft empfangen",1483,v/ANSHELM_1/d/218.html
+ANSHELM_1/219,219,"Vertrag herzog Sigmunds und gmeiner Eidgnossen, von offnung wegen der fier stäten, und ir vereinung abton",1483,v/ANSHELM_1/d/219.html
+ANSHELM_1/220,220,"Stillung eines andren spans zwischen dem grafen von Moͤtsch und gmeinen Eidgnossen, von wegen schantlicher verluͤmbdung und tat",1483,v/ANSHELM_1/d/220.html
+ANSHELM_1/221,221,Bericht des spans der 7 orten und Costentz von des Turgoͤws wegen,1483,v/ANSHELM_1/d/221.html
+ANSHELM_1/222,222,Vereinung mit dem bischof von Costentz gemacht,1483,v/ANSHELM_1/d/222.html
+ANSHELM_1/223,223,"Dass Fryburg und Solaturn allein in sachen, si berierend, zů tagen bschriben und sitzen sond",1483,v/ANSHELM_1/d/223.html
+ANSHELM_1/224,224,Fryburg von Eidgnossen ums gwunnen land in recht zogen,1483,v/ANSHELM_1/d/224.html
+ANSHELM_1/225,225,"Teilung des heiltůms, zů Granson gewunnen",1483,v/ANSHELM_1/d/225.html
+ANSHELM_1/226,226,Armůt und richtům deren von Muͤlhusen,1483,v/ANSHELM_1/d/226.html
+ANSHELM_1/241,241,"Vom babst Innocentio, des nammens dem VIII",1484,v/ANSHELM_1/d/241.html
+ANSHELM_1/245,245,"Botschaft gmeiner Eidgnossen zům nuͤwen kuͤng von Frankrich, wol gehalten",1484,v/ANSHELM_1/d/245.html
+ANSHELM_1/246,246,"Handlung gmeiner Eidgnossen mit den Franzosen, von der vereinung, schulden und ansprachen wegen",1484,v/ANSHELM_1/d/246.html
+ANSHELM_1/247,247,Von misswesen der kriegsknechten und von gůter ordnung der stat Bern und andren Eidgnossen wider si gemacht,1484,v/ANSHELM_1/d/247.html
+ANSHELM_1/249,249,Lut der ordnung und sachen der Frankricherknechten und miessiggänger halb in der Eidgnoschaft,1484,v/ANSHELM_1/d/249.html
+ANSHELM_1/251,251,"Anstal des eids, so die vier staͤt am Rin gmeinen Eidgnossen tůn soltend",1484,v/ANSHELM_1/d/251.html
+ANSHELM_1/252,252,Vereinung mit dem bischof von Basel und mit dem grafen von Wirttemberg,1484,v/ANSHELM_1/d/252.html
+ANSHELM_1/253,253,"Vertrag zwischen acht orten und zweien, Bern und Friburg, von wegen der ingenomnen landen im Burgunschen krieg",1484,v/ANSHELM_1/d/253.html
+ANSHELM_1/263,263,Botschaft und werbung des babsts Innocentii an gmein Eidgnossen um hilf und vereinung,1485,v/ANSHELM_1/d/263.html
+ANSHELM_1/264,264,Keiser Fridrichs botschaft an gmein Eidgnossen um hilf,1485,v/ANSHELM_1/d/264.html
+ANSHELM_1/266,266,"Span zwischen Lindow und Underwalden, von Moͤtelis wegen",1485,v/ANSHELM_1/d/266.html
+ANSHELM_1/267,267,Vertrag erzaͤlts spans,1485,v/ANSHELM_1/d/267.html
+ANSHELM_1/268,268,"Insehen und ordnung zů behaltung des landfridens und sicherheit der strassen, von herzog Sigmunds und gmeiner Eidgnossen raͤten beraten",1485,v/ANSHELM_1/d/268.html
+ANSHELM_1/269,269,"Ordnung, zů sicherheit der strassen angesehen",1485,v/ANSHELM_1/d/269.html
+ANSHELM_1/270,270,Botschaft vom kuͤng von Ungern an gmein Eidgnossen,1485,v/ANSHELM_1/d/270.html
+ANSHELM_1/271,271,Werbung herzog Maximilians an gmein Eidgnossen,1485,v/ANSHELM_1/d/271.html
+ANSHELM_1/272,272,"Botschaft von Bern in gmeiner Eidgnossen nammen in Frankrich, vereinung zů beschliessen",1485,v/ANSHELM_1/d/272.html
+ANSHELM_1/273,273,Veraͤndrung der messen Jenf und Lyon,1485,v/ANSHELM_1/d/273.html
+ANSHELM_1/274,274,Zwischend Wirtenberg und Rotwil von gmeinen Eidgnossen frid gemacht,1485,v/ANSHELM_1/d/274.html
+ANSHELM_1/278,278,"Wie, wenn und wohar die Tuͤtschen herren in Tuͤtsche und Burgunsche land und gon und von Bern kommen",1485,v/ANSHELM_1/d/278.html
+ANSHELM_1/279,279,Warum ein stat Bern den Tuͤtschen orden abgewisen und ein weltliche stift angenommen hat,1485,v/ANSHELM_1/d/279.html
+ANSHELM_1/286,286,Bericht und vertrag der stift mit dem Tuͤtschen orden,1485,v/ANSHELM_1/d/286.html
+ANSHELM_1/288,288,"Gotshuͤser, zů erhaltung der nuͤwen stift vom babst gabet",1485,v/ANSHELM_1/d/288.html
+ANSHELM_1/304,304,Ufgerichte vereinung zwischen dem babst und gmeinen Eidgnossen,1486,v/ANSHELM_1/d/304.html
+ANSHELM_1/305,305,Herzog Maximilian Roͤmscher kuͤng worden,1486,v/ANSHELM_1/d/305.html
+ANSHELM_1/306,306,Fart des Roͤmschen keisers und kuͤngs ins Niderland,1486,v/ANSHELM_1/d/306.html
+ANSHELM_1/307,307,Ufrierischer gschäft der Flemmingen niderlegung mit hilf der Eidgnossen,1486,v/ANSHELM_1/d/307.html
+ANSHELM_1/309,309,"Handlung der, und mit den Eidgnossischen reisknechten ins Niderland gezogen",1486,v/ANSHELM_1/d/309.html
+ANSHELM_1/310,310,Gerolzeck vom pfalzgrafen gewunnen,1486,v/ANSHELM_1/d/310.html
+ANSHELM_1/311,311,Zwischen dem Roͤmschen kuͤng und gmeinen Eidgnossen ein vereinung verzeichnet,1486,v/ANSHELM_1/d/311.html
+ANSHELM_1/315,315,Vertrag eins grossen spans zwischen dem herzogen von Lutringen und dem grafen von Valendis,1486,v/ANSHELM_1/d/315.html
+ANSHELM_1/316,316,Botschaft vom kuͤng von Frankrich an Bern und gmein Eidgnossen,1486,v/ANSHELM_1/d/316.html
+ANSHELM_1/318,318,Abzalung des Franzesischen kuͤngs gmeinen Eidgnossen um die grafschaft Burgun,1486,v/ANSHELM_1/d/318.html
+ANSHELM_1/319,319,Erwerung eines zols zů Gotlieben,1486,v/ANSHELM_1/d/319.html
+ANSHELM_1/321,321,"Von vigentlichem span von wegen der probstî Muͤnster im Granval, zwischen einem bischof von Basel und einer stat Bern erhaben",1486,v/ANSHELM_1/d/321.html
+ANSHELM_1/323,323,"Rettung der belaͤgreten zů Muͤnster, ruͤstung und innemung des Muͤnstertals",1486,v/ANSHELM_1/d/323.html
+ANSHELM_1/328,328,"Miltrung vor gemachts berichts, da das Muͤnstertal in der stat Bern ewig burgrecht kommen",1486,v/ANSHELM_1/d/328.html
+ANSHELM_1/332,332,Versienung und burgrecht margraf Philips vom Roͤteln etc,1486,v/ANSHELM_1/d/332.html
+ANSHELM_1/350,350,"Beschlossne vereinung mit dem Roͤmschen kuͤng, und gmeiner Eidgnossen keiserliche friheiten bestaͤt",1487,v/ANSHELM_1/d/350.html
+ANSHELM_1/352,352,Von herzogen von Beyern an gmein Eidgnossen gsůchte vereinung,1487,v/ANSHELM_1/d/352.html
+ANSHELM_1/355,355,Botschaft vom kuͤng von Frankrich an gmein Eidgnossen wider die Roͤmsch kuͤngsche vereinung,1487,v/ANSHELM_1/d/355.html
+ANSHELM_1/374,374,Lucernklag,1487,v/ANSHELM_1/d/374.html
+ANSHELM_1/375,375,Des herzogen von Meyland antwort,1487,v/ANSHELM_1/d/375.html
+ANSHELM_1/377,377,Ein ufrierischer span zwischend Basel und Solaturn von einer stat Bern gericht,1487,v/ANSHELM_1/d/377.html
+ANSHELM_1/378,378,Von brůder Clausen von Underwalden,1487,v/ANSHELM_1/d/378.html
+ANSHELM_1/379,379,Ernüwerung gmeiner Eidgnossen puͤnden,1487,v/ANSHELM_1/d/379.html
+ANSHELM_1/390,390,Rettung des küngs vom keiser,1488,v/ANSHELM_1/d/390.html
+ANSHELM_1/391,391,"Handlung des küngs von Frankrich und gmeiner Eidgnossen, irer kriegsknechten halb",1488,v/ANSHELM_1/d/391.html
+ANSHELM_1/392,392,Des kuͤngs botschaft,1488,v/ANSHELM_1/d/392.html
+ANSHELM_1/393,393,"Werbung des nuͤwen Swaͤbischen punts an gmein Eidgnossen, antwort",1488,v/ANSHELM_1/d/393.html
+ANSHELM_1/394,394,"Erhabne schmaͤhwort, lieder und gschrei zwischen dem Swabenund Swyzerpund",1488,v/ANSHELM_1/d/394.html
+ANSHELM_1/395,395,Des grafen von Sulz ewig erb-burgrecht mit einer stat Zuͤrich,1488,v/ANSHELM_1/d/395.html
+ANSHELM_1/405,405,Manung des Römschen keisers und kuͤngs an gmein Eidgnossen um rat und hilf. Von Bern verordnete botschaft,1489,v/ANSHELM_1/d/405.html
+ANSHELM_1/406,406,Werbung des kuͤngs von Frankrich an gmein Eidgnossen. Antwort gmeiner Eidgnossen,1489,v/ANSHELM_1/d/406.html
+ANSHELM_1/407,407,Antwort gmeiner Eidgnossen,1489,v/ANSHELM_1/d/407.html
+ANSHELM_1/410,410,Von unfuͤrsame diss jars und versehung gmeiner Eidgnossen,1489,v/ANSHELM_1/d/410.html
+ANSHELM_1/411,411,"Werbung gmeiner Eidgnossen an babst, die geistlichen bůben ouch mit dem swert zů zoͤmen",1489,v/ANSHELM_1/d/411.html
+ANSHELM_1/422,422,Rat den seluͤten und vermanung an ein stat Zuͤrich von Bern geben,1489,v/ANSHELM_1/d/422.html
+ANSHELM_1/424,424,"Gmeiner Eidgnossen und andrer boten ankunft, ouch wie Schnevogel erstochen ward",1489,v/ANSHELM_1/d/424.html
+ANSHELM_1/427,427,Entsezung des alten und sezung eins nuͤwen rats,1489,v/ANSHELM_1/d/427.html
+ANSHELM_1/428,428,"Von Waldmans vergicht, gericht und enthouptung",1489,v/ANSHELM_1/d/428.html
+ANSHELM_1/434,434,"Einer stat Bern fuͤrsehung und vereinung mit Fryburg, Biel und Solaturn",1489,v/ANSHELM_1/d/434.html
+ANSHELM_1/435,435,"Vier unruͤewiger artikel, von denen von Swytz angebracht",1489,v/ANSHELM_1/d/435.html
+ANSHELM_1/437,437,Von abstellung der pension und reisgloͤuf,1489,v/ANSHELM_1/d/437.html
+ANSHELM_1/438,438,Des herzogen von Burgun guldener sessel gon Einsidlen gabet,1489,v/ANSHELM_1/d/438.html
+ANSHELM_1/439,439,Die von Zug von fuͤrgenommenem zug abzogen,1489,v/ANSHELM_1/d/439.html
+ANSHELM_1/44,44,"Von einer reis wider den von Zeringen, vom pfalzgrafen fuͤrgenomen",1191,v/ANSHELM_1/d/44.html
+ANSHELM_1/440,440,Das nuͤw kloster zů Roschach verbrent,1489,v/ANSHELM_1/d/440.html
+ANSHELM_1/450,450,Des Roͤmschen kuͤngs in Ungern tat,1490,v/ANSHELM_1/d/450.html
+ANSHELM_1/452,452,"Werbung des Roͤmschen kuͤngs an gmein Eidgnossen um bstaͤtigung der erbeinung, mit verkuͤndung der uͤbergebung der landen herzog Sigmunds",1490,v/ANSHELM_1/d/452.html
+ANSHELM_1/453,453,Missif vom Roͤmschen kuͤng obgemelter sachen halb,1490,v/ANSHELM_1/d/453.html
+ANSHELM_1/454,454,"Gsůch der Venedier an d'Eidgnossen, von etlicher gefangnen wegen zů Wesen",1490,v/ANSHELM_1/d/454.html
+ANSHELM_1/457,457,Klag des abts,1490,v/ANSHELM_1/d/457.html
+ANSHELM_1/458,458,Mitler,1490,v/ANSHELM_1/d/458.html
+ANSHELM_1/460,460,"Reis gon Roschach und vertrag mit den Appenzellern, da das Ryntal den 4 orten uͤbergeben ist",1490,v/ANSHELM_1/d/460.html
+ANSHELM_1/461,461,Zuͤrich und Glaris anbringen und daruf einer stat Bern antwort,1490,v/ANSHELM_1/d/461.html
+ANSHELM_1/465,465,Reis fuͤr S. Gallen und diss kriegs end,1490,v/ANSHELM_1/d/465.html
+ANSHELM_1/476,476,Etlich ordnungen,1490,v/ANSHELM_1/d/476.html
+ANSHELM_1/479,479,Vermaͤlung des froͤwlins von Brittanien dem Roͤmschen kuͤng,1491,v/ANSHELM_1/d/479.html
+ANSHELM_1/483,483,Einer stat Bern in erzaͤltem span handlung und schidigung,1491,v/ANSHELM_1/d/483.html
+ANSHELM_1/484,484,Botschaft und werbung des kuͤngs von Frankrich an gmein Eidgnossen,1491,v/ANSHELM_1/d/484.html
+ANSHELM_1/485,485,Gschriftlich und muͤndliche botschaft des Roͤmschen kuͤngs gehandleter sachen halb an gmein Eidgnossen,1491,v/ANSHELM_1/d/485.html
+ANSHELM_1/486,486,Dass der kuͤng von Frankrich dem Roͤmschen kuͤng das froͤwle von Brittennien nam und im sin tochter wider heim schikt,1491,v/ANSHELM_1/d/486.html
+ANSHELM_1/487,487,"Volzug, vergrif, anstal und abschlag etlicher puͤnden von gmeinen Eidgnossen. Beyern",1491,v/ANSHELM_1/d/487.html
+ANSHELM_1/488,488,"Dass etlich in der Eidgnoschaft fuͤr inzelegen bestelt, deshalb den froͤmden landstrichern, betleren und usssaͤtzigen die Eidgnoschaft …",1491,v/ANSHELM_1/d/488.html
+ANSHELM_1/489,489,"Ein langer span zwischen dem bischof von Basel und Solaturn, zů Bern gericht",1491,v/ANSHELM_1/d/489.html
+ANSHELM_1/499,499,"Ein reis des Roͤmschen keisers, wider Beyer und Regenspurg erhaben",1492,v/ANSHELM_1/d/499.html
+ANSHELM_1/500,500,Tagleistung zů Costenz des Roͤmschen kuͤngs mit gmeiner Eidgnossen boten um vereinung und hilf,1492,v/ANSHELM_1/d/500.html
+ANSHELM_1/504,504,"Abscheid gmeiner Eidgnossen boten zů Costenz, und hernach zů tagen, des Roͤmschen kuͤngs halb",1492,v/ANSHELM_1/d/504.html
+ANSHELM_1/507,507,Abscheid zů Swytz,1492,v/ANSHELM_1/d/507.html
+ANSHELM_1/510,510,Antwort vom kuͤng von Frankrich uf gmeiner Eidgnossen schriben,1492,v/ANSHELM_1/d/510.html
+ANSHELM_1/511,511,"Von einem reisgloͤf, Nuͤwenburg inzenemen, von Bern abgestelt",1492,v/ANSHELM_1/d/511.html
+ANSHELM_1/512,512,Werbung des herzogen von Lutringen an gmein Eidgnossen und an ein stat Bern um vereinung,1492,v/ANSHELM_1/d/512.html
+ANSHELM_1/515,515,"Ein ufruͤeriger span zwischen dem gubernator von Saffoy und den Wollaͤben von Ure, durch Bern und Friburg hilf zertragen",1492,v/ANSHELM_1/d/515.html
+ANSHELM_1/518,518,"Ein andrer span zwischen Saffoy und Wallis, ouch sunderlich mit Bern und Friburg hilf angstelt",1492,v/ANSHELM_1/d/518.html
+ANSHELM_1/526,526,Der ewig pund zwischen Bern und Lucern gemacht,1492,v/ANSHELM_1/d/526.html
+ANSHELM_1/53,53,Dass ein lobliche stat Bern in 107 jaren sich erbuͤwen und hernach in 179 alle ire land hat uͤberkommen,1191,v/ANSHELM_1/d/53.html
+ANSHELM_1/535,535,Botschaft des Roͤmschen kuͤngs an gmeiner Eidgnossen tag zů Bern,1493,v/ANSHELM_1/d/535.html
+ANSHELM_1/542,542,Nuͤrenberg werbung an gmein Eidgnossen um knecht wider Brandenburg,1493,v/ANSHELM_1/d/542.html
+ANSHELM_1/543,543,"Vereinung gemacht zwischen den bischofen und staͤten Strassburg und Basel, ouch Sletstat und Colmar, und gmeinen Eidgnossen",1493,v/ANSHELM_1/d/543.html
+ANSHELM_1/544,544,"Handlung des bischofs von Costenz, gmeiner Eidgnossen und einer stat Bern, von der priesterschaft wegen",1493,v/ANSHELM_1/d/544.html
+ANSHELM_1/549,549,Bern meinung,1494,v/ANSHELM_1/d/549.html
+ANSHELM_1/550,550,Des Roͤmschen keisers boten und anbringen,1494,v/ANSHELM_1/d/550.html
+ANSHELM_1/554,554,Zug des kuͤngs von Frankrich gon Rom,1494,v/ANSHELM_1/d/554.html
+ANSHELM_1/557,557,Werbung des pfalzgrafen am Ryn an die 8 ort um hilf wider den bischof von Mentz,1494,v/ANSHELM_1/d/557.html
+ANSHELM_1/558,558,"Meinung, rat und tat gmeiner Eidgnossen und insunders Bern in oberzaͤlten sachen",1494,v/ANSHELM_1/d/558.html
+ANSHELM_1/559,559,Handlung mit dem kuͤng von Frankrich von der reisknechten wegen und ir manung,1494,v/ANSHELM_1/d/559.html
+ANSHELM_1/561,561,Missif von des kuͤngs hoptluͤten an gmein Eidgnossen,1494,v/ANSHELM_1/d/561.html
+ANSHELM_1/564,564,"Zwischen Meyland, Saffoy und Wallis gescheiden",1494,v/ANSHELM_1/d/564.html
+ANSHELM_1/565,565,Vereinung des bischofs von Costenz mit 6 orten ufgericht,1494,v/ANSHELM_1/d/565.html
+ANSHELM_1/58,58,"Wie der ewig frid zwischen dem hus Oesterrich und gmeiner Eidgnoschaft, ouch mitan der nider pund wider Burgun gemacht ward",1474,v/ANSHELM_1/d/58.html
+ANSHELM_1/59,59,"Sum des ewigen fridens zwischen herzog Sigmund von Oesterrich und gmeiner Eidgnoschaft, durch den kuͤng von Frankrich ufgericht",1474,v/ANSHELM_1/d/59.html
+ANSHELM_1/62,62,"Vom wesen kuͤng Ludwigs XI. von Frankrich, und dem pund, so er mit gmeiner Eidgnoschaft ufgericht hat",1474,v/ANSHELM_1/d/62.html
+ANSHELM_1/63,63,"Von wesen herzog Karlis von Burgun, wie er ouch gern gmeiner Eidgnossen fruͤnd waͤr gsyn; aber um hochmůts willen von inen und iren …",1474,v/ANSHELM_1/d/63.html
+ANSHELM_1/65,65,"Vom wesen und handlung einer loblichen stat Bern, und der iren in diser zit grossen sachen, durch si fuͤrnemlich verschaffet",1474,v/ANSHELM_1/d/65.html
+ANSHELM_1/66,66,Dass des Burgunschen kriegs bericht am Burgunschen herzogen erwand,1474,v/ANSHELM_1/d/66.html
+ANSHELM_1/67,67,"Inpflanzung und frucht der pension, zů diser zit uss Frankrich in ein fromme Eidgnoschaft ankommen",1474,v/ANSHELM_1/d/67.html
+ANSHELM_1/71,71,"Von erobrung der alten lantmark der uralten Eidgnoschaft, und wie von der landen wegen gehandlet",1475,v/ANSHELM_1/d/71.html
+ANSHELM_1/73,73,Von teilung der verlassnen landen des erschlagnen herzog karlis von Burgun,1477,v/ANSHELM_1/d/73.html
+ANSHELM_1/74,74,"Werbung des Franzesischen kuͤngs an gmein Eidgnossen, und gmeiner Eidgnossen an kuͤng, von wegen gegenwaͤrtiger kriegsloͤufen und eigner …",1477,v/ANSHELM_1/d/74.html
+ANSHELM_1/77,77,"Ernuͤwerung und bestaͤtung des punds zwischen Saffoy und den staͤten Bern und Friburg, da die stat Friburg vom Saffoyschen gwalt ist …",1477,v/ANSHELM_1/d/77.html
+ANSHELM_1/78,78,Burgrecht her Hans Ludwigs von Saffoy mit Bern und Friburg,1477,v/ANSHELM_1/d/78.html
+ANSHELM_1/79,79,Erste Erbeinung zwischen dem hus Oesterrich und ein teil orten der Eidgnoschaft,1477,v/ANSHELM_1/d/79.html
+ANSHELM_1/80,80,"Burgrecht der fuͤnf staͤten Zuͤrich, Bern, Lucern, Friburg und Solatern",1477,v/ANSHELM_1/d/80.html
+ANSHELM_1/81,81,"Einer wisen stat Bern from, loͤblich insehen wider allerhand laster und schaden, mit anrichtung alles desse, so zů Gots und irer herschaft …",1477,v/ANSHELM_1/d/81.html
+ANSHELM_1/82,82,Schatzung loͤufiger muͤnz,1477,v/ANSHELM_1/d/82.html
+ANSHELM_1/85,85,"Von des Roͤmschen babsts Sixti wesen und werbung an gmein Eidgnossen um hilf und um einen pund; mit ungedachter, wunderbarer schenke einer …",1478,v/ANSHELM_1/d/85.html
+ANSHELM_1/86,86,Vertuͤtschte copi êgemelter baͤbstlicher bull,1478,v/ANSHELM_1/d/86.html
+ANSHELM_1/88,88,"Von einem seltsamen, heimlichen anschlag, durch hilf der Eidgnossen uss Meiland ein commun ze machen",1478,v/ANSHELM_1/d/88.html
+ANSHELM_1/90,90,"Wie dise pratik, Meiland und des Zecken halb, ein end genommen hat",1478,v/ANSHELM_1/d/90.html
+ANSHELM_1/91,91,"Von einem grossen tag, da der ewig bericht gegen Burgun und etlich ander sachen sind zů Zuͤrich beschlossen worden",1478,v/ANSHELM_1/d/91.html
+ANSHELM_1/92,92,"Absterben der herzogin zů Saffoy, Jolanda",1478,v/ANSHELM_1/d/92.html
+ANSHELM_1/95,95,Wie der Roͤmsch babst mit gmeinen Eidgnossen einen pund hat gemachet,1479,v/ANSHELM_1/d/95.html
+ANSHELM_1/97,97,Baͤbstlicher antrag,1479,v/ANSHELM_1/d/97.html
+ANSHELM_1/98,98,"Beschluss des punds, zwischen dem Roͤmschen babst und einer Eidgnoschaft ufgericht",1479,v/ANSHELM_1/d/98.html
+ANSHELM_1/99,99,Von wesen und vereinung kuͤng Mathys von Ungern und gmeiner Eidgnossen,1479,v/ANSHELM_1/d/99.html
+ANSHELM_2/10,10,Missif von Wurms,1495,v/ANSHELM_2/d/10.html
+ANSHELM_2/100,100,"Dass etliche orte und insunders Bern, erhaͤpte ufrůr zů stillen wurbend",1498,v/ANSHELM_2/d/100.html
+ANSHELM_2/105,105,"Anhab eins grimmen kriegs zwischen dem Roͤmschen kuͤng und gmeiner Eidgnoschaft, von den Etschischen und den Kurwalen angefangen, und zů …",1499,v/ANSHELM_2/d/105.html
+ANSHELM_2/106,106,"Krieglicher ratschlag, von des Swaͤbschen punds hoptluͤten und raͤten zů Costenz wider ein Eidgnoschaft beraten und beschlossen",1499,v/ANSHELM_2/d/106.html
+ANSHELM_2/111,111,"Uszug deren von Ure zům Grauwen pund, mit manung der andren orten und ristung",1499,v/ANSHELM_2/d/111.html
+ANSHELM_2/120,120,"Wie diser frid angends gebrochen, und der grim krieg wider ufgeton",1499,v/ANSHELM_2/d/120.html
+ANSHELM_2/129,129,"Wie gmein Eidgnossen, zů Zuͤrich vereint, ein reiszug ins Hoͤgoͤw, besatzung ir anstoͤssen und etlich ander sachen hond angesechen",1499,v/ANSHELM_2/d/129.html
+ANSHELM_2/130,130,Zůsaͤz,1499,v/ANSHELM_2/d/130.html
+ANSHELM_2/131,131,Bescheid des Bischofs von Costenz,1499,v/ANSHELM_2/d/131.html
+ANSHELM_2/132,132,Bescheid des nidren punts und Rotwil,1499,v/ANSHELM_2/d/132.html
+ANSHELM_2/134,134,Bscheid der froͤmden koufluͤten und guͤeter halb,1499,v/ANSHELM_2/d/134.html
+ANSHELM_2/144,144,"Nach zerschlagnem anschlag uf Uberlingen, fuͤrzug im Hoͤgoͤw",1499,v/ANSHELM_2/d/144.html
+ANSHELM_2/147,147,Ursach erwegung zům abzug der Eidgnossen uss dem Hoͤgoͤw,1499,v/ANSHELM_2/d/147.html
+ANSHELM_2/149,149,Abund heimzug der Eidgnossen uss dem Hoͤgoͤw,1499,v/ANSHELM_2/d/149.html
+ANSHELM_2/150,150,Der tůmprobst von Costenz gfangen im Hoͤgoͤw,1499,v/ANSHELM_2/d/150.html
+ANSHELM_2/152,152,Der grafen von Thierstein von Solaturn abfal,1499,v/ANSHELM_2/d/152.html
+ANSHELM_2/156,156,Wie Torbuͤrren und die Bregenzwaͤlder von Eidgnossen ufgenommen und beschaͤzt,1499,v/ANSHELM_2/d/156.html
+ANSHELM_2/159,159,Nuders von Grawpuntern berowt und verbrent. Hilf von Eidgnossen,1499,v/ANSHELM_2/d/159.html
+ANSHELM_2/161,161,Zůsaͤz der Eidgnossen,1499,v/ANSHELM_2/d/161.html
+ANSHELM_2/162,162,Uss Gotlieben betrug und schaden,1499,v/ANSHELM_2/d/162.html
+ANSHELM_2/164,164,Gmeiner Eidgnossen reisordnungen,1499,v/ANSHELM_2/d/164.html
+ANSHELM_2/168,168,Abscheid der Franzesischen botschaft anbringens,1499,v/ANSHELM_2/d/168.html
+ANSHELM_2/169,169,Beschluss und ufrichtung der vereinung mit dem kuͤng von Frankrich,1499,v/ANSHELM_2/d/169.html
+ANSHELM_2/170,170,Wie ein lobliche stat Bern ouch in die Franzesische vereinung gangen,1499,v/ANSHELM_2/d/170.html
+ANSHELM_2/171,171,"Form der puͤndnuͤss, zwischen einem kuͤng von Frankrich und gmeinen Eidgenossen ufgericht",1499,v/ANSHELM_2/d/171.html
+ANSHELM_2/173,173,Von werbung des herzogen von Meyland an gmein Eidgnossen um vereinung und frid zemachen,1499,v/ANSHELM_2/d/173.html
+ANSHELM_2/178,178,"Von dem riterlichen strit bi Basel am Brůderholz, von frien Eidgnossen gwonnen",1499,v/ANSHELM_2/d/178.html
+ANSHELM_2/179,179,Wie Bern die herschaften des Fryenbergs hat ingenommen und mit burgrecht wider fri gelassen,1499,v/ANSHELM_2/d/179.html
+ANSHELM_2/180,180,Bern ordnung,1499,v/ANSHELM_2/d/180.html
+ANSHELM_2/182,182,Werbung des pfalzgrafen um diss kriegs bericht,1499,v/ANSHELM_2/d/182.html
+ANSHELM_2/183,183,"Wie die Walgoͤwer wider abgevallen, uss erbuwner letze, mit hilf der Kuͤngschen und Swaben, hond d'Eidgnossen ubervallen, gerowt und gebrant",1499,v/ANSHELM_2/d/183.html
+ANSHELM_2/188,188,"Wie vor Costentz Ermatingen, Truͤebeltingen und Mannenbach von Swaben berowt und verbrent und der Eidgnossen zůsaz gschlagen und verjagt",1499,v/ANSHELM_2/d/188.html
+ANSHELM_2/189,189,"Wie d'Eidgnossen enpfangnen schaden gerochen, ir êr gerettet und ir maͤchtige viend wider uss dem veld riterlich geschlagen und verjagt hond",1499,v/ANSHELM_2/d/189.html
+ANSHELM_2/198,198,"Lut der keiserlichen manung, inhaltend der Eidgnossen eidsanfang, ir abzug vom rich, fuͤrsten und vom adel, ouch urhab diss kriegs",1499,v/ANSHELM_2/d/198.html
+ANSHELM_2/199,199,Deren von Rotwil bescheid von Eidgnossen,1499,v/ANSHELM_2/d/199.html
+ANSHELM_2/200,200,"Uszug der staͤten Zuͤrich, Bern, Lucern, Zug, Fryburg, Schafhusen und Baden fuͤr Tuͤengen",1499,v/ANSHELM_2/d/200.html
+ANSHELM_2/203,203,Wie der von Blůmenegk entran,1499,v/ANSHELM_2/d/203.html
+ANSHELM_2/204,204,"Wie zů Tuͤengen nach ufgebung gehandlet, was da gewonnen und verloren",1499,v/ANSHELM_2/d/204.html
+ANSHELM_2/205,205,Wie mit den gevangnen gehandlet,1499,v/ANSHELM_2/d/205.html
+ANSHELM_2/206,206,Wie das vest schloss Kuͤssenberg von Eidgnossen ingenommen und besaͤzt,1499,v/ANSHELM_2/d/206.html
+ANSHELM_2/212,212,"Unbilliche red und tat der Eidgnossen wider ein stat Bern und die iren, ouch wider Friburg",1499,v/ANSHELM_2/d/212.html
+ANSHELM_2/213,213,"Reiszug der paneren von Bern und Fryburg zů der paner von Solaturn ins Suntgoͤw, und dass die anderen ort, gemanet, nit zugend",1499,v/ANSHELM_2/d/213.html
+ANSHELM_2/217,217,"Wie die Eidgenossen Haͤsingen, und die kuͤngschen im Muͤnstertal gerowt und brant hand, item von Bern hilf und zůsaz dem tal geton",1499,v/ANSHELM_2/d/217.html
+ANSHELM_2/218,218,Belleloͤ verbrent,1499,v/ANSHELM_2/d/218.html
+ANSHELM_2/222,222,Der Kurwalen zů Mals gwin und verlust,1499,v/ANSHELM_2/d/222.html
+ANSHELM_2/23,23,"Handlung des herzogen von Meyland und gmeiner Eidgnossen mitenander, in und von oberzaͤlter reis wegen",1495,v/ANSHELM_2/d/23.html
+ANSHELM_2/231,231,Gemeiner Eidgnosschaft ratschlaͤg uf disen abzug verabscheidet,1499,v/ANSHELM_2/d/231.html
+ANSHELM_2/232,232,Gemeiner Eidgenossen botschaft zům kuͤng von Frankrich um gelt und buͤchsen,1499,v/ANSHELM_2/d/232.html
+ANSHELM_2/24,24,"Der Eidgnossen gegenhandlung und zweiung, die Meylaͤndisch vereinung zehindren und die Franzesisch zefuͤrdren. Item ein missif diser sach …",1495,v/ANSHELM_2/d/24.html
+ANSHELM_2/240,240,"Der botschaft von Frankrich anbringen, frid zemachen, mit verunglimpfung des Meylaͤndischen herzogen",1499,v/ANSHELM_2/d/240.html
+ANSHELM_2/242,242,Abscheid der Eidgnossen und diser botschaften,1499,v/ANSHELM_2/d/242.html
+ANSHELM_2/243,243,"Der Kuͤngschen und der Eidgnossen anschlaͤg, reisen und ernd",1499,v/ANSHELM_2/d/243.html
+ANSHELM_2/245,245,"Manung, zůzug und ruͤstung ins Swaderloch, Zuͤrich und der andren Eidgnossen wider den Roͤmischen kuͤng",1499,v/ANSHELM_2/d/245.html
+ANSHELM_2/246,246,"Wie der Roͤmisch kuͤng vor Costentz under des richs paner ein ordnung macht, die Swizer anzegrifen, und demnach beredt, abzoch",1499,v/ANSHELM_2/d/246.html
+ANSHELM_2/26,26,Werbung des Franzesischen kuͤngs durch den herzogen von Orliens und sinen baly an gmein Eidgnossen wider Meyland,1495,v/ANSHELM_2/d/26.html
+ANSHELM_2/263,263,"Der Eidgnossen von Dornach abund heimzug, ir und irer vienden verlust und gwin, daselb enpfangen",1499,v/ANSHELM_2/d/263.html
+ANSHELM_2/267,267,"Vom gschuͤz uss Frankrich, den Eidgenossen zůgebracht, aber nie gebrucht",1499,v/ANSHELM_2/d/267.html
+ANSHELM_2/268,268,"Tagleistung gmeiner Eidgnossen, von des kriegs und frids wegen zehandlen",1499,v/ANSHELM_2/d/268.html
+ANSHELM_2/269,269,Anbringen der botschaften von Frankrich von des friden wegen,1499,v/ANSHELM_2/d/269.html
+ANSHELM_2/27,27,Dass in erzaͤlter handlung d'Eidgnossen dem kuͤng von Frankrich widern herzogen von Meyland zůzugend und ouch scheidboten santend,1495,v/ANSHELM_2/d/27.html
+ANSHELM_2/273,273,"Anmůtungen der Eidgnossen und des Roͤmschen kuͤngs zů Schafhusen, der Meylaͤndschen botschaft, als mitlern, fuͤrgehalten",1499,v/ANSHELM_2/d/273.html
+ANSHELM_2/274,274,Artikel von gmeiner Eidgnossen wegen dargelegt,1499,v/ANSHELM_2/d/274.html
+ANSHELM_2/275,275,"Artikel, vom Roͤmschen kuͤng durch die Franzesisch botschaft dargelegt",1499,v/ANSHELM_2/d/275.html
+ANSHELM_2/276,276,"Abscheid gmeiner Eidgnossen zů Zuͤrich, uf den abscheid zů Schafhusen des frid halb ussgangen",1499,v/ANSHELM_2/d/276.html
+ANSHELM_2/277,277,Des ersten tags zů Basel fridlicher boten nammen und handel,1499,v/ANSHELM_2/d/277.html
+ANSHELM_2/279,279,Handlung der Eidgnossen uf gemelten fuͤrtrag,1499,v/ANSHELM_2/d/279.html
+ANSHELM_2/28,28,"Wie sich ein lobliche stat Bern in allen oberzaͤlten sachen gehalten und keines teils, ouch irer Eidgnossen, froͤmden kriegs wolt annemen",1495,v/ANSHELM_2/d/28.html
+ANSHELM_2/280,280,"Werbung des Galeatsen an gmein Eidgnossen, sines herren halb",1499,v/ANSHELM_2/d/280.html
+ANSHELM_2/281,281,"Abscheid, zů Basel uf den 8. tag September verabscheidet",1499,v/ANSHELM_2/d/281.html
+ANSHELM_2/282,282,"Bericht und vertrag des schweren, grimmen kriegs, zwischen dem Roͤmschen kuͤng, dem Swaͤbschen pund und gmeiner Eidgnoschaft mit fuͤr und …",1499,v/ANSHELM_2/d/282.html
+ANSHELM_2/283,283,Abscheid der Meylaͤndschen botschaft von Basel nach dem gemachten bericht,1499,v/ANSHELM_2/d/283.html
+ANSHELM_2/285,285,Dass etlich gern disen friden gehindret haͤttid,1499,v/ANSHELM_2/d/285.html
+ANSHELM_2/286,286,"Wie d’Eidgnossen das landgricht im Turgoͤw gewunnen, behalten und besezt hond",1499,v/ANSHELM_2/d/286.html
+ANSHELM_2/287,287,"Bericht zwischen den grafen von Tierstein und Solaturn, Sulz und Zuͤrich",1499,v/ANSHELM_2/d/287.html
+ANSHELM_2/29,29,Wie einer Eidgnoschaft obren und gmeinden in oberzaͤlten grossen sachen grosse zwîung hond geuͤebt und erzeigt,1495,v/ANSHELM_2/d/29.html
+ANSHELM_2/30,30,Werbung Saffoy an gmein Eidgnossen um vereinung,1495,v/ANSHELM_2/d/30.html
+ANSHELM_2/302,302,"Abscheid gmeiner Eidgnossen uf gedachter botschaft anbringen, der knechten halb",1499,v/ANSHELM_2/d/302.html
+ANSHELM_2/31,31,"Von frefler ufrůr drier orten knechten, wider ein stat Costens erhaben, und durch die andren fuͤnf ort unbetragen abgstelt",1495,v/ANSHELM_2/d/31.html
+ANSHELM_2/314,314,Botschaft des Franzesischen kuͤngs an gmein Eidgnossen um hilf,1500,v/ANSHELM_2/d/314.html
+ANSHELM_2/316,316,"Des Roͤmschen kuͤngs botschaft an gmein Eidgnossen um frid, vereinung und schirm des herzogtůms Meyland",1500,v/ANSHELM_2/d/316.html
+ANSHELM_2/317,317,Antwort,1500,v/ANSHELM_2/d/317.html
+ANSHELM_2/318,318,Handlung und inred der Franzesischen botschaft an d’Eidgnossen,1500,v/ANSHELM_2/d/318.html
+ANSHELM_2/319,319,Abscheid,1500,v/ANSHELM_2/d/319.html
+ANSHELM_2/321,321,Wie die von Ure Bellitz hond ingenommen,1500,v/ANSHELM_2/d/321.html
+ANSHELM_2/322,322,Werbung des Meylaͤndschen herzogen an gmein Eidgnossen um recht und vereinung,1500,v/ANSHELM_2/d/322.html
+ANSHELM_2/326,326,"Schultes, klein und grosse raͤt der stat Bern an alle ort der Eidgnossen",1500,v/ANSHELM_2/d/326.html
+ANSHELM_2/331,331,Wie der herzog in Nawerra sich uͤbel laͤgret,1500,v/ANSHELM_2/d/331.html
+ANSHELM_2/332,332,Wie der Meylaͤndsch herzog zů Nawerra von Franzosen belaͤgret,1500,v/ANSHELM_2/d/332.html
+ANSHELM_2/337,337,Straf,1500,v/ANSHELM_2/d/337.html
+ANSHELM_2/338,338,"Ordnung wider pension, miet und schenkinen, und wider reisgloͤuf, von gmeinen Eidgnossen vergriffen, und von einer loblichen stat Bern …",1500,v/ANSHELM_2/d/338.html
+ANSHELM_2/339,339,Lut gemelter ordnung,1500,v/ANSHELM_2/d/339.html
+ANSHELM_2/340,340,"Erbfrid und vereinung zwischen dem Roͤmschen kuͤng, als herzogen zů Oesterrich, und vier orten der Eidgnoschaft, Zuͤrich, Bern, Ure und …",1500,v/ANSHELM_2/d/340.html
+ANSHELM_2/341,341,Lut der erbeinung,1500,v/ANSHELM_2/d/341.html
+ANSHELM_2/342,342,"Werbung des kuͤngs von Frankrich an gmein Eidgnossen, um gselschaft widern Tuͤrken, und von Bellitz und ander stucken wegen",1500,v/ANSHELM_2/d/342.html
+ANSHELM_2/343,343,Abscheid gmeiner Eidgnossen uf disen fuͤrtrag,1500,v/ANSHELM_2/d/343.html
+ANSHELM_2/344,344,"Vereinung zwischen dem Pfalzgrafen, herzogen von Beyeren, herzogen von Wirttenberg und gmeinen Eidgnossen gemacht",1500,v/ANSHELM_2/d/344.html
+ANSHELM_2/347,347,Ernuͤwerung der puͤnden zwischen Bern und Wallis; item vertrag etlicher sundrer ansprachen halb,1500,v/ANSHELM_2/d/347.html
+ANSHELM_2/349,349,"Wie das Roͤmsch jubeljar, in alle Cristenheit ussgesent, in d'Eidgnoschaft kommen, allein zů Bern ist angenommen",1501,v/ANSHELM_2/d/349.html
+ANSHELM_2/357,357,Werbung des Roͤmschen kuͤngs an gmein Eidgnossen widern Franzesischen kuͤng,1501,v/ANSHELM_2/d/357.html
+ANSHELM_2/358,358,Abschlag der Eidgnossen uf dise werbung,1501,v/ANSHELM_2/d/358.html
+ANSHELM_2/359,359,Botschaft der Eidgnossen zům Roͤmschen kuͤng um etliche sachen,1501,v/ANSHELM_2/d/359.html
+ANSHELM_2/36,36,Obgemelter herren botschaften an gmein Eidgnossen um hilf und vereinung,1496,v/ANSHELM_2/d/36.html
+ANSHELM_2/361,361,Des Roͤmschen kuͤngs antwort,1501,v/ANSHELM_2/d/361.html
+ANSHELM_2/362,362,Des Franzesischen kuͤngs und der Eidgnossen handlung mitenandren,1501,v/ANSHELM_2/d/362.html
+ANSHELM_2/363,363,"Vergriffen vereinungen zwischen gmeinen Eidgnossen und Costentz, item und der riterschaft S. Joͤrgen schilts",1501,v/ANSHELM_2/d/363.html
+ANSHELM_2/364,364,Der ewig bund zwischen gmeinen Eidgnossen und einer stat Basel ufgericht und geschworn,1501,v/ANSHELM_2/d/364.html
+ANSHELM_2/365,365,Der ewig pund gmeiner Eidgnossen und Schafhusen,1501,v/ANSHELM_2/d/365.html
+ANSHELM_2/366,366,Bscheid gmeiner Eidgnossen an Fryburg und Solaturn,1501,v/ANSHELM_2/d/366.html
+ANSHELM_2/367,367,"Abrichtung des alten spans zwischen Zuͤrich und den andren 7 orten, von wegen des zols zů Kloten",1501,v/ANSHELM_2/d/367.html
+ANSHELM_2/375,375,Tuͤre und insehung derhalb beschehen,1501,v/ANSHELM_2/d/375.html
+ANSHELM_2/388,388,"Dass der Roͤmsch ablass fuͤrsich, der Türkisch zug hindersich gieng",1502,v/ANSHELM_2/d/388.html
+ANSHELM_2/389,389,Werbung des Roͤmschen kuͤngs an gmein Eidgnossen um hilf und vereinung gon Rom und widern Tuͤrken,1502,v/ANSHELM_2/d/389.html
+ANSHELM_2/39,39,"Dass einer Eidgnoschaft der merteil ort sich zům kuͤng von Frankrich verbunden, den heiligen pund ussschlůgend",1496,v/ANSHELM_2/d/39.html
+ANSHELM_2/390,390,Antwort gmeiner Eidgnoschaft uf des Roͤmschen kuͤngs werbung,1502,v/ANSHELM_2/d/390.html
+ANSHELM_2/391,391,"Krieglicher span beder kuͤngen, Frankrichs und Spanyen, und werbung des Franzesischen kuͤngs an gmein Eidgnossen um hilf",1502,v/ANSHELM_2/d/391.html
+ANSHELM_2/392,392,Abscheid gmeiner Eidgnossen uf des Franzesischen kuͤngs werbung,1502,v/ANSHELM_2/d/392.html
+ANSHELM_2/393,393,"Botschaft gmeiner Eidgnossen von Bellitz wegen zům kuͤng, und antwort desselben",1502,v/ANSHELM_2/d/393.html
+ANSHELM_2/394,394,"Antwort der drîen laͤndren, insunders Ure, uf des Franzesischen kuͤngs abscheid",1502,v/ANSHELM_2/d/394.html
+ANSHELM_2/397,397,"Handlung gmeiner Eidgnossen von Bellenz wegen, mit verhoͤr beder teil gwarsame",1502,v/ANSHELM_2/d/397.html
+ANSHELM_2/398,398,"Missiv, erzaͤlter sach halb vom kuͤng den Eidgnossen zůgesaͤndt",1502,v/ANSHELM_2/d/398.html
+ANSHELM_2/399,399,Abrichtung der ansprechenden knechten vom kuͤng von Frankrich,1502,v/ANSHELM_2/d/399.html
+ANSHELM_2/4,4,Diser pund gmeinen Eidgnossen verkuͤnt und harin zegon ermant,1495,v/ANSHELM_2/d/4.html
+ANSHELM_2/40,40,Dass einer Eidgnoschaft der minder teil ort sich mit dem heiligen pund vereinten und den Fransesischen pund usschluͤgend,1496,v/ANSHELM_2/d/40.html
+ANSHELM_2/400,400,"Ordnung gmeiner Eidgnossen wider fremd ansprachen und ansprecher, item reisstraf",1502,v/ANSHELM_2/d/400.html
+ANSHELM_2/42,42,Wie Zuͤrich wider irs uszukt baͤbstisch schwert fuͤr sich und ir anhaͤnger ein appellatz gestelt hat,1496,v/ANSHELM_2/d/42.html
+ANSHELM_2/423,423,Zům erzherzogen Bern botschaft und harwider des erzherzogen gon Bern,1503,v/ANSHELM_2/d/423.html
+ANSHELM_2/425,425,Des Roͤmschen kuͤngs werbung an gmein Eidgnossen,1503,v/ANSHELM_2/d/425.html
+ANSHELM_2/426,426,Antwort,1503,v/ANSHELM_2/d/426.html
+ANSHELM_2/429,429,"Bellentzkrieg. Manung deren von Ure, Swytz und Nider-Underwalden an ir Eidgnossen widern kuͤng von Frankrich, von Bellentz wegen",1503,v/ANSHELM_2/d/429.html
+ANSHELM_2/433,433,"Werbung des kuͤngs um frid, mit nachlassung Bellentz",1503,v/ANSHELM_2/d/433.html
+ANSHELM_2/436,436,Bestaͤtigung der capitlen des herzogtůms Meyland und gmeiner Eidgnossen,1503,v/ANSHELM_2/d/436.html
+ANSHELM_2/437,437,Bericht eines boͤsen spans zwischen Basel und Rynfelden,1503,v/ANSHELM_2/d/437.html
+ANSHELM_2/440,440,Strit vor Ciriniol,1503,v/ANSHELM_2/d/440.html
+ANSHELM_2/441,441,"Dass die 12 ort, S. Gal und Appenzel, al fremd pensionen, reisgloͤf und hernpuͤnd verschwůren",1503,v/ANSHELM_2/d/441.html
+ANSHELM_2/445,445,Insehen gmeiner Eidgnossen uf der zit loͤufige muͤnz,1503,v/ANSHELM_2/d/445.html
+ANSHELM_2/449,449,Appenzel teil am Ryntal,1503,v/ANSHELM_2/d/449.html
+ANSHELM_2/450,450,"Wie das froͤwle von Nuͤwenburg ires vaters erbburgrecht zů Bern hat erworben; wie dis grafen abgestorben, ire herschaft veraͤndret, und …",1503,v/ANSHELM_2/d/450.html
+ANSHELM_2/451,451,Des nuͤwen bischofs von Basel mit Bern handlung,1503,v/ANSHELM_2/d/451.html
+ANSHELM_2/461,461,"Abscheid des Roͤmschen legaten uss Tuͤtschen landen, mit werbung an gmein Eidgnossen um ein botschaft zům babst",1504,v/ANSHELM_2/d/461.html
+ANSHELM_2/463,463,"Werbung der fuͤrsten an gmein Eidgnossen, ouch der Eidgnossen dises kriegs halb bescheid. Pfalzgraf",1504,v/ANSHELM_2/d/463.html
+ANSHELM_2/464,464,Wirttenberg,1504,v/ANSHELM_2/d/464.html
+ANSHELM_2/470,470,Bericht diss kriegs,1504,v/ANSHELM_2/d/470.html
+ANSHELM_2/472,472,Werbung des kuͤngs von Frankrich an gmein Eidgnossen,1504,v/ANSHELM_2/d/472.html
+ANSHELM_2/473,473,"Botschaft des herzogen von Lutringen an gmein Eidgnossen, alte frintschaft ze ernuͤweren",1504,v/ANSHELM_2/d/473.html
+ANSHELM_2/48,48,Wie die Wallisser iren herren und bischof hond vertriben. Wie hierin und was von einer stat Bern und von andren Eidgnossen gehandlet. …,1496,v/ANSHELM_2/d/48.html
+ANSHELM_2/480,480,Dass der Roͤmsch babst 200 knecht zů wart sines libs von Eidgnossen ervolgt,1505,v/ANSHELM_2/d/480.html
+ANSHELM_2/481,481,"Vertrag des Roͤmschen kuͤngs mit gmeinen Eidgnossen, von wegen des gotshus Kruͤzlingen",1505,v/ANSHELM_2/d/481.html
+ANSHELM_2/482,482,Werbung des Roͤmschen kuͤngs an gmein Eidgnossen um vereinung,1505,v/ANSHELM_2/d/482.html
+ANSHELM_2/483,483,Werbung des Lutringschen herzogen an gmein Eidgnossen um vereinung,1505,v/ANSHELM_2/d/483.html
+ANSHELM_2/485,485,Des Franzesischen kuͤngs froͤdverkuͤndung und beger an gmein Eidgnossen,1505,v/ANSHELM_2/d/485.html
+ANSHELM_2/489,489,"Handlung Bern, Basel, Fryburg und Solaturn, des salzbrunnes halb zů s. Hipoliten",1505,v/ANSHELM_2/d/489.html
+ANSHELM_2/49,49,Einer stat Bern gschaͤft und ordnungen,1496,v/ANSHELM_2/d/49.html
+ANSHELM_2/490,490,"Bern, Fryburg und Solaturn teil der lantvogtî im Turgoͤw und Ryntal begert und ervordret",1505,v/ANSHELM_2/d/490.html
+ANSHELM_2/492,492,"Das staͤtle gmeiner Eidgnoschaft, Mellingen, verbrunnen",1505,v/ANSHELM_2/d/492.html
+ANSHELM_2/498,498,"Gross raͤt, burger",1505,v/ANSHELM_2/d/498.html
+ANSHELM_2/501,501,Baͤbstlich breff an gmein Eidgnossen. Julius. PP. II,1506,v/ANSHELM_2/d/501.html
+ANSHELM_2/504,504,Werbung des Roͤmschen kuͤngs an gmein Eidgnossen um vereinung,1506,v/ANSHELM_2/d/504.html
+ANSHELM_2/505,505,Antwort gmeiner Eidgnossen,1506,v/ANSHELM_2/d/505.html
+ANSHELM_2/506,506,Handlung des Franzesischen kuͤngs uf des Roͤmschen kuͤngs werbung,1506,v/ANSHELM_2/d/506.html
+ANSHELM_2/508,508,"Von ufruͤerischem span, zwischen Saffoy und Wallis erhaben, fuͤrnaͤmlich durch Bern und d'Eidgnossen gestilt",1506,v/ANSHELM_2/d/508.html
+ANSHELM_2/509,509,Vertrag zwischen einem bischof von Kur und sinen stiftherren und undertanen,1506,v/ANSHELM_2/d/509.html
+ANSHELM_2/511,511,Muͤlhusen mit Basel ewiger pund,1506,v/ANSHELM_2/d/511.html
+ANSHELM_2/512,512,Rotwil an gmein Eidgnossen um rat und verstaͤndnuͤss ansuͤchen. Antwort,1506,v/ANSHELM_2/d/512.html
+ANSHELM_2/56,56,"Botschaft gmeiner Eidgnossen zům Roͤmschen kuͤng, fuͤrsten und staͤten, Santgallen uss der acht zů ledigen und krieg zů fuͤrkommen",1497,v/ANSHELM_2/d/56.html
+ANSHELM_2/57,57,"Antwort des Roͤmschen kuͤngs, der fuͤrsten und staͤten",1497,v/ANSHELM_2/d/57.html
+ANSHELM_2/58,58,Botschaft gon Wurms,1497,v/ANSHELM_2/d/58.html
+ANSHELM_2/59,59,Botschaft zům kuͤng von Frankrich,1497,v/ANSHELM_2/d/59.html
+ANSHELM_2/60,60,Der Eidgnossen kriegsruͤstung und botschaft zům Roͤmschen kuͤng gon Isbruck,1497,v/ANSHELM_2/d/60.html
+ANSHELM_2/61,61,Entscheid des Roͤmschen kuͤngs zwischen Santgallen und Varenbuͤeler etc,1497,v/ANSHELM_2/d/61.html
+ANSHELM_2/63,63,Volzug obgemelts entscheids und abscheids,1497,v/ANSHELM_2/d/63.html
+ANSHELM_2/64,64,Vertrag gmeiner Eidgnossen zwischen dem pfalzgrafen und einer stat Strassburg,1497,v/ANSHELM_2/d/64.html
+ANSHELM_2/66,66,Aenderung und ungevaͤl der nuͤwen herzogen von Wirttenberg,1497,v/ANSHELM_2/d/66.html
+ANSHELM_2/67,67,"Vereinung gmeiner Eidgnossen mit dem bischof von Costenz, dera sich Bern spert",1497,v/ANSHELM_2/d/67.html
+ANSHELM_2/68,68,Wie mit Costenz und den drien orten gehandlet,1497,v/ANSHELM_2/d/68.html
+ANSHELM_2/78,78,"Von kuͤng Ludwigs von Frankrich, des nammens des XII. anfaͤnglichen regierung, wie er in anvaͤchtung des Roͤmschen kuͤngs an gmein …",1498,v/ANSHELM_2/d/78.html
+ANSHELM_2/79,79,"Werbung des Roͤmschen kuͤngs an ein stat Bern und gmein Eidgnossen, ouch siner majestat reis wider die Franzosen",1498,v/ANSHELM_2/d/79.html
+ANSHELM_2/8,8,"Dass ein stat Bern ire botschaft uf disem richstag hat gehept, und ein botschaft von gmeinen Eidgnossen zům Roͤmschen kuͤng und zům …",1495,v/ANSHELM_2/d/8.html
+ANSHELM_2/80,80,"Ein sendbrief des Roͤmschen kuͤngs an ein stat Bern, beider kuͤngen widerwaͤrtigkeit inhaltend",1498,v/ANSHELM_2/d/80.html
+ANSHELM_2/82,82,"Handlung der Eidgnossen in oberzaͤlten sachen der kuͤngen, zů end gegenwaͤrtigs und zů anfang zůkuͤnftigs kriegs dienend",1498,v/ANSHELM_2/d/82.html
+ANSHELM_2/85,85,Berns wise antwort,1498,v/ANSHELM_2/d/85.html
+ANSHELM_2/86,86,Botschaft zům herzogen von Meyland um des irrigen artikels abtilgung,1498,v/ANSHELM_2/d/86.html
+ANSHELM_2/87,87,Abwisung der Eidgnossen und erhaltung des meyländischen punds,1498,v/ANSHELM_2/d/87.html
+ANSHELM_2/9,9,"Botschaft des Roͤmschen kuͤngs, kurfuͤrsten und der staͤnden des richs von Wurms zů gmeinen Eidgnossen",1495,v/ANSHELM_2/d/9.html
+ANSHELM_2/90,90,"Entscheidung gmeiner Eidgnossen etlicher spaͤn zwischen Bern und Solaturn, item und Wallis",1498,v/ANSHELM_2/d/90.html
+ANSHELM_2/92,92,Bern und Wallis spaͤn gestillet,1498,v/ANSHELM_2/d/92.html
+ANSHELM_2/94,94,"Fuͤrdernuͤss um bans absoluz an babst, dem pfalzgrafen von Bern und gmeinen Eidgnossen geben",1498,v/ANSHELM_2/d/94.html
+ANSHELM_2/95,95,Ernuͤwerung und bestaͤtung des punds zwischen Saffoy und Bern,1498,v/ANSHELM_2/d/95.html
+ANSHELM_2/98,98,"Dass gmein Eidgnossen zů abstellung schmah etlich schmaͤher, pfaffen und leien, ersůcht hond",1498,v/ANSHELM_2/d/98.html
+ANSHELM_2/99,99,"Von etlichen ufruͤerischen vorspilen, krieg zwischen dem Roͤmschen kuͤng und den Eidgnossen ze bewegen, zů Rotwil und zů Pfefers erhaben",1498,v/ANSHELM_2/d/99.html
+ANSHELM_3/10,10,Vergrif einer einung zwischen dem Roͤmschen rich und gmeiner Eidgnoschaft,1507,v/ANSHELM_3/d/10.html
+ANSHELM_3/100,100,Rechtshandlung wider die vier vaͤter biss an die lezten urtel der berowung priesterlicher friheit,1509,v/ANSHELM_3/d/100.html
+ANSHELM_3/106,106,"Handlung von wegen des merklichen kostens, so in disem schweren handel uf ein stat Bern was gangen",1509,v/ANSHELM_3/d/106.html
+ANSHELM_3/11,11,Des abscheids teil,1507,v/ANSHELM_3/d/11.html
+ANSHELM_3/110,110,"Botschaft des Roͤmschen kuͤngs an d'Eidgnossen, getane zůsag zehalten und die iren vom Franzesischen kuͤng heimzebringen",1508,v/ANSHELM_3/d/110.html
+ANSHELM_3/111,111,"Wie d'Eidgnossen, von der kuͤngen wegen zerteilt, vermeinten, zerbrochne pensionordnung wider zemachen",1508,v/ANSHELM_3/d/111.html
+ANSHELM_3/112,112,"Handlung und vertrag von wegen einer gab, die ein herzog von Saffoy beden staͤten Bern und Fryburg testiert hat",1508,v/ANSHELM_3/d/112.html
+ANSHELM_3/122,122,Werbung des Roͤmschen babsts an gmein Eidgnossen um vereinung und hilf zů schirm und rettung sin und der helgen Roͤmschen kilchen,1509,v/ANSHELM_3/d/122.html
+ANSHELM_3/123,123,Antwort gmeiner Eidgnossen,1509,v/ANSHELM_3/d/123.html
+ANSHELM_3/124,124,Des Roͤmschen kuͤngs botschaft abwisung,1509,v/ANSHELM_3/d/124.html
+ANSHELM_3/125,125,"Werbung des Franzesischen kuͤngs an gmein Eidgnossen um vereinung, ungeschaft abgewisen",1509,v/ANSHELM_3/d/125.html
+ANSHELM_3/126,126,"Werbung der Venedier an ein Eidgnoschaft um vereinung und hilf wider die hohen herren, babst, keiser und kuͤng",1509,v/ANSHELM_3/d/126.html
+ANSHELM_3/128,128,Abscheid des Venedischen boten,1509,v/ANSHELM_3/d/128.html
+ANSHELM_3/129,129,Handlung mit Costenz um vereinung,1509,v/ANSHELM_3/d/129.html
+ANSHELM_3/13,13,Weltlich fuͤrsten,1507,v/ANSHELM_3/d/13.html
+ANSHELM_3/130,130,"Wie sich d'Eidgnossen, und insunders Bern, in diser zit sorglichen loͤufen hond gehalten",1509,v/ANSHELM_3/d/130.html
+ANSHELM_3/131,131,Erstreckung der vereinung mit Wirttenberg,1509,v/ANSHELM_3/d/131.html
+ANSHELM_3/132,132,Ernuͤwerung des ewigen punds mit Saffoy,1509,v/ANSHELM_3/d/132.html
+ANSHELM_3/133,133,Unrůwen und spaͤn durch ein stat Bern abgestelt,1509,v/ANSHELM_3/d/133.html
+ANSHELM_3/142,142,Wie zwischen dem babst und gmeinen Eidgnossen durch den Wallischen bischof ein pund gemacht ist worden,1510,v/ANSHELM_3/d/142.html
+ANSHELM_3/143,143,Artikel baͤbstlicher vereinung,1510,v/ANSHELM_3/d/143.html
+ANSHELM_3/144,144,Von Joͤrg uf der Flů und sines bischofs widerwaͤrtikeit,1510,v/ANSHELM_3/d/144.html
+ANSHELM_3/145,145,Vertigung der baͤbstlichen vereinung und der Eidgnossen werbungen gon Rom,1510,v/ANSHELM_3/d/145.html
+ANSHELM_3/146,146,Einer stat Bern werbung an babst,1510,v/ANSHELM_3/d/146.html
+ANSHELM_3/148,148,Romfart,1510,v/ANSHELM_3/d/148.html
+ANSHELM_3/15,15,Handlung obgemelter sachen halb zů Zuͤrich,1507,v/ANSHELM_3/d/15.html
+ANSHELM_3/151,151,"Wie der babst, nach inhalt des punds, der Eidgnossen hilf wider den Ferrerischen herzogen ervordret",1510,v/ANSHELM_3/d/151.html
+ANSHELM_3/152,152,Warnung der Franzosen und antwort des bischofs von Wallis dises reiszugs halb,1510,v/ANSHELM_3/d/152.html
+ANSHELM_3/153,153,Gmeiner Eidgnossen verordnung ires uszugs zům babst,1510,v/ANSHELM_3/d/153.html
+ANSHELM_3/154,154,"Wie d’Eidgnossen dem babst zůzeziehen fuͤrgenommen, in Lamparten gewendt, wider heim zugend",1510,v/ANSHELM_3/d/154.html
+ANSHELM_3/155,155,"Dass der Roͤmsch kuͤng d’Eidgnossen mant, dem babst nit zůzeziehen",1510,v/ANSHELM_3/d/155.html
+ANSHELM_3/156,156,"Den Franzosen gleit geben, und des bischofs von Sitten entschuldigung und manung verhoͤrt",1510,v/ANSHELM_3/d/156.html
+ANSHELM_3/157,157,"Der Franzesischen botschaft anbringen, den babst und vereinung beruͤerend, und gmeiner Eidgnossen antwort",1510,v/ANSHELM_3/d/157.html
+ANSHELM_3/158,158,"Werbung des Roͤmschen keisers an gmein Eidgnossen um vereinung, item klag der Franzesischen botschaft",1510,v/ANSHELM_3/d/158.html
+ANSHELM_3/159,159,Entschuldigung und ersůchung des bischofs von Sitten ins babsts nammen an d'Eidgnossen,1510,v/ANSHELM_3/d/159.html
+ANSHELM_3/16,16,Anschlag und uszug der Eidgnossen zům Romzug,1507,v/ANSHELM_3/d/16.html
+ANSHELM_3/160,160,"Obgenanter botschaften witer anbringen, und daruf gmeiner Eidgnossen abscheid",1510,v/ANSHELM_3/d/160.html
+ANSHELM_3/161,161,"Verabscheidete copie baͤbstlicher heilikeit zornbreve, der glichen gschrift ouch von vienden einer Eidgnoschaft nie zůkommen, uss Latin in …",1510,v/ANSHELM_3/d/161.html
+ANSHELM_3/162,162,"Werbung des keisers um volzug der erbeinung, und des Franzesischen kuͤngs um puͤndnuͤss",1510,v/ANSHELM_3/d/162.html
+ANSHELM_3/163,163,"Ein span, zwischen einem herzogen von Wirttenberg und der stat Rottwyl vientlich erhaben, und durch vil muͤeg der Eidgnossen zertragen",1510,v/ANSHELM_3/d/163.html
+ANSHELM_3/164,164,"Handlung zwischen den Eidgnossen und einer stat Costens um vereinung, mit ufrůr zertrent, und durch den keiser gestilt",1510,v/ANSHELM_3/d/164.html
+ANSHELM_3/165,165,"Ansehen gmeiner Eidgnossen wider lantstricher, kraͤmer, betler, Ziginer",1510,v/ANSHELM_3/d/165.html
+ANSHELM_3/168,168,"Vernante burger, so in disen ziten und haͤndlen kleinen und grossen rat einer loblichen stat und herschaft Bern hond besessen. Des kleinen …",1510,v/ANSHELM_3/d/168.html
+ANSHELM_3/170,170,Wie der babst der Eidgnossen boten zů Bononia heimvertiget,1511,v/ANSHELM_3/d/170.html
+ANSHELM_3/171,171,"Wie der Eidgnossen und der Wallisser unrůw den bischof von Sitten, on gleit, gon Rom treib, cardinal ward, und dise kriegshaͤndel fuͤrdret",1511,v/ANSHELM_3/d/171.html
+ANSHELM_3/173,173,"Wie der keiser und der Franzesisch kuͤng, ubern babst entsezt, wider in ein concilium zůliessen, ire macht staͤrkten, in und d'Venedier …",1511,v/ANSHELM_3/d/173.html
+ANSHELM_3/175,175,Wie die erbeinung zwischen keiserlicher majestaͤt und den Eidgnossen vergriffen und vom merteil angenommen,1511,v/ANSHELM_3/d/175.html
+ANSHELM_3/176,176,Artikel der erbeinung,1511,v/ANSHELM_3/d/176.html
+ANSHELM_3/177,177,Abscheid der Eidgnossen uf die Frankrichische werbung,1511,v/ANSHELM_3/d/177.html
+ANSHELM_3/179,179,Dass d'Eidgnossen und ouch d'Franzosen disem krieg gern waͤrid vor gsîn,1511,v/ANSHELM_3/d/179.html
+ANSHELM_3/18,18,"Friheitbull, vom Roͤmschen kuͤng gmeinen Eidgnossen geschenkt",1507,v/ANSHELM_3/d/18.html
+ANSHELM_3/183,183,Ansehen eins nachzugs,1511,v/ANSHELM_3/d/183.html
+ANSHELM_3/187,187,Inhalt und form des Furnischen gabbriefs,1511,v/ANSHELM_3/d/187.html
+ANSHELM_3/188,188,"Lut des vertrags, darin dis schwere, seltsame handlung begriffen",1511,v/ANSHELM_3/d/188.html
+ANSHELM_3/19,19,Der Franzesischen botschaft handlung,1507,v/ANSHELM_3/d/19.html
+ANSHELM_3/192,192,Dass die von Fryburg iren altschultes und rathusweibel hond lassen enthopten,1511,v/ANSHELM_3/d/192.html
+ANSHELM_3/193,193,Wie Joͤrg zů Bern ledig gelassen ist,1511,v/ANSHELM_3/d/193.html
+ANSHELM_3/195,195,"Von ufruͤerischem span, zwischen denen von Solaturn und Joͤrgen von Pfirt ergangen",1511,v/ANSHELM_3/d/195.html
+ANSHELM_3/2,2,"Seltsame, grosse handlung des Roͤmschen kuͤngs und gmeiner Eidgnossen, von fuͤrgenommens Romzugs wegen",1507,v/ANSHELM_3/d/2.html
+ANSHELM_3/201,201,"Handlung des Roͤmschen keisers mit gmeinen Eidgnossen, dass die erbeinung beschlossen, dass uf sin beger d'Eidgnossen geantwort, ouch ire …",1512,v/ANSHELM_3/d/201.html
+ANSHELM_3/202,202,Keiserlicher botschaft werbung an d’Eidgnossen,1512,v/ANSHELM_3/d/202.html
+ANSHELM_3/203,203,Keiserliche instruction,1512,v/ANSHELM_3/d/203.html
+ANSHELM_3/204,204,Antwort gmeiner Eidgnossen,1512,v/ANSHELM_3/d/204.html
+ANSHELM_3/205,205,Abscheid der Eidgnossischen botschaft von Trier,1512,v/ANSHELM_3/d/205.html
+ANSHELM_3/208,208,"Handlung des Franzesischen kuͤngs und gmeiner Eidgnossen um bericht ires kriegs, zerschlagen",1512,v/ANSHELM_3/d/208.html
+ANSHELM_3/209,209,Des Lutringischen herzogen werbung an d'Eidgnossen,1512,v/ANSHELM_3/d/209.html
+ANSHELM_3/210,210,"Ansehen der Eidgnossen, der tagen und reisen halb",1512,v/ANSHELM_3/d/210.html
+ANSHELM_3/211,211,"Wie d'Eidgnossen, baͤbstliche bzalung und anders zů ervolgen, ire boten zům cardinal von Sitten gon Venedy geschikt; was die gehandlet haben",1512,v/ANSHELM_3/d/211.html
+ANSHELM_3/212,212,"Ein missif, dis loͤuf beruͤerend, von Eidgnossen verabscheidet",1512,v/ANSHELM_3/d/212.html
+ANSHELM_3/213,213,"Dem grosmaͤchtigen herren, als sinem brůder, dem her boten der durchlichtigsten herschaft von Venedy bi der gmeinen versamnung der Swyzer",1512,v/ANSHELM_3/d/213.html
+ANSHELM_3/215,215,"Anschlag und uszug gmeiner Eidgnossen, uf beschehne manung zům babst zeziehen",1512,v/ANSHELM_3/d/215.html
+ANSHELM_3/216,216,Reis der Eidgnossen von Trient gon Dietrichbern und was da gehandlet,1512,v/ANSHELM_3/d/216.html
+ANSHELM_3/217,217,Des cardinals und der Eidgnossen handlung zů Dietrichbern,1512,v/ANSHELM_3/d/217.html
+ANSHELM_3/22,22,"Abscheid, des Romzugs halb zů Lucern geben",1507,v/ANSHELM_3/d/22.html
+ANSHELM_3/222,222,"Wie die von Ure, mit zůlauf etlicher von Swytz und Underwalden, hond ingenommen Thuͤm, Oeschental, Lugaris und Lowertz",1512,v/ANSHELM_3/d/222.html
+ANSHELM_3/223,223,"Dass die vier staͤt Bern, Lucern, Fryburg und Solaturn die stat und grafschaft Nuͤwenburg innamend",1512,v/ANSHELM_3/d/223.html
+ANSHELM_3/224,224,Dass die von Solaturn Tierstein und Pfeffiken zů gmeiner Eidgnossen handen innamen,1512,v/ANSHELM_3/d/224.html
+ANSHELM_3/228,228,Begabung der Eidgnossen vom babst und der Roͤmschen kilchen,1512,v/ANSHELM_3/d/228.html
+ANSHELM_3/23,23,Des Roͤmschen kuͤngs botschaft,1507,v/ANSHELM_3/d/23.html
+ANSHELM_3/230,230,Baͤbstlicher gab bul,1512,v/ANSHELM_3/d/230.html
+ANSHELM_3/233,233,"Bekantnuͤss, so der baͤbstlich legat des erobreten herzogtůms halb hat mit gmeinen Eidgnossen zů Alexandria ufgericht",1512,v/ANSHELM_3/d/233.html
+ANSHELM_3/234,234,"Dass d’Eidgnossen den cardinal abwisend, Saffoy, Monferrar und Venedig zeschaͤdigen",1512,v/ANSHELM_3/d/234.html
+ANSHELM_3/235,235,"Was namhafter tagleistungen von gmeinen Eidgnossen nach erobretem Meyland gehalten, von den obristen der Kristenheit hoͤptern, um einer …",1512,v/ANSHELM_3/d/235.html
+ANSHELM_3/236,236,Werbung des babsts an gmein Eidgnossen,1512,v/ANSHELM_3/d/236.html
+ANSHELM_3/237,237,Gmeiner Eidgnossen uf baͤbstliche werbung antwort,1512,v/ANSHELM_3/d/237.html
+ANSHELM_3/238,238,"Gmeiner Eidgnossen botschaft zům babst gon Rom, und ire handlung",1512,v/ANSHELM_3/d/238.html
+ANSHELM_3/24,24,Witer handlung des Romzugs halb uf erzaͤlten abscheid,1507,v/ANSHELM_3/d/24.html
+ANSHELM_3/241,241,Diser botschaft von Eidgnossen gesaͤnte boten,1512,v/ANSHELM_3/d/241.html
+ANSHELM_3/242,242,Werbung des Roͤmschen keisers an gmein Eidgnossen,1512,v/ANSHELM_3/d/242.html
+ANSHELM_3/244,244,"Werbung des Spanyschen kuͤngs an gmein Eidgnossen, und antwort",1512,v/ANSHELM_3/d/244.html
+ANSHELM_3/245,245,"Werbung der Venetianer an gmein Eidgnossen, und was da gehandlet",1512,v/ANSHELM_3/d/245.html
+ANSHELM_3/246,246,Vereinung,1512,v/ANSHELM_3/d/246.html
+ANSHELM_3/249,249,"Artikel des vertrags und ewiger vereinung, zwischen Meyland und gmeiner Eidgnoschaft zů Baden verabscheidet",1512,v/ANSHELM_3/d/249.html
+ANSHELM_3/25,25,Der Franzesischen botschaft anbringen und beger loufender sachen halb,1507,v/ANSHELM_3/d/25.html
+ANSHELM_3/251,251,"Wie herzog Maximilian zů Meyland ingeriten, von Eidgnossen ist enpfangen und ingesazt worden",1512,v/ANSHELM_3/d/251.html
+ANSHELM_3/253,253,"Abscheid gmeiner Eidgnossen ratsboten zů Meyland, als der herzog ingesezt ward",1512,v/ANSHELM_3/d/253.html
+ANSHELM_3/254,254,Verêrung und boten der Eidgnossen,1512,v/ANSHELM_3/d/254.html
+ANSHELM_3/255,255,Wie der kuͤng von Frankrich um fridshandlung hat zůn Eidgnossen gleit erworben,1512,v/ANSHELM_3/d/255.html
+ANSHELM_3/256,256,Form gebens gleits,1512,v/ANSHELM_3/d/256.html
+ANSHELM_3/257,257,"Wie der Trivuls von Eidgnossen gleit erwarb, und sinen schaz hinwegbracht",1512,v/ANSHELM_3/d/257.html
+ANSHELM_3/26,26,"Zwoͤlf artikel, zů hindrung des Romzugs erdacht, in abscheid genommen",1507,v/ANSHELM_3/d/26.html
+ANSHELM_3/261,261,Dass ein nuͤwer pund zwischen einem herzogen von Saffoy und gmeiner Eidgnoschaft gemacht ward,1512,v/ANSHELM_3/d/261.html
+ANSHELM_3/262,262,"Etliche begêr des herzogen von Saffoy an gmein Eidgnossen, einen friden, die mess von Jenf und sinen schirm antreffend, und hieruf gmeiner …",1512,v/ANSHELM_3/d/262.html
+ANSHELM_3/264,264,Wie das vest schloss Hohenkreyen im Hoͤgoͤw zerstoͤrt ward,1512,v/ANSHELM_3/d/264.html
+ANSHELM_3/265,265,"Handlung des bischofs und stifts von Costentz mit gmeinen Eidgnossen, iren pfaffenkrieg und etlich ander sachen abzestellen",1512,v/ANSHELM_3/d/265.html
+ANSHELM_3/27,27,"Botschaft der 8 orten zům Roͤmschen kuͤng, von's Romzugs wegen",1507,v/ANSHELM_3/d/27.html
+ANSHELM_3/275,275,"Baͤbstlich breve, dem Franzesischen kuͤng nit zelosen, gmeinen Eidgnossen zůgesaͤnt. Babst Julius II",1513,v/ANSHELM_3/d/275.html
+ANSHELM_3/278,278,Geschrift der Roͤmschen cardinaͤlen um beharrung des punds etc. an gmein Eidgnossen und iedes ort besunder,1513,v/ANSHELM_3/d/278.html
+ANSHELM_3/279,279,"Von erwoͤllung und wesen des babsts Leo, des nammens des X",1513,v/ANSHELM_3/d/279.html
+ANSHELM_3/28,28,"Abscheid und antwort gmeiner Eidgnoschaft, des Romzugs und der Frankrichischen werbung halb",1507,v/ANSHELM_3/d/28.html
+ANSHELM_3/280,280,Wie der babst Leo sine wal hat den orten der Eidgnoschaft mit ermanung zůgeschriben,1513,v/ANSHELM_3/d/280.html
+ANSHELM_3/281,281,"Werbung des nuͤwen babsts an gmein Eidgnossen um bestaͤtigung gemachter vereinung, item bezalung ansprach und pension",1513,v/ANSHELM_3/d/281.html
+ANSHELM_3/282,282,Antwort,1513,v/ANSHELM_3/d/282.html
+ANSHELM_3/284,284,Handlung des Roͤmschen keisers mit gmeinen Eidgnossen von wegen des Franzesischen kriegs etc,1513,v/ANSHELM_3/d/284.html
+ANSHELM_3/285,285,Antwort der Eidgnossen,1513,v/ANSHELM_3/d/285.html
+ANSHELM_3/286,286,Abvertigung der Venedischen botschaft von Eidgnossen,1513,v/ANSHELM_3/d/286.html
+ANSHELM_3/287,287,"Handlung des Franzesischen kuͤngs mit gmeinen Eidgnossen, bericht und vereinung zemachen",1513,v/ANSHELM_3/d/287.html
+ANSHELM_3/289,289,Uf dis anbringen beredung,1513,v/ANSHELM_3/d/289.html
+ANSHELM_3/29,29,Dem Roͤmschen kuͤng,1507,v/ANSHELM_3/d/29.html
+ANSHELM_3/290,290,Entschluss gmeiner Eidgnossen,1513,v/ANSHELM_3/d/290.html
+ANSHELM_3/291,291,Der Franzesischen botschaft von Eidgnossen ungeschafter abscheid,1513,v/ANSHELM_3/d/291.html
+ANSHELM_3/292,292,"Werbung des Meylaͤndischen herzogen an gmein Eidgnossen um allerlei sachen, schirm und hilf",1513,v/ANSHELM_3/d/292.html
+ANSHELM_3/293,293,Dri uszuͤg von gmeinen Eidgnossen widern Franzesischen kuͤng zům Meylaͤndischen herzogen verordnet,1513,v/ANSHELM_3/d/293.html
+ANSHELM_3/297,297,"Wie Nowara belaͤgret, gestuͤrmpt und erhalten",1513,v/ANSHELM_3/d/297.html
+ANSHELM_3/3,3,"Manung des Roͤmschen kuͤngs an d'Eidgnossen, von Frankrich wegen",1507,v/ANSHELM_3/d/3.html
+ANSHELM_3/30,30,"Dem Franzesischen kuͤng, mit heimwisung siner botschaft",1507,v/ANSHELM_3/d/30.html
+ANSHELM_3/308,308,"Missif, dis anschlags halb von Zuͤrich an Bern gsent",1513,v/ANSHELM_3/d/308.html
+ANSHELM_3/31,31,Der orten sundre antwort,1507,v/ANSHELM_3/d/31.html
+ANSHELM_3/32,32,Zů verhindrung des Romzugs etlich kriegisch unrůwen erhaben: der herzog von Geldren Braband ubervallen; Loy de Wauldre Joulx ingenommen,1507,v/ANSHELM_3/d/32.html
+ANSHELM_3/324,324,"Wie die kronennemer gestraft, Glaser von Bern, Wyder von Sanen und zwen Lucerner enthoptet wurden",1513,v/ANSHELM_3/d/324.html
+ANSHELM_3/326,326,"Abscheid der handlungen und straffen, durch klein und gross raͤt zů Bern, ouch den botschaften von stat und land volzogen",1513,v/ANSHELM_3/d/326.html
+ANSHELM_3/327,327,"Dass ein loblich stat Bern můst ira selbs nemen, und iren undertanen friheiten geben",1513,v/ANSHELM_3/d/327.html
+ANSHELM_3/33,33,Von der Jenowischen reis des Franzesischen kuͤngs. Wie d'Eidgnossen dem Franzesischen kuͤng uf sine manung sind zůzogen,1507,v/ANSHELM_3/d/33.html
+ANSHELM_3/335,335,Abscheid von der sundren und heimlichen pension wegen,1513,v/ANSHELM_3/d/335.html
+ANSHELM_3/337,337,"Wie der Franzesisch kuͤng von Roͤmschen, Engelschen und Spanyschen kuͤngen beschaͤdiget, der Navarrisch kuͤng vertriben, der Schottisch …",1513,v/ANSHELM_3/d/337.html
+ANSHELM_3/338,338,"Anschlag gmeiner Eidgnossen, wider'n Franzesischen kuͤng in Burgun zeziehen",1513,v/ANSHELM_3/d/338.html
+ANSHELM_3/344,344,Von diss berichts buͤrgen,1513,v/ANSHELM_3/d/344.html
+ANSHELM_3/345,345,"Nuͤwe unrůw der Eidgnossen, und nuͤwe werbung der Franzosen",1513,v/ANSHELM_3/d/345.html
+ANSHELM_3/346,346,Wie der praͤsident von Dision gefangen und gelassen ward,1513,v/ANSHELM_3/d/346.html
+ANSHELM_3/347,347,Werbung des Roͤmschen keisers an gmein Eidgnossen,1513,v/ANSHELM_3/d/347.html
+ANSHELM_3/349,349,Botschaft der fuͤrsten uss Burgun und Flandren an gmein Eidgnossen,1513,v/ANSHELM_3/d/349.html
+ANSHELM_3/350,350,Wie d'Eidgnossen ire in Lamparten erobreten herschaften und ouch etliche schloss in Meyland bevogtet und besezt haben,1513,v/ANSHELM_3/d/350.html
+ANSHELM_3/351,351,"Botschaft gmeiner Eidgnossen zům herzogen von Meyland, sines stats halb mit im zehandlen",1513,v/ANSHELM_3/d/351.html
+ANSHELM_3/352,352,Ein zol uf dem Platifer angehaben,1513,v/ANSHELM_3/d/352.html
+ANSHELM_3/353,353,Appenzel ein ort der Eidgnossen worden,1513,v/ANSHELM_3/d/353.html
+ANSHELM_3/355,355,Rechtsvertigung etlicher Wallisser um getane schmach einer stat Bern,1513,v/ANSHELM_3/d/355.html
+ANSHELM_3/38,38,"Von der grossen tat und straf des ungehoͤrten, gruͤselichen misshandels, so zů diser zit hie zů Bern im Predierkloster ist ergangen, und …",1507,v/ANSHELM_3/d/38.html
+ANSHELM_3/39,39,"Wie der misshandel zů Wimpfen, Basel und Bern, wohin und warum angeschlagen",1507,v/ANSHELM_3/d/39.html
+ANSHELM_3/45,45,Was der lesmeister in Sant Barbren gestalt bi dem Jaͤtzer hat gehandelt,1507,v/ANSHELM_3/d/45.html
+ANSHELM_3/49,49,"Wie der lesmeister zům andren in gstalt Unser Frowen dem Jaͤtzer erschinen, im um des bichtvaters fragen und um das plůt kristi hat …",1507,v/ANSHELM_3/d/49.html
+ANSHELM_3/5,5,Handlung gemelter sachen halb zů Baden und Schafhusen,1507,v/ANSHELM_3/d/5.html
+ANSHELM_3/55,55,Wie der suppriol in gstalt Unser Frowen dem Jaͤtzer noch vier wundzeichen hat geben und enthalten,1507,v/ANSHELM_3/d/55.html
+ANSHELM_3/58,58,"Was die vaͤter, von der provinz verordnet, ins Jaͤtzers sach zů Bern gehandlet haben",1507,v/ANSHELM_3/d/58.html
+ANSHELM_3/59,59,"Wie der Jaͤtzer dem mortlichen rat siner vaͤteren entrunnen, dennoch von inen im spil ist erhalten",1507,v/ANSHELM_3/d/59.html
+ANSHELM_3/6,6,Botschaft des Roͤmschen kuͤngs und des richs zů gmeinen Eidgnossen,1507,v/ANSHELM_3/d/6.html
+ANSHELM_3/61,61,"Anschlag und anrichtung der vier spilmeistren, durch Unser Frowen bild plůtweinen und klagen und mit Jaͤtzers himmelfart ir wunderspil …",1507,v/ANSHELM_3/d/61.html
+ANSHELM_3/62,62,Wie die vier spilmeister durch Unser Frowen plůtweinen und Jaͤtzers passion ir wunderspil hond ussgebracht und da einen zwitraͤchtigen …,1507,v/ANSHELM_3/d/62.html
+ANSHELM_3/63,63,"Wie die spilmeister, zů ervollung naͤchst vergangens spils, noch eins erdacht haben, ursach zegeben des weinens und wissagens Unser Frow …",1507,v/ANSHELM_3/d/63.html
+ANSHELM_3/64,64,Wie die spilmeister iren helgen und heltům offenlich zů verêren fuͤrstalten,1507,v/ANSHELM_3/d/64.html
+ANSHELM_3/67,67,Wie der bischof von Losan den Jaͤtzer und sinen handel hat besůcht und verhoͤrt,1507,v/ANSHELM_3/d/67.html
+ANSHELM_3/8,8,Handlung des Roͤmschen kuͤngs und der Eidgnossen uf dem richstag zů Costentz,1507,v/ANSHELM_3/d/8.html
+ANSHELM_3/83,83,"Wie der Jaͤtzer, pinlich gefragt, allen falsch und misshandel hat verjaͤhen, daruf die vier vaͤter im kloster in fůssisen geschmidet und …",1508,v/ANSHELM_3/d/83.html
+ANSHELM_3/84,84,"Dass ein stat Bern einen rechtsgwalt vom babst erwarb, von den bischoffen und provintial zů volfuͤeren angenommen",1508,v/ANSHELM_3/d/84.html
+ANSHELM_3/86,86,"Von dem rechtshandel wider die vier vaͤter, biss an die urteil pinlicher frag",1508,v/ANSHELM_3/d/86.html
+ANSHELM_3/87,87,"Urtel, die vier vaͤter pinlich zefragen",1508,v/ANSHELM_3/d/87.html
+ANSHELM_3/9,9,Abscheid zů Costentz,1507,v/ANSHELM_3/d/9.html
+ANSHELM_3/91,91,"Von pinlicher frag und vergicht des priols, mit treffenlicher ermanung des bischofs von Sitten",1508,v/ANSHELM_3/d/91.html
+ANSHELM_4/10,10,"Handlung des Engelschen kuͤngs und gmeiner Eidgnossen mittenandren, widern Franzesischen kuͤng gehalten",1514,v/ANSHELM_4/d/10.html
+ANSHELM_4/100,100,"Missif des baͤbstlichen botens Gambari an den baͤbstlichen boten, den bischof von Verulam, gon Zuͤrich loufender sachen halb geschriben",1515,v/ANSHELM_4/d/100.html
+ANSHELM_4/106,106,Antwort des Franzesischen kuͤngs,1515,v/ANSHELM_4/d/106.html
+ANSHELM_4/107,107,Vom driten uszug der Eidgnossen in Meyland,1515,v/ANSHELM_4/d/107.html
+ANSHELM_4/11,11,Missif des Engelschen kuͤngs an gmein Eidgnossen,1514,v/ANSHELM_4/d/11.html
+ANSHELM_4/110,110,Baͤbstlich bevelch an d’Eidgnossen,1515,v/ANSHELM_4/d/110.html
+ANSHELM_4/111,111,"Missif an Bern, inhaltend einen entschluss uf den Wersel bericht und maͤr",1515,v/ANSHELM_4/d/111.html
+ANSHELM_4/112,112,"Wie d'Eidgnossen, uf ein bericht wartende, zerteilt, und wie ein bericht zů Galleran beschlossen",1515,v/ANSHELM_4/d/112.html
+ANSHELM_4/114,114,"Artikel der abgeredten vereinung zwischen dem kuͤng von Frankrich und den Eidgnossen, zů Galleran beschlossen uf den 8. tag September. 8. …",1515,v/ANSHELM_4/d/114.html
+ANSHELM_4/115,115,"Wie nach beschlosnem friden zů Galleran d'Eidgnossen zertrent, die zů Thům hindersich heim, aber die zů Munsch fuͤrsich gon Meyland gezogen ",1515,v/ANSHELM_4/d/115.html
+ANSHELM_4/119,119,"Wie d'Eidgnossen, wider hoch ermanung des babsts und keisers, von Meyland abgestanden, sich begeben hond mit dem Franzesischen kuͤng um …",1515,v/ANSHELM_4/d/119.html
+ANSHELM_4/12,12,Vergrif Engelscher vereinung,1514,v/ANSHELM_4/d/12.html
+ANSHELM_4/121,121,"Insehen gmeiner Eidgnossen, etliche misbruͤch und -taten abzestellen und zestraffen",1515,v/ANSHELM_4/d/121.html
+ANSHELM_4/122,122,"Wie der Meylaͤndisch herzog zů ubergaͤbung genoͤt, in Frankrich geendet, aber der Franzesisch kuͤng das herzogtům ingenommen und beherscht …",1515,v/ANSHELM_4/d/122.html
+ANSHELM_4/124,124,Abscheid zů Jenf,1515,v/ANSHELM_4/d/124.html
+ANSHELM_4/125,125,"Dass die stat Muͤlhusen in ewigen pund der Eidgnossen ist kommen, und ein stat Rottwyl darin zekommen hat geworben",1515,v/ANSHELM_4/d/125.html
+ANSHELM_4/127,127,Ansehen gmeiner Eidgnossen und einer stat Bern wider renner und praticierer und kilchenbetler,1515,v/ANSHELM_4/d/127.html
+ANSHELM_4/129,129,"Dass der Roͤmsch babst d'Eidgnossen zům Franzesischen friden, und den cardinal von Sitten, nuͤt darwider zehandlen, gemanet hat. Des …",1516,v/ANSHELM_4/d/129.html
+ANSHELM_4/13,13,"Handlung des Meylaͤndschen herzogen und gmeiner Eidgnossen allerlei sachen halb, gmeinen schirm des herzogtůms betreffend",1514,v/ANSHELM_4/d/13.html
+ANSHELM_4/130,130,"Wie der Roͤmsch keiser mit hilf der Eidgnossen understůnd, das herzogtům Meyland wider zegwinnen, durch die Franzesischen Eidgnossen …",1516,v/ANSHELM_4/d/130.html
+ANSHELM_4/132,132,Dass d’Venedyer alle diss nuͤnjaͤrigen kriegs ir verlorne plaͤz und friden wider gewunnen,1516,v/ANSHELM_4/d/132.html
+ANSHELM_4/133,133,"Dass die acht ort gemachten vertrag zů Jenf versigleten, die 200,000 kronen enpfiengen und teilten, und dem kuͤng hilf zůsagten",1516,v/ANSHELM_4/d/133.html
+ANSHELM_4/134,134,"Von dem unloblichen ufbruch der Eidgnossischen knechten, so widern Roͤmschen keiser und die iren dem Franzesischen kuͤng Meyland erhielten …",1516,v/ANSHELM_4/d/134.html
+ANSHELM_4/136,136,Missiff der keiserlichen Eidgnossen uss Lamparten an ire obren,1516,v/ANSHELM_4/d/136.html
+ANSHELM_4/137,137,Missiff der keiserlichen Eidgnossen an die gmeinen knecht der Franzesischen Eidgnossen zů Meyland,1516,v/ANSHELM_4/d/137.html
+ANSHELM_4/138,138,Missiff der Franzesischen Eidgnossen zů Meyland an die keiserlichen Eidgnossen zů Loden,1516,v/ANSHELM_4/d/138.html
+ANSHELM_4/139,139,"Des Roͤmschen keisers an d’Eidgnossen treffenliche werbung, mit siner majestaͤt part und nit mit Frankrich zehalten",1516,v/ANSHELM_4/d/139.html
+ANSHELM_4/14,14,Botschaft der Eidgnossen zům Meylaͤndschen herzogen,1514,v/ANSHELM_4/d/14.html
+ANSHELM_4/140,140,"Des Engelschen kuͤngs treffenliche werbung an gmein Eidgnossen, im und dem grossen pund, aber nit dem Franzesischen kuͤng zůzeston",1516,v/ANSHELM_4/d/140.html
+ANSHELM_4/141,141,Antwort gmeiner Eidgnossen uf obgemelte des Roͤmschen keisers und des Engelschen kuͤngs werbungen,1516,v/ANSHELM_4/d/141.html
+ANSHELM_4/142,142,"Dass alle ort der Eidgnossen, sich selbs zů vereinbaren und mit Frankrich einhelligen friden zemachen, vereinten",1516,v/ANSHELM_4/d/142.html
+ANSHELM_4/144,144,"Von der botschaft, so von Eidgnossen mit dem friden zům kuͤng geschikt ward",1516,v/ANSHELM_4/d/144.html
+ANSHELM_4/145,145,Handlung gmeiner Eidgnossen von wegen der pensionen,1516,v/ANSHELM_4/d/145.html
+ANSHELM_4/148,148,Werbung etlicher Tuͤtscher fuͤrsten an gmein Eidgnossen um vereinung,1516,v/ANSHELM_4/d/148.html
+ANSHELM_4/149,149,Span zwischen Saffoy und einer stat Fryburg vertragen,1516,v/ANSHELM_4/d/149.html
+ANSHELM_4/15,15,Des Meylaͤndschen herzogen antwort,1514,v/ANSHELM_4/d/15.html
+ANSHELM_4/150,150,"Von etlichen sundren sachen, diss jars von einer loblichen stat Bern gehandlet. Vertrag Bern und Solaturn",1516,v/ANSHELM_4/d/150.html
+ANSHELM_4/152,152,"Von urhab und anfang der wunderbaren ernuͤwerung des heiligen evangeliums Jhesu Kristi, mit heiterer entdeckung des verdoͤrblichen …",1517,v/ANSHELM_4/d/152.html
+ANSHELM_4/156,156,Des Roͤmschen babsts manung an al fuͤrsten und d'Eidgnossen zů gmeinem friden der kristenheit und krieg widern Tuͤrken,1517,v/ANSHELM_4/d/156.html
+ANSHELM_4/157,157,"Von dem Urbinischen krieg des Roͤmschen babsts, da der Eidgnossen knecht von Spanyeren und von unerkanter bruͤni schaden hond enpfangen",1517,v/ANSHELM_4/d/157.html
+ANSHELM_4/158,158,"Des Roͤmschen babsts an d'Eidgnossen nuͤwe botschaft, vor obgehandlete sachen zebesseren und zestaͤrken namlich den punt und Tuͤrkenzug",1517,v/ANSHELM_4/d/158.html
+ANSHELM_4/159,159,"Etliche des Roͤmschen keisers begêr an gmein Eidgnossen, sin majestaͤt, baͤbstlich heilikeit, den cardinal von Sitten, Wirttenberg und …",1517,v/ANSHELM_4/d/159.html
+ANSHELM_4/16,16,Bescheid gmeiner Eidgnossen,1514,v/ANSHELM_4/d/16.html
+ANSHELM_4/160,160,Des Franzesischen kuͤngs bezalung und begêr an d'Eidgnossen,1517,v/ANSHELM_4/d/160.html
+ANSHELM_4/161,161,"Wie der herzog von Saffoy, gegen dem Franzesischen kuͤng betragen, ein stat Bern und da gmein Eidgnossen besůcht hat",1517,v/ANSHELM_4/d/161.html
+ANSHELM_4/162,162,Red des herzogen zů gmeinen Eidgnossen,1517,v/ANSHELM_4/d/162.html
+ANSHELM_4/163,163,Dass das schloss Lowis von der fuͤnf orten zůsaz gepluͤndret und zerrissen,1517,v/ANSHELM_4/d/163.html
+ANSHELM_4/18,18,"Saffoy, Monferrar und der Eidgnossen gschaͤft",1514,v/ANSHELM_4/d/18.html
+ANSHELM_4/181,181,"Von uͤberschwenglichem ablas und Roͤmschen gnad, in etlichen orten der Eidgnoschaft und namlich zů Bern gehalten",1518,v/ANSHELM_4/d/181.html
+ANSHELM_4/185,185,Antwort und uszug gmeiner Eidgnossen uf des babsts anbringen widern Türken,1518,v/ANSHELM_4/d/185.html
+ANSHELM_4/187,187,Des keisers werbung an d'Eidgnossen,1518,v/ANSHELM_4/d/187.html
+ANSHELM_4/188,188,Antwort gmeiner Eidgnossen,1518,v/ANSHELM_4/d/188.html
+ANSHELM_4/19,19,Monferrer geheiss,1514,v/ANSHELM_4/d/19.html
+ANSHELM_4/190,190,Antwort der Eidgnossen,1518,v/ANSHELM_4/d/190.html
+ANSHELM_4/2,2,Handlung und vereinung des Roͤmschen babsts mit gmeiner Eidgnoschaft,1514,v/ANSHELM_4/d/2.html
+ANSHELM_4/20,20,Dass ouch d’Eidgnossen dem Wirttenbergischen herzogen hulfend sinen armen Cůnrat stillen,1514,v/ANSHELM_4/d/20.html
+ANSHELM_4/207,207,"Anfang evangelischer predî zů Zuͤrich, und was ouch dieselbig anfangs da gewuͤrkt hat",1519,v/ANSHELM_4/d/207.html
+ANSHELM_4/209,209,"Werbung und pratic des Roͤmschen babsts und franzesischen kuͤngs, einen nuͤwen Roͤmschen keiser zemachen",1519,v/ANSHELM_4/d/209.html
+ANSHELM_4/21,21,Von einem ufruͤerischen reisgloͤuf etlicher Eidgnossischen knechten,1514,v/ANSHELM_4/d/21.html
+ANSHELM_4/210,210,"Handlung und schriben gmeiner Eidgnossen an babst, an Franzesischen kuͤng und an die kurfuͤrsten, einen Tuͤtschen keiser zemachen",1519,v/ANSHELM_4/d/210.html
+ANSHELM_4/211,211,"Des Roͤmschen babsts gschriftliche antwort uf der Eidgnossen schriben, keiserliche wal beruͤerend. Babst Leo X",1519,v/ANSHELM_4/d/211.html
+ANSHELM_4/212,212,"Antwort des Franzesischen kuͤngs uf gmeiner Eidgnossen schriben, keiserliche wal antreffend, durch sine botschaft geben",1519,v/ANSHELM_4/d/212.html
+ANSHELM_4/214,214,Antwort der kurfuͤrsten uf der Eidgnossen schriben,1519,v/ANSHELM_4/d/214.html
+ANSHELM_4/215,215,"Dass der erzherzog von Oesterrich, Carolus, Roͤmscher keiser erwelt, und Solyman Othoman Tuͤrkischer keiser ist worden",1519,v/ANSHELM_4/d/215.html
+ANSHELM_4/217,217,"Werbung des nuͤwen Römschen keisers vor und nach siner erwellung an gmein Eidgnossen, ouch deren antwort",1519,v/ANSHELM_4/d/217.html
+ANSHELM_4/218,218,Pensionhandel,1519,v/ANSHELM_4/d/218.html
+ANSHELM_4/219,219,"Des kuͤngs von Frankrich letste bezalung und werbung an d’Eidgnossen, ouch deren teilung und bescheid",1519,v/ANSHELM_4/d/219.html
+ANSHELM_4/22,22,Wie Lucern ufrůr abgestelt,1514,v/ANSHELM_4/d/22.html
+ANSHELM_4/220,220,"Urhab der entboͤrung des Schwaͤbschen punts, herzog Uolrichen von Wirttenberg uss sinem vaterland zů vertriben",1519,v/ANSHELM_4/d/220.html
+ANSHELM_4/221,221,"Wie der Wirttenbergisch herzog sich zůr gegenwer stalt, der Eidgnossen knecht ufbracht, sinen swaͤgern absagt, dem Swaͤbschen pund recht …",1519,v/ANSHELM_4/d/221.html
+ANSHELM_4/222,222,"Dass d'Eidgnossen, vom Swaͤbschen pund gepaͤten und vom herzogen erzuͤrnt, ire knecht wider heimvordreten, friden sůchten, aber der herzog …",1519,v/ANSHELM_4/d/222.html
+ANSHELM_4/224,224,"Des keisers und des Swaͤbschen punds werbung an d’Eidgnossen, die veraͤndrung Wirttenberg nit zehindren noch verargen",1519,v/ANSHELM_4/d/224.html
+ANSHELM_4/226,226,Antwort und versprechung des herzogen von Wirttenberg uf obgemelte siner lantschaft klagen an gmein Eidgnossen,1519,v/ANSHELM_4/d/226.html
+ANSHELM_4/227,227,Ufruͤerische spaͤn zwischen Basel und Soloturn von wegen Fuͤrstenberg und Tierstein vertragen,1519,v/ANSHELM_4/d/227.html
+ANSHELM_4/228,228,Unzerleglicher span des grafen von Arona gegen Franzosen,1519,v/ANSHELM_4/d/228.html
+ANSHELM_4/23,23,"Von etlichen boͤsen mishaͤndlen, durch gmein Eidgnossen zestrafen erkennt",1514,v/ANSHELM_4/d/23.html
+ANSHELM_4/230,230,Dass ein stat Rotwyl in ewigen gmeiner Eidgnoschaft pund ist kommen,1519,v/ANSHELM_4/d/230.html
+ANSHELM_4/231,231,"Von dem kriegschen span, gnemt der heringkrieg, zwischen einem herzogen von Saffoy und der stat Friburg erhaben, von wegen der stat Jenf …",1519,v/ANSHELM_4/d/231.html
+ANSHELM_4/232,232,"Wie der herzog, uf einen vertrag mit gwaltigem zůg zů Jenf ingelassen, siner anschlaͤgen durch gwaltige retung der stat Friburg verhindret …",1519,v/ANSHELM_4/d/232.html
+ANSHELM_4/233,233,"Artikel, durch uns, hoptman, raͤt, venner und burger der stat Friburg, ietz zů der Morse versampt, an den herzogen zebringen, uf den 8. tag ",1519,v/ANSHELM_4/d/233.html
+ANSHELM_4/236,236,Entscheidung gmeiner Eidgnossen uf gemachten vertrag,1519,v/ANSHELM_4/d/236.html
+ANSHELM_4/237,237,Zwischen dem herzogen und Friburg nuͤws spans und berichts handlung,1519,v/ANSHELM_4/d/237.html
+ANSHELM_4/24,24,Span der vier letsten orten ums puͤndschweren,1514,v/ANSHELM_4/d/24.html
+ANSHELM_4/248,248,"Werbung des Roͤmschen babsts an gmein Eidgnossen um hilf, ein schwer kriegsspil anzefahen und uszegeben",1520,v/ANSHELM_4/d/248.html
+ANSHELM_4/25,25,Dass die stat und grafschaft Nuͤwenburg in gmeiner Eidgnossen hand kommen,1514,v/ANSHELM_4/d/25.html
+ANSHELM_4/251,251,Antwort der Eidgnossen,1520,v/ANSHELM_4/d/251.html
+ANSHELM_4/252,252,Witer anbringen des keisers,1520,v/ANSHELM_4/d/252.html
+ANSHELM_4/254,254,Werbung des Franzesischen kuͤngs um vereinung an d'Eidgnossen,1520,v/ANSHELM_4/d/254.html
+ANSHELM_4/255,255,"Rat gmeiner Eidgnossen von der froͤmden burgrechten und lantrechten wegen, uss unrůw verursachet",1520,v/ANSHELM_4/d/255.html
+ANSHELM_4/258,258,"Einer loblichen stat Bern klein und grosse raͤt, zů diser zit gewesen. Der klein rat",1520,v/ANSHELM_4/d/258.html
+ANSHELM_4/263,263,"Werbung des Roͤmschen keisers an gmein Eidgnossen, und deren antwort, diss jars haͤndel beruͤerend",1521,v/ANSHELM_4/d/263.html
+ANSHELM_4/264,264,Antwort gmeiner Eidgnossen,1521,v/ANSHELM_4/d/264.html
+ANSHELM_4/265,265,Ein andre werbung,1521,v/ANSHELM_4/d/265.html
+ANSHELM_4/267,267,"Ein andre treffenliche werbung des keisers, angoͤnden krieg gegen Frankrich beruͤerend",1521,v/ANSHELM_4/d/267.html
+ANSHELM_4/272,272,"Inhalt des Franzesischen punds, von 12 orten angenommen",1521,v/ANSHELM_4/d/272.html
+ANSHELM_4/273,273,"Volendung diss punds durch den kuͤng und der 12 orten botschaft, zů Dision beschehen",1521,v/ANSHELM_4/d/273.html
+ANSHELM_4/276,276,"Uszug 6000 Eidgnossischer knecht, mit gebner ordnung, verordnet zům babst in Italiam zeziehen",1521,v/ANSHELM_4/d/276.html
+ANSHELM_4/277,277,"Ordnung, von gmeinen Eidgnossen gestelt und in gschrift geben, ze schweren den ussgezognen hoptluͤten und knechten",1521,v/ANSHELM_4/d/277.html
+ANSHELM_4/278,278,"Wie d'Eidgnossen ins babsts land Romandiol kommen, ire hoptluͤt gon Rom beruͤeft, êrlich wider heim sind gezogen",1521,v/ANSHELM_4/d/278.html
+ANSHELM_4/279,279,"Wie ein zal redlicher Eidgnossen, ins babsts dienst beharret, den Fagentzeren einen mortlichen scharmuz und dem herzogen von Ferrer ein …",1521,v/ANSHELM_4/d/279.html
+ANSHELM_4/280,280,Wie der kuͤng von Frankrich uf der Eidgnossen pund den krieg widern keiser und den babst hat angefangen,1521,v/ANSHELM_4/d/280.html
+ANSHELM_4/281,281,Wie der babst und der keiser mit gmeinem pund und anschlag den kuͤng von Frankrich in Italia und in Picardy krieglich hond angriffen und …,1521,v/ANSHELM_4/d/281.html
+ANSHELM_4/282,282,"Werbung des babsts an d'Eidgnossen um hilf widern Franzesischen kuͤng, von 12 orten abgeschlagen, aber von Zuͤrich geben, und durch den …",1521,v/ANSHELM_4/d/282.html
+ANSHELM_4/283,283,Baͤbstlich breff an d'Eidgnossen von erluͤtrung des punds,1521,v/ANSHELM_4/d/283.html
+ANSHELM_4/284,284,"Von der hilf, so d'Eidgnossen dem Franzesischen kuͤng getan, und wie si, in angst kommen, zwischen im und dem babst zescheiden gehandlet …",1521,v/ANSHELM_4/d/284.html
+ANSHELM_4/286,286,"Wie des babsts und keisers hoͤr die passen, die staͤt Meyland und Chum gewunnen haben, wie sich der cardinal von Sitten gegen Franzesischen ",1521,v/ANSHELM_4/d/286.html
+ANSHELM_4/287,287,Botschaft der Meilaͤndischen regenten und burgern um versuͤenung und frintschaft an gmein Eidgnossen. Dass der bischof von Verulan zů …,1521,v/ANSHELM_4/d/287.html
+ANSHELM_4/289,289,Missif der Roͤmschen cardinaͤlen an ein stat Bern,1521,v/ANSHELM_4/d/289.html
+ANSHELM_4/290,290,Missif des Roͤmschen keisers an ein stat Bern,1521,v/ANSHELM_4/d/290.html
+ANSHELM_4/3,3,Inhalt des baͤbstlichen punds,1514,v/ANSHELM_4/d/3.html
+ANSHELM_4/305,305,"Dass der Tuͤfel durch ein wib warsagen, wunderzeichen, heiligen, helgenfart, und die kapel zů Unser Frowen, zůn siben eichen genemt, hat …",1522,v/ANSHELM_4/d/305.html
+ANSHELM_4/324,324,"Dass d'Franzosen mit sampt iren puntgnossen die stat Meiland belaͤgret, Vigefa und Novara gewunnen und Pafy beschossen haben",1522,v/ANSHELM_4/d/324.html
+ANSHELM_4/325,325,"Wie d'Franzosen und d'Eidgnossen, an der Picocha geschlagen, mit aller hab und gwer abwichend",1522,v/ANSHELM_4/d/325.html
+ANSHELM_4/327,327,"Wie und mit was beschwerden dem Franzesischen kuͤng von 10 1/2 orten 6000 knecht zůgelassen worden, die Picocha zeraͤchen und den krieg ze …",1522,v/ANSHELM_4/d/327.html
+ANSHELM_4/332,332,Von des cardinals von Sitten tod und sinen nachkomen bischoffen,1522,v/ANSHELM_4/d/332.html
+ANSHELM_4/337,337,Ordnungen oder satzungen,1522,v/ANSHELM_4/d/337.html
+ANSHELM_4/36,36,"Dass der babst, keiser, Spanysch kuͤng, Meylaͤndsch herzog und gmein Eidgnossen sich zůsamen verbunden hond",1515,v/ANSHELM_4/d/36.html
+ANSHELM_4/37,37,"Artikel, in gmeiner vereinung von Eidgnossen vorbehalten",1515,v/ANSHELM_4/d/37.html
+ANSHELM_4/38,38,Der hoptartikel des gmeinen heiligen punds,1515,v/ANSHELM_4/d/38.html
+ANSHELM_4/39,39,Herzog Julians von Modona botschaft und begêr an gmein Eidgnossen,1515,v/ANSHELM_4/d/39.html
+ANSHELM_4/4,4,Handlung des Roͤmschen keisers und Spanyschen kuͤngs mit gmeinen Eidgnossen wider Frankrich um vereinung,1514,v/ANSHELM_4/d/4.html
+ANSHELM_4/42,42,"Wie sich der Roͤmsch keiser, Spanysch kuͤng, herzog von Meyland und gmein Eidgnossen zůsamen verpunden haben",1515,v/ANSHELM_4/d/42.html
+ANSHELM_4/45,45,Besserung obgestelter vereinung,1515,v/ANSHELM_4/d/45.html
+ANSHELM_4/47,47,Des babsts abscheid,1515,v/ANSHELM_4/d/47.html
+ANSHELM_4/48,48,Des Meylaͤndschen herzogen abscheid,1515,v/ANSHELM_4/d/48.html
+ANSHELM_4/50,50,Des nuͤwen kuͤngs von Frankrich werbung an gmein Eidgnossen um frid und puͤntnuͤss,1515,v/ANSHELM_4/d/50.html
+ANSHELM_4/53,53,Witere des Franzesischen kuͤngs werbung an d'Eidgnossen um frid,1515,v/ANSHELM_4/d/53.html
+ANSHELM_4/55,55,Missiff,1515,v/ANSHELM_4/d/55.html
+ANSHELM_4/56,56,Missiff,1515,v/ANSHELM_4/d/56.html
+ANSHELM_4/57,57,Des Meylaͤndschen herzogen und gmeiner Eidgnossen ratshaͤndel und gschaͤft,1515,v/ANSHELM_4/d/57.html
+ANSHELM_4/58,58,Wie mit dem bischof von Loden gehandlet,1515,v/ANSHELM_4/d/58.html
+ANSHELM_4/59,59,Telufrůr,1515,v/ANSHELM_4/d/59.html
+ANSHELM_4/65,65,Anbringen an gmein Eidgnossen,1515,v/ANSHELM_4/d/65.html
+ANSHELM_4/66,66,Wie sich die herzogen von Saffoy und Lutringen in disen loͤufen hond gehalten,1515,v/ANSHELM_4/d/66.html
+ANSHELM_4/68,68,Von dem ersten uszug,1515,v/ANSHELM_4/d/68.html
+ANSHELM_4/69,69,Unrůw des Saffoyschen herzogen und Monferar abgestelt,1515,v/ANSHELM_4/d/69.html
+ANSHELM_4/70,70,Reis gon Alexandria und da dannen in Pemont,1515,v/ANSHELM_4/d/70.html
+ANSHELM_4/72,72,"Dass Nuͤwenburg, Granson und Iferdun besezt wurden",1515,v/ANSHELM_4/d/72.html
+ANSHELM_4/74,74,Von dem andren uszug in Pemont,1515,v/ANSHELM_4/d/74.html
+ANSHELM_4/76,76,Klag der koufluͤten von Luca von rows wegen,1515,v/ANSHELM_4/d/76.html
+ANSHELM_4/78,78,Dass etliche Swytzer und Glarner der Berneren hoptman viengend und umzebringen fuͤrnamend,1515,v/ANSHELM_4/d/78.html
+ANSHELM_4/79,79,Abscheid zů Moncolier,1515,v/ANSHELM_4/d/79.html
+ANSHELM_4/8,8,Werbung des Franzesischen kuͤngs an d'Eidgnossen um ein nuͤwen bericht,1514,v/ANSHELM_4/d/8.html
+ANSHELM_4/84,84,Der ander abscheid gmeiner Eidgnossen zů Moncolier,1515,v/ANSHELM_4/d/84.html
+ANSHELM_4/87,87,"Missif uss dem veld an Bern, inhaltend ires hoptmans rechtshandel, ouch raͤt und anschlaͤg der Eidgnossen im veld",1515,v/ANSHELM_4/d/87.html
+ANSHELM_4/9,9,Wie der Franzesisch kuͤng nach verhîrung und bericht mit Engenland in gwaltiger kriegsruͤstung gestorben,1514,v/ANSHELM_4/d/9.html
+ANSHELM_4/91,91,"Wie uf kuͤngliche werbung d'Eidgnossen im abzug einen friden zebereden verwilligeten, und mitan von Rivola fuͤrzugend",1515,v/ANSHELM_4/d/91.html
+ANSHELM_4/98,98,"Baͤbstlich breff an der Eidgnossen hoptluͤt, trostlich und fuͤrsichtig zesin",1515,v/ANSHELM_4/d/98.html
+ANSHELM_5/105,105,"Dass ein loblich stat Bern, nit on widerwaͤrtikeit, hat ir erst evangelisch mandat wider ufgericht und ein frîe disputation zehalten …",1527,v/ANSHELM_5/d/105.html
+ANSHELM_5/119,119,Haltender disputatz ussgebne artikel,1527,v/ANSHELM_5/d/119.html
+ANSHELM_5/120,120,"Vom Roͤmschen keiser, von den vier bischoffen und von acht orten der Eidgnoschaft gschriftlich antworten, uf der disputation usschribung …",1527,v/ANSHELM_5/d/120.html
+ANSHELM_5/129,129,Handlung biss uf den 20. tag gehaltner disputation,1528,v/ANSHELM_5/d/129.html
+ANSHELM_5/134,134,"Wie und wen in der stift S. Vincentzen und in allen kilchen einer stat Bern die mes, zitgsang, bet, totenvolg und andre ceremonien, item …",1528,v/ANSHELM_5/d/134.html
+ANSHELM_5/136,136,Eidsvereinung der raͤten und ganzer gmeind einer loblichen stat Bern zů hanthabung kristlicher reformation,1528,v/ANSHELM_5/d/136.html
+ANSHELM_5/146,146,"Usswisung und abrichtung der stiften, kloͤstren, und der gotshuͤseren personen in stat und land, dardurch die huͤser alle, an ein stat Bern ",1528,v/ANSHELM_5/d/146.html
+ANSHELM_5/148,148,"Von etlichen fuͤrnemen spaͤnen, die sich des wort Gots halben in der Eidgnoschaft zůgetragen haben",1528,v/ANSHELM_5/d/148.html
+ANSHELM_5/151,151,"Wie der nuͤwen lantvogtî von Inderlappen frefne lantluͤt wider ire frome oberkeit zů unbillicher unghorsame und ufruͤer bewegt, herab fuͤr …",1528,v/ANSHELM_5/d/151.html
+ANSHELM_5/152,152,"der stat Bern gegen erhaͤpter und kuͤnftiger ufrůr verwarung, ouch was ira um nachgelasne kilchengaben und um ersůchte gehorsame von …",1528,v/ANSHELM_5/d/152.html
+ANSHELM_5/153,153,"Einer loblichen stat Bern mit sampt der iren von stat und landen boten gegen iren ufruͤerischen von Inderlappen, ouch deren anhengern …",1528,v/ANSHELM_5/d/153.html
+ANSHELM_5/160,160,Wie der merteil des lands Hassle sich wider einer stat Bern reformation biss zů ufruͤerischer emperung entsezt haben,1528,v/ANSHELM_5/d/160.html
+ANSHELM_5/170,170,"Wie die paner von Underwalden gon Inderlappen, wie ouch das schuͤtzenvaͤnle von Bern gon Undersewen komen; wie die viend gewichen und wie …",1528,v/ANSHELM_5/d/170.html
+ANSHELM_5/174,174,"Von etlichen namhaften botschaften, diss kriegs halb zů Bern erschinen",1528,v/ANSHELM_5/d/174.html
+ANSHELM_5/185,185,Handlung des vertrags zwischen einer stat Bern und dem land Underwalden von wegen des Inderlappischen kriegs; und erstlich vom ingang diss …,1529,v/ANSHELM_5/d/185.html
+ANSHELM_5/27,27,"Dass einer loblichen Eidgnoschaft zechen, und fuͤrnemlich 6 ort, sich erluͤtret haben, den alten glouwen zeschirmen und den nuͤwen …",1524,v/ANSHELM_5/d/27.html
+ANSHELM_5/29,29,"Des babsts, keisers, der bischoffen, der 5 orten kilchern und doctor Egken klag und werbung wider die Luterschen und Zwinglischen sect, an …",1524,v/ANSHELM_5/d/29.html
+ANSHELM_5/34,34,Dass in Bern stat und land den pfaffen um der ee und hůrî willen ire pfruͤnden genumen wurden,1524,v/ANSHELM_5/d/34.html
+ANSHELM_5/58,58,"Einer loblichen stat Bern wise und tapfere handlung in disen sorglichen, schweren loͤufen",1525,v/ANSHELM_5/d/58.html
+ANSHELM_5/60,60,"Reformation einer loblichen stat Bern, von wegen der zwitracht im glowen und der geistlichen, geistliche und weltliche beschwerden ufgericht",1525,v/ANSHELM_5/d/60.html
+ANSHELM_5/65,65,"Wie der keiserisch zůg hat das Franzesisch laͤger gewunnen, vil erschlagen, den kuͤng und vil gefangen, gross êr, gůt und das ganz …",1525,v/ANSHELM_5/d/65.html
+ANSHELM_5/7,7,"Dass ein stat Zuͤrich nach gehaltner versamlung in al ir stat und land hat bevolhen, alein die biblische gschrift zelêren und zepredien …",1523,v/ANSHELM_5/d/7.html
+ANSHELM_5/72,72,"Einer loblichen stat Bern klein und gross raͤt, so diss jars und in disen ziten ir grosmaͤchtig regiment verwalten haben. Des kleinen rats",1525,v/ANSHELM_5/d/72.html
+ANSHELM_5/76,76,"Einer loblichen stat und land Bern, uf anhalten der 7 orten, des glowens halb beschlus gesezt und geschworn, bim alten glowen zebliben",1526,v/ANSHELM_5/d/76.html
+ANSHELM_5/95,95,Des herren von Tschatelar burgrecht,1526,v/ANSHELM_5/d/95.html
+ANSHELM_6/101,101,"Von ser gruͤwlichem mord, zů Basel ergangen",1532,v/ANSHELM_6/d/101.html
+ANSHELM_6/73,73,"Diser handlung entscheid und abscheid der sach, fuͤrnaͤme artikel begrifend, von loblicher stat Bern den iren von stat und land geben",1531,v/ANSHELM_6/d/73.html
+ANSHELM_6/E-2,2,Anshelm's Leben,,v/ANSHELM_6/d/E-2.html
 AR_AI_1/1,1,Älteres Landbuch.,1409,v/AR_AI_1/d/1.html
 AR_AI_1/2,2,«Silbernes Landbuch» von 1585.,1585,v/AR_AI_1/d/2.html
 AR_AI_1/3,3,Landbuch Appenzell Ausserhoden von 1632.,1632,v/AR_AI_1/d/3.html
@@ -7917,6 +8628,7 @@ EA_3_1/B0003,3,geantwurt ist. Gebn vnd beschehn Zu Insprugg an Mentag nach sant 
 EA_3_1/B0004,4,Die Ratification dieses Bundes durch die Eidgenossen und die Auswechslung der Bundesbriefe erfolgte erst am …,1479,v/EA_3_1/d/B0004.html
 EA_3_1/B0005,5,5.,1479,v/EA_3_1/d/B0005.html
 EA_3_1/B0006,6,6.,1479,v/EA_3_1/d/B0006.html
+EA_3_1/B0007,7,"des zu warem vestem vnd ewigem Vrkunde, So haben wir obgemelter Vlrich Abbt, Techan vnd Conuente vnser Abbty …",1479,v/EA_3_1/d/B0007.html
 EA_3_1/B0008,8,"missionibus, siue id esset in causa vallis leuentine, vel eciam aliis rebus et | articulis, sicut tamen illud …",1479,v/EA_3_1/d/B0008.html
 EA_3_1/B0009,9,"demselben Eyd stät zu halten zu sweren. Ob aber were, das sölich Eyd also nit beschehen, so sol doch darumb …",1480,v/EA_3_1/d/B0009.html
 EA_3_1/B0010,10,"Wir der Schultheiß vnd der Ratt, die Hundert So man nempt der gross Ratt, Vnd die Burgere gemeinlich der Stat …",1481,v/EA_3_1/d/B0010.html
@@ -8382,6 +9094,7 @@ EA_3_2/0843,843,"Jeder Bote weiß, wie römisch königliche Majestät den XI Ort
 EA_3_2/0844,844,In dem Span zwischen unsern Eidgenossen von Basel und denen von Arau wegen der Zufuhr des Korns auf den Markt … (Zürich),1520,v/EA_3_2/d/0844.html
 EA_3_2/0845,845,"Die Botschaft des Bischofs und des Domstifts von Basel hat abermals begehrt, daß die Stadt Basel angehalten … (Zürich)",1520,v/EA_3_2/d/0845.html
 EA_3_2/A0005,5,Bischöfe,,v/EA_3_2/d/A0005.html
+EA_3_2/B0001,1,"Urkunde der drei Länder Uri, Schwyz und Unterwalden betreffend die Uebergabe von Bellenz und Bestätigung der Freiheiten dieser Stadt und ihr",1500,v/EA_3_2/d/B0001.html
 EA_3_2/B0002,2,Bündniß der Walliser mit Ludwig XII,1500,v/EA_3_2/d/B0002.html
 EA_3_2/B0003,3,"Zwanzigjährige Vereinung zwischen dem römischen König Maximilian I. einerseits, dem Gotteshausbund und Zehngerichtenbund in Churwalen anders",1500,v/EA_3_2/d/B0003.html
 EA_3_2/B0004,4,"Erneuerte Vereinung zwischen König Maximilian I. und den eidgenössischen Orten Zürich, Bern, Uri und Unterwalden (Zürich)",1500,v/EA_3_2/d/B0004.html
@@ -18862,6 +19575,7 @@ QSG_AF_21/249,249,"Iulius II: Confœderatis Superioris Alemanniæ, Romæ",1505,v
 QSG_AF_21/252,252,"Iulius II: Priori . . . S. Leonhardi Basiliensis, Romæ",1505,v/QSG_AF_21/d/252.html
 QSG_AF_21/255,255,"Iulius II : Praeposito, decano et capitulo Constantiensi, Romae",1506,v/QSG_AF_21/d/255.html
 QSG_AF_21/257,257,"Iulius II: Consulatui et magistratui civitatis Friburgensis, Romae",1506,v/QSG_AF_21/d/257.html
+QSG_AF_21/262,262,"Iulius II: Praepositis Bernensis ecclesiae et monasterii Interlacensis, per praepositum soliti gubernari, Romae",1507,v/QSG_AF_21/d/262.html
 QSG_AF_21/266,266,"Iulius II: Episcopus Lausannensi et Sedunensi ac ordinis fratrum Prædicatorum provinciae Argentinensis provinciali, Romæ",1508,v/QSG_AF_21/d/266.html
 QSG_AF_21/273,273,"Iulius II: Ad perpetuam rei memoriam, Bononiæ",1510,v/QSG_AF_21/d/273.html
 QSG_AF_21/277,277,"Iulius II: Ad perpetuam rei memoriam, Romæ",1512,v/QSG_AF_21/d/277.html
@@ -20252,6 +20966,7 @@ QSG_NF_I_1/279,279,"Wie die von Zúrich, Lucern, Schwitz und Glariss usszugend",
 QSG_NF_I_1/280,280,Wie sich die Appenzeller an die 4 ort ergabent,1489,v/QSG_NF_I_1/d/280.html
 QSG_NF_I_1/281,281,Wie die 4 ort die zů sant Gallen úberzugend,1489,v/QSG_NF_I_1/d/281.html
 QSG_NF_I_1/282,282,Was mass diser krieg gericht,1489,v/QSG_NF_I_1/d/282.html
+QSG_NF_I_1/283,283,Wann die 4 ort vor Sant Gallen abzugend,1489,v/QSG_NF_I_1/d/283.html
 QSG_NF_I_1/286,286,Wie der von Ranschwag die Lucerner überfiel,,v/QSG_NF_I_1/d/286.html
 QSG_NF_I_1/287,287,Was mass diser krieg gericht ward,1336,v/QSG_NF_I_1/d/287.html
 QSG_NF_I_1/288,288,Wie die vesti Schwanow genomen ward,1333,v/QSG_NF_I_1/d/288.html
@@ -20434,6 +21149,9 @@ QSG_NF_I_2/196,196,[Münzstreit Zürichs 1485/6.],1481,v/QSG_NF_I_2/d/196.html
 QSG_NF_I_2/2,2,[Streit um Gaster und Sargans.],,v/QSG_NF_I_2/d/2.html
 QSG_NF_I_2/20,20,[Eroberung und Beraubung zürcherischen Gebietes.],1440,v/QSG_NF_I_2/d/20.html
 QSG_NF_I_2/200,200,"[Niederlage der Walliser, Luzerner u. a. im Eschental 1487.]",1487,v/QSG_NF_I_2/d/200.html
+QSG_NF_I_2/202,202,[Bündnis mit dem König Maximilian 1487.],1487,v/QSG_NF_I_2/d/202.html
+QSG_NF_I_2/205,205,[Der Göggingerhandel zu Jestetten 1487.],1487,v/QSG_NF_I_2/d/205.html
+QSG_NF_I_2/208,208,[Teurung 1491.],1489,v/QSG_NF_I_2/d/208.html
 QSG_NF_I_2/209,209,[Hans Waldmann.],1489,v/QSG_NF_I_2/d/209.html
 QSG_NF_I_2/21,21,[Friede.],1440,v/QSG_NF_I_2/d/21.html
 QSG_NF_I_2/211,211,[Nach Waldmanns Tod.],,v/QSG_NF_I_2/d/211.html

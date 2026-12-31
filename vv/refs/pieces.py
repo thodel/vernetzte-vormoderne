@@ -143,7 +143,10 @@ def load(ed: str) -> Edition:
     e._pages, e._runs = {}, {}
     e.labels = _volume_labels(e.root)
     short = CONFIG["editionen"][ed]["kurz"]
-    e.labels = {v: (x if x.startswith(short) else f"{short} {x}") for v, x in e.labels.items()}
+    if ed == "smr":  # works of their own, each with its name; of the site only those named in the config
+        e.labels = {v: x for v, x in e.labels.items() if v in CONFIG["editionen"][ed]["baende"]}
+    else:
+        e.labels = {v: (x if x.startswith(short) else f"{short} {x}") for v, x in e.labels.items()}
     if ed == "ssrq":
         rows = {(r[1], r[0]): r for r in json.loads((e.root / "s/documents.json").read_text())}
         for (vol, pid), r in rows.items():
@@ -162,6 +165,8 @@ def load(ed: str) -> Edition:
         vols = json.loads((e.root / "s/pages.json").read_text())["vols"]
         for r in json.loads((e.root / "s/stuecke.json").read_text()):
             vol = vols[r[0]]
+            if vol not in e.labels:
+                continue
             _add(
                 e,
                 Piece(

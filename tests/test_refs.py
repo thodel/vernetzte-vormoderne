@@ -197,3 +197,21 @@ def test_steck_tobler_by_page_and_number():
     assert (c.page, c.nrs) == (946, ("2105",))
     assert one(read.steck("Steck-Tobler, Aktensammlung zur Geschichte der Berner Reformation 1521–1532, Bern 1923, S. 12")).page == 12
     assert one(read.own("vgl. Nr. 512", "STECK_TOBLER")).ed == "smr"
+
+
+def test_anshelm_by_volume_and_page():
+    def got(text):
+        return [(c.vols[0], c.page) for c in read.anshelm(text)]
+
+    assert got("vgl. Anshelm III. 134.") == [("ANSHELM_3", 134)]
+    assert got("ANSHELM I 115, 177f., 185. Dazu E. A.") == [("ANSHELM_1", 115), ("ANSHELM_1", 177), ("ANSHELM_1", 185)]
+    assert got("Anshelm I. 270. II. 25. III. 177") == [("ANSHELM_1", 270), ("ANSHELM_2", 25), ("ANSHELM_3", 177)]
+    assert got("ANSHELM II 123 (1499) I 321 (1487), 366 (1490)")[1:] == [("ANSHELM_1", 321), ("ANSHELM_1", 366)]
+    assert got("Anshelms Chronik III pag 477") == [("ANSHELM_3", 477)]
+    assert got("Val. Anshelm, Berner Chronik II 50.") == [("ANSHELM_2", 50)]
+    assert got("(Anshelm 4.423)") == [("ANSHELM_4", 423)]
+    # a smaller number after it is a note or a line, a line number may stand before the page
+    assert got("ANSHELM I 305. 4 Vgl.") == [("ANSHELM_1", 305)]
+    assert got("Anshelm II 35 177") == [("ANSHELM_2", 177)]
+    # no volume, or the abbot of Einsiedeln
+    assert got("nach Anshelm 7000 Mann") == [] and got("Abt Anshelm S. 103") == []

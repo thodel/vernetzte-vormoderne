@@ -202,6 +202,42 @@ def steck(text: str) -> Iterator[Cite]:
         yield Cite(m.start(), end, "smr", ("STECK_TOBLER",), page, nrs)
 
 
+# Anshelm's chronicle, six volumes each paged from 1: «Anshelm III. 134», «ANSHELM I 115, 177f., 185», «Anshelm I. 270. II. 25»
+# The EA and QSG 6 cite the edition of 1825–1833, paged differently: their places are about ten years off in the new one
+OLD_ANSHELM = {"QSG_AF_06"}
+ANSHELM = re.compile(
+    r"(?<![\wäöüß.])A(?:nshelm|NSHELM)s?,?(?: (?:Berner[- ]?)?Chron\w*\.?,?| ?\((?:ed\.|hg\.|hrsg\.)[^)]{0,20}\),?)? ?(?:Bd\. ?)?(?=(?:VI|IV|V|I{1,3}|[1-6])(?![A-Za-z\d]))"
+)
+_LINE = r"(?:(?:\d?5|[1-4]0) (?=(?:S\. ?)?\d))?"  # a line number of the page, read into the citation: «Anshelm II 35 177»
+_YEAR = r"(?: ?\(1\d{3}[^)]{0,6}\))?"
+ANSHELM_VOL = re.compile(
+    rf"(?:Bd\. ?)?(?P<bd>VI|IV|V|I{{1,3}}|[1-6](?=\. ?\d|, ?S\.))(?![A-Za-z\d])(?: \(1[89]\d\d\))?[., ]{{0,3}}{_LINE}(?:(?:S|p|pag)\.? ?)?(?P<p>\d{{1,3}})(?!\d)"
+)
+ANSHELM_END = re.compile(rf"(?: ?[-–] ?\d{{1,3}}(?!\d))?(?: ?ff?\b\.?)?{_YEAR}")
+ANSHELM_MORE = re.compile(
+    rf"{ANSHELM_END.pattern}(?:[,.]| und| u\.) ?(?:S\. ?)?(?P<p>\d{{1,3}})(?!\d|(?!ff?\b)\w|\.? ?(?:Jan|Feb|März|Apr|Mai|Jun|Jul|Aug|Sept|Okt|Nov|Dez))"
+)
+ANSHELM_NEXT = re.compile(r"[;,. ]{1,3}(?:und |u\. )?(?=(?:VI|IV|V|I{1,3})[., ]{1,3}(?:S\. ?)?\d)")
+
+
+def anshelm(text: str) -> Iterator[Cite]:
+    """One Cite for each page. All of a list begin at the name: works() leaves the place to them."""
+    for m in ANSHELM.finditer(text):
+        at = m.end()
+        while v := ANSHELM_VOL.match(text, at):
+            vols = (f"ANSHELM_{ROMAN.get(v['bd']) or int(v['bd'])}",)
+            page, at = int(v["p"]), v.end()
+            yield Cite(m.start(), ANSHELM_END.match(text, at).end(), "smr", vols, page)
+            while (x := ANSHELM_MORE.match(text, at)) and int(x["p"]) > page:  # they ascend; a smaller number is a line or a note
+                page, at = int(x["p"]), x.end()
+                yield Cite(m.start(), at, "smr", vols, page)
+            at = ANSHELM_END.match(text, at).end()
+            n = ANSHELM_NEXT.match(text, at)
+            if not n:
+                break
+            at = n.end()
+
+
 def _qsg3(text: str, at: int, page: int | None, end: int) -> tuple[int | None, int, int]:
     glued = re.search(r"III(?:\d{1,2}|[¹²³]) (\d{1,3})\b", text[at : end + 8])  # «III8 74»: the 8 is a note
     if glued:

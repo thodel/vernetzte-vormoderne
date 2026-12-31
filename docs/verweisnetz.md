@@ -38,19 +38,30 @@ Zählungen, Verworfenes mit Grund).
 4. Dazu kommen Auswertungen von `ea_print`: Sachartikel und Abschied, SSRQ → EA, gleicher Text, e-periodica ↔ EA.
 5. `vv/refs/site.py` schreibt die Daten der Seite `verweise.html`.
 
-### Stand 30.12.2026
+### Stand 31.12.2026
 
-109 812 Verweise; davon sind 31 572 die EA-internen Verbindungen von Sachartikel und
+111 006 Verweise; davon sind 31 572 die EA-internen Verbindungen von Sachartikel und
 Abschied, die auf der Seite erst der Filter «Art» zuschaltet.
 
-| von \ nach | SSRQ | EA | QW | QSG | Steck/Tobler | Zeitschriften | weitere Werke |
+| von \ nach | SSRQ | EA | QW | QSG | Steck/Tobler, Anshelm | Zeitschriften | weitere Werke |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| SSRQ | 12 424 | 5 973 | 489 | 86 | 186 | 2 158 | 8 578 |
+| SSRQ | 12 424 | 5 973 | 489 | 86 | 607 | 2 158 | 8 206 |
 | EA | 14 | 31 572 | 2 | – | – | 494 | 534 |
 | QW | 30 | 371 | 10 903 | 532 | – | 2 995 | 9 407 |
-| QSG | – | 1 874 | – | 2 806 | – | 2 046 | 5 399 |
-| Steck/Tobler | – | 89 | – | – | 4 | 2 | 24 |
+| QSG | – | 1 874 | – | 2 806 | 601 | 2 046 | 4 839 |
+| Steck/Tobler, Anshelm | – | 1 156 | – | – | 16 | 11 | 40 |
 | Zeitschriften | – | 10 820 | – | – | – | – | – |
+
+Neu am 31.12.2026: **Valerius Anshelm**, *Berner-Chronik*, hg. E. Blösch, 6 Bände 1884–1901 (`smr`, `ANSHELM_1` bis `ANSHELM_6`).
+- **Zitate Anshelms:** 1 034 Verweise auf die Chronik führen jetzt auf ein Kapitel (245), eine Seite (786) oder den Band (3); vorher waren es
+  944, die nur auf das Werk zeigten (`anshelm`). Mehr sind es, weil Aufzählungen («Anshelm I. 270. II. 25») einzeln gelesen werden.
+  Alle Ziele gibt es; 40 zufällige Verweise mit Zitat und Zielseite verglichen, kein Widerspruch.
+- **Alte Ausgabe:** Die EA und QSG 6 zitieren die Ausgabe von 1825–1833 mit anderen Seitenzahlen; in der neuen lägen ihre Stellen rund zehn
+  Jahre daneben. Diese 15 Verweise bleiben beim Werk, dazu 20 ohne lesbaren Band («Anshelm 160»).
+- **Anmerkungen Blöschs:** 1 067 Verweise auf die EA, nach den Links der Site. Von 1 064 mit Jahr auf beiden Seiten liegen 1 031 höchstens
+  ein Jahr auseinander; die 20 mit mehr als drei Jahren angesehen: meist Rückverweise, einzelne Druckfehler.
+- Mit dem neuen Stand der Site sind auch vier Verweise von Steck/Tobler auf vierstellige Seiten der EA IV 1a richtig («1292 m»).
+- Hidber und Justinger stehen auf derselben Site, sind aber noch nicht eingebunden (`baende` in `config/verweise.toml`).
 
 Neu am 30.12.2026: **Steck/Tobler**, *Aktensammlung zur Geschichte der Berner-Reformation 1521–1532* (`smr`). 186 Verweise der SSRQ,
 die vorher nur auf das Werk führten (`stecktob`), führen jetzt auf 165 Stücke, 5 Seiten und 16-mal auf den Band; keiner ging

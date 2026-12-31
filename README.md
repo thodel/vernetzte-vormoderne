@@ -54,7 +54,7 @@ Plan, Entscheide und offene Fragen: [PLAN.md](PLAN.md). Weitere Dokumentation:
 
 Jede Quelle ist in [config/sources.toml](config/sources.toml) an einen Commit bzw. eine Version gebunden.
 
-Für das [Verweisnetz](docs/verweisnetz.md) kommen die Textseiten von SSRQ, QW, EA, QSG und Steck/Tobler dazu, gebunden in
+Für das [Verweisnetz](docs/verweisnetz.md) kommen die Textseiten von SSRQ, QW, EA, QSG, Steck/Tobler und Anshelm dazu, gebunden in
 [config/verweise.toml](config/verweise.toml).
 
 ## Grundsatz
@@ -86,7 +86,7 @@ make link       # gemeinsamer Index -> links/{persons,places}.jsonl, links/*_edg
 make bio        # Steckbriefe; mit Modell (tei): Kurzbiografien -> links/bios.jsonl
 make site       # Daten der Seite -> site/data/
 make ehen       # Suche in den Zürcher Ehedaten -> site/data/ehen/
-make verweise   # Verweisnetz SSRQ, QW, EA, QSG, Steck/Tobler und weitere -> links/verweise/, site/data/verweise/
+make verweise   # Verweisnetz SSRQ, QW, EA, QSG, Steck/Tobler, Anshelm und weitere -> links/verweise/, site/data/verweise/
 make serve      # http://localhost:8000
 make test
 ```

@@ -1,6 +1,6 @@
 // Verweisnetz: Filter, Zeichnung, Tabellen, einzelne Verweise. Alle Zahlen kommen aus data/verweise/netz.json;
 // die einzelnen Verweise werden erst geladen, wenn ein Band, ein Paar oder ein Stück gewählt ist.
-const COLL = { ssrq: "SSRQ", ea: "EA", qw: "QW", qsg: "QSG", smr: "Steck/Tobler", zeitschrift: "Zeitschriften", werk: "weitere Werke" };
+const COLL = { ssrq: "SSRQ", ea: "EA", qw: "QW", qsg: "QSG", smr: "Steck/Tobler, Anshelm", zeitschrift: "Zeitschriften", werk: "weitere Werke" };
 const ART = { verweis: "Verweis", druck: "Druck", regest: "Regest", "gleicher Text": "gleicher Text", literatur: "Literatur", artikel: "Sachartikel → Abschied", abschied: "Abschied → Sachartikel" };
 const STUFE = { stueck: "Stück", seite: "Seite", band: "Band", stelle: "Stelle" };
 const ZEIGE = 400, SEITE = 100;
