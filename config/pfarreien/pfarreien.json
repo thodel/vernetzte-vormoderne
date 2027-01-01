@@ -1,0 +1,55 @@
+{
+ "_": "Pfarreien, deren Kirchenbücher gelesen sind. «gemeinden»: heutige Gemeinden, deren Höfe (siedlungen.tsv) geprüft werden; «nachbarn»: Orte, die einen Hof stützen, auch wenn die Pfarrei selbst nicht genannt ist. Siehe docs/pfarreien.md.",
+ "trub": {
+  "name": "Trub",
+  "repo": "trub-kirchenbuecher-data",
+  "jahre": "1588–1875",
+  "umfang": "Taufen 1842–1875 und Ehen 1853–1875 vollständig, das Übrige als Stichprobe",
+  "orte": {
+   "gg25:908": "Trub"
+  },
+  "gemeinden": [
+   "Trub",
+   "Trubschachen"
+  ],
+  "nachbarn": [
+   "Langnau",
+   "Langnau im Emmental",
+   "Lauperswil",
+   "Schangnau",
+   "Eggiwil",
+   "Escholzmatt",
+   "Marbach",
+   "Sumiswald",
+   "Trachselwald",
+   "Trubschachen",
+   "Signau",
+   "Rüderswil",
+   "Röthenbach"
+  ]
+ },
+ "kallnach": {
+  "name": "Kallnach",
+  "repo": "kallnach-kirchenbuecher-data",
+  "jahre": "1653–1875",
+  "umfang": "wird gelesen",
+  "orte": {
+   "gg25:304": "Kallnach",
+   "gazetteer:Ort Niederried b. Kallnach (BE) - Kallnach": "Niederried"
+  },
+  "gemeinden": [
+   "Kallnach"
+  ],
+  "nachbarn": [
+   "Aarberg",
+   "Siselen",
+   "Bargen",
+   "Fräschels",
+   "Kerzers",
+   "Walperswil"
+  ],
+  "nicht": [
+   "Golaten"
+  ]
+ }
+}
