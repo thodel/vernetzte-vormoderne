@@ -1,5 +1,7 @@
 """dokumente.js counts the pairs of a cell itself: the list behind a number must be as long as the number says."""
+
 import json
+import subprocess
 from collections import Counter
 from pathlib import Path
 
@@ -32,6 +34,10 @@ def test_every_volume_with_references_has_its_own_file_whatever_the_case():
     data = DOK.parent / "verweise"
     net = json.loads((data / "netz.json").read_text())
     volumes = net["baende"]
+    # the names as git has them: a Mac finds JUSTINGER.json under justinger.json too, the website does not
+    tracked = subprocess.run(["git", "ls-files"], cwd=data, capture_output=True, text=True, check=True).stdout.split(
+        "\n"
+    )
     for folder, end in (("von", 0), ("nach", 1)):
         count = Counter()
         for row in net["zahlen"]:
@@ -42,3 +48,4 @@ def test_every_volume_with_references_has_its_own_file_whatever_the_case():
             got = json.loads((data / folder / f"{names[v]}.json").read_text())
             found = got["verweise"] if folder == "von" else [x for s in got.values() for r in s.values() for x in r]
             assert n == len(found), names[v]
+            assert f"{folder}/{names[v]}.json" in tracked, names[v]
