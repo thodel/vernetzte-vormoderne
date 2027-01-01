@@ -25,6 +25,7 @@ import shutil
 
 from vv.arten import ARTEN, FORMULA, art
 from vv.common import LINKS
+from vv.docmap import judged
 from vv.neighbours import documents, explicit
 
 OUT = LINKS / "gegenstuecke"
@@ -47,6 +48,10 @@ def pairs(docs: dict[str, dict]) -> dict[tuple[str, str], dict]:
         a, b = sorted((r["a"], r["b"]))
         if r["stufe"] in KEEP:
             out.setdefault((a, b), {}).update(dasselbe=r["stufe"], belege=r["belege"])
+    for p, r in judged().items():
+        if r["urteil"] == "fall" and p[0] in docs and p[1] in docs:
+            x = out.setdefault(tuple(sorted(p)), {})
+            x["belege"] = f"{x.get('belege', '')} fall".strip()        # no grade: a case is not a document
     for p, x in out.items():
         x["herausgeber"] = int(p in said)
     return out

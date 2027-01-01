@@ -81,6 +81,7 @@ make docs       # alle Dokumente -> data/norm/<quelle>/documents.jsonl; Texte nu
 make textlinks  # gleicher Wortlaut -> links/document_edges.csv (docs/textstellen.md; braucht 8 GB Arbeitsspeicher)
 make mentions   # wer in welchem Dokument genannt ist -> data/cache/mentions.json
 make samedoc    # dasselbe Dokument in zwei Quellen -> links/same_documents.csv (docs/dasselbe.md)
+make cases      # ungelesene Vorschläge «derselbe Fall vor zwei Gerichten» -> data/cache/faelle.txt (docs/dasselbe.md)
 make gegenstuecke  # Gegenstücke je Edition, für deren Stückseiten -> links/gegenstuecke/ (docs/gegenstuecke.md)
 make docmap     # Karte der Dokumente -> site/data/dok/ (Einbettungen und Nachbarn zuerst: docs/aehnlichkeit.md)
 make metagrid   # Konkordanzen (gedrosselt, kumulativ) -> links/metagrid.jsonl

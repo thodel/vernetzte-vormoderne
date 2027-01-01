@@ -6,11 +6,11 @@ const FORM = { ssrq: 0, ea: 0, qw: 0, qsg: 0, kf: 2, sg: 3, thun: 3, bullinger: 
 const REIHE = ["#d21938", "#2f6ea5", "#0f9a78", "#c98a00", "#520a6a", "#e282e2", "#0a0a0a", "#9ae20a"], REST = "#9a9a9a";
 const JH = ["#c6dbe9", "#9fc3dc", "#74a7cd", "#4c88b8", "#2f6ea5", "#1c4f80", "#0c2f55", "#04162b"];   // ein Ton, hell bis dunkel
 const SPRACHE = { de: "Deutsch", la: "Latein", fr: "Französisch", it: "Italienisch", el: "Griechisch", "": "nicht bestimmt" };
-// Arten der Linien wie vv/docmap.py KINDS: dasselbe Stück, gleicher Text, gleiche Textstelle, Verweis der Herausgeber, gleiche Sache?, gleicher Tag, gleiche Signatur;
+// Arten der Linien wie vv/docmap.py KINDS: dasselbe Stück, gleicher Text, gleiche Textstelle, Verweis der Herausgeber, gleiche Sache?, gleicher Tag, gleiche Signatur, derselbe Fall;
 // danach die Stufen von vv/samedoc.py (dasselbe Dokument: sicher, wahrscheinlich, möglich), wenn die Linien danach gewählt sind
-const LINIE = [[0.05, 0.05, 0.05], [0.25, 0.25, 0.4], [0.45, 0.45, 0.6], [0.65, 0.32, 0.02], [0.05, 0.5, 0.42], [0.18, 0.43, 0.65], [0.5, 0.18, 0.55]];
+const LINIE = [[0.05, 0.05, 0.05], [0.25, 0.25, 0.4], [0.45, 0.45, 0.6], [0.65, 0.32, 0.02], [0.05, 0.5, 0.42], [0.18, 0.43, 0.65], [0.5, 0.18, 0.55], [0.75, 0.1, 0.18]];
 const STUFE = [[0.05, 0.05, 0.05], [0.18, 0.43, 0.65], [0.05, 0.5, 0.42]];
-const BELEGT = [0, 1, 2, 3, 6], VORSCHLAG = 4, TAG = 5, SIGNATUR = 6;
+const BELEGT = [0, 1, 2, 3, 6], VORSCHLAG = 4, TAG = 5, SIGNATUR = 6, FALL = 7;
 const hex = (c) => `#${c.map((v) => Math.round(v * 255).toString(16).padStart(2, "0")).join("")}`;
 const BASIS = { r: "Regest", t: "Titel", ta: "Titel und Textanfang", a: "Textanfang" };
 const rgb = (h) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16));
@@ -116,7 +116,7 @@ async function docPage() {
   function ziehe() {
     const art3 = [...ARTEN, ...S.grades].map(() => []);
     const stufe = st.linien[0] === "d" ? (st.linien === "d" ? [1, 2, 3] : [+st.linien[1]]) : null;   // dasselbe Dokument nach Stufe
-    const will = st.linien === "aus" || stufe ? [] : st.linien === "belegt" ? BELEGT : st.linien === "alle" ? [...BELEGT, VORSCHLAG, TAG] : [+st.linien];
+    const will = st.linien === "aus" || stufe ? [] : st.linien === "belegt" ? BELEGT : st.linien === "alle" ? [...BELEGT, VORSCHLAG, TAG, FALL] : [+st.linien];
     for (let i = 0; i < LN; i++) {
       const a = L32[i * 4], b = L32[i * 4 + 1], k = L8[i * 16 + 8], e = L8[i * 16 + 10], g = L8[i * 16 + 11];
       if (!(stufe ? stufe.includes(g) : will.includes(k)) || !sichtbar[a] || !sichtbar[b]) continue;
@@ -279,6 +279,7 @@ async function docPage() {
       const auch = f[3] ? "; auch von den Herausgebern verwiesen" : "";
       const dasselbe = f[4] ? `Dasselbe Dokument: ${S.grades[f[4] - 1]} (maschinell). ` : "";
       if (f[1] === 3) return dasselbe + ARTEN[3];
+      if (f[1] === FALL) return `${ARTEN[7]} vor einem anderen Gericht${f[2] < 255 ? (f[2] ? `, ${f[2]} ${f[2] === 1 ? "Tag" : "Tage"} auseinander` : ", gleicher Tag") : ""}: maschinell gefunden und von einem Sprachmodell (Claude Opus 5.6) gelesen, von niemandem geprüft`;
       if (f[1] === VORSCHLAG) return `${dasselbe}${ARTEN[4]} Vorschlag: gegenseitig am ähnlichsten und gleich datiert, nicht geprüft${auch}`;
       if (f[1] === SIGNATUR) return `${dasselbe}Gleiche Archivsignatur in den Angaben zur Überlieferung${f[2] ? "; die eine Edition fasst unter ihrer Nummer mehrere Stücke zusammen" : ""}${auch}`;
       if (f[1] === TAG) return `${dasselbe}Gleiches Tagesdatum, inhaltlich ähnlich (Kosinus 0,${String(f[2]).padStart(2, "0")}), nicht geprüft${auch}`;

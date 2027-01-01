@@ -12,7 +12,8 @@ first, each pair from two sources:
                   than a year apart (on the map «gleiche Sache?»); or the editors' reference where the years lie further
                   apart (`herausgeber-fern`): mostly a register, a renewal or a later copy, not the same document
 
-A pair gets the highest grade it reaches and all its evidence. Documents are never merged. Signatures say where the
+A pair gets the highest grade it reaches and all its evidence. Documents are never merged. Pairs that vv.cases has read (two courts, one
+case or not) are no proposals here: they are not the same document. Signatures say where the
 piece lies only in the Quellenwerk, the SSRQ and Königsfelden (vv.signatures).
 
   python -m vv.signatures     # first: -> data/cache/signatures.json
@@ -30,7 +31,7 @@ from collections import Counter, defaultdict
 from datetime import date
 
 from vv.common import LINKS
-from vv.docmap import NEAR_YEARS, matter
+from vv.docmap import NEAR_YEARS, judged, matter
 from vv.neighbours import documents, explicit, whole
 from vv.signatures import OUT as SIGNATURES
 
@@ -130,6 +131,7 @@ def pairs() -> list[dict]:
         for i, a in enumerate(group):
             for b in group[i + 1:]:
                 same_day.add(tuple(sorted((a, b))))
+    same_day -= set(judged())
 
     out = []
     for a, b in sorted(editors | wortlaut | mutual | same_day | signature):

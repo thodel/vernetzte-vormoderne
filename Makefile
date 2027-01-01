@@ -1,6 +1,6 @@
 PY ?= .venv/bin/python
 
-.PHONY: venv fetch norm docs textlinks mentions docmap samedoc gegenstuecke metagrid qlever link bio checkids site ehen verweise serve test all
+.PHONY: venv fetch norm docs textlinks mentions docmap samedoc cases gegenstuecke metagrid qlever link bio checkids site ehen verweise serve test all
 venv:
 	python3 -m venv .venv && .venv/bin/pip install -q -r requirements.txt
 fetch:
@@ -17,6 +17,8 @@ docmap: mentions
 	$(PY) -m vv.docmap site
 samedoc:
 	$(PY) -m vv.samedoc
+cases:
+	$(PY) -m vv.cases
 gegenstuecke:
 	$(PY) -m vv.gegenstuecke
 metagrid:

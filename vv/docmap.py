@@ -11,7 +11,7 @@ site/data/dok/ (numbers little-endian, documents always in the order of vv.neigh
   <set>.bin     12 bytes per document: x, y (map), x, y, z (space), group (uint16 each; x = 65535: not on this map)
   linien.bin    16 bytes per link: a, b (uint32), kind (uint8, KINDS), share of the shorter text in % (uint8; for
                 «gleicher Tag» the cosine in %, for «gleiche Signatur» 1 = one edition gives several pieces under
-                this number), 1 = the editors refer to it as well (uint8),
+                this number; for «derselbe Fall» the days between, 255 = not known or more), 1 = the editors refer to it as well (uint8),
                 the same document by vv.samedoc (uint8, 1 + index in GRADES, 0 = not listed),
                 what the shared wording is by vv.arten (uint8, 1 + index in ARTEN, 0 = no shared wording), 3 × 0
   n/<letter>.json  persons and places of the joint index that documents name:
@@ -54,9 +54,10 @@ CORE, PULL = .95, .6
 LIFT = 1.9          # a word names a group only if it is this much more frequent there
 #: kinds of lines, in the order of the site (docs/aehnlichkeit.md, «Arten der Linien»)
 KINDS = ("dasselbe Stück", "gleicher Text", "gleiche Textstelle", "Verweis der Herausgeber", "gleiche Sache?",
-         "gleicher Tag", "gleiche Signatur")
-SAME_PIECE, SAME_TEXT, PASSAGE, REFERENCE, MATTER, SAME_DAY, SIGNATURE = range(7)
+         "gleicher Tag", "gleiche Signatur", "derselbe Fall")
+SAME_PIECE, SAME_TEXT, PASSAGE, REFERENCE, MATTER, SAME_DAY, SIGNATURE, CASE = range(8)
 SAME = LINKS / "same_documents.csv"   # vv.samedoc: the same document in two sources, by grade
+JUDGED = LINKS / "same_cases.csv"    # vv.cases: pairs of two courts, read: the same case or not
 GRADES = ("sicher", "wahrscheinlich", "möglich")
 SIMILAR = .75       # gleiche Sache?: each the other's nearest from another source, cosine at least this,
 NEAR_YEARS = 1      # and dated no more than this many years apart
@@ -204,15 +205,27 @@ def kind_of(grade: str, a: dict, b: dict) -> int:
     return SAME_PIECE if alike and a["source"] != b["source"] else SAME_TEXT
 
 
+def judged() -> dict[tuple[str, str], dict]:
+    """Pairs somebody has read already (vv.cases): what the reading says stands above any proposal."""
+    return {(r["a"], r["b"]): r for r in csv.DictReader(JUDGED.open())} if JUDGED.exists() else {}
+
+
+def case_lines(no: dict[str, int], lines: dict) -> None:
+    """A line «derselbe Fall» for every pair read as one, unless the wording or the editors already connect it."""
+    for (a, b), r in judged().items():
+        if r["urteil"] == "fall" and a in no and b in no:
+            lines.setdefault(tuple(sorted((no[a], no[b]))), (CASE, min(255, int(r["tage"] or 255)), 0))
+
+
 def matter(no: dict[str, int], docs: list[dict]) -> list[tuple[int, int]]:
     """Pairs from two sources that are each other's nearest by content and dated alike: a proposal, not a find."""
     z = np.load(OUT / "near_inhalt.npz")
     ids, first, cos = [no[i] for i in z["ids"]], z["other"][:, 0], z["other_cos"][:, 0]
-    out = []
+    out, known = [], judged()
     for k, (j, c) in enumerate(zip(first, cos, strict=True)):
         a, b = docs[ids[k]], docs[ids[j]]
         if first[j] == k and k < j and c >= SIMILAR and a["year"] and b["year"] \
-                and abs(a["year"] - b["year"]) <= NEAR_YEARS:
+                and abs(a["year"] - b["year"]) <= NEAR_YEARS and tuple(sorted((a["id"], b["id"]))) not in known:
             out.append(tuple(sorted((ids[k], ids[j]))))
     return out
 
@@ -336,6 +349,7 @@ def site() -> None:
         lines[a, b] = (kind_of(r["grade"], docs[a], docs[b]), round(float(r["share"]) * 100),
                        int(tuple(sorted((r["a"], r["b"]))) in said))
         arten[a, b] = art(r, docs[no[r["a"]]], docs[no[r["b"]]]) + 1
+    case_lines(no, lines)
     for a, b in matter(no, docs):
         lines.setdefault((a, b), (MATTER, 0, int(tuple(sorted((docs[a]["id"], docs[b]["id"]))) in said)))
     for p in said:
@@ -354,7 +368,7 @@ def site() -> None:
         m[k] += 1
         if g:
             m[len(KINDS) + g - 1] += 1
-        m[-1] += int(k not in (REFERENCE, MATTER, SAME_DAY) and not e)
+        m[-1] += int(k not in (REFERENCE, MATTER, SAME_DAY, CASE) and not e)
     (DEST / "linien.bin").write_bytes(out.tobytes())
 
     near = {}

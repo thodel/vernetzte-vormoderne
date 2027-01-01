@@ -115,12 +115,39 @@ Beispiele für «wahrscheinlich»: die Ewige Richtung 1474 in den EA und in der 
 Savoyen 1268 im Quellenwerk und in der SSRQ Bern, die Bestätigung der Freiheiten Königsfeldens 1441 im Urkundenbuch
 Königsfelden und in der SSRQ Aargau.
 
-**Berner Chorgerichtsmanuale (1.1.2027):** Mit den Turmbüchern 27 Paare (26 möglich, 1 wahrscheinlich), alle nach Titel, Datum und
-Regest gelesen: 21 derselbe Fall, 1 unsicher, 5 nichts. Derselbe Fall heisst hier nicht dasselbe Dokument: Das Turmbuch hält das
-Verhör im Gefängnis fest, das Manual die Verhandlung vor Chorgericht, meist wenige Tage auseinander (Barbara Hartman von Bellmund,
-10. und 16. September 1614; Adam von Siebenthal, 30. März und 13. April 1610). Mit den St. Galler Missiven ein Paar, richtig: Das
-Schreiben nach St. Gallen wegen Johannes Stark (1644) ist beim Empfänger erhalten. Mit den SSRQ acht, nur gleiches Thema. Gefunden
-wird ein Fall nur, wenn beide Einträge gegenseitig die nächsten sind; es gibt sicher mehr.
+**Berner Chorgerichtsmanuale (1.1.2027):** Mit den St. Galler Missiven ein Paar, richtig: Das Schreiben nach St. Gallen wegen
+Johannes Stark (1644) ist beim Empfänger erhalten. Mit den SSRQ acht, nur gleiches Thema. Die 27 Paare mit den Turmbüchern
+stehen nicht mehr hier, sondern im nächsten Abschnitt: Es sind im besten Fall dieselben Fälle, nie dieselben Dokumente.
+
+## Derselbe Fall vor zwei Gerichten
+
+Code: `vv/cases.py` (`make cases`), Ausgabe: `links/same_cases.csv`, Stand 1.1.2027. Nur Chorgerichtsmanuale und Turmbücher.
+
+Das Turmbuch hält Verhör und Urteil der Obrigkeit fest, das Manual die Verhandlung vor Chorgericht. Dieselben Leute
+stehen oft in beiden: Barbara Hartman von Bellmund 1614, Ester Rosenveld von Vechigen 1650, Hans-Rudolf Zoni, der 1649
+vor Chorgericht mit seiner Frau streitet und im Herbst wegen Gift an ihr verhört wird. «Derselbe Fall» heisst: dieselben Leute
+in derselben Sache, auch was vorausging oder folgte (Scheidung nach einem Urteil, Streit um die Kosten).
+
+**Vorschlag.** Höchstens 200 Tage auseinander, ohne Tag im gleichen Jahr; gemeinsame Namen, nach Seltenheit gewichtet und
+über Schreibweisen hinweg verglichen, zusammen mit dem Kosinus nach Inhalt. Das ergibt 604 Paare. Verschiebt man die Jahre der
+Turmbücher um 4 oder 8, sind es noch 216 bis 307: So viel bringt der Zufall, darum reicht der Vorschlag allein nicht.
+
+**Lesung.** Claude Opus 5.6 hat 768 Paare gelesen (diese und die Vorschläge früherer Fassungen der Regel), nach Datum,
+Titel und Regest, im Zweifel nach dem Wortlaut:
+
+| `urteil` | Paare | |
+|---|---|---|
+| `fall` | 245 | derselbe Fall: 175 Einträge der Manuale, 135 der Turmbücher, zusammenhängend 87 Fälle |
+| `person` | 45 | dieselbe Person, andere Sache |
+| `unsicher` | 28 | aus den beiden Einträgen nicht zu entscheiden |
+| `nein` | 450 | verworfen; bleibt in der Liste, damit niemand es noch einmal liest |
+
+Bei 112 der 245 haben beide Einträge einen Tag: Mitte 19 Tage auseinander, 92 höchstens 60. Auf der Karte ist es eine eigene Art
+der Linie, «derselbe Fall»; in den Gegenstücken steht `fall` unter `belege`. Gelesene Paare schlägt `vv.samedoc` nicht mehr vor.
+
+**Was fehlt.** Die Regel findet 219 der 245 Fälle wieder, die übrigen kamen aus den früheren Fassungen; wie viele ganz fehlen, ist
+nicht gemessen. Viele Regesten der Turmbücher verlesen Namen und Daten («Aregine Flach» ist Lucia Erlach). Für die meisten Jahre
+gibt es nur eines der beiden Gerichte. Kein Mensch hat die Urteile geprüft.
 
 ## Grenzen
 
