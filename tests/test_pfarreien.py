@@ -38,6 +38,10 @@ class Rules(unittest.TestCase):
     def test_farm_with_neighbour(self):
         self.assertEqual(run([{"id": "a", "orte": ["Fannkhus", "Fankhaus", "Langnau"]}]), [("trub", "a", "Fankhaus (Trub)", "wahrscheinlich")])
 
+    def test_itinerary_supports_no_farm(self):
+        many = [f"Ort{c}" for c in "abcdefghijklmnop"]
+        self.assertEqual(run([{"id": "a", "orte": ["Fankhaus", "Langnau", *many]}]), [("trub", "a", "Fankhaus (Trub)", "möglich")])
+
     def test_common_name(self):
         self.assertEqual(run([{"id": "a", "orte": ["Goldbach", "Langnau"]}]), [])
         self.assertIn(("trub", "a", "Goldbach (Trub)", "möglich"), run([{"id": "a", "orte": ["Goldbach", "Trub"]}]))
@@ -48,6 +52,12 @@ class Rules(unittest.TestCase):
 
 
 class File(unittest.TestCase):
+    def test_map_knows_every_parish(self):
+        from vv.common import LINKS, read_jsonl
+        ids = {i for p in read_jsonl(LINKS / "places.jsonl") for i in [p["jid"], *p["members"]]}
+        have = {v[0] for i, v in P.books(P.SITES, P.parishes()).items() if i in ids}
+        self.assertEqual(have, {f"Kirchenbücher {p['name']}" for p in P.parishes().values()})
+
     def test_rows(self):
         with P.OUT.open(encoding="utf-8") as fh:
             rows = list(csv.DictReader(fh))

@@ -13,6 +13,7 @@ import json
 from collections import Counter, defaultdict
 from datetime import date
 
+from . import pfarreien
 from .common import LINKS, NORM, SITE, SOURCES, fold, read_jsonl, sources
 
 KEEP = ("name", "forms", "years", "birth", "death", "roles", "occupation", "places", "note", "ids", "via",
@@ -72,6 +73,7 @@ def build() -> dict:
         dump(data / "index" / f"{letter}.json", sorted(rows, key=lambda r: fold(r[1])))
 
     places = []
+    parish = pfarreien.books(pfarreien.SITES, pfarreien.parishes())
     precs = {r["id"]: r for s in SOURCES for r in read_jsonl(NORM / s / "places.jsonl")}
     for p in read_jsonl(LINKS / "places.jsonl"):
         if p.get("lat") is None:
@@ -79,6 +81,9 @@ def build() -> dict:
         ms = [precs[m] for m in p["members"] if m in precs]
         places.append([p["jid"], p["label"], round(p["lat"], 5), round(p["lon"], 5), p["sources"],
                        sum(m.get("docs") or 0 for m in ms), [[m["source"], m["name"], m.get("url")] for m in ms][:8]])
+        book = next((parish[i] for i in [p["jid"], *p["members"]] if i in parish), None)
+        if book:
+            places[-1].append(book)
     dump(data / "places.json", places)
 
     psum = json.loads((LINKS / "persons_summary.json").read_text())

@@ -10,6 +10,11 @@
   "Ort Bärloch (AR) - Walzenhausen",
   "Ort Bärloch (BE) - Trubschachen"
  ],
+ "baeumen": [
+  "Ort Obere Bäumen (AI) - Oberegg",
+  "Ort Untere Bäumen (AI) - Oberegg",
+  "Quartier Bäumen (LU) - Luthern"
+ ],
  "balmeg": [
   "Ort Balmegg (BE) - Trub"
  ],
@@ -29,6 +34,9 @@
   "Quartierteil Baumgarten (SZ) - Küssnacht (SZ)",
   "Quartierteil Baumgarten (ZH) - Wädenswil"
  ],
+ "birbaum": [
+  "Birbaum (LU) - Luthern"
+ ],
  "bramerboden": [
   "Ort Brammerboden (BE) - Trubschachen"
  ],
@@ -37,6 +45,13 @@
   "Ort Hinter Brandösch (BE) - Trub",
   "Ort Ober Brandösch (BE) - Trub",
   "Ort Unter Brandösch (BE) - Trub"
+ ],
+ "buchwald": [
+  "Ort Buchwald (LU) - Altbüron",
+  "Ort Buchwald (LU) - Grossdietwil",
+  "Ort Buchwald (LU) - Luthern",
+  "Ort Buchwald (LU) - Schötz",
+  "Ort Buchwald (LU) - Wauwil"
  ],
  "dorf": [
   "Dorf (ZH)",
@@ -50,6 +65,10 @@
   "Ort Mittler Fankhaus (BE) - Trub",
   "Ort Ober Fankhaus (BE) - Trub",
   "Ort Vorder Fankhaus (BE) - Trub"
+ ],
+ "fiechten": [
+  "Ort Fiechten (LU) - Luthern",
+  "Quartierteil Fiechten (BE) - Huttwil"
  ],
  "gerstengraben": [
   "Ort Gerstengraben (BE) - Trub"
@@ -84,6 +103,14 @@
   "Quartierteil Graben (BE) - Niederhünigen",
   "Quartierteil Graben (BE) - Riggisberg",
   "Quartierteil Graben (SG) - Grabs"
+ ],
+ "gugi": [
+  "Ort Guggi (LU) - Luthern",
+  "Ort Guggi (LU) - Willisau",
+  "Ort Guggi (LU) - Zell (LU)",
+  "Ort Hinder-Guggi (LU) - Willisau",
+  "Ort Vorder-Guggi (LU) - Willisau",
+  "Quartierteil Guggi (LU) - Luzern"
  ],
  "gumen": [
   "Ort Gummen (BE) - Guggisberg",
@@ -197,6 +224,14 @@
   "Quartierteil Kellen (BE) - Grosshöchstetten",
   "Quartierteil Kellen (NW) - Hergiswil (NW)",
   "Quartierteil Kellen (SG) - Nesslau"
+ ],
+ "knubel": [
+  "Ort Knubel (BE) - Eggiwil",
+  "Ort Knubel (BE) - Heimiswil",
+  "Ort Knubel (BE) - Sumiswald",
+  "Ort Knubel (LU) - Escholzmatt-Marbach",
+  "Ort Knubel (LU) - Luthern",
+  "Quartierteil Knubel (BE) - Eriswil"
  ],
  "kroeschenbrunen": [
   "Ort Kröschenbrunnen (BE) - Trub"
@@ -416,9 +451,31 @@
   "Quartierteil Rütti (UR) - Seedorf (UR)",
   "Quartierteil Rütti (UR) - Spiringen"
  ],
+ "sagen": [
+  "Ort Inner-Sagen (LU) - Luthern",
+  "Ort Sagen (GR) - Malans",
+  "Ort Sagen (LU) - Rickenbach (LU)",
+  "Ort Sagen (LU) - Römerswil",
+  "Ort Sagen (ZH) - Wald (ZH)",
+  "Quartierteil Sagen (GR) - Churwalden",
+  "Quartierteil Sagen (LU) - Dagmersellen",
+  "Quartierteil Sagen (LU) - Escholzmatt-Marbach",
+  "Quartierteil Sagen (LU) - Hochdorf",
+  "Quartierteil Sagen (LU) - Pfaffnau"
+ ],
  "sandgraben": [
   "Ort Hinter Sandgraben (BE) - Trub",
   "Ort Vorder Sandgraben (BE) - Trub"
+ ],
+ "scheideg": [
+  "Ort Hinter Scheidegg (BE) - Eggiwil",
+  "Ort Scheidegg (ZH) - Wald (ZH)",
+  "Ort Unter-Scheidegg (LU) - Luthern",
+  "Ort Untere Scheidegg (ZH) - Wald (ZH)",
+  "Ort Vorder Scheidegg (BE) - Eggiwil",
+  "Quartierteil Scheidegg (LU) - Meggen",
+  "Quartierteil Scheidegg (SH) - Neuhausen am Rheinfall",
+  "Quartierteil Scheidegg (ZH) - Winterthur"
  ],
  "schindelmat": [
   "Ort Hinter Schindelmatt (BE) - Trub",
@@ -452,6 +509,18 @@
   "Ort Schwand (ZG) - Menzingen",
   "Ort Schwand (ZG) - Oberägeri",
   "Quartierteil Schwand (SG) - Nesslau"
+ ],
+ "schwarzenbach": [
+  "Ober Schwarzenbach (BE) - Langnau im Emmental",
+  "Ort Hinter Schwarzenbach (LU) - Luthern",
+  "Ort Mittler Schwarzenbach (LU) - Luthern",
+  "Ort Schwarzenbach (BE) - Spiez",
+  "Ort Schwarzenbach (Huttwil) (BE) - Huttwil",
+  "Ort Schwarzenbach (SG) - Gossau (SG)",
+  "Ort Schwarzenbach (SZ) - Muotathal",
+  "Ort Schwarzenbach (ZG) - Baar",
+  "Ort Unter Schwarzenbach (BE) - Langnau im Emmental",
+  "Ort Vorder Schwarzenbach (LU) - Luthern"
  ],
  "schwendi": [
   "Ort Schwendi (AR) - Gais",

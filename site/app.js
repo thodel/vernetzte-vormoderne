@@ -200,10 +200,11 @@ async function mapPage() {
     const multi = $("#multi").checked;
     layer.clearLayers();
     const ms = [];
-    for (const [jid, label, lat, lon, srcs, docs, members] of places) {
+    for (const [jid, label, lat, lon, srcs, docs, members, book] of places) {
       if (!srcs.some((s) => want.has(s)) || (multi && srcs.length < 2)) continue;
       const m = L.circleMarker([lat, lon], { radius: Math.min(4 + Math.log2(1 + docs), 12), color: color(srcs), weight: 1, fillOpacity: 0.7 });
-      m.bindPopup(() => `<b>${esc(label)}</b><br>${chips(srcs)}<br>${members.map(([s, n, u]) => `${SRC[s] || s}: ${u ? `<a href="${esc(u)}">${esc(n)}</a>` : esc(n)}`).join("<br>")}`);
+      m.bindPopup(() => `<b>${esc(label)}</b><br>${chips(srcs)}<br>${members.map(([s, n, u]) => `${SRC[s] || s}: ${u ? `<a href="${esc(u)}">${esc(n)}</a>` : esc(n)}`).join("<br>")}`
+        + (book ? `<br><a href="${esc(book[3])}">${esc(book[0])}</a> ${esc(book[1])}: ${esc(book[2])}${book[4] ? ` · ${book[4]} Gerichtseinträge nennen den Ort` : ""}` : ""));
       ms.push(m);
     }
     layer.addLayers(ms);

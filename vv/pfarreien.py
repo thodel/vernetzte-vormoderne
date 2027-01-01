@@ -30,6 +30,7 @@ CONF = ROOT / "config" / "pfarreien"
 OUT = ROOT / "links" / "orte_pfarrei.csv"
 SITES = {"turm": "https://dhbern.github.io/turmbuecher-data/", "chor": "https://dhbern.github.io/chorgericht-data/"}
 FIELDS = ["pfarrei", "quelle", "eintrag", "jahr", "ort_id", "ort", "wortlaut", "stufe", "regel", "beleg", "titel", "url"]
+MANY = 15      # an entry with more places than this is an itinerary: a neighbour among them supports no farm
 GRADES = ["sicher", "wahrscheinlich", "möglich"]
 PART = re.compile(r"^(obere?[rsn]?|untere?[rsn]?|vordere?[rsn]?|hintere?[rsn]?|hinder|mittlere?[rsn]?|gross|klein|inner|usser|äusser)[ -]", re.I)
 
@@ -139,12 +140,31 @@ def collect(source: str, root: Path, conf: dict, farms: list[dict]) -> list[dict
                 where = f["gemeinde"]
                 i = f"hof:{where.lower()}-{key(label)}"
                 why = f"mit {p['name'] if home else ', '.join(by[:4])}"
-                if b in other and not other[b]:
+                if b in other and not other[b] and (home or len(keys) <= MANY):
                     add(i, f"{label} ({where})", n, "wahrscheinlich", "Hof, Name sonst nicht vergeben", why)
+                elif b in other and not other[b]:
+                    add(i, f"{label} ({where})", n, "möglich", "Hof, in langer Aufzählung von Orten", why)
                 elif home or b not in other:
                     add(i, f"{label} ({where})", n, "möglich", "Hof, Name auch anderswo" if b in other else "Hof, noch nicht gegengeprüft", why)
             rows += found.values()
     return rows
+
+
+def books(sites: dict, conf: dict) -> dict[str, list]:
+    """Joint places (members) -> church books, for the map: [[title, years, what is read, url, court entries], ...]."""
+    with OUT.open(encoding="utf-8") as fh:
+        rows = [r for r in csv.DictReader(fh) if r["stufe"] != "möglich"]
+    out = {}
+    for k, p in conf.items():
+        n = len({(r["quelle"], r["eintrag"]) for r in rows if r["pfarrei"] == k})
+        row = [f"Kirchenbücher {p['name']}", p["jahre"], p["umfang"], f"https://thodel.github.io/{p['repo']}/#/places/{p['seite']}", n]
+        for i in [*(f"{s}:{o.replace(':', '-', 1)}" for s in sites for o in p["orte"]), *([f"hls-{p['hls']}"] if p.get("hls") else []), *p.get("vv", [])]:
+            out[i] = row
+    return out
+
+
+def parishes() -> dict:
+    return {k: v for k, v in json.loads((CONF / "pfarreien.json").read_text(encoding="utf-8")).items() if k != "_"}
 
 
 def main() -> None:
@@ -153,7 +173,7 @@ def main() -> None:
     ap.add_argument("--chor", type=Path, required=True)
     ap.add_argument("--ask", action="store_true", help="first look up the farms' names in all of Switzerland (swisstopo)")
     args = ap.parse_args()
-    conf = {k: v for k, v in json.loads((CONF / "pfarreien.json").read_text(encoding="utf-8")).items() if k != "_"}
+    conf = parishes()
     farms = table(CONF / "siedlungen.tsv")
     rows = [r for s, d in (("turm", args.turm), ("chor", args.chor)) for r in collect(s, d, conf, farms)]
     if args.ask:
