@@ -238,6 +238,84 @@ def anshelm(text: str) -> Iterator[Cite]:
             at = n.end()
 
 
+# Hidber counts his summaries through both volumes; the third, never finished, is not on the site
+HIDBER = re.compile(
+    r"(?<![\wäöüß.])(?:Hidb?er,? ?(?:Schweiz\w*\.? )?(?:Urk\w*\.?-?(?:[Rr]eg\w*\.?)?,? ?)?|Schweiz\w*\.? ?Urk\w*\.?-? ?[Rr]eg\w*\.? ?)(?:(?P<vol>I{1,2}), ?)?"
+    r"(?:S\. ?\d+,? ?|\d+, (?=Nr)|\d+ (?=n ?o \d))?(?P<nr>N(?:r|o)?\. ?|n ?o )?(?P<n>\d{1,4})(?![\d/]|[–-]\d{4}| ?ff)"
+)
+HIDBER_MORE = re.compile(r"(?:[,.]| und| u\.) ?(?:Nr\. ?)?(?P<n>\d{1,4})(?=[.,;:)]| ?$| [–—-]| u\.| und )")
+HIDBER_LAST = {"HIDBER_1": 1803, "HIDBER_2": 2874}
+HIDBER_PAGES = {"I": 600, "II": 509}
+
+
+def hidber_volume(nr: int) -> str:
+    return next((v for v, last in HIDBER_LAST.items() if 1 <= nr <= last), "")
+
+
+def hidber(text: str) -> Iterator[Cite]:
+    for m in HIDBER.finditer(text):
+        nr, at = int(m["n"]), m.end()
+        if m["vol"] and not m["nr"] and nr <= HIDBER_PAGES[m["vol"]]:  # «Urkundenregister II, 152»: the page
+            yield Cite(m.start(), at, "smr", (f"HIDBER_{len(m['vol'])}",), nr)
+            continue
+        while vol := hidber_volume(nr):
+            yield Cite(m.start(), at, "smr", (vol,), None, (str(nr),))
+            x = HIDBER_MORE.match(text, at)
+            if not x or not nr < int(x["n"]) <= nr + 200:
+                break
+            nr, at = int(x["n"]), x.end()
+
+
+# Justinger, ed. Studer 1871: «Justinger S. 27, 326» (the second in the anonymous chronicle of the same volume), «JUSTINGER 164 N 261»
+JUSTINGER = re.compile(
+    r"(?<![\wäöüß.])(?:J(?:ustinger|USTINGER)|An(?:on)?\. ?Bern\. ?Chron\.),? ?\(?(?:ed\. ?Studer,? ?)?"
+    r"(?:(?P<n>(?:Nr\.|N) ?\d{1,3}) )?(?:[1-4]?[05] (?=S\. ?\d|\d{2,3} f))?(?:S\. ?)?(?P<p>\d{1,3})(?!\d| (?:[Ww]ochen|[Gg]uldin|[Gg]ulden|[Jj]ahre?)\b)"
+)
+JUSTINGER_END = re.compile(r"(?: ?[-–/] ?\d{1,3}(?!\d))?(?: ?ff?\b\.?)?")
+JUSTINGER_MORE = re.compile(
+    rf"{JUSTINGER_END.pattern}(?P<t>,|\.| u\.| und)? ?(?:S\. ?)?(?P<p>\d{{1,3}})(?!\d|(?!ff?\b)\w|\. ?(?:Jan|Feb|März|Apr|Mai|Jun|Jul|Aug|Sept|Okt|Nov|Dez))"
+)
+JUSTINGER_NR = re.compile(r",? ?(?:Nrn?\.|N) ?(?P<n>\d{1,3})(?: ?[–-] ?\d{1,3})?(?:, (?P<m>\d{1,3})(?!\d))?")
+JUSTINGER_PAGES = 505
+
+
+def justinger(text: str) -> Iterator[Cite]:
+    for m in JUSTINGER.finditer(text):
+        pages, at = [int(m["p"])], m.end()
+        while x := JUSTINGER_MORE.match(text, at):
+            p = int(x["p"])
+            # after a full stop or nothing a small number is the next note or a line
+            if not (x["t"] or "").strip(" ").startswith((",", "u")) and (p < 50 or not re.search(r"f\.? ?$", text[at : x.start("p")])):
+                break
+            pages.append(p)
+            at = x.end()
+        at = JUSTINGER_END.match(text, at).end()
+        nr = JUSTINGER_NR.match(text, at)
+        first = re.search(r"\d+", m["n"])[0] if m["n"] else ""
+        nrs = tuple(x for x in (nr["n"], nr["m"]) if x) if nr else (first,) if first else ()
+        at = nr.end() if nr else at
+        if nrs and len(pages) == 1:
+            yield Cite(m.start(), at, "smr", ("JUSTINGER",), pages[0], nrs)
+            continue
+        for p in pages:
+            if 0 < p <= JUSTINGER_PAGES:
+                yield Cite(m.start(), at, "smr", ("JUSTINGER",), p)
+
+
+# The EA cite Justinger and Anshelm in their older editions; QSG 20 cites another work of Hidber, two volumes name the man; BE I/1–2 speaks of Justinger the clerk
+NOT_MEANT = {"hidber": {"QSG_AF_20", "QSG_NF_IV_1_3_3", "BE_II_8"}, "justinger": {"BE_I_1_und_2"}, "anshelm": OLD_ANSHELM}
+
+
+def singles(text: str, ed: str, vol: str) -> list[Cite]:
+    """Anshelm, Justinger and Hidber by page or number. A work does not cite itself by its name."""
+    out: list[Cite] = []
+    for name, read_ in (("hidber", hidber), ("justinger", justinger), ("anshelm", anshelm)):
+        if vol in NOT_MEANT[name] or (ed == "ea" and name != "hidber") or vol.startswith(name.upper()) and name != "hidber":
+            continue
+        out += read_(text)
+    return out
+
+
 def _qsg3(text: str, at: int, page: int | None, end: int) -> tuple[int | None, int, int]:
     glued = re.search(r"III(?:\d{1,2}|[¹²³]) (\d{1,3})\b", text[at : end + 8])  # «III8 74»: the 8 is a note
     if glued:
@@ -412,14 +490,16 @@ def own(text: str, vol: str) -> Iterator[Cite]:
         if not strong:
             continue
         target = vol
-        if m["bd"]:
+        if vol.startswith("HIDBER_"):
+            target = hidber_volume(int(re.match(r"\d+", m["n"])[0]))
+        elif m["bd"]:
             b = ROMAN.get(m["bd"]) or int(m["bd"])
             if not vol.startswith("QW_I_"):
                 continue
             target = {1: "QW_I_1", 2: "QW_I_2", 3: "QW_I_3a"}[b]
         nrs = [m["n"].replace(" ", "")]
         end = _more(text, m.end(), nrs, dots=True)
-        yield Cite(m.start(), end, "smr" if target == "STECK_TOBLER" else target.split("_")[0].lower(), (target,), None, tuple(nrs))
+        yield Cite(m.start(), end, "smr" if target.startswith(("STECK", "HIDBER")) else target.split("_")[0].lower(), (target,), None, tuple(nrs))
 
 
 # ---------------------------------------------------------------- further works

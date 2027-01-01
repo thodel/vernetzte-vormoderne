@@ -38,19 +38,32 @@ Zählungen, Verworfenes mit Grund).
 4. Dazu kommen Auswertungen von `ea_print`: Sachartikel und Abschied, SSRQ → EA, gleicher Text, e-periodica ↔ EA.
 5. `vv/refs/site.py` schreibt die Daten der Seite `verweise.html`.
 
-### Stand 31.12.2026
+### Stand 1.1.2027
 
-111 006 Verweise; davon sind 31 572 die EA-internen Verbindungen von Sachartikel und
+112 842 Verweise; davon sind 31 572 die EA-internen Verbindungen von Sachartikel und
 Abschied, die auf der Seite erst der Filter «Art» zuschaltet.
 
-| von \ nach | SSRQ | EA | QW | QSG | Steck/Tobler, Anshelm | Zeitschriften | weitere Werke |
+| von \ nach | SSRQ | EA | QW | QSG | Hidber, Justinger, Anshelm, Steck/Tobler | Zeitschriften | weitere Werke |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| SSRQ | 12 424 | 5 973 | 489 | 86 | 607 | 2 158 | 8 206 |
+| SSRQ | 12 424 | 5 973 | 489 | 86 | 698 | 2 158 | 8 128 |
 | EA | 14 | 31 572 | 2 | – | – | 494 | 534 |
-| QW | 30 | 371 | 10 903 | 532 | – | 2 995 | 9 407 |
-| QSG | – | 1 874 | – | 2 806 | 601 | 2 046 | 4 839 |
-| Steck/Tobler, Anshelm | – | 1 156 | – | – | 16 | 11 | 40 |
+| QW | 30 | 371 | 10 903 | 532 | 173 | 2 995 | 9 230 |
+| QSG | – | 1 874 | – | 2 806 | 1 089 | 2 046 | 4 515 |
+| Hidber, Justinger, Anshelm, Steck/Tobler | – | 1 156 | – | – | 124 | 29 | 1 577 |
 | Zeitschriften | – | 10 820 | – | – | – | – | – |
+
+Neu am 1.1.2027: **B. Hidber**, *Schweizerisches Urkundenregister*, 2 Bände 1863–1877 (`HIDBER_1`, `HIDBER_2`), und **Conrad Justinger**,
+*Berner-Chronik*, hg. G. Studer 1871, mit den kleineren Chroniken desselben Bandes (`JUSTINGER`).
+- **Hidber:** 368 Verweise, davon 107 innerhalb des Registers; 365 auf das Regest, 3 auf die Seite («Urkundenregister II, 420» ist die Seite,
+  «I, 837» die Nummer, weil Bd. I keine solche Regestenseite hat). Die Nummern laufen durch beide Bände; Bd. III ist nicht auf der Site.
+  Die datierten Paare liegen meist höchstens ein Jahr auseinander; die übrigen angesehen: andere Datierung desselben Stücks, Vergleichsstücke
+  oder wohl Druckfehler (QSG 3, Nr. 19 zitiert «Hidber 1174», dort steht 997 eine andere Urkunde).
+- **Justinger:** 492 Verweise, 160 auf ein Kapitel, 332 auf eine Seite. QSG NF I 1 zitiert meist zwei Stellen («S. 71, 352»): Justinger und
+  die Anonyme Stadtchronik. Stichprobe von 36 Verweisen angesehen, kein Widerspruch.
+- **Bleibt beim Werk oder ist nicht gemeint (14):** die EA zitieren eine ältere Ausgabe Justingers; QSG 20 zitiert eine andere Arbeit Hidbers;
+  BE I/1–2, BE II/8 und QSG NF IV 1.3.3 nennen die Person; «Hidber III, 2953» fehlt; «Justinger 10 Wochen» und «1430/33» sind keine Stellen.
+- **Neue Verweise aus Hidber:** rund 1 560 auf ältere Werke, vor allem Neugarts Codex diplomaticus; sie zeigen nur auf das Werk.
+  Viele Regesten nennen Neugart zweimal, mit Band und Seite und in der Konkordanz mit der Nummer; beides zählt.
 
 Neu am 31.12.2026: **Valerius Anshelm**, *Berner-Chronik*, hg. E. Blösch, 6 Bände 1884–1901 (`smr`, `ANSHELM_1` bis `ANSHELM_6`).
 - **Zitate Anshelms:** 1 034 Verweise auf die Chronik führen jetzt auf ein Kapitel (245), eine Seite (786) oder den Band (3); vorher waren es
@@ -61,7 +74,6 @@ Neu am 31.12.2026: **Valerius Anshelm**, *Berner-Chronik*, hg. E. Blösch, 6 Bä
 - **Anmerkungen Blöschs:** 1 067 Verweise auf die EA, nach den Links der Site. Von 1 064 mit Jahr auf beiden Seiten liegen 1 031 höchstens
   ein Jahr auseinander; die 20 mit mehr als drei Jahren angesehen: meist Rückverweise, einzelne Druckfehler.
 - Mit dem neuen Stand der Site sind auch vier Verweise von Steck/Tobler auf vierstellige Seiten der EA IV 1a richtig («1292 m»).
-- Hidber und Justinger stehen auf derselben Site, sind aber noch nicht eingebunden (`baende` in `config/verweise.toml`).
 
 Neu am 30.12.2026: **Steck/Tobler**, *Aktensammlung zur Geschichte der Berner-Reformation 1521–1532* (`smr`). 186 Verweise der SSRQ,
 die vorher nur auf das Werk führten (`stecktob`), führen jetzt auf 165 Stücke, 5 Seiten und 16-mal auf den Band; keiner ging

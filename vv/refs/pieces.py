@@ -87,6 +87,8 @@ class Edition:
     def by_nr(self) -> dict[tuple[str, str], list[Piece]]:
         out = defaultdict(list)
         for p in self.pieces.values():
+            if self.ed == "smr" and re.match(r"[A-Z]-", p.slug):
+                continue  # Hidber's charters, the other chronicles in Justinger: counted again from 1
             out[p.vol, p.nr.lower()].append(p)
         return out
 

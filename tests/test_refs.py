@@ -215,3 +215,37 @@ def test_anshelm_by_volume_and_page():
     assert got("Anshelm II 35 177") == [("ANSHELM_2", 177)]
     # no volume, or the abbot of Einsiedeln
     assert got("nach Anshelm 7000 Mann") == [] and got("Abt Anshelm S. 103") == []
+
+
+def test_hidber_by_number() -> None:
+    def got(text: str) -> list[tuple[str, tuple[str, ...]]]:
+        return [(c.vols[0], c.nrs) for c in read.hidber(text)]
+
+    assert got("Reg.: Hidber 1119. 1120; Oe. 7") == [("HIDBER_1", ("1119",)), ("HIDBER_1", ("1120",))]
+    assert got("Hidber Nr. 1804.") == [("HIDBER_2", ("1804",))]
+    page = list(read.hidber("Schweiz. Urkundenregister II, 420)."))
+    assert [(c.vols, c.page, c.nrs) for c in page] == [(("HIDBER_2",), 420, ())]
+    both = got("Schweiz. Urkundenregister II, 169, Nr. 823 und 824, Brandi")
+    assert both == [("HIDBER_1", ("823",)), ("HIDBER_1", ("824",))]
+    three = got("Schweizer. Urk.-Reg. 1617, 1624 u. 1626. Stumpf")
+    assert three == [("HIDBER_1", (n,)) for n in ("1617", "1624", "1626")]
+    assert got("Schweiz. Urkundenregister 1341 n o 1331 und Stumpf") == [("HIDBER_1", ("1331",))]
+    assert got("Hidber III, 2953") == []  # the third volume is not on the site
+    assert got("Basilius Hidber, 1817–1901") == []
+
+
+def test_justinger_by_page_and_number() -> None:
+    def got(text: str) -> list[tuple[int | None, tuple[str, ...]]]:
+        return [(c.page, c.nrs) for c in read.justinger(text)]
+
+    assert got("Justinger S. 137 f., 398 f.") == [(137, ()), (398, ())]
+    assert got("JUSTINGER 164 N 261") == [(164, ("261",))]
+    assert got("An. Bern. Chron. (S. 421)") == [(421, ())]
+    assert got("nach Justinger 10 Wochen") == []
+    assert got("JUSTINGER 1430/33") == []
+    assert got("Justinger S. 74/75, 354/355.") == [(74, ()), (354, ())]
+
+
+def test_editions_not_meant() -> None:
+    assert read.singles("Vergl. Justinger 368.", "ea", "EA_1") == []
+    assert read.singles("s. Hidber 45.", "qsg", "QSG_AF_20") == []

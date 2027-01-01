@@ -65,12 +65,12 @@ def scan(arg: tuple[str, str]) -> tuple[str, dict, list[dict], Counter]:
     if ed in ("ssrq", "qw", "qsg", "smr"):
         cites += read.qsg(page.text)
         cites += read.ssrq(page.text, LABELS, p.vol)
-    if ed in ("qw", "qsg", "smr") and not p.vol.startswith("ANSHELM_"):  # his chapters have no printed number
-        cites += read.own(page.text, p.vol)
+    if ed in ("qw", "qsg") or p.vol == "STECK_TOBLER" or (p.vol.startswith("HIDBER_") and p.slug.isdigit()):
+        cites += read.own(page.text, p.vol)  # Anshelm's chapters have no printed number; Studer's notes cite pages
     cites += read.steck(page.text)
-    chronicle = list(read.anshelm(page.text)) if ed != "ea" and p.vol not in read.OLD_ANSHELM else []
-    cites += chronicle
-    cites += (c for c in read.works(page.text, p.vol) if not any(c.start == x.start for x in chronicle))
+    solved = read.singles(page.text, ed, p.vol)
+    cites += solved
+    cites += (c for c in read.works(page.text, p.vol) if not any(c.start == x.start for x in solved))
     for c in cites:
         hit = next((r for r in rows if r.get("href") and r["s"] < c.end and r["e"] > c.start), None)
         if hit and c.ed != "werk":

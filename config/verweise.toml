@@ -30,11 +30,10 @@ commit = "1c479ec3b25bb1fb786b4281f34d489929e09682"
 site = "https://thodel.github.io/qsg_print_pages/"
 
 # Quellenwerke ausserhalb der Reihen; die Site liegt in docs/. `baende`: welche ihrer Werke zum Netz gehören
-# (Hidber und Justinger stehen auch dort, sind aber noch nicht eingebunden).
 [editionen.smr]
-kurz = "Steck/Tobler, Anshelm"
-titel = "R. Steck, G. Tobler, Aktensammlung zur Geschichte der Berner-Reformation 1521–1532; Valerius Anshelm, Berner-Chronik, hg. E. Blösch, 1884–1901"
-baende = ["STECK_TOBLER", "ANSHELM_1", "ANSHELM_2", "ANSHELM_3", "ANSHELM_4", "ANSHELM_5", "ANSHELM_6"]
+kurz = "Einzelwerke"
+titel = "R. Steck, G. Tobler, Aktensammlung zur Geschichte der Berner-Reformation 1521–1532; Valerius Anshelm, Berner-Chronik, hg. E. Blösch, 1884–1901; Conrad Justinger, Berner-Chronik, hg. G. Studer, 1871; B. Hidber, Schweizerisches Urkundenregister, 1863–1877"
+baende = ["STECK_TOBLER", "ANSHELM_1", "ANSHELM_2", "ANSHELM_3", "ANSHELM_4", "ANSHELM_5", "ANSHELM_6", "JUSTINGER", "HIDBER_1", "HIDBER_2"]
 repo = "thodel/swiss-early-modern-reread"
 commit = "8a4b4e5364f7f28a995ebfe47cc52b95e6e20d63"
 root = "docs"
