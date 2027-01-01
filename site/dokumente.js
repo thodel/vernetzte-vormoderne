@@ -44,6 +44,106 @@ async function docPage() {
   };
   const dok = async (i) => { const [titel, ort, datum, url, basis, nah] = (await block(Math.floor(i / S.chunk)))[i % S.chunk]; return { titel, ort, datum, url: src[quelle(i)].url + url, rest: url, basis, nah }; };
 
+  // ── Belege: was eine Linie sagt, als Text. f = [anderes Dokument, Art, Anteil, Herausgeber, Stufe, Art des gemeinsamen Texts] ──
+  const beleg = (f) => {
+    const auch = f[3] ? "; auch von den Herausgebern verwiesen" : "";
+    const dasselbe = f[4] ? `Dasselbe Dokument: ${S.grades[f[4] - 1]} (maschinell). ` : "";
+    if (f[1] === 3) return dasselbe + ARTEN[3];
+    if (f[1] === FALL) return `${ARTEN[7]} vor einem anderen Gericht${f[2] < 255 ? (f[2] ? `, ${f[2]} ${f[2] === 1 ? "Tag" : "Tage"} auseinander` : ", gleicher Tag") : ""}: maschinell gefunden und von einem Sprachmodell (Claude Opus 5.6) gelesen, von niemandem geprüft`;
+    if (f[1] === VORSCHLAG) return `${dasselbe}${ARTEN[4]} Vorschlag: gegenseitig am ähnlichsten und gleich datiert, nicht geprüft${auch}`;
+    if (f[1] === SIGNATUR) return `${dasselbe}Gleiche Archivsignatur in den Angaben zur Überlieferung${f[2] ? "; die eine Edition fasst unter ihrer Nummer mehrere Stücke zusammen" : ""}${auch}`;
+    if (f[1] === TAG) return `${dasselbe}Gleiches Tagesdatum, inhaltlich ähnlich (Kosinus 0,${String(f[2]).padStart(2, "0")}), nicht geprüft${auch}`;
+    const was = f[5] ? `: ${S.arten[f[5] - 1]}` : "";
+    return `${dasselbe}${ARTEN[f[1]]}${was}, ${f[2] < 1 ? "unter 1" : f[2]} % des kürzeren Texts gleich, maschinell gefunden${auch}`;
+  };
+  const linie = (n, von) => { const a = L32[n * 4], b = L32[n * 4 + 1], o = n * 16; return [a === von ? b : a, L8[o + 8], L8[o + 9], L8[o + 10], L8[o + 11], L8[o + 12]]; };
+  const zeile = (i, d, mehr = "") => `<li>${marke(i)} <span class="small">${esc(d.datum || jahr(i) || "ohne Jahr")}${d.ort ? ", " + esc(d.ort) : ""}${mehr}</span><br><button type="button" data-i="${i}">${esc(d.titel || d.rest)}</button> <a href="${esc(d.url)}" aria-label="In der Edition öffnen" title="In der Edition öffnen">↗</a></li>`;
+
+  // ── Verweise zwischen den Quellen: Jede Zahl der Tabelle öffnet die Liste ihrer Dokumentpaare ──
+  const SEITE = 50;
+  let paar = null, paare = [], gezeigt = 0, paarLauf = 0, karte = false;      // paar = [Quelle, Quelle, Zählung]; karte: Punkte lassen sich wählen
+  const nummer = (id) => src.findIndex((s) => s.id === id);
+  function zaehlt(n, w) {                     // dieselbe Zählung wie «matrix» in vv/docmap.py
+    const k = L8[n * 16 + 8], e = L8[n * 16 + 10], g = L8[n * 16 + 11];
+    return w === "neu" ? ![3, VORSCHLAG, TAG, FALL].includes(k) && !e : w === "belegt" ? BELEGT.includes(k) : w[0] === "d" ? g === +w[1] : k === +w;
+  }
+  function matrix() {
+    const z = (a, b) => S.matrix[[a, b].sort((p, q) => nummer(p) - nummer(q)).join("|")] || Array(ARTEN.length + S.grades.length + 1).fill(0);
+    const w = $("#dmart").value, wert = (m) => (w === "neu" ? m[m.length - 1] : w === "belegt" ? BELEGT.reduce((x, k) => x + m[k], 0) : w[0] === "d" ? m[ARTEN.length + +w[1] - 1] : m[+w]);
+    const gr = Math.max(1, ...src.flatMap((a) => src.filter((b) => b !== a).map((b) => wert(z(a.id, b.id)))));
+    $("#dmatrix").innerHTML = `<thead><tr><th></th>${src.map((s) => `<th scope="col">${esc(s.short)}</th>`).join("")}</tr></thead><tbody>${src.map((a) => `<tr><th scope="row">${esc(a.short)}</th>${src.map((b) => {
+      const v = wert(z(a.id, b.id)), an = paar && paar[0] === a.id && paar[1] === b.id;
+      return `<td${a === b ? ' class="small"' : ` style="background:rgba(47,110,165,${(0.5 * Math.sqrt(v / gr)).toFixed(2)})"`}>${v ? `<button type="button" data-a="${a.id}" data-b="${b.id}" aria-pressed="${!!an}" aria-label="${num(v)} Paare ${esc(a.short)} und ${esc(b.short)} zeigen">${num(v)}</button>` : "·"}</td>`;
+    }).join("")}</tr>`).join("")}</tbody>`;
+  }
+  async function zeigePaare(a, b) {
+    paar = [a, b, $("#dmart").value]; paare = []; gezeigt = 0;
+    const qa = nummer(a), qb = nummer(b);
+    for (let n = 0; n < LN; n++) {
+      if (!zaehlt(n, paar[2])) continue;
+      const x = L32[n * 4], y = L32[n * 4 + 1];
+      if (quelle(x) === qa && quelle(y) === qb) paare.push([x, n]); else if (quelle(y) === qa && quelle(x) === qb) paare.push([y, n]);
+    }
+    paare.sort((p, q) => p[0] - q[0] || p[1] - q[1]);      // in der Folge der Edition: So liegen die Titel in wenigen Blöcken
+    $("#dpaare").hidden = false; $("#dpaartitel").textContent = `${src[qa].short} und ${src[qb].short}: ${$("#dmart").selectedOptions[0].textContent}`;
+    $("#dpaarzeilen").innerHTML = "";
+    matrix(); await weiter();
+  }
+  async function weiter() {
+    const mein = ++paarLauf, teil = paare.slice(gezeigt, gezeigt + SEITE), zahl = $("#dpaarzahl");
+    zahl.textContent = "wird geladen …";
+    let T;
+    try { T = await Promise.all(teil.map(([x, n]) => Promise.all([dok(x), dok(linie(n, x)[0])]))); } catch (e) {
+      if (mein === paarLauf) { zahl.textContent = "Die Titel konnten nicht geladen werden."; $("#dpaarmehr").hidden = false; }
+      return;
+    }
+    if (mein !== paarLauf) return;
+    gezeigt += teil.length;
+    const seite = (i, d) => `<td>${marke(i)} <span class="small">${esc(d.datum || jahr(i) || "ohne Jahr")}</span><br><a href="${esc(d.url)}">${esc(d.titel || d.rest)}</a>${karte ? ` <button type="button" class="link small" data-i="${i}">auf der Karte</button>` : ""}</td>`;
+    $("#dpaarzeilen").insertAdjacentHTML("beforeend", teil.map(([x, n], k) => { const f = linie(n, x); return `<tr>${seite(x, T[k][0])}${seite(f[0], T[k][1])}<td class="small">${esc(beleg(f))}</td></tr>`; }).join(""));
+    zahl.textContent = `${num(paare.length)} Paare${gezeigt < paare.length ? `, die ersten ${num(gezeigt)}` : ""}`;
+    $("#dpaarmehr").hidden = gezeigt >= paare.length;
+  }
+  function schliessePaare() { paar = null; paarLauf++; $("#dpaare").hidden = true; matrix(); }
+  $("#dmatrix").addEventListener("click", (ev) => {
+    const b = ev.target.closest("[data-a]");
+    if (b) { zeigePaare(b.dataset.a, b.dataset.b); merkePaar(); $("#dpaare").scrollIntoView({ block: "start" }); $("#dpaartitel").focus({ preventScroll: true }); }
+  });
+  $("#dpaarmehr").addEventListener("click", weiter);
+  $("#dpaarzu").addEventListener("click", () => { schliessePaare(); merkePaar(); });
+  $("#dmart").addEventListener("change", () => { if (paar) { zeigePaare(paar[0], paar[1]); merkePaar(); } else matrix(); });
+  const merkePaar = () => history.replaceState(null, "", paar ? `#paar=${paar.join(",")}` : location.pathname + location.search);
+  const ausAdresse = location.hash.startsWith("#paar=") ? location.hash.slice(6).split(",") : null;
+  if (ausAdresse && nummer(ausAdresse[0]) >= 0 && nummer(ausAdresse[1]) >= 0 && [...$("#dmart").options].some((o) => o.value === ausAdresse[2])) {
+    $("#dmart").value = ausAdresse[2]; zeigePaare(ausAdresse[0], ausAdresse[1]).then(() => $("#dpaare").scrollIntoView({ block: "start" }));
+  } else matrix();
+
+  // ── Gedruckte Verweise des Stücks aus dem Verweisnetz (data/verweise, Aufbau siehe vv/refs/site.py) ──
+  const netzdatei = {};
+  const netz = (p) => (netzdatei[p] ??= hole(`data/verweise/${p}.json`).catch((e) => { delete netzdatei[p]; throw e; }));
+  async function verweise(url) {
+    const m = decodeURIComponent(url).match(/\/v\/([^/]+)\/d\/([^/]+)\.html$/);
+    if (!m) return "";
+    const G = await netz("netz"), B = new Map(G.baende.map((b) => [b[0], b])), ich = `${m[1]}/${m[2]}`;
+    if (!B.has(m[1])) return "";
+    // ein Band ohne Verweise von hier oder hierher hat keine Datei
+    const nr = G.baende.findIndex((b) => b[0] === m[1]);
+    const [von, nach] = await Promise.all(["von", "nach"].map((w, k) => (G.zahlen.some((z) => z[k] === nr) ? netz(`${w}/${m[1]}`) : null)));
+    const raus = von ? von.verweise.filter((r) => r[0] === ich) : [];
+    const rein = Object.entries(nach || {}).map(([b, s]) => [b, (s[m[2]] || []).length]).filter(([, n]) => n);
+    if (!raus.length && !rein.length) return "";
+    const alle = `verweise.html?stueck=${encodeURIComponent(ich)}`;
+    const ziel = (r) => {
+      const [, coll, kurz, , burl] = B.get(r[1].split("/")[0]), p = von.stuecke[r[1]], stufe = G.stufen[r[3]], basis = G.seiten[coll] || "";
+      const u = p ? (p[3].startsWith("http") ? p[3] : basis + p[3] + (r[8] ? `#${r[8]}` : "")) : stufe === "seite" && r[8] ? `${basis}v/${r[1]}/p.html#${r[8]}` : stufe === "stelle" && r[8] ? r[8] : burl;
+      const text = esc(`${kurz}${p ? ` Nr. ${p[0]}` : ""}${stufe === "seite" && r[7] ? `, S. ${r[7]}` : ""}`);
+      return `<li>«${esc(r[6])}»<br>→ ${u ? `<a href="${esc(u)}">${text}</a>` : text}${p && p[1] ? ` <span class="small">${esc(p[1])}</span>` : ""}</li>`;
+    };
+    return `<h3>Gedruckte Verweise</h3>${raus.length ? `<ul>${raus.slice(0, 20).map(ziel).join("")}</ul>` : ""}
+      ${rein.length ? `<p class="small">Hierher verweisen: ${rein.map(([b, n]) => `<a href="${alle}">${esc(B.get(b)[2])}${n > 1 ? ` (${n})` : ""}</a>`).join(", ")}</p>` : ""}
+      <p class="small"><a href="${alle}">${raus.length > 20 ? `Alle ${num(raus.length)} Verweise` : "Dieses Stück"} im Verweisnetz</a></p>`;
+  }
+
   // ── Farben und Legende ──
   const jh = (i) => { const y = jahr(i); return y ? Math.min(8, Math.max(1, Math.floor((y - 1) / 100) - 10)) : 0; };   // 1: bis 12. Jh. … 8: ab 19. Jh.
   const haupt = S.kinds.slice(0, 7);
@@ -57,7 +157,8 @@ async function docPage() {
   // ── WebGL ──
   const buehne = $("#buehne"), cv = $("#buehne canvas"), tip = $(".dtip");
   const gl = cv.getContext("webgl2", { antialias: true, alpha: false });
-  if (!gl) { $("#dzahl").textContent = "Die Karte braucht WebGL 2, das dieser Browser nicht anbietet. Die Tabelle darunter geht auch ohne."; matrix(); return; }
+  if (!gl) { $("#dzahl").textContent = "Die Karte braucht WebGL 2, das dieser Browser nicht anbietet. Die Tabelle darunter geht auch ohne."; return; }
+  karte = true;
   const prog = (vs, fs) => {
     const p = gl.createProgram();
     for (const [t, s] of [[gl.VERTEX_SHADER, vs], [gl.FRAGMENT_SHADER, fs]]) {
@@ -113,7 +214,9 @@ async function docPage() {
     }
     fuelle(buf.c, c); fuelle(buf.f, f);
   }
+  let gezogen = [];                           // Nummern der Linien, die zu sehen sind
   function ziehe() {
+    gezogen = [];
     const art3 = [...ARTEN, ...S.grades].map(() => []);
     const stufe = st.linien[0] === "d" ? (st.linien === "d" ? [1, 2, 3] : [+st.linien[1]]) : null;   // dasselbe Dokument nach Stufe
     const will = st.linien === "aus" || stufe ? [] : st.linien === "belegt" ? BELEGT : st.linien === "alle" ? [...BELEGT, VORSCHLAG, TAG, FALL] : [+st.linien];
@@ -121,7 +224,7 @@ async function docPage() {
       const a = L32[i * 4], b = L32[i * 4 + 1], k = L8[i * 16 + 8], e = L8[i * 16 + 10], g = L8[i * 16 + 11];
       if (!(stufe ? stufe.includes(g) : will.includes(k)) || !sichtbar[a] || !sichtbar[b]) continue;
       if ((st.zwischen && quelle(a) === quelle(b)) || (st.neu && e)) continue;
-      art3[stufe ? ARTEN.length + g - 1 : k].push(a, b);
+      art3[stufe ? ARTEN.length + g - 1 : k].push(a, b); gezogen.push(i);
     }
     lz = art3.map((l) => l.length);
     const alle = lz.reduce((x, y) => x + y, 0), v = new Float32Array(alle * 3);
@@ -262,40 +365,62 @@ async function docPage() {
     }
     return best;
   }
-  const zeile = (i, d, mehr = "") => `<li>${marke(i)} <span class="small">${esc(d.datum || jahr(i) || "ohne Jahr")}${d.ort ? ", " + esc(d.ort) : ""}${mehr}</span><br><button type="button" data-i="${i}">${esc(d.titel || d.rest)}</button> <a href="${esc(d.url)}" aria-label="In der Edition öffnen" title="In der Edition öffnen">↗</a></li>`;
+  function findeLinie(x, y) {                // die nächste sichtbare Linie, höchstens 4 Pixel daneben
+    let best = -1, d0 = 16;
+    for (const n of gezogen) {
+      const a = bild(L32[n * 4]), b = bild(L32[n * 4 + 1]);
+      if (!a || !b) continue;
+      const vx = b[0] - a[0], vy = b[1] - a[1], t = Math.max(0, Math.min(1, ((x - a[0]) * vx + (y - a[1]) * vy) / (vx * vx + vy * vy || 1)));
+      const dx = a[0] + t * vx - x, dy = a[1] + t * vy - y, d = dx * dx + dy * dy;
+      if (d < d0) { d0 = d; best = n; }
+    }
+    return best;
+  }
+  // [Dokument, Linie], eines davon -1: direkt auf einem Punkt der Punkt, sonst eine Linie darunter, sonst der Punkt in der Nähe
+  function getroffen(x, y) {
+    const i = finde(x, y), b = i >= 0 && bild(i);
+    if (b && Math.hypot(b[0] - x, b[1] - y) <= Math.max(5, groesse())) return [i, -1];
+    const n = findeLinie(x, y);
+    return n >= 0 ? [-1, n] : [i, -1];
+  }
+  async function waehleLinie(n) {
+    const a = L32[n * 4], f = linie(n, a), mein = (gewaehlt = -2 - n);
+    const [x, y] = await Promise.all([dok(a), dok(f[0])]);
+    if (gewaehlt !== mein) return;
+    setzeHash();
+    gewaehlt = a; bezug = [f[0]];              // die Linie hervorheben, ohne ein Dokument zu öffnen
+    $("#blatt").innerHTML = `<h2>Verbindung zweier Dokumente</h2><p class="small">${esc(beleg(f))}</p><ul>${zeile(a, x)}${zeile(f[0], y)}</ul>`;
+    ziehe(); neu();
+  }
   async function waehle(i, hin = false) {
     gewaehlt = i; bezug = [];
     const blatt = $("#blatt");
     if (i < 0) { blatt.innerHTML = LEER; history.replaceState(null, "", location.pathname + location.search); setzeHash(); ziehe(); neu(); return; }
     const d = await dok(i), fest = [];
     if (gewaehlt !== i) return;
-    for (let n = 0; n < LN; n++) { const a = L32[n * 4], b = L32[n * 4 + 1]; if (a === i || b === i) fest.push([a === i ? b : a, L8[n * 16 + 8], L8[n * 16 + 9], L8[n * 16 + 10], L8[n * 16 + 11], L8[n * 16 + 12]]); }
+    for (let n = 0; n < LN; n++) if (L32[n * 4] === i || L32[n * 4 + 1] === i) fest.push(linie(n, i));
     fest.sort((p, q) => (p[4] || 9) - (q[4] || 9) || p[1] - q[1] || q[2] - p[2]);
     const schon = new Set(fest.map((f) => f[0])), nah = d.nah.filter((j) => !schon.has(j));
     const F = await Promise.all(fest.slice(0, 30).map((f) => dok(f[0]))), A = await Promise.all(nah.map(dok));
     if (gewaehlt !== i) return;
     bezug = [...schon, ...nah];
-    const beleg = (f) => {
-      const auch = f[3] ? "; auch von den Herausgebern verwiesen" : "";
-      const dasselbe = f[4] ? `Dasselbe Dokument: ${S.grades[f[4] - 1]} (maschinell). ` : "";
-      if (f[1] === 3) return dasselbe + ARTEN[3];
-      if (f[1] === FALL) return `${ARTEN[7]} vor einem anderen Gericht${f[2] < 255 ? (f[2] ? `, ${f[2]} ${f[2] === 1 ? "Tag" : "Tage"} auseinander` : ", gleicher Tag") : ""}: maschinell gefunden und von einem Sprachmodell (Claude Opus 5.6) gelesen, von niemandem geprüft`;
-      if (f[1] === VORSCHLAG) return `${dasselbe}${ARTEN[4]} Vorschlag: gegenseitig am ähnlichsten und gleich datiert, nicht geprüft${auch}`;
-      if (f[1] === SIGNATUR) return `${dasselbe}Gleiche Archivsignatur in den Angaben zur Überlieferung${f[2] ? "; die eine Edition fasst unter ihrer Nummer mehrere Stücke zusammen" : ""}${auch}`;
-      if (f[1] === TAG) return `${dasselbe}Gleiches Tagesdatum, inhaltlich ähnlich (Kosinus 0,${String(f[2]).padStart(2, "0")}), nicht geprüft${auch}`;
-      const was = f[5] ? `: ${S.arten[f[5] - 1]}` : "";
-      return `${dasselbe}${ARTEN[f[1]]}${was}, ${f[2] < 1 ? "unter 1" : f[2]} % des kürzeren Texts gleich, maschinell gefunden${auch}`;
-    };
     blatt.innerHTML = `${marke(i)}<h2>${esc(d.titel || d.rest)}</h2><p class="small">${[d.datum || jahr(i) || "ohne Jahr", d.ort, S.kinds[art(i)], SPRACHE[S.langs[sprache(i)]] && S.langs[sprache(i)] ? SPRACHE[S.langs[sprache(i)]] : ""].filter(Boolean).map(esc).join(" · ")}</p>
       <p><a href="${esc(d.url)}">In der Edition öffnen</a></p>${auf(i) ? "" : "<p class=small>Auf dieser Karte ohne Platz: Dafür fehlt der Text.</p>"}
-      ${fest.length ? `<h3>Gegenstücke</h3><ul>${F.map((x, n) => zeile(fest[n][0], x, "<br>" + esc(beleg(fest[n])))).join("")}</ul>${fest.length > 30 ? `<p class="small">und ${fest.length - 30} weitere</p>` : ""}` : ""}
+      ${fest.length ? `<h3>Gegenstücke</h3><ul>${F.map((x, n) => zeile(fest[n][0], x, "<br>" + esc(beleg(fest[n])))).join("")}</ul>${fest.length > 30 ? `<p><button type="button" id="dfestmehr">und ${fest.length - 30} weitere zeigen</button></p>` : ""}` : ""}
+      <div id="dgedruckt"></div>
       ${nah.length ? `<h3>Inhaltlich am nächsten</h3><p class="small">Maschinell nach ${esc(BASIS[d.basis] || "Text")}, ungeprüft. Zuerst aus allen Quellen, dann aus anderen.</p><ul>${A.map((x, n) => zeile(nah[n], x)).join("")}</ul>` : ""}`;
+    $("#dfestmehr")?.addEventListener("click", async (ev) => {
+      const knopf = ev.target, ul = knopf.parentNode.previousElementSibling; knopf.disabled = true;
+      try { const R = await Promise.all(fest.slice(30).map((f) => dok(f[0]))); ul.insertAdjacentHTML("beforeend", R.map((x, n) => zeile(fest[n + 30][0], x, "<br>" + esc(beleg(fest[n + 30])))).join("")); knopf.parentNode.remove(); } catch (e) { knopf.disabled = false; }
+    });
+    verweise(d.url).then((h) => { if (gewaehlt === i) $("#dgedruckt").innerHTML = h; }).catch((e) => { if (gewaehlt === i) $("#dgedruckt").innerHTML = '<p class="small">Die gedruckten Verweise konnten nicht geladen werden.</p>'; console.error(e); });
     history.replaceState(null, "", `#${src[quelle(i)].id}/${encodeURIComponent(d.rest)}`);
     if (hin && flach() && auf(i)) { blick.x = pos[i * 3]; blick.y = pos[i * 3 + 1]; blick.k = Math.max(blick.k, 6); }
     ziehe(); neu();
   }
   const LEER = $("#blatt").innerHTML;
   $("#blatt").addEventListener("click", (ev) => { const b = ev.target.closest("[data-i]"); if (b) waehle(+b.dataset.i, true); });
+  $("#dpaarzeilen").addEventListener("click", (ev) => { const b = ev.target.closest("[data-i]"); if (b && D) { waehle(+b.dataset.i, true); buehne.scrollIntoView({ block: "start" }); } });
 
   // ── Maus, Finger, Tasten ──
   // Ein Finger auf einer Beschriftung gehört zur Geste auf der Karte (zwei Finger zoomen auch dort);
@@ -322,7 +447,8 @@ async function docPage() {
     const p = ort(ev), v = finger.get(ev.pointerId);
     if (!v) {
       if (ev.pointerType === "touch") return;      // kein Schweben mit dem Finger: der Hinweis bliebe nach dem Zoomen stehen
-      const i = D ? finde(...p) : -1; schwebe = i;
+      const [i, n] = D ? getroffen(...p) : [-1, -1]; schwebe = i;
+      cv.style.cursor = i >= 0 || n >= 0 ? "pointer" : "";
       if (i < 0) { tip.hidden = true; return; }
       tip.style.left = `${Math.min(p[0] + 14, W - 300 > 0 ? W - 300 : 0)}px`; tip.style.top = `${p[1] + 14}px`;
       dok(i).then((d) => { if (schwebe === i && !finger.size) { tip.innerHTML = `${marke(i)} <span class="small">${esc(d.datum || jahr(i) || "ohne Jahr")}</span><br>${esc(d.titel || d.rest)}`; tip.hidden = false; } });
@@ -341,7 +467,7 @@ async function docPage() {
     const war = finger.delete(ev.pointerId), tipp = war && ev.type === "pointerup" && weg < 6 && !finger.size;
     spreiz = 0;
     if (ev.pointerType === "touch") fingerZuletzt = performance.now();
-    if (tipp && aufName >= 0) schalte("gruppe", aufName); else if (tipp) waehle(finde(...ort(ev)));
+    if (tipp && aufName >= 0) schalte("gruppe", aufName); else if (tipp) { const [i, n] = getroffen(...ort(ev)); if (n >= 0) waehleLinie(n); else waehle(i); }
     if (!finger.size) aufName = -1;
   };
   cv.addEventListener("pointerup", los); cv.addEventListener("pointercancel", los);
@@ -410,24 +536,12 @@ async function docPage() {
     $("#dwername").innerHTML = `${art === "p" ? "Person" : "Ort"}: <a href="${art === "p" ? `person.html#${encodeURIComponent(jid)}` : "karte.html"}">${esc(name)}</a>, in ${num(nr.length)} Dokumenten genannt${eins < nr.length ? ` (${num(eins)} verschiedene: ${num(nr.length - eins)} ${nr.length - eins === 1 ? "steht" : "stehen"} als dasselbe Dokument auch in einer anderen Edition)` : ""}`;
     filtere(); setzeHash();
   }
-  function setzeHash() { if (gewaehlt < 0) history.replaceState(null, "", genannt ? `#e=${encodeURIComponent(genannt[0])}` : location.pathname + location.search); }
+  function setzeHash() { if (gewaehlt < 0) history.replaceState(null, "", genannt ? `#e=${encodeURIComponent(genannt[0])}` : paar ? `#paar=${paar.join(",")}` : location.pathname + location.search); }
   let warteWer;
   wer.addEventListener("input", () => { clearTimeout(warteWer); warteWer = setTimeout(schlage, 250); });
   wer.addEventListener("keydown", (ev) => { if (ev.key === "Enter" && vorschlag.length) { ev.preventDefault(); waehleWer(vorschlag[0][0]); } else if (ev.key === "Escape") liste.hidden = true; });
   liste.addEventListener("click", (ev) => { const b = ev.target.closest("[data-w]"); if (b) waehleWer(vorschlag[+b.dataset.w][0]); });
   $("#dwerweg").addEventListener("click", () => waehleWer(null));
-
-  function matrix() {
-    const z = (a, b) => S.matrix[[a, b].sort((p, q) => src.findIndex((s) => s.id === p) - src.findIndex((s) => s.id === q)).join("|")] || Array(ARTEN.length + S.grades.length + 1).fill(0);
-    const w = $("#dmart").value, wert = (m) => (w === "neu" ? m[m.length - 1] : w === "belegt" ? m[0] + m[1] + m[2] + m[3] : w[0] === "d" ? m[ARTEN.length + +w[1] - 1] : m[+w]);
-    const gr = Math.max(1, ...src.flatMap((a) => src.filter((b) => b !== a).map((b) => wert(z(a.id, b.id)))));
-    $("#dmatrix").innerHTML = `<thead><tr><th></th>${src.map((s) => `<th>${esc(s.short)}</th>`).join("")}</tr></thead><tbody>${src.map((a) => `<tr><th>${esc(a.short)}</th>${src.map((b) => {
-      const v = wert(z(a.id, b.id));
-      return `<td${a === b ? ' class="small"' : ` style="background:rgba(47,110,165,${(0.5 * Math.sqrt(v / gr)).toFixed(2)})"`}>${v ? num(v) : "·"}</td>`;
-    }).join("")}</tr>`).join("")}</tbody>`;
-  }
-  $("#dmart").addEventListener("change", matrix);
-  matrix();
 
   fuelle(buf.i, folge, gl.ELEMENT_ARRAY_BUFFER);
   for (const e of ctl.elements) if (e.name in st && st[e.name] !== null) { if (e.type === "checkbox") e.checked = st[e.name]; else e.value = st[e.name]; }

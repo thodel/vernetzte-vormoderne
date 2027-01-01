@@ -3,7 +3,7 @@
 netz.json volumes with their place in the drawing, and the counts per pair, kind, level, origin and decade: all
 filters of the drawing and the tables run on these von/<vol>.json the references of a volume, with the pieces at both
 ends; loaded when a volume or a pair is opened nach/<vol>.json where the references to a volume are: citing volume ->
-cited piece -> row numbers in its von/ file
+cited piece -> row numbers in its von/ file. The files of cited works are called werk_<vol>.json (file_name).
 
 python -m vv.refs.site
 """
@@ -60,6 +60,11 @@ def place(vols: list[dict], degree: Counter) -> dict[str, tuple[float, float]]:
             area += r * r
             out[v["id"]] = (round(cx + d * math.cos(i * 2.39996), 1), round(cy + d * math.sin(i * 2.39996), 1))
     return out
+
+
+def file_name(volume: str, collection: str) -> str:
+    """Works get a prefix: «justinger» (work) and «JUSTINGER» (edition) would be one and the same file on a Mac."""
+    return f"werk_{volume}" if collection == "werk" else volume
 
 
 def build() -> dict:
@@ -120,7 +125,7 @@ def build() -> dict:
     for a, es in out.items():
         used = {x for e in es for x in (e["von"], e["nach"]) if x in pieces}
         dump(
-            DATA / "von" / f"{a}.json",
+            DATA / "von" / f"{file_name(a, coll[a])}.json",
             {
                 "stuecke": {x: short(x) for x in sorted(used)},
                 "verweise": [
@@ -141,7 +146,7 @@ def build() -> dict:
             },
         )
     for b, m in back.items():
-        dump(DATA / "nach" / f"{b}.json", m)
+        dump(DATA / "nach" / f"{file_name(b, coll[b])}.json", m)
     return {"verweise": len(edges), "baende": len(vols), "zahlen": len(agg)}
 
 

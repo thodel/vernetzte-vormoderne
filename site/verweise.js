@@ -159,7 +159,8 @@ async function refsPage() {
 
   // ---------------------------------------------------------------- the references themselves
   const lager = {};
-  const hole = (art, v) => (lager[`${art}/${v}`] ??= json(`data/verweise/${art}/${v}.json`));
+  const datei = (v) => (B[byId.get(v)].coll === "werk" ? `werk_${v}` : v);      // wie file_name in vv/refs/site.py
+  const hole = (art, v) => (lager[`${art}/${v}`] ??= json(`data/verweise/${art}/${datei(v)}.json`));
   async function einzeln() {
     const meins = ++lauf;
     const offen = stueck || paar || sel.band !== null;
