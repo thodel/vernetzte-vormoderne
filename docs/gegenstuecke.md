@@ -34,14 +34,14 @@ Die Dateien enthalten nur Ids, Titel, Daten, Zahlen und Links, keinen Text.
 
 | Quelle | Gegenstücke | Stücke | davon maschinell gefunden |
 |---|---|---|---|
-| SSRQ | 15 682 | 7 599 | 13 875 |
-| EA | 3 439 | 1 612 | 2 847 |
+| SSRQ | 15 684 | 7 601 | 13 877 |
+| EA | 3 437 | 1 612 | 2 845 |
+| Turmbücher | 3 058 | 1 791 | 3 058 |
 | QSG | 2 254 | 1 763 | 2 202 |
-| Turmbücher | 2 364 | 1 447 | 2 364 |
 | Bullinger | 1 863 | 1 708 | 1 863 |
 | Quellenwerk | 1 333 | 739 | 775 |
+| Chorgerichtsmanuale | 1 279 | 946 | 1 279 |
 | Königsfelden | 1 196 | 567 | 1 196 |
-| Chorgerichtsmanuale | 1 135 | 859 | 1 135 |
 | Steck/Tobler | 432 | 341 | 349 |
 | St. Galler Missiven | 432 | 300 | 432 |
 | Thuner Missiven | 223 | 154 | 223 |

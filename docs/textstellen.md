@@ -3,7 +3,7 @@
 Stand 18.12.2026. Code: `vv/textlinks.py`, Ausgabe: `links/document_edges.csv`, Issue
 [#3](https://github.com/thodel/vernetzte-vormoderne/issues/3).
 
-Verglichen werden die Quellentexte aller Dokumente untereinander: 92 137 Texte aus zehn Quellen, seit 18.12.2026 mit den sechs gemeinfreien Bänden der QSG, Neue Folge, seit 28.12.2026 mit den Zürcher Stillstandsprotokollen, seit 30.12.2026 mit Steck/Tobler (nun 95 410 Texte, 16 613 Paare, davon 304 mit Steck/Tobler), seit 1.1.2027 mit den Berner Chorgerichtsmanualen (nun 116 257 Texte, 17 144 Paare, davon 552 mit den Manualen; die Zahlen weiter unten sind älter). Die Paare sind
+Verglichen werden die Quellentexte aller Dokumente untereinander: 92 137 Texte aus zehn Quellen, seit 18.12.2026 mit den sechs gemeinfreien Bänden der QSG, Neue Folge, seit 28.12.2026 mit den Zürcher Stillstandsprotokollen, seit 30.12.2026 mit Steck/Tobler (nun 95 410 Texte, 16 613 Paare, davon 304 mit Steck/Tobler), seit 1.1.2027 mit den Berner Chorgerichtsmanualen (nun 116 257 Texte, 17 144 Paare, davon 552 mit den Manualen), am selben Tag mit dem heutigen Stand der Turmbücher (nun 17 497 Paare, davon 1 672 mit den Turmbüchern, vorher 1 317; die Zahlen weiter unten sind älter). Die Paare sind
 **maschinell gefunden**. Gelesen wurden nur Stichproben.
 
 ## Verfahren

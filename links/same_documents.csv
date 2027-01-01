@@ -3612,10 +3612,14 @@ ssrq:BE_II_2-12,thun:bat_663_15,möglich,inhalt,,0.849
 ssrq:BE_II_4-41,thun:bat_666_200,sicher,wortlaut,,0.694
 ssrq:BE_II_6-113,thun:bat_664_104,möglich,inhalt,,0.774
 ssrq:BE_II_8-113a,thun:bat_666-1_325,sicher,wortlaut,0,0.700
+ssrq:BE_II_9-74b,turm:B_IX_455_e0073,möglich,inhalt,125,0.769
 ssrq:BE_I_7.1-12b,thun:bat_666_205,möglich,inhalt,,0.875
-ssrq:BE_I_7.1-29q,turm:B_IX_491_e0002,möglich,inhalt,,0.782
-ssrq:BE_I_7.1-30a,turm:B_IX_422_e0076,sicher,wortlaut,,0.728
-ssrq:BE_I_7.1-30c,turm:B_IX_446_e0045,möglich,inhalt,,0.772
+ssrq:BE_I_7.1-29s,turm:B_IX_492_e0062,sicher,wortlaut,,0.703
+ssrq:BE_I_7.1-30a,turm:B_IX_422_e0076,sicher,wortlaut inhalt,,0.782
+ssrq:BE_I_7.1-30c,turm:B_IX_446_e0045,möglich,inhalt,,0.760
+ssrq:BE_I_9.1-124,turm:B_IX_477_e0012,möglich,inhalt,,0.897
 ssrq:BE_I_9.1-178,thun:bat_666_196,sicher,wortlaut,,0.791
+ssrq:LU_II_2.1-83c,turm:B_IX_435_e0035,möglich,inhalt,,0.772
+ssrq:SG_III_1-58,turm:B_IX_427_e0036,möglich,inhalt,,0.766
 ssrq:SSRQ-FR-I_2_8-157.5-1,turm:B_IX_473_e0096,möglich,inhalt,312,0.787
-ssrq:VD_C_1-217,turm:B_IX_489_e0019,möglich,inhalt,,0.758
+ssrq:TG_I_3-5-641,turm:B_IX_491_e0076,möglich,inhalt,4,0.770

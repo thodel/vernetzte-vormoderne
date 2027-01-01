@@ -2,7 +2,7 @@
 
 The Chorgericht hears a couple, hands a person over to the council, and the Turmbuch has the interrogation in prison;
 or the other way round, a divorce follows a sentence. Two records of one case, never the same document, so they are
-kept apart from vv.samedoc. The names are misread in both, the wording differs, and half of the Turmbücher has no day:
+kept apart from vv.samedoc. The names are misread in both, the wording differs, and four in ten entries of the Turmbücher have no day:
 no rule is good enough on its own. So this module only proposes, and every proposal is read.
 
   links/same_cases.csv      a (chor), b (turm), urteil, tage, cos
@@ -100,7 +100,7 @@ def day(d: dict) -> int | None:
 
 
 def strong(weight: float, cos: float, gap: int | None) -> bool:
-    """Fitted to the pairs read on 1.1.2027: 604 proposals with 219 of the 245 cases; years moved: 216 to 307."""
+    """Fitted to the pairs read on 1.1.2027: 828 proposals with 361 of the 391 cases; years moved: 297 to 477."""
     return weight * (cos - .3) * (1.3 if gap is not None and gap <= 60 else 1) > 1.5
 
 

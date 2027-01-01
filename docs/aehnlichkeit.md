@@ -11,8 +11,8 @@ dieselbe Zerlegung. Es gibt zwei Reihen:
 
 | Reihe | Was eingebettet ist | Dokumente |
 |---|---|---|
-| `inhalt` | das Regest; sonst der Titel, ein kurzer zusammen mit dem Textanfang; bei Titeln ohne Aussage (Briefe «X an Y», Signaturen) nur der Textanfang | 128 015 |
-| `text` | der Quellentext in Abschnitten von rund 1 500 Zeichen, höchstens 24 je Dokument; auf der Karte deren Mittel | 113 940 |
+| `inhalt` | das Regest; sonst der Titel, ein kurzer zusammen mit dem Textanfang; bei Titeln ohne Aussage (Briefe «X an Y», Signaturen) nur der Textanfang | 128 700 |
+| `text` | der Quellentext in Abschnitten von rund 1 500 Zeichen, höchstens 24 je Dokument; auf der Karte deren Mittel | 114 592 |
 
 Die Vektoren und die Texte liegen nicht im Repo. Im Netz stehen nur Positionen, Titel und Links.
 
@@ -56,6 +56,10 @@ Am 1.1.2027 kamen auf dieselbe Weise die 20 847 Einträge der Berner Chorgericht
 (Kosinus zu 60 vorhandenen Vektoren: im Mittel 0,9999, mindestens 0,9998). Die Gebiete haben sie nicht mitbestimmt; eine neue
 Anordnung (`layout`) würde die Ehesachen feiner gliedern. Die Zahlen in den Tabellen dieser Seite sind, wo nicht anders vermerkt, älter.
 
+Am selben Tag kamen die Turmbücher vom Stand des 14.12.2026 auf den der heutigen Edition (9 374 statt 8 689 Einträge, fast alle
+Titel und Regesten neu). Neu gesetzt wurden die neuen Einträge und jene, deren Vektor sich deutlich verschob (Kosinus zum alten
+unter 0,8), zusammen 4 422 in `inhalt` und 944 in `text`. Alle übrigen Punkte, die Gebiete und ihre Namen blieben gleich.
+
 **Später hinzugekommene Dokumente** werden in die bestehende Anordnung eingesetzt, statt sie neu zu rechnen
 (`python -m vv.docmap place`): Jedes neue Dokument kommt in das Gebiet seines nächsten Nachbarn auf der Karte und dort an
 die mittlere Lage seiner zehn nächsten Nachbarn in diesem Gebiet, gewichtet nach der Ähnlichkeit. So bleiben Lage,
@@ -86,7 +90,7 @@ Daraus die Arten der Linien (`KINDS` in `vv/docmap.py`; Zahlen vom 22.12.2026):
 | gleiche Sache? (Vorschlag) | zwei Quellen, gegenseitig der nächste Nachbar nach Inhalt, Kosinus ≥ 0,75, höchstens ein Jahr auseinander, noch nicht anders verbunden | 758 |
 | gleicher Tag (Vorschlag) | zwei Quellen, gleiches Tagesdatum, Kosinus nach Inhalt ≥ 0,75, noch nicht anders verbunden ([dasselbe.md](dasselbe.md)) | 370 |
 | gleiche Signatur | zwei Quellen nennen dieselbe Archivsignatur, noch nicht anders verbunden ([dasselbe.md](dasselbe.md)) | 18 |
-| derselbe Fall | Chorgerichtsmanuale und Turmbücher: dieselben Leute in derselben Sache, maschinell vorgeschlagen, von Claude gelesen ([dasselbe.md](dasselbe.md); Stand 1.1.2027) | 244 |
+| derselbe Fall | Chorgerichtsmanuale und Turmbücher: dieselben Leute in derselben Sache, maschinell vorgeschlagen, von Claude gelesen ([dasselbe.md](dasselbe.md); Stand 1.1.2027) | 391 |
 
 Für die Vorschläge wurden 30 gegenseitig nächste Paare mit Kosinus ≥ 0,75 ohne Rücksicht auf das Jahr gelesen: 11 dasselbe
 Stück, 1 gleiche Angelegenheit, 6 nur gleiches Thema, 12 nichts. Mit der Jahresbedingung (30 gelesen): etwa 18 dasselbe
@@ -108,7 +112,7 @@ Orte nennen mindestens ein Dokument der Karte.
 | SSRQ | 253 252 | 1 337 | |
 | Königsfelden | 14 238 | 19 | |
 | Thun | 8 920 | 0 | |
-| Turmbücher | 13 167 | 450 | |
+| Turmbücher (1.1.2027) | 86 420 | 2 076 | |
 | QSG | 22 262 | 24 707 | Verweisungen und nicht als Person oder Ort bestimmte Einträge; Bände 11, 12 und 19 ohne Stücke auf der Karte |
 | St. Gallen | 10 058 | 9 332 | Körperschaften («Bürgermeister und Rat zu St. Gallen»); der Index hat nur Personen und Orte |
 | Bullinger | 153 630 | 3 038 | |

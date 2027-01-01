@@ -129,29 +129,32 @@ vor Chorgericht mit seiner Frau streitet und im Herbst wegen Gift an ihr verhör
 in derselben Sache, auch was vorausging oder folgte (Scheidung nach einem Urteil, Streit um die Kosten).
 
 **Vorschlag.** Höchstens 200 Tage auseinander, ohne Tag im gleichen Jahr; gemeinsame Namen, nach Seltenheit gewichtet und
-über Schreibweisen hinweg verglichen, zusammen mit dem Kosinus nach Inhalt. Das ergibt 604 Paare. Verschiebt man die Jahre der
-Turmbücher um 4 oder 8, sind es noch 216 bis 307: So viel bringt der Zufall, darum reicht der Vorschlag allein nicht.
+über Schreibweisen hinweg verglichen, zusammen mit dem Kosinus nach Inhalt. Das ergibt 828 Paare. Verschiebt man die Jahre der
+Turmbücher um 4 oder 8, sind es noch 297 bis 477: So viel bringt der Zufall, darum reicht der Vorschlag allein nicht.
 
-**Lesung.** Claude Opus 5.6 hat 769 Paare gelesen (diese und die Vorschläge früherer Fassungen der Regel), nach Datum,
+**Lesung.** Claude Opus 5.6 hat 1 090 Paare gelesen (diese, die Vorschläge früherer Fassungen der Regel und 13 Paare von `vv.samedoc`), nach Datum,
 Titel und Regest, im Zweifel nach dem Wortlaut:
 
 | `urteil` | Paare | |
 |---|---|---|
-| `fall` | 244 | derselbe Fall: 174 Einträge der Manuale, 134 der Turmbücher, zusammenhängend 86 Fälle |
-| `person` | 46 | dieselbe Person, andere Sache |
-| `unsicher` | 28 | aus den beiden Einträgen nicht zu entscheiden |
-| `nein` | 451 | verworfen; bleibt in der Liste, damit niemand es noch einmal liest |
+| `fall` | 391 | derselbe Fall: 264 Einträge der Manuale, 178 der Turmbücher, zusammenhängend 106 Fälle |
+| `person` | 173 | dieselbe Person, andere Sache |
+| `unsicher` | 112 | aus den beiden Einträgen nicht zu entscheiden |
+| `nein` | 414 | verworfen; bleibt in der Liste, damit niemand es noch einmal liest |
 
-Bei 111 der 244 haben beide Einträge einen Tag: Mitte 19 Tage auseinander, 91 höchstens 60. Auf der Karte ist es eine eigene Art
+Bei 295 der 391 haben beide Einträge einen Tag: Mitte 22 Tage auseinander, 234 höchstens 60. Auf der Karte ist es eine eigene Art
 der Linie, «derselbe Fall»; in den Gegenstücken steht `fall` unter `belege`. Gelesene Paare schlägt `vv.samedoc` nicht mehr vor.
 
-**Nachgeprüft.** Titel und Regest der Turmbücher stehen hier noch auf dem Stand vom 14.12.2026. Gegen die berichtigten Regesten
-der Edition gelesen, hielten 243 der 245 Paare. Hans Tschans Becher gehört zu einem anderen Eintrag (das alte Regest schrieb
-«Tschern»), und Susanna Haldimanns Klage ist eine andere Sache als ihr Diebstahl. Beide Editionen zeigen die Fälle beim Eintrag.
+**Zweite Lesung.** Die erste Lesung am 1.1.2027 stützte sich auf Regesten der Turmbücher vom 14.12.2026 und ergab 244 Fälle.
+Danach kamen die berichtigten Regesten und Daten der Edition herein (5 710 statt 3 369 Einträge mit Tag), und 598 Vorschläge wurden
+gelesen, auch die 298 früher nicht als `fall` beurteilten, ohne das alte Urteil zu kennen. 147 Fälle kamen dazu, keiner fiel weg; die
+244 wurden nicht noch einmal gelesen. Wo nur ein Übername oder ein Name im Nachbareintrag die beiden verbindet, steht `unsicher`.
+Beide Editionen zeigen die Fälle beim Eintrag.
 
-**Was fehlt.** Die Regel findet 217 der 244 Fälle wieder, die übrigen kamen aus den früheren Fassungen; wie viele ganz fehlen, ist
-nicht gemessen. Viele Regesten der Turmbücher verlesen Namen und Daten («Aregine Flach» ist Lucia Erlach). Für die meisten Jahre
-gibt es nur eines der beiden Gerichte. Kein Mensch hat die Urteile geprüft.
+**Was fehlt.** Die Regel findet 361 der 391 Fälle wieder, die übrigen kamen aus früheren Fassungen und aus Hinweisen bei der
+Lesung; wie viele ganz fehlen, ist nicht gemessen. Einige Einträge der Turmbücher enthalten ein Bandregister oder beginnen mit dem
+Schluss des vorigen Falls, dort führen die Namen irre. Einzelne Daten sind verlesen (B_IX_464_e0116 steht unter 1623 statt 1629).
+Für die meisten Jahre gibt es nur eines der beiden Gerichte. Kein Mensch hat die Urteile geprüft.
 
 ## Grenzen
 

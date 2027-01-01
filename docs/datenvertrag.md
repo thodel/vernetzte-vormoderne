@@ -59,7 +59,7 @@ Rückvermerke. Im Quellenwerk stehen die Worte der Bearbeiter kursiv; sie zähle
 | SSRQ, Druckbände und digitale Edition | 49 460 | 39 412 | Einleitungen und Literaturlisten der digitalen Bände |
 | EA | 12 840 | 11 890 | |
 | Bullinger | 12 330 | 11 677 | reine Verweise und Hinweise des Korpus |
-| Turmbücher | 8 689 | 8 689 | Register, Titelseiten und leere Einträge |
+| Turmbücher | 9 374 | 9 374 | Register, Titelseiten und leere Einträge |
 | Berner Chorgerichtsmanuale (`chor`) | 20 847 | 20 847 | Register, Titelseiten und leere Einträge |
 | QSG, Alte Folge | 5 424 | 4 725 | Bd. 11, 12 und 19 (nach 1798); Register und Apparat (Bd. 15/2 enthält nur Einleitung, Register und Wertangaben) |
 | Quellenwerk | 5 060 | 4 862 | Einleitungen, Übersetzungen, Verzeichnisse |
