@@ -132,20 +132,24 @@ in derselben Sache, auch was vorausging oder folgte (Scheidung nach einem Urteil
 über Schreibweisen hinweg verglichen, zusammen mit dem Kosinus nach Inhalt. Das ergibt 604 Paare. Verschiebt man die Jahre der
 Turmbücher um 4 oder 8, sind es noch 216 bis 307: So viel bringt der Zufall, darum reicht der Vorschlag allein nicht.
 
-**Lesung.** Claude Opus 5.6 hat 768 Paare gelesen (diese und die Vorschläge früherer Fassungen der Regel), nach Datum,
+**Lesung.** Claude Opus 5.6 hat 769 Paare gelesen (diese und die Vorschläge früherer Fassungen der Regel), nach Datum,
 Titel und Regest, im Zweifel nach dem Wortlaut:
 
 | `urteil` | Paare | |
 |---|---|---|
-| `fall` | 245 | derselbe Fall: 175 Einträge der Manuale, 135 der Turmbücher, zusammenhängend 87 Fälle |
-| `person` | 45 | dieselbe Person, andere Sache |
+| `fall` | 244 | derselbe Fall: 174 Einträge der Manuale, 134 der Turmbücher, zusammenhängend 86 Fälle |
+| `person` | 46 | dieselbe Person, andere Sache |
 | `unsicher` | 28 | aus den beiden Einträgen nicht zu entscheiden |
-| `nein` | 450 | verworfen; bleibt in der Liste, damit niemand es noch einmal liest |
+| `nein` | 451 | verworfen; bleibt in der Liste, damit niemand es noch einmal liest |
 
-Bei 112 der 245 haben beide Einträge einen Tag: Mitte 19 Tage auseinander, 92 höchstens 60. Auf der Karte ist es eine eigene Art
+Bei 111 der 244 haben beide Einträge einen Tag: Mitte 19 Tage auseinander, 91 höchstens 60. Auf der Karte ist es eine eigene Art
 der Linie, «derselbe Fall»; in den Gegenstücken steht `fall` unter `belege`. Gelesene Paare schlägt `vv.samedoc` nicht mehr vor.
 
-**Was fehlt.** Die Regel findet 219 der 245 Fälle wieder, die übrigen kamen aus den früheren Fassungen; wie viele ganz fehlen, ist
+**Nachgeprüft.** Titel und Regest der Turmbücher stehen hier noch auf dem Stand vom 14.12.2026. Gegen die berichtigten Regesten
+der Edition gelesen, hielten 243 der 245 Paare. Hans Tschans Becher gehört zu einem anderen Eintrag (das alte Regest schrieb
+«Tschern»), und Susanna Haldimanns Klage ist eine andere Sache als ihr Diebstahl. Beide Editionen zeigen die Fälle beim Eintrag.
+
+**Was fehlt.** Die Regel findet 217 der 244 Fälle wieder, die übrigen kamen aus den früheren Fassungen; wie viele ganz fehlen, ist
 nicht gemessen. Viele Regesten der Turmbücher verlesen Namen und Daten («Aregine Flach» ist Lucia Erlach). Für die meisten Jahre
 gibt es nur eines der beiden Gerichte. Kein Mensch hat die Urteile geprüft.
 

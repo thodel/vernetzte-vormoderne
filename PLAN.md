@@ -68,7 +68,7 @@ Nachschlagen; im Index nur die Personen mit HLS- oder GND-Nummer, [docs/ehedaten
 
 Am 1.1.2027 kamen die **Berner Chorgerichtsmanuale** dazu (20 847 Einträge 1544–1751, 46 415 Namen, 1 461 Orte, alles maschinell;
 Personen nur mit Kanten, [docs/verknuepfung.md](docs/verknuepfung.md)); zugleich kam Steck/Tobler auf die Dokumentkarte.
-Mit den Turmbüchern verbinden sie 245 Paare «derselbe Fall», vorgeschlagen und von Claude gelesen ([docs/dasselbe.md](docs/dasselbe.md)).
+Mit den Turmbüchern verbinden sie 244 Paare «derselbe Fall», vorgeschlagen und von Claude gelesen ([docs/dasselbe.md](docs/dasselbe.md)).
 
 Dazu eine Konkordanz der Dokumente (thodel/ssrq_print#11) und Missiven ↔ Stücke (#12).
 

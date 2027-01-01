@@ -86,7 +86,7 @@ Daraus die Arten der Linien (`KINDS` in `vv/docmap.py`; Zahlen vom 22.12.2026):
 | gleiche Sache? (Vorschlag) | zwei Quellen, gegenseitig der nächste Nachbar nach Inhalt, Kosinus ≥ 0,75, höchstens ein Jahr auseinander, noch nicht anders verbunden | 758 |
 | gleicher Tag (Vorschlag) | zwei Quellen, gleiches Tagesdatum, Kosinus nach Inhalt ≥ 0,75, noch nicht anders verbunden ([dasselbe.md](dasselbe.md)) | 370 |
 | gleiche Signatur | zwei Quellen nennen dieselbe Archivsignatur, noch nicht anders verbunden ([dasselbe.md](dasselbe.md)) | 18 |
-| derselbe Fall | Chorgerichtsmanuale und Turmbücher: dieselben Leute in derselben Sache, maschinell vorgeschlagen, von Claude gelesen ([dasselbe.md](dasselbe.md); Stand 1.1.2027) | 245 |
+| derselbe Fall | Chorgerichtsmanuale und Turmbücher: dieselben Leute in derselben Sache, maschinell vorgeschlagen, von Claude gelesen ([dasselbe.md](dasselbe.md); Stand 1.1.2027) | 244 |
 
 Für die Vorschläge wurden 30 gegenseitig nächste Paare mit Kosinus ≥ 0,75 ohne Rücksicht auf das Jahr gelesen: 11 dasselbe
 Stück, 1 gleiche Angelegenheit, 6 nur gleiches Thema, 12 nichts. Mit der Jahresbedingung (30 gelesen): etwa 18 dasselbe

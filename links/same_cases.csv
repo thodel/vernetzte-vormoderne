@@ -98,7 +98,8 @@ chor:B_III_489_e0119,turm:B_IX_435_e0053,fall,,0.744
 chor:B_III_489_e0119,turm:B_IX_435_e0154,nein,,0.415
 chor:B_III_489_e0120,turm:B_IX_435_e0049,fall,,0.627
 chor:B_III_489_e0120,turm:B_IX_435_e0051,fall,,0.627
-chor:B_III_489_e0124,turm:B_IX_435_e0154,fall,,0.576
+chor:B_III_489_e0124,turm:B_IX_435_e0028,fall,,0.604
+chor:B_III_489_e0124,turm:B_IX_435_e0154,nein,,0.576
 chor:B_III_489_e0146,turm:B_IX_435_e0048,nein,,0.579
 chor:B_III_489_e0146,turm:B_IX_435_e0049,fall,,0.568
 chor:B_III_489_e0146,turm:B_IX_435_e0051,fall,,0.605
@@ -725,7 +726,7 @@ chor:B_III_588_e0168,turm:B_IX_485_e0018,fall,,0.535
 chor:B_III_588_e0213,turm:B_IX_485_e0021,fall,4,0.736
 chor:B_III_588_e0215,turm:B_IX_485_e0021,fall,1,0.690
 chor:B_III_588_e0324,turm:B_IX_485_e0044,nein,12,0.669
-chor:B_III_588_e0338,turm:B_IX_485_e0064,fall,4,0.592
+chor:B_III_588_e0338,turm:B_IX_485_e0064,person,4,0.592
 chor:B_III_588_e0377,turm:B_IX_485_e0035,nein,23,0.699
 chor:B_III_588_e0377,turm:B_IX_485_e0044,nein,14,0.706
 chor:B_III_588_e0583,turm:B_IX_485_e0064,nein,124,0.518
