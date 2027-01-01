@@ -180,8 +180,38 @@ def charter_pair(a, b, common=frozenset()) -> tuple[str, str] | None:
     return ("wahrscheinlich" if full and gap <= 10 and not elsewhere else "möglich"), "name+jahre"
 
 
+#: places that say nothing in the minutes of Bern
+ANYWHERE = NOWHERE | {fold(w) for w in ("Bern", "Stadt", "Matte", "Schweiz", "Wald")}
+
+
+def court_pair(a, b, common=frozenset()) -> tuple[str, str] | None:
+    """A person of the minutes of the Oberchorgericht of Bern (Chorgerichtsmanuale), one name in one volume or two. Measured on
+    1.1.2027 by moving the years of the minutes by 70: with name and years alone about half of the pairs remain, so those are
+    namesakes. Name and home: one in eight remains, name and office: one in six. A rare surname tells something only
+    against the Turmbücher (one in seven remains), which are from the same town and years; against the other sources nothing."""
+    if a["source"] != "chor":
+        a, b = b, a
+    if not a.get("years") or not b.get("years"):
+        return None
+    gap = max(a["years"][0], b["years"][0]) - min(a["years"][1], b["years"][1])
+    pairs = [(x, y) for x in forenames(a) for y in forenames(b) if x and y]
+    full = any(x == y for x, y in pairs)
+    if gap > YEAR_SLACK or not any(x[:len(y)] == y[:len(x)] for x, y in pairs):
+        return None
+    other = about(b)
+    home = next((p for p in a["places"] if len(f := fold(p)) > 3 and f not in ANYWHERE and f" {f} " in other), None)
+    office = offices(a) & offices(b)
+    if home or office and full:
+        why = "name+jahre" + (f"+ort {home}" if home else "") + ("+amt" if office else "")
+        return ("wahrscheinlich" if full and gap <= 10 else "möglich"), why
+    rare = not {name_key(f)[0] for f in a["forms"]} & common
+    return ("möglich", "name+jahre, seltener Nachname") if rare and full and gap <= 10 and b["source"] == "turm" else None
+
+
 def person_pair(a, b, common=frozenset()) -> tuple[str, str] | None:
     """Grade a name match between two persons of different sources, or None."""
+    if "chor" in (a["source"], b["source"]):
+        return court_pair(a, b, common)
     if "still" in (a["source"], b["source"]):
         return local_pair(a, b)
     if "wett" in (a["source"], b["source"]):
@@ -348,11 +378,12 @@ def build(kind: str = "persons") -> dict:
         for k in keys:
             if k[0] and (kind == "places" or k[1]):
                 blocks[k].append(rid)
-    common = common_surnames(records.values()) if kind == "persons" else frozenset()
+    # The minutes of Bern name 46 000 people by name alone: they do not decide which names count as common
+    common = common_surnames(r for r in records.values() if r["source"] != "chor") if kind == "persons" else frozenset()
     seen = set()
     for rids in blocks.values():
         rids = sorted(set(rids))
-        if len(rids) > BLOCK_MAX:
+        if sum(records[r]["source"] != "chor" for r in rids) > BLOCK_MAX:
             st["Block zu gross (übersprungen)"] += 1
             continue
         for a, b in combinations(rids, 2):

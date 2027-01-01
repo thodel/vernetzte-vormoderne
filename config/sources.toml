@@ -72,7 +72,7 @@ repo = "DHBern/turmbuecher-data"
 commit = "b0ff2e1c4276bf6d07b74d62cd51f1941d8718d4"
 site = "https://dhbern.github.io/turmbuecher-data/"
 license = "Register automatisch erzeugt (qwen3.8, gpt-oss-120b, Claude Opus 5.6), ungeprüft; Bilder gemeinfrei (StABE)"
-files = ["register/personen_register.json", "register/orte.json"]
+files = ["register/personen_register.json", "register/orte.json", "entries/entries.jsonl"]
 
 # Die Dokumente bleiben auf dem Stand vom 14.12.2026, bis Karte und Textvergleich neu gerechnet werden
 # (die Einbettungen brauchen einen Server mit GPU). Seit 28.12.2026 sind im Register 234 Doppelseiten in richtiger
@@ -81,6 +81,18 @@ files = ["register/personen_register.json", "register/orte.json"]
 [turm.documents]
 commit = "888fe69abd191cdb9fcff27cd58e67809cdb0640"
 paths = ["entries/entries.jsonl", "readings/transkribus-bestand.jsonl", "readings/joint.jsonl", "readings/beste.jsonl"]
+
+[chor]
+title = "Berner Chorgerichtsmanuale (StABE B III 458–666, 30 Bände), Personen und Orte aus allen Einträgen"
+short = "Chorgerichtsmanuale"
+repo = "DHBern/chorgericht-data"
+commit = "703c8207cc6679cfa6f1f66c0a01fe98e79c4839"
+site = "https://dhbern.github.io/chorgericht-data/"
+license = "CC BY-SA 4.0; Lesung, Erschliessung und Namen automatisch erzeugt (Claude Opus 5.6, turmbuecher-ner-v1), ungeprüft"
+files = ["entries/entries.jsonl", "entries/namen.jsonl", "register/orte.json"]
+
+[chor.documents]
+paths = ["entries/entries.jsonl", "readings/claude-opus-5-6.jsonl"]
 
 [qsg]
 title = "Quellen zur Schweizer Geschichte, Alte Folge 1877–1906 ohne Bd. 11, 12 und 19, Neue Folge I/1–2, II/1–2, III/5–6 (neu gelesen)"

@@ -3,7 +3,7 @@
 Stand 18.12.2026. Code: `vv/textlinks.py`, Ausgabe: `links/document_edges.csv`, Issue
 [#3](https://github.com/thodel/vernetzte-vormoderne/issues/3).
 
-Verglichen werden die Quellentexte aller Dokumente untereinander: 92 137 Texte aus zehn Quellen, seit 18.12.2026 mit den sechs gemeinfreien Bänden der QSG, Neue Folge, seit 28.12.2026 mit den Zürcher Stillstandsprotokollen, seit 30.12.2026 mit Steck/Tobler (nun 95 410 Texte, 16 613 Paare, davon 304 mit Steck/Tobler; die Zahlen weiter unten sind älter). Die Paare sind
+Verglichen werden die Quellentexte aller Dokumente untereinander: 92 137 Texte aus zehn Quellen, seit 18.12.2026 mit den sechs gemeinfreien Bänden der QSG, Neue Folge, seit 28.12.2026 mit den Zürcher Stillstandsprotokollen, seit 30.12.2026 mit Steck/Tobler (nun 95 410 Texte, 16 613 Paare, davon 304 mit Steck/Tobler), seit 1.1.2027 mit den Berner Chorgerichtsmanualen (nun 116 257 Texte, 17 144 Paare, davon 552 mit den Manualen; die Zahlen weiter unten sind älter). Die Paare sind
 **maschinell gefunden**. Gelesen wurden nur Stichproben.
 
 ## Verfahren
@@ -83,6 +83,13 @@ Quelle sind nur nach Titel und Datum beurteilt, nicht gelesen: etwa 5 dasselbe D
 Empfänger), 6 Chronik und Vorlage (Brennwald übernimmt das «Herkommen der Schwyzer» aus dem Quellenwerk und ein Stück der
 EA), 1 verwandtes, aber anderes Stück. Mit den neuen Texten stehen einige Folgen in mehr als zwölf Dokumenten und zählen
 nicht mehr; dadurch fielen 27 bisherige Paare weg (26 `stelle`, 1 `wortlaut`), 2 sanken von `wortlaut` auf `stelle`.
+
+**Berner Chorgerichtsmanuale (1.1.2027):** 552 neue Paare, 550 davon innerhalb der Manuale. Zwölf davon gelesen: zwei dieselbe Sache
+zweimal protokolliert, eines der gleiche Kopf einer Sitzung, die übrigen Formeln der Urteile («zur straff sins fällers …», «von Ime ledig erkhennt»); sie heissen nicht alle
+«Formel». Zwei Paare mit der SSRQ, beide richtig: B III 648 zitiert 1740 die Chorgerichtssatzung (SSRQ BE I 6.2 Nr. 30g), B III 633
+enthält 1731 den Erlass über Wappen und Titel (SSRQ BE I 7.1 Nr. 3h). Mit den Turmbüchern keines: Derselbe Fall steht dort in anderen
+Worten ([dasselbe.md](dasselbe.md)). Weil einige Folgen nun in mehr als zwölf Dokumenten stehen, fielen 21 bisherige Paare weg (20 `stelle`,
+1 `wortlaut`).
 
 **Vollständig?**
 - **Derselbe Brief bei Bullinger Digital und in der QSG** (gleicher Tag, Absender und Empfänger, beide im Wortlaut): 437

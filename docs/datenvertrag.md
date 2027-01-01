@@ -16,7 +16,7 @@ Jede Quelle wird von ihrem Adapter (`vv/adapters/<quelle>.py`) in dieselbe Form 
 | `occupation`, `note` | Beruf/Amt; Beschreibung im Register |
 | `places` | Orte bzw. Kantone, mit denen die Belege verbunden sind |
 | `ids` | Normdaten und geteilte Ids: `hls`, `gnd`, `wikidata`, `ssrq` (`per…`), `bullinger`, `histhub`, `dodis`, `viaf` |
-| `cands` | nur Vorschläge (Thun, Schuldenbuch): `[{ids, grade, rule, label}]`, nie Ids; das Schuldenbuch nennt statt einer Nummer auch den Datensatz selbst (`record`, `record_name`: der Name muss stimmen) |
+| `cands` | nur Vorschläge (Thun, Schuldenbuch, Chorgerichtsmanuale): `[{ids, grade, rule, label}]`, nie Ids; das Schuldenbuch nennt statt einer Nummer auch den Datensatz selbst (`record`, `record_name`: der Name muss stimmen) |
 | `docs` | Zahl der Dokumente/Briefe, in denen die Person vorkommt (soweit die Quelle sie liefert) |
 | `url` | Seite der Person im Quellprojekt |
 
@@ -60,6 +60,7 @@ Rückvermerke. Im Quellenwerk stehen die Worte der Bearbeiter kursiv; sie zähle
 | EA | 12 840 | 11 890 | |
 | Bullinger | 12 330 | 11 677 | reine Verweise und Hinweise des Korpus |
 | Turmbücher | 8 689 | 8 689 | Register, Titelseiten und leere Einträge |
+| Berner Chorgerichtsmanuale (`chor`) | 20 847 | 20 847 | Register, Titelseiten und leere Einträge |
 | QSG, Alte Folge | 5 424 | 4 725 | Bd. 11, 12 und 19 (nach 1798); Register und Apparat (Bd. 15/2 enthält nur Einleitung, Register und Wertangaben) |
 | Quellenwerk | 5 060 | 4 862 | Einleitungen, Übersetzungen, Verzeichnisse |
 | St. Galler Missiven | 4 089 | 4 049 | |
@@ -73,6 +74,7 @@ Rückvermerke. Im Quellenwerk stehen die Worte der Bearbeiter kursiv; sie zähle
 - Die Druckbände unterscheiden nicht zwischen Urkunde und Satzung. Stücke der SSRQ heissen deshalb alle «Rechtsquelle».
 - **QSG Bd. 20 und 23–25:** Dort stehen Briefe teils im Wortlaut, teils als deutsche Zusammenfassung. `text_kind` ist
   nach den ersten Wörtern bestimmt und in rund einem von sechs Fällen falsch.
+- **Chorgerichtsmanuale:** Text, Titel, Regest und Datum sind maschinell (Zeichenfehlerrate der Lesung 8,5 %, gemessen nur an Seiten des 17. und 18. Jh.).
 - **Thun und Turmbücher:** Datum und Jahr sind maschinell gelesen. In Thun bleibt das Jahr leer, wo das
   Jahrhundert zweifelhaft ist (47 Briefe, `doubtful_years` in `vv/adapters/thun.py`): «ijcxxxix» ergäbe 1239 für 1439, und
   «anno etc. lxxxiij» nennt gar keines. `date_text` behält den Wortlaut. Einzelne andere Jahre können falsch sein.
@@ -93,6 +95,7 @@ Rückvermerke. Im Quellenwerk stehen die Worte der Bearbeiter kursiv; sie zähle
 | Thun Missiven | Commit | automatisch erzeugtes Register | ja, automatisch | nur «sicher» als Id; Rest `cands` |
 | Bullinger | Commit | `persons.xml` | `localities.xml` | GND, HLS, Bullinger `P…`; Briefe (CMIF) über die GND |
 | Berner Turmbücher | Commit | `register/personen_register.json` (automatisch, nur `match_forms`; Personen nur mit Vornamenformen fehlen); seit 24.12.2026 aus allen Einträgen, aus der Erschliessung nach der besten Lesung (Rolle, Herkunft, Beruf) und der Namenerkennung (nur Name, selten Herkunft) | `register/orte.json`: Koordinaten über die swisstopo-Suche nach dem Namen | keine; nur Kanten |
+| Berner Chorgerichtsmanuale | Commit | aus `entries/entries.jsonl` (Erschliessung) und `entries/namen.jsonl` (Namenerkennung), nicht aus dem dortigen Register nach Namensform: Ein Datensatz ist ein Name mit einer Herkunft, Belege höchstens 15 Jahre auseinander; nur Namen mit Vor- und Nachnamen | `register/orte.json`, Koordinaten wie Turmbücher | keine; nur Kanten, Vorschläge zu den Turmbüchern als `cands` |
 | Zürcher Ehedaten | Zenodo 10.5281/zenodo.11191059 | nur Eheleute mit Normdaten-Id ([ehedaten.md](ehedaten.md)) | – | HLS, GND |
 | Zürcher Stillstandsprotokolle | Commit | `data/personen.json` (Namenerkennung mit Claude Opus 5.6 und eigenem Modell; ein Eintrag ist ein Name in einer Gemeinde) | `data/orte.json`, Koordinaten über die swisstopo-Suche | keine; nur Kanten |
 | Schuldenbuch Scharnachtal | Commit | `data/register.json` (automatisch, ohne Gruppen) | ja; Koordinaten nur, wo die Bestimmung sicher ist | nur «sicher» als Id; Rest `cands` |

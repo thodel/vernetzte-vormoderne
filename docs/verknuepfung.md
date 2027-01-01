@@ -48,6 +48,30 @@ Ihre Gemeinde ist aber bekannt. Darum braucht es für diese Quelle mehr als Name
 Ehepaare, die ein Protokoll mit beiden Namen nennt, sind mit ihrer Heirat in den Ehedaten verbunden; die Probe dazu steht in
 [ehedaten.md](ehedaten.md).
 
+### Namen aus den Berner Chorgerichtsmanualen
+
+46 415 Datensätze, meist Leute mit häufigen Namen, die nur einmal vorkommen. Wie viel ein Merkmal sagt, wurde am 1.1.2027 gemessen:
+dieselbe Suche noch einmal, die Jahre der Manuale um 70 verschoben. Was dann noch passt, ist Zufall.
+
+| Merkmal (Abstand höchstens 10 Jahre, voller Name) | Paare | mit verschobenen Jahren |
+|---|---|---|
+| Turmbücher: gleicher Ort | 107 | 11–15 |
+| Turmbücher: gleiches Amt (auch «Junker») | 81 | 9–18 |
+| Turmbücher: seltener Nachname, sonst nichts | 477 | 43–85 |
+| Turmbücher: häufiger Nachname, sonst nichts | 3 776 | 1 172–2 007 |
+| andere Quellen: seltener Nachname, sonst nichts | 40 | 22–62 |
+| zwei Personen in beiden Quellen zusammen genannt, höchstens 5 Jahre (Paare von Einträgen) | 84 | 0–5 |
+
+Daraus die Regel (`court_pair` in `vv/link.py`, `together` in `vv/adapters/chor.py`), immer mit Jahr auf beiden Seiten:
+
+- **wahrscheinlich:** voller Name, höchstens 10 Jahre und derselbe Ort oder dasselbe Amt; oder eine zweite Person, die in beiden
+  Einträgen mitgenannt ist (David Singenberg und Elsbeth Spiesser 1629; Adam Hugi, Hans Ritter und Margreth Winiger 1574);
+- **möglich:** Ort oder Amt bei grösserem Abstand (bis 30 Jahre); gegenüber den Turmbüchern auch ein seltener Nachname allein;
+- **sonst keine Kante.** Bern gilt nicht als gemeinsamer Ort.
+
+Die Manuale bestimmen nicht mit, welche Nachnamen als häufig gelten, und machen keinen Block zu gross: Die Kanten zwischen den
+übrigen Quellen blieben alle, wie sie waren. Ein Datensatz kann mehrere Namensvettern enthalten, eine Person mehrere Datensätze haben.
+
 ## Gemeinsame Ids
 
 - **SSRQ-Register:** Königsfelden, die St. Galler Missiven und Teile des Thuner Registers verwenden die

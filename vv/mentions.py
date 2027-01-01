@@ -6,6 +6,7 @@ Every source says it in its own way; only what the source itself assigns is used
   kf         persName/placeName @ref in the documents (per…, loc…)
   sg         persName/orgName/placeName @ref in the letters; in the letters read by machine the tags are a model's
   thun       the automatic register: letters of each entry
+  chor       the automatic registers: entries of each name and place
   turm       the automatic registers: entries of each person and place
   still      the automatic registers: protocols of each person and place
   bullinger  persName/placeName @ref in the letters: correspondents and persons named in the text
@@ -79,6 +80,16 @@ def turm(add) -> None:
             add(f"turm:{orte['places'][i]['id'].replace(':', '-')}", f"turm:{entry}")
 
 
+def chor(add) -> None:
+    for r in read_jsonl(NORM / "chor" / "persons.jsonl"):
+        for d in r["extra"]["docs"]:
+            add(r["id"], f"chor:{d}")
+    orte = json.loads((RAW / "chor" / "register" / "orte.json").read_text())
+    for entry, a, b in orte["entries"]:
+        for i in {*a, *b}:
+            add(f"chor:{orte['places'][i]['id'].replace(':', '-')}", f"chor:{entry}")
+
+
 def still(add) -> None:
     for kind in ("persons", "places"):
         for r in read_jsonl(NORM / "still" / f"{kind}.jsonl"):
@@ -120,7 +131,7 @@ def smr(add) -> None:
 
 
 READERS = {
-    "ssrq": ssrq, "kf": kf, "thun": thun, "turm": turm, "qsg": qsg, "smr": smr, "still": still,
+    "ssrq": ssrq, "kf": kf, "thun": thun, "turm": turm, "qsg": qsg, "smr": smr, "still": still, "chor": chor,
     "sg": tagged("sg", ("data/stasg_missiv_*.xml", "tei_unedited/*.xml"),
                  lambda r: r if r.startswith("stadtasg-") else None),
     "bullinger": tagged("bullinger", ("data/letters/*.xml",),

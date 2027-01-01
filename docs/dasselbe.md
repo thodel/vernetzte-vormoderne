@@ -1,6 +1,6 @@
 # Dasselbe Dokument in zwei Quellen
 
-Stand 28.12.2026. Code: `vv/samedoc.py` und `vv/signatures.py`, Ausgabe: `links/same_documents.csv`, Issue
+Stand 1.1.2027. Code: `vv/samedoc.py` und `vv/signatures.py`, Ausgabe: `links/same_documents.csv`, Issue
 [#4](https://github.com/thodel/vernetzte-vormoderne/issues/4).
 
 Dieselbe Urkunde steht oft in einer Edition im Wortlaut und in einer anderen nur als Regest, als Referat oder in einer
@@ -114,6 +114,13 @@ stehen heute als «wahrscheinlich» in der Liste.
 Beispiele für «wahrscheinlich»: die Ewige Richtung 1474 in den EA und in der SSRQ Zug, Berns Schutzvertrag mit
 Savoyen 1268 im Quellenwerk und in der SSRQ Bern, die Bestätigung der Freiheiten Königsfeldens 1441 im Urkundenbuch
 Königsfelden und in der SSRQ Aargau.
+
+**Berner Chorgerichtsmanuale (1.1.2027):** Mit den Turmbüchern 27 Paare (26 möglich, 1 wahrscheinlich), alle nach Titel, Datum und
+Regest gelesen: 21 derselbe Fall, 1 unsicher, 5 nichts. Derselbe Fall heisst hier nicht dasselbe Dokument: Das Turmbuch hält das
+Verhör im Gefängnis fest, das Manual die Verhandlung vor Chorgericht, meist wenige Tage auseinander (Barbara Hartman von Bellmund,
+10. und 16. September 1614; Adam von Siebenthal, 30. März und 13. April 1610). Mit den St. Galler Missiven ein Paar, richtig: Das
+Schreiben nach St. Gallen wegen Johannes Stark (1644) ist beim Empfänger erhalten. Mit den SSRQ acht, nur gleiches Thema. Gefunden
+wird ein Fall nur, wenn beide Einträge gegenseitig die nächsten sind; es gibt sicher mehr.
 
 ## Grenzen
 

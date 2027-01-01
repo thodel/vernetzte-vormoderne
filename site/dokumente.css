@@ -1,7 +1,7 @@
-/* Karte aller Dokumente. Zehn Farben sind die Grenze: Der kleinste Abstand ist auch bei Farbfehlsichtigkeit ΔE 7.4
+/* Karte aller Dokumente. Zwölf Farben: Der kleinste Abstand ist auch bei Farbfehlsichtigkeit ΔE 7.4
    (gerechnet für alle Paare); dazu hat jede Quelle eine eigene Form, und die Legende kann einzelne hervorheben. */
 :root { --d-ssrq: #d21938; --d-ea: #2f6ea5; --d-qw: #0f9a78; --d-qsg: #c98a00; --d-kf: #0a0a0a; --d-sg: #0a0ae2; --d-thun: #9ae20a;
-  --d-bullinger: #e282e2; --d-turm: #520a6a; --d-still: #003c14; }
+  --d-bullinger: #e282e2; --d-turm: #520a6a; --d-still: #003c14; --d-chor: #aa5ae6; --d-smr: #6ebe96; }
 .dctl { display: flex; flex-wrap: wrap; gap: 10px 20px; align-items: flex-end; background: var(--panel); border: 1px solid var(--border);
   border-top: 4px solid var(--cat-ann-dk); padding: 14px 16px; font-family: var(--font-nav); font-size: .95rem; }
 .dctl label { display: flex; flex-direction: column; gap: 3px; font-weight: 600; font-size: .85rem; color: var(--muted); }

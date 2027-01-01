@@ -11,8 +11,8 @@ dieselbe Zerlegung. Es gibt zwei Reihen:
 
 | Reihe | Was eingebettet ist | Dokumente |
 |---|---|---|
-| `inhalt` | das Regest; sonst der Titel, ein kurzer zusammen mit dem Textanfang; bei Titeln ohne Aussage (Briefe «X an Y», Signaturen) nur der Textanfang | 103 909 |
-| `text` | der Quellentext in Abschnitten von rund 1 500 Zeichen, höchstens 24 je Dokument; auf der Karte deren Mittel | 90 120 |
+| `inhalt` | das Regest; sonst der Titel, ein kurzer zusammen mit dem Textanfang; bei Titeln ohne Aussage (Briefe «X an Y», Signaturen) nur der Textanfang | 128 015 |
+| `text` | der Quellentext in Abschnitten von rund 1 500 Zeichen, höchstens 24 je Dokument; auf der Karte deren Mittel | 113 940 |
 
 Die Vektoren und die Texte liegen nicht im Repo. Im Netz stehen nur Positionen, Titel und Links.
 
@@ -52,8 +52,9 @@ Modell auf einem eigenen Server (Kosinus zu 60 schon vorhandenen Vektoren: im Mi
 Die Namen der Gebiete schlägt ein Sprachmodell aus einer Stichprobe vor; sie sind von Claude durchgesehen und stehen in
 `config/kartengebiete.json`. Ein Name sagt, worum es in vielen Dokumenten des Gebiets geht, nicht in allen.
 
-**Noch nicht auf der Karte:** die 3 283 Stücke von Steck/Tobler (seit 30.12.2026 in der Dokumentenliste); ihre Vektoren brauchen
-GPUStack.
+Am 1.1.2027 kamen auf dieselbe Weise die 20 847 Einträge der Berner Chorgerichtsmanuale und die 3 283 Stücke von Steck/Tobler dazu
+(Kosinus zu 60 vorhandenen Vektoren: im Mittel 0,9999, mindestens 0,9998). Die Gebiete haben sie nicht mitbestimmt; eine neue
+Anordnung (`layout`) würde die Ehesachen feiner gliedern. Die Zahlen in den Tabellen dieser Seite sind, wo nicht anders vermerkt, älter.
 
 **Später hinzugekommene Dokumente** werden in die bestehende Anordnung eingesetzt, statt sie neu zu rechnen
 (`python -m vv.docmap place`): Jedes neue Dokument kommt in das Gebiet seines nächsten Nachbarn auf der Karte und dort an

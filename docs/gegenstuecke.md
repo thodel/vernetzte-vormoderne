@@ -1,6 +1,6 @@
 # Gegenstücke je Edition
 
-Stand 25.12.2026. Code: `vv/gegenstuecke.py`, Dateien: `links/gegenstuecke/<quelle>.csv`, Issue
+Stand 1.1.2027. Code: `vv/gegenstuecke.py`, Dateien: `links/gegenstuecke/<quelle>.csv`, Issue
 [#8](https://github.com/thodel/vernetzte-vormoderne/issues/8).
 
 Was hier gefunden wird, soll dort erscheinen, wo gelesen wird: auf der Seite des Stücks in seiner Edition. Dafür gibt es
@@ -32,15 +32,18 @@ Die Dateien enthalten nur Ids, Titel, Daten, Zahlen und Links, keinen Text.
 
 | Quelle | Gegenstücke | Stücke | davon maschinell gefunden |
 |---|---|---|---|
-| SSRQ | 15 561 | 7 533 | 13 831 |
-| EA | 3 258 | 1 508 | 2 673 |
-| QSG | 2 253 | 1 761 | 2 224 |
-| Turmbücher | 2 129 | 1 336 | 2 129 |
-| Bullinger | 1 861 | 1 706 | 1 861 |
-| Quellenwerk | 1 336 | 740 | 778 |
-| Königsfelden | 1 195 | 566 | 1 195 |
-| St. Galler Missiven | 438 | 303 | 438 |
-| Thuner Missiven | 223 | 153 | 223 |
+| SSRQ | 15 682 | 7 599 | 13 875 |
+| EA | 3 439 | 1 612 | 2 847 |
+| QSG | 2 254 | 1 763 | 2 202 |
+| Turmbücher | 2 120 | 1 334 | 2 120 |
+| Bullinger | 1 863 | 1 708 | 1 863 |
+| Quellenwerk | 1 333 | 739 | 775 |
+| Königsfelden | 1 196 | 567 | 1 196 |
+| Chorgerichtsmanuale | 891 | 691 | 891 |
+| Steck/Tobler | 432 | 341 | 349 |
+| St. Galler Missiven | 432 | 300 | 432 |
+| Thuner Missiven | 223 | 154 | 223 |
+| Stillstandsprotokolle | 145 | 72 | 145 |
 
 Gegenstücke innerhalb derselben Quelle sind mitgezählt: etwa dasselbe Stück in zwei SSRQ-Bänden oder zwei Verhöre
 derselben Person in den Turmbüchern.

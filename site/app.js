@@ -1,6 +1,6 @@
 // Vernetzte Vormoderne — shared helpers, search, person page, map. No build step.
-const SRC = { ssrq: "SSRQ", kf: "Königsfelden", sg: "SG Missiven", thun: "Thun Missiven", bullinger: "Bullinger", turm: "Berner Turmbücher", qsg: "QSG", smr: "Steck/Tobler", ehe: "Ehedaten Zürich", still: "Stillstandsprotokolle", scha: "Schuldenbuch Scharnachtal", wett: "Wettingen (Diplomatarium)" };
-const ORDER = ["ssrq", "kf", "sg", "thun", "bullinger", "turm", "qsg", "smr", "ehe", "still", "scha", "wett"];
+const SRC = { ssrq: "SSRQ", kf: "Königsfelden", sg: "SG Missiven", thun: "Thun Missiven", bullinger: "Bullinger", turm: "Berner Turmbücher", qsg: "QSG", smr: "Steck/Tobler", ehe: "Ehedaten Zürich", still: "Stillstandsprotokolle", scha: "Schuldenbuch Scharnachtal", wett: "Wettingen (Diplomatarium)", chor: "Chorgerichtsmanuale Bern" };
+const ORDER = ["ssrq", "kf", "sg", "thun", "bullinger", "turm", "chor", "qsg", "smr", "ehe", "still", "scha", "wett"];
 const ID_URL = {
   hls: (v) => `https://hls-dhs-dss.ch/de/articles/${v}/`,
   gnd: (v) => `https://d-nb.info/gnd/${v}`,
@@ -121,7 +121,7 @@ async function personPage() {
   if (p.edges.length) {
     h += `<h3>Möglicherweise dieselbe Person</h3><p class="small">Nicht zusammengeführt: die Übereinstimmung ist nicht sicher (docs/verknuepfung.md).</p><ul>`;
     for (const [o, lab, g, why] of p.edges) {
-      h += `<li><a href="person.html#${encodeURIComponent(o)}">${esc(lab)}</a> <span class="grade ${esc(g)}">${esc(g)}</span> <span class="small">${esc(why)}</span></li>`;
+      h += `<li><a href="person.html#${encodeURIComponent(o)}">${esc(lab)}</a> <span class="grade ${esc(g)}">${esc(g)}</span> <span class="small">${esc(why.replace(/^\w+-kandidat:(.*?):\w+:[^:;]+/, "Vorschlag: $1"))}</span></li>`;
     }
     h += "</ul>";
   }

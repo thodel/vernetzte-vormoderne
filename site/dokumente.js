@@ -2,7 +2,7 @@
 // Zuerst kommen nur Zahlen (Ort, Quelle, Jahr, Art, Sprache); Titel und Nachbarn werden je 1000 Dokumente nachgeladen.
 const DOK = "data/dok/";
 const num = (n) => n.toLocaleString("de-CH");
-const FORM = { ssrq: 0, ea: 0, qw: 0, qsg: 0, kf: 2, sg: 3, thun: 3, bullinger: 1, turm: 2, still: 1 };   // Kreis, Quadrat, Dreieck, Raute
+const FORM = { ssrq: 0, ea: 0, qw: 0, qsg: 0, kf: 2, sg: 3, thun: 3, bullinger: 1, turm: 2, still: 1, chor: 3, smr: 0 };   // Kreis, Quadrat, Dreieck, Raute
 const REIHE = ["#d21938", "#2f6ea5", "#0f9a78", "#c98a00", "#520a6a", "#e282e2", "#0a0a0a", "#9ae20a"], REST = "#9a9a9a";
 const JH = ["#c6dbe9", "#9fc3dc", "#74a7cd", "#4c88b8", "#2f6ea5", "#1c4f80", "#0c2f55", "#04162b"];   // ein Ton, hell bis dunkel
 const SPRACHE = { de: "Deutsch", la: "Latein", fr: "Französisch", it: "Italienisch", el: "Griechisch", "": "nicht bestimmt" };

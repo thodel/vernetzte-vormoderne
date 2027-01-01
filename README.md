@@ -26,6 +26,9 @@ Plan, Entscheide und offene Fragen: [PLAN.md](PLAN.md). Weitere Dokumentation:
 - **Berner Turmbücher:** Personen und Orte aus allen Einträgen (StABE B IX 422–509), maschinell gelesen und
   erkannt, ungeprüft
   ([turmbuecher-data](https://dhbern.github.io/turmbuecher-data/#/register/personen)).
+- **Berner Chorgerichtsmanuale:** Einträge des Oberchorgerichts aus 30 Bänden von 1544 bis 1751 (StABE B III 458–666), Personen und
+  Orte; Lesung, Erschliessung und Namen maschinell (Claude Opus 5.6, eigenes Modell) und ungeprüft, darum nur Kanten, keine
+  Zusammenführung ([chorgericht-data](https://dhbern.github.io/chorgericht-data/), CC BY-SA 4.0).
 - **Steck/Tobler:** Aktensammlung zur Geschichte der Berner-Reformation 1521–1532, neu gelesen, mit Registern
   ([swiss-early-modern-reread](https://thodel.github.io/swiss-early-modern-reread/))
 - **Quellen zur Schweizer Geschichte (QSG):** Register der Alten Folge 1877–1906, neu gelesen und
