@@ -38,19 +38,31 @@ Zählungen, Verworfenes mit Grund).
 4. Dazu kommen Auswertungen von `ea_print`: Sachartikel und Abschied, SSRQ → EA, gleicher Text, e-periodica ↔ EA.
 5. `vv/refs/site.py` schreibt die Daten der Seite `verweise.html`.
 
-### Stand 1.1.2027
+### Stand 2.1.2027
 
-112 842 Verweise; davon sind 31 572 die EA-internen Verbindungen von Sachartikel und
+113 174 Verweise; davon sind 31 572 die EA-internen Verbindungen von Sachartikel und
 Abschied, die auf der Seite erst der Filter «Art» zuschaltet.
 
 | von \ nach | SSRQ | EA | QW | QSG | Hidber, Justinger, Anshelm, Steck/Tobler | Zeitschriften | weitere Werke |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| SSRQ | 12 424 | 5 973 | 489 | 86 | 698 | 2 158 | 8 128 |
+| SSRQ | 12 425 | 5 979 | 489 | 86 | 896 | 2 167 | 8 247 |
 | EA | 14 | 31 572 | 2 | – | – | 494 | 534 |
-| QW | 30 | 371 | 10 903 | 532 | 173 | 2 995 | 9 230 |
+| QW | 30 | 371 | 10 903 | 531 | 173 | 2 995 | 9 230 |
 | QSG | – | 1 874 | – | 2 806 | 1 089 | 2 046 | 4 515 |
 | Hidber, Justinger, Anshelm, Steck/Tobler | – | 1 156 | – | – | 124 | 29 | 1 577 |
 | Zeitschriften | – | 10 820 | – | – | – | – | – |
+
+Neu am 2.1.2027: **neuer Stand der SSRQ** (`9bc8f3ce7aa`, vorher `5a22aeaf307`). Die SSRQ-Seite verlinkt Anshelm, Justinger, Hidber und
+Steck/Tobler jetzt selbst; diese Links gelten vor den hier gelesenen Zitaten.
+- **Auf die vier Werke:** 896 statt 698 Verweise, 877 davon aus Links der SSRQ. Neu sind vor allem Aufzählungen («794 N 1840») bei
+  Steck/Tobler. 28 neue Verweise mit Jahr und Titel des Ziels verglichen, kein Widerspruch.
+- **Nichts verloren:** Kein Stück verliert ein Werk, auf das es vorher verwies. Gegenprobe: Der alte Stand ergibt mit dem alten Programm
+  Byte für Byte die vorher veröffentlichten Dateien.
+- **«Druck» und «Regest» berichtigt:** Steht das Wort im Link selbst («Druck: Eidg. Absch. II 790»), zählte der Verweis bisher als blosser
+  «Verweis» oder nahm die Art des vorigen Zitats. Bei SSRQ → EA sind so 967 Verweise neu Druck oder Regest, 93 Regest statt Druck;
+  27 am Text nachgesehen, alle richtig.
+- **Links ohne Namen:** Links der SSRQ, die nur auf «Nr.», «S.» oder «Bd.» stehen, zählen nicht: Sie sitzen dort bei einem anderen Zitat.
+- Die Stufen in `links/document_edges.csv` (`make samedoc`) sind noch nicht mit den berichtigten Arten neu gerechnet.
 
 Neu am 1.1.2027: **B. Hidber**, *Schweizerisches Urkundenregister*, 2 Bände 1863–1877 (`HIDBER_1`, `HIDBER_2`), und **Conrad Justinger**,
 *Berner-Chronik*, hg. G. Studer 1871, mit den kleineren Chroniken desselben Bandes (`JUSTINGER`).

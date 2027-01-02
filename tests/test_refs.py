@@ -195,7 +195,12 @@ def test_steck_tobler_by_page_and_number():
     assert c.page is None and c.nrs == ("631", "633")
     c = one(read.steck("Steck und Tobler I 946 30 (Nr. 2105)"))
     assert (c.page, c.nrs) == (946, ("2105",))
-    assert one(read.steck("Steck-Tobler, Aktensammlung zur Geschichte der Berner Reformation 1521–1532, Bern 1923, S. 12")).page == 12
+    assert (
+        one(
+            read.steck("Steck-Tobler, Aktensammlung zur Geschichte der Berner Reformation 1521–1532, Bern 1923, S. 12")
+        ).page
+        == 12
+    )
     assert one(read.own("vgl. Nr. 512", "STECK_TOBLER")).ed == "smr"
 
 
@@ -249,3 +254,29 @@ def test_justinger_by_page_and_number() -> None:
 def test_editions_not_meant() -> None:
     assert read.singles("Vergl. Justinger 368.", "ea", "EA_1") == []
     assert read.singles("s. Hidber 45.", "qsg", "QSG_AF_20") == []
+
+
+def test_project_link_with_its_label_and_over_two_lines() -> None:
+    from vv.refs import text
+
+    page = text.parse(
+        '<main><div><span class="l">Siegel. <a class="xref konkordanz" href="https://x.ch/5" title="Thurgauisches Urkundenbuch">'
+        'Druck: UB TG V, Nr.</a> 2197. Reg.: <a class="xref hidber" href="https://y.ch/1" title="H">Hidber</a>\n'
+        '</span><span class="l"><a class="xref hidber" href="https://y.ch/1" title="H">1392</a>, Oechsli 10.</span></div></main><footer>'
+    )
+    assert [page.text[a:b] for a, b, *_ in page.links] == ["UB TG V, Nr.", "Hidber 1392"]
+    assert [read.role(page.text, a) for a, *_ in page.links] == ["druck", "regest"]
+
+
+def test_linked_works_are_those_of_the_list() -> None:
+    from vv.refs.collect import BARE, LINKED, _extern
+
+    keys = {w["key"]: w for w in read.work_list()}
+    assert {k for k in LINKED.values() if k} <= set(keys)
+    assert _extern("Aegidius Tschudi, Chronicon Helveticum, hg. J. R. Iselin, Bd. I, 1734", keys, {}, "") == "tschudi"
+    assert [
+        x for x in ("Nr.", "S.", "Geschichte, S.", "Segesser a. O.", "Stettlers Regesten") if not BARE.match(x)
+    ] == [
+        "Segesser a. O.",
+        "Stettlers Regesten",
+    ]
