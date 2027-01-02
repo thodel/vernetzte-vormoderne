@@ -35,7 +35,7 @@ kurz = "Einzelwerke"
 titel = "R. Steck, G. Tobler, Aktensammlung zur Geschichte der Berner-Reformation 1521–1532; Valerius Anshelm, Berner-Chronik, hg. E. Blösch, 1884–1901; Conrad Justinger, Berner-Chronik, hg. G. Studer, 1871; B. Hidber, Schweizerisches Urkundenregister, 1863–1877"
 baende = ["STECK_TOBLER", "ANSHELM_1", "ANSHELM_2", "ANSHELM_3", "ANSHELM_4", "ANSHELM_5", "ANSHELM_6", "JUSTINGER", "HIDBER_1", "HIDBER_2"]
 repo = "thodel/swiss-early-modern-reread"
-commit = "8a4b4e5364f7f28a995ebfe47cc52b95e6e20d63"
+commit = "77d9e2c0893e395f2a533fbd1069b4923d18db47"
 root = "docs"
 site = "https://thodel.github.io/swiss-early-modern-reread/"
 
