@@ -51,6 +51,21 @@ class Page:
     head: str = ""
 
 
+LABEL = re.compile(r"\s*(?:Druck|Regest|Lit\.|Literatur): ?")
+
+
+def _tidy(text: str, links: list[tuple[int, int, str, str]]) -> list[tuple[int, int, str, str]]:
+    """A link set on both sides of a line break is one link; «Druck:» at its start is what it is cited for, not part of it."""
+    out: list[tuple[int, int, str, str]] = []
+    for s, e, href, title in links:
+        if out and out[-1][2] == href and not text[out[-1][1] : s].strip():
+            out[-1] = (out[-1][0], e, href, title)
+            continue
+        m = LABEL.match(text, s, e)
+        out.append((m.end() if m and m.end() < e else s, e, href, title))
+    return out
+
+
 def parse(raw: str) -> Page:
     a, b = raw.find("<main"), raw.find("<footer")
     if a < 0:
@@ -126,6 +141,6 @@ def parse(raw: str) -> Page:
         pos[k] = n + k - last
     new.append(text[last:])
     page.text = "".join(new)
-    page.links = [(pos[s], pos[e], h, t) for s, e, h, t in links if s <= e < len(pos)]
+    page.links = _tidy(page.text, [(pos[s], pos[e], h, t) for s, e, h, t in links if s <= e < len(pos)])
     page.pages = sorted(set(page.pages))
     return page

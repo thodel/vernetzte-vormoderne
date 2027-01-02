@@ -5,7 +5,7 @@
 kurz = "SSRQ"
 titel = "Sammlung Schweizerischer Rechtsquellen"
 repo = "thodel/ssrq_print_pages"
-commit = "5a22aeaf30722d9f44344d6833bf3ed701855d6b"
+commit = "9bc8f3ce7aafc8f0bbf886d6f4d05fbdbab81db1"
 site = "https://thodel.github.io/ssrq_print_pages/"
 
 [editionen.qw]

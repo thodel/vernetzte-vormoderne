@@ -47,6 +47,10 @@ def source(name: str) -> Path:
 
 
 # ---------------------------------------------------------------- one piece: what its text refers to
+def _raw(t: str, c: read.Cite) -> str:
+    return " ".join(t[c.start : c.end].replace("¶", " ").split()).strip(" ,;(")
+
+
 def scan(arg: tuple[str, str]) -> tuple[str, dict, list[dict], Counter]:
     ed, pid = arg
     e = EDS[ed]
@@ -72,11 +76,15 @@ def scan(arg: tuple[str, str]) -> tuple[str, dict, list[dict], Counter]:
     cites += solved
     cites += (c for c in read.works(page.text, p.vol) if not any(c.start == x.start for x in solved))
     for c in cites:
-        hit = next((r for r in rows if r.get("href") and r["s"] < c.end and r["e"] > c.start), None)
+        at = c.start
+        if any(c.start == x.start and x.end < c.end for x in solved):  # «Anshelm V 137. 180»: the link covers 137
+            at = max(x.end for x in solved if x.start == c.start and x.end < c.end)
+        hit = next((r for r in rows if r.get("href") and r["s"] < c.end and r["e"] > at), None)
         if hit and c.ed != "werk":
             continue  # the project has linked this place
         if hit and not re.search(r"thodel\.github|^\.\./|^[^h]", hit["href"]):
             hit["key"], hit["place"] = c.key, c.place  # its link leads to a digital copy of the work
+            hit["raw"] = _raw(page.text, c)  # the link may stop before the number: «Stettlers Reg. Nr.» 513
             continue
         if hit:
             continue
@@ -88,7 +96,7 @@ def scan(arg: tuple[str, str]) -> tuple[str, dict, list[dict], Counter]:
                 "s": c.start,
                 "e": c.end,
                 "cite": c,
-                "raw": " ".join(page.text[c.start : c.end].replace("¶", " ").split()).strip(" ,;("),
+                "raw": _raw(page.text, c),
                 "art": read.role(page.text, c.start),
             }
         )
@@ -159,7 +167,7 @@ def from_href(ed: str, vol: str, href: str) -> tuple[str, str, int | None, str] 
     if m["i"]:
         back = {i: n for n, i in e.page_index(m["vol"]).items()}
         n = back.get(int(m["i"]))
-        on = e.by_page.get((m["vol"], n), []) if ed == "qw" else []
+        on = e.by_page.get((m["vol"], n), []) if ed in ("qw", "smr") else []
         if len(on) == 1:  # as for the citations read here: the only piece on the page
             return on[0].id, "stueck", n, ""
         return m["vol"], "seite", n, m["i"]
@@ -285,6 +293,9 @@ def collect() -> dict:
                     continue
                 t = from_href(ed, p.vol, r["href"])
                 if t is None:
+                    if not r.get("key") and BARE.match(r["raw"]):
+                        drop["Link des Projekts ohne Namen («Nr.», «S.»)"] += 1
+                        continue
                     key = r.get("key") or _extern(r["title"] or r["raw"], werke, vols, r["href"])
                     if not key:
                         drop["Link auf einen Katalog oder eine Gesamtausgabe"] += 1
@@ -456,10 +467,24 @@ def _role_of(found: dict, von: str, raw: str) -> str:
 
 
 ARTICLES: dict[str, dict] = {}
+# a link on these words alone stands in the SSRQ at another citation («StadtARap, Bd. A 20, Nr.» 8, «Ambühl, Geschichte, S.»)
+BARE = re.compile(r"(?:Geschichte,? ?)?(?:N?r|S|Bd)\.?$")
 LINKED = {
     "Fontes rerum Bernensium": "frb",
     "Amtliche Sammlung": "",
     "Katalogeintrag": "",
+    "Staatsarchiv": "",
+    "A. Ph. von Segesser": "segesser",
+    "Aegidius Tschudi": "tschudi",
+    "Die Regesten der Archive": "stettler",  # Rickenmann's part is always cited with its number, so read by pattern
+    "Dierauer": "dierauer",
+    "Emil Krüger": "krueger",
+    "Feller": "feller",
+    "Flavian Egger": "egger",
+    "H. Wartmann, Der Hof Widnau": "widnau",
+    "Jacob Grimm": "grimm",
+    "Th. von Mohr, Codex": "mohr",
+    "Thurgauisches Urkundenbuch": "tub",
 }  # titles of links; "": no work of its own
 JOURNALS = {
     r["uid"]: (r["name"], r["kurz"])
